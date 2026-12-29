@@ -1,0 +1,2318 @@
+{
+  "B00088": {
+    "message": "技能目標",
+    "description": "Table: SkillTarget | Field: [表说明]"
+  },
+  "B00089": {
+    "message": "針對自身",
+    "description": "Table: SkillTarget | Field: [条目#0]"
+  },
+  "B00090": {
+    "message": "我方單體",
+    "description": "Table: SkillTarget | Field: [条目#1]"
+  },
+  "B00091": {
+    "message": "敵方單體",
+    "description": "Table: SkillTarget | Field: [条目#2]"
+  },
+  "B00092": {
+    "message": "我方全體",
+    "description": "Table: SkillTarget | Field: [条目#3]"
+  },
+  "B00093": {
+    "message": "敵方全體",
+    "description": "Table: SkillTarget | Field: [条目#4]"
+  },
+  "B00094": {
+    "message": "調用時指定",
+    "description": "Table: SkillTarget | Field: [条目#5]"
+  },
+  "B00095": {
+    "message": "技能觸發條件",
+    "description": "Table: SkillTrigerType | Field: [表说明]"
+  },
+  "B00096": {
+    "message": "被仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#0]"
+  },
+  "B00097": {
+    "message": "常效型",
+    "description": "Table: SkillTrigerType | Field: [条目#1]"
+  },
+  "B00098": {
+    "message": "調用",
+    "description": "Table: SkillTrigerType | Field: [条目#2]"
+  },
+  "B00099": {
+    "message": "一般攻擊擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#3]"
+  },
+  "B00100": {
+    "message": "擊中目標",
+    "description": "Table: SkillTrigerType | Field: [条目#4]"
+  },
+  "B00101": {
+    "message": "同伴數量減少",
+    "description": "Table: SkillTrigerType | Field: [条目#5]"
+  },
+  "B00102": {
+    "message": "每回合觸發",
+    "description": "Table: SkillTrigerType | Field: [条目#6]"
+  },
+  "B00103": {
+    "message": "被水系仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#7]"
+  },
+  "B00104": {
+    "message": "被火系仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#8]"
+  },
+  "B00105": {
+    "message": "被雷系仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#9]"
+  },
+  "B00106": {
+    "message": "被風系仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#10]"
+  },
+  "B00107": {
+    "message": "被土系仙術擊中",
+    "description": "Table: SkillTrigerType | Field: [条目#11]"
+  },
+  "B00108": {
+    "message": "被命中對攻擊方",
+    "description": "Table: SkillTrigerType | Field: [条目#12]"
+  },
+  "B00109": {
+    "message": "擊中目標，對自己",
+    "description": "Table: SkillTrigerType | Field: [条目#13]"
+  },
+  "B00110": {
+    "message": "選擇普通攻擊行動結束時，對自己",
+    "description": "Table: SkillTrigerType | Field: [条目#14]"
+  },
+  "B00111": {
+    "message": "技能類別",
+    "description": "Table: SkillType | Field: [表说明]"
+  },
+  "B00112": {
+    "message": "調用技能",
+    "description": "Table: SkillType | Field: [条目#0]"
+  },
+  "B00113": {
+    "message": "戰鬥技能",
+    "description": "Table: SkillType | Field: [条目#1]"
+  },
+  "B00114": {
+    "message": "地圖技能",
+    "description": "Table: SkillType | Field: [条目#2]"
+  },
+  "B00115": {
+    "message": "戰鬥、非戰鬥混合技能",
+    "description": "Table: SkillType | Field: [条目#3]"
+  },
+  "B00189": {
+    "message": "五靈",
+    "description": "Table: WuLing | Field: [表说明]"
+  },
+  "B00190": {
+    "message": "水",
+    "description": "Table: WuLing | Field: [条目#0]"
+  },
+  "B00191": {
+    "message": "火",
+    "description": "Table: WuLing | Field: [条目#1]"
+  },
+  "B00192": {
+    "message": "雷",
+    "description": "Table: WuLing | Field: [条目#2]"
+  },
+  "B00193": {
+    "message": "風",
+    "description": "Table: WuLing | Field: [条目#3]"
+  },
+  "B00194": {
+    "message": "土",
+    "description": "Table: WuLing | Field: [条目#4]"
+  },
+  "B03415": {
+    "message": "仙術ID",
+    "description": "Table: Magic | Field: [列名]ID"
+  },
+  "B03416": {
+    "message": "仙術名稱",
+    "description": "Table: Magic | Field: [列名]NAME"
+  },
+  "B03417": {
+    "message": "仙術說明",
+    "description": "Table: Magic | Field: [列名]DESCRIPTION"
+  },
+  "B03418": {
+    "message": "效果說明",
+    "description": "Table: Magic | Field: [列名]PROP"
+  },
+  "B03419": {
+    "message": "Ai指令類型",
+    "description": "Table: Magic | Field: [列名]AI_CMD_TYPE"
+  },
+  "B03420": {
+    "message": "目標",
+    "description": "Table: Magic | Field: [列名]TARGET"
+  },
+  "B03421": {
+    "message": "五靈屬性",
+    "description": "Table: Magic | Field: [列名]FELEMENTS"
+  },
+  "B03422": {
+    "message": "開啟該仙術需在該系有的技能點數",
+    "description": "Table: Magic | Field: [列名]NEED_TOTAL_USED_POINT"
+  },
+  "B03423": {
+    "message": "開啟該仙術所需技能點數",
+    "description": "Table: Magic | Field: [列名]NEED_POINT"
+  },
+  "B03424": {
+    "message": "必需先習得的前置技能ID",
+    "description": "Table: Magic | Field: [列名]PARENT_MAGIC"
+  },
+  "B03425": {
+    "message": "附加技能",
+    "description": "Table: Magic | Field: [列名]ATTACHED_SKILL"
+  },
+  "B03426": {
+    "message": "消耗神目前值－數值",
+    "description": "Table: Magic | Field: [列名]CONSUMED_MP"
+  },
+  "B03427": {
+    "message": "攻擊動作類型",
+    "description": "Table: Magic | Field: [列名]ACTTYPE"
+  },
+  "B03428": {
+    "message": "命中率追加",
+    "description": "Table: Magic | Field: [列名]HIT_EXTRA"
+  },
+  "B03429": {
+    "message": "施放者動作ID",
+    "description": "Table: Magic | Field: [列名]ANIMATION"
+  },
+  "B03430": {
+    "message": "施放者動作特效ID",
+    "description": "Table: Magic | Field: [列名]EFFECT"
+  },
+  "B03431": {
+    "message": "目標方特效ID",
+    "description": "Table: Magic | Field: [列名]TARGET_EF"
+  },
+  "B03432": {
+    "message": "目標方特效掛載點",
+    "description": "Table: Magic | Field: [列名]TARGET_BIND"
+  },
+  "B03433": {
+    "message": "冰咒",
+    "description": "Table: Magic | Field: NAME@5000"
+  },
+  "B03434": {
+    "message": "以玄冰之寒凍傷敵方，是最初級的控水凝冰之法。耗神15",
+    "description": "Table: Magic | Field: DESCRIPTION@5000"
+  },
+  "B03435": {
+    "message": "敵方單體，減精",
+    "description": "Table: Magic | Field: PROP@5000"
+  },
+  "B03436": {
+    "message": "雨潤",
+    "description": "Table: Magic | Field: NAME@5001"
+  },
+  "B03437": {
+    "message": "以甘甜雨露的滋潤使人精力充沛。\n耗神25",
+    "description": "Table: Magic | Field: DESCRIPTION@5001 | Newlines: preserve 1 line break(s)"
+  },
+  "B03438": {
+    "message": "我方單體，加精",
+    "description": "Table: Magic | Field: PROP@5001"
+  },
+  "B03439": {
+    "message": "煙水還魂",
+    "description": "Table: Magic | Field: NAME@5002"
+  },
+  "B03440": {
+    "message": "以清波水露為指引，將亡故同伴的魂魄引回身軀之中，同時為重傷的身軀療傷。\n耗神40",
+    "description": "Table: Magic | Field: DESCRIPTION@5002 | Newlines: preserve 1 line break(s)"
+  },
+  "B03441": {
+    "message": "我方單體，復活、加精",
+    "description": "Table: Magic | Field: PROP@5002"
+  },
+  "B03442": {
+    "message": "無相化法",
+    "description": "Table: Magic | Field: NAME@5003"
+  },
+  "B03443": {
+    "message": "以水靈之力護身，可以任何五靈肅殺之氣為己還精。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5003 | Newlines: preserve 1 line break(s)"
+  },
+  "B03444": {
+    "message": "我方單體，「寧」，5回合",
+    "description": "Table: Magic | Field: PROP@5003"
+  },
+  "B03445": {
+    "message": "風雪冰天",
+    "description": "Table: Magic | Field: NAME@5004"
+  },
+  "B03446": {
+    "message": "召喚漫天風雪，對敵方造成巨大的殺傷力。\n耗神90",
+    "description": "Table: Magic | Field: DESCRIPTION@5004 | Newlines: preserve 1 line break(s)"
+  },
+  "B03447": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5004"
+  },
+  "B03448": {
+    "message": "五氣連波",
+    "description": "Table: Magic | Field: NAME@5005"
+  },
+  "B03449": {
+    "message": "聚合五方之氣，化為甘露滋潤心神，使人元靈歸心，精神振奮。\n耗神100",
+    "description": "Table: Magic | Field: DESCRIPTION@5005 | Newlines: preserve 1 line break(s)"
+  },
+  "B03450": {
+    "message": "我方全體，加精",
+    "description": "Table: Magic | Field: PROP@5005"
+  },
+  "B03451": {
+    "message": "炎咒",
+    "description": "Table: Magic | Field: NAME@5006"
+  },
+  "B03452": {
+    "message": "最基本的舉火之術，能對敵人造成一定的傷害。\n耗神15",
+    "description": "Table: Magic | Field: DESCRIPTION@5006 | Newlines: preserve 1 line break(s)"
+  },
+  "B03453": {
+    "message": "敵方單體，減精",
+    "description": "Table: Magic | Field: PROP@5006"
+  },
+  "B03454": {
+    "message": "火暖魄",
+    "description": "Table: Magic | Field: NAME@5007"
+  },
+  "B03455": {
+    "message": "星火之魂能暖人心魄，從而使攻擊帶有火靈。\n耗神20",
+    "description": "Table: Magic | Field: DESCRIPTION@5007 | Newlines: preserve 1 line break(s)"
+  },
+  "B03456": {
+    "message": "我方單體，普通攻擊帶火屬性，9回合",
+    "description": "Table: Magic | Field: PROP@5007"
+  },
+  "B03457": {
+    "message": "三昧真火",
+    "description": "Table: Magic | Field: NAME@5008"
+  },
+  "B03458": {
+    "message": "召喚三昧真火焚燒敵方的仙術。\n耗神55",
+    "description": "Table: Magic | Field: DESCRIPTION@5008 | Newlines: preserve 1 line break(s)"
+  },
+  "B03459": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5008"
+  },
+  "B03460": {
+    "message": "魔焰熔金",
+    "description": "Table: Magic | Field: NAME@5009"
+  },
+  "B03461": {
+    "message": "召喚魔焰融化敵方護甲，使其防禦變弱。\n耗神50",
+    "description": "Table: Magic | Field: DESCRIPTION@5009 | Newlines: preserve 1 line break(s)"
+  },
+  "B03462": {
+    "message": "敵方單體，防降，3回合",
+    "description": "Table: Magic | Field: PROP@5009"
+  },
+  "B03463": {
+    "message": "流星火雨",
+    "description": "Table: Magic | Field: NAME@5010"
+  },
+  "B03464": {
+    "message": "召喚天火，持續焚燒敵方的仙術，威力強大，且會波及周圍。\n耗神70",
+    "description": "Table: Magic | Field: DESCRIPTION@5010 | Newlines: preserve 1 line break(s)"
+  },
+  "B03465": {
+    "message": "敵方單體及兩側，減精",
+    "description": "Table: Magic | Field: PROP@5010"
+  },
+  "B03466": {
+    "message": "煉獄火海",
+    "description": "Table: Magic | Field: NAME@5011"
+  },
+  "B03467": {
+    "message": "施咒化出一片火海焚燒敵方，對敵方造成大規模的殺傷。\n耗神120",
+    "description": "Table: Magic | Field: DESCRIPTION@5011 | Newlines: preserve 1 line break(s)"
+  },
+  "B03468": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5011"
+  },
+  "B03469": {
+    "message": "雷咒",
+    "description": "Table: Magic | Field: NAME@5012"
+  },
+  "B03470": {
+    "message": "召雲喚雷，以雷電之力對敵方造成一定的傷害。\n耗神25",
+    "description": "Table: Magic | Field: DESCRIPTION@5012 | Newlines: preserve 1 line break(s)"
+  },
+  "B03471": {
+    "message": "敵方單體，減精",
+    "description": "Table: Magic | Field: PROP@5012"
+  },
+  "B03472": {
+    "message": "天罡戰氣",
+    "description": "Table: Magic | Field: NAME@5013"
+  },
+  "B03473": {
+    "message": "天罡為雷霆之宗，得天罡守護者，力量瞬時大增。耗神20",
+    "description": "Table: Magic | Field: DESCRIPTION@5013"
+  },
+  "B03474": {
+    "message": "我方單體，武增，9回合",
+    "description": "Table: Magic | Field: PROP@5013"
+  },
+  "B03475": {
+    "message": "驚雷閃",
+    "description": "Table: Magic | Field: NAME@5014"
+  },
+  "B03476": {
+    "message": "召喚驚雷無數，對敵方全體進行攻擊，是十分強力的仙術。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5014 | Newlines: preserve 1 line break(s)"
+  },
+  "B03477": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5014"
+  },
+  "B03478": {
+    "message": "天雷空破",
+    "description": "Table: Magic | Field: NAME@5015"
+  },
+  "B03479": {
+    "message": "以天雷破空之力攻擊敵方，降低其對仙術的抵禦能力。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5015 | Newlines: preserve 1 line break(s)"
+  },
+  "B03480": {
+    "message": "敵方單體，減仙術防禦，3回合",
+    "description": "Table: Magic | Field: PROP@5015"
+  },
+  "B03481": {
+    "message": "電擎雷界",
+    "description": "Table: Magic | Field: NAME@5016"
+  },
+  "B03482": {
+    "message": "為電擎雷界守護者，可抵禦一切仙法咒術。\n耗神40",
+    "description": "Table: Magic | Field: DESCRIPTION@5016 | Newlines: preserve 1 line break(s)"
+  },
+  "B03483": {
+    "message": "我方單體，「界」，5回合",
+    "description": "Table: Magic | Field: PROP@5016"
+  },
+  "B03484": {
+    "message": "雷動九天",
+    "description": "Table: Magic | Field: NAME@5017"
+  },
+  "B03485": {
+    "message": "天雷之力可撼動九天，不僅有極強的殺傷力，且可能令人無法動彈。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5017 | Newlines: preserve 1 line break(s)"
+  },
+  "B03486": {
+    "message": "敵方單體，減精，定身1回合",
+    "description": "Table: Magic | Field: PROP@5017"
+  },
+  "B03487": {
+    "message": "風咒",
+    "description": "Table: Magic | Field: NAME@5018"
+  },
+  "B03488": {
+    "message": "最基本的聚氣成風之術，能給敵方造成一定的傷害。\n耗神15",
+    "description": "Table: Magic | Field: DESCRIPTION@5018 | Newlines: preserve 1 line break(s)"
+  },
+  "B03489": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5018"
+  },
+  "B03490": {
+    "message": "仙風雲體",
+    "description": "Table: Magic | Field: NAME@5019"
+  },
+  "B03491": {
+    "message": "施展咒術，使人身如風、體若雲，異常輕靈敏捷。耗神30",
+    "description": "Table: Magic | Field: DESCRIPTION@5019"
+  },
+  "B03492": {
+    "message": "我方全體，速增，5回合",
+    "description": "Table: Magic | Field: PROP@5019"
+  },
+  "B03493": {
+    "message": "刃風壁",
+    "description": "Table: Magic | Field: NAME@5020"
+  },
+  "B03494": {
+    "message": "風的護壁會形成無數尖銳的風刃，對敵方造成一定的傷害。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5020 | Newlines: preserve 1 line break(s)"
+  },
+  "B03495": {
+    "message": "我方全體，使攻擊者減精，3回合",
+    "description": "Table: Magic | Field: PROP@5020"
+  },
+  "B03496": {
+    "message": "風捲塵生",
+    "description": "Table: Magic | Field: NAME@5021"
+  },
+  "B03497": {
+    "message": "狂風攜帶塵土，有摧毀一切的氣勢，能對敵方造成持續的傷害。\n耗神80",
+    "description": "Table: Magic | Field: DESCRIPTION@5021 | Newlines: preserve 1 line break(s)"
+  },
+  "B03498": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5021"
+  },
+  "B03499": {
+    "message": "如沐春風",
+    "description": "Table: Magic | Field: NAME@5022"
+  },
+  "B03500": {
+    "message": "溫暖柔和的復甦春風，使人回復活力。\n耗神60",
+    "description": "Table: Magic | Field: DESCRIPTION@5022 | Newlines: preserve 1 line break(s)"
+  },
+  "B03501": {
+    "message": "我方全體，加精",
+    "description": "Table: Magic | Field: PROP@5022"
+  },
+  "B03502": {
+    "message": "風歸雲隱",
+    "description": "Table: Magic | Field: NAME@5023"
+  },
+  "B03503": {
+    "message": "以風雲之能，隱於山水之間，他人極難洞察其所在之處。\n耗神80",
+    "description": "Table: Magic | Field: DESCRIPTION@5023 | Newlines: preserve 1 line break(s)"
+  },
+  "B03504": {
+    "message": "我方單體，「隱」，3回合",
+    "description": "Table: Magic | Field: PROP@5023"
+  },
+  "B03505": {
+    "message": "土咒",
+    "description": "Table: Magic | Field: NAME@5024"
+  },
+  "B03506": {
+    "message": "操控岩石，以岩石之力對敵人造成一定的傷害。\n耗神15",
+    "description": "Table: Magic | Field: DESCRIPTION@5024 | Newlines: preserve 1 line break(s)"
+  },
+  "B03507": {
+    "message": "敵方單體，減精",
+    "description": "Table: Magic | Field: PROP@5024"
+  },
+  "B03508": {
+    "message": "真元護體",
+    "description": "Table: Magic | Field: NAME@5025"
+  },
+  "B03509": {
+    "message": "大地之靈凝聚而成的真元護壁，可提高防禦能力。耗神20",
+    "description": "Table: Magic | Field: DESCRIPTION@5025"
+  },
+  "B03510": {
+    "message": "我方單體，防加，9回合",
+    "description": "Table: Magic | Field: PROP@5025"
+  },
+  "B03511": {
+    "message": "承天載物",
+    "description": "Table: Magic | Field: NAME@5026"
+  },
+  "B03512": {
+    "message": "土承萬物，其靈可使人恢復精力。\n耗神40",
+    "description": "Table: Magic | Field: DESCRIPTION@5026 | Newlines: preserve 1 line break(s)"
+  },
+  "B03513": {
+    "message": "我方單體，加精",
+    "description": "Table: Magic | Field: PROP@5026"
+  },
+  "B03514": {
+    "message": "流砂襲",
+    "description": "Table: Magic | Field: NAME@5027"
+  },
+  "B03515": {
+    "message": "化土為砂，流動的沙土漸漸耗盡敵人的生命。\n耗神45",
+    "description": "Table: Magic | Field: DESCRIPTION@5027 | Newlines: preserve 1 line break(s)"
+  },
+  "B03516": {
+    "message": "敵方單體，減精",
+    "description": "Table: Magic | Field: PROP@5027"
+  },
+  "B03517": {
+    "message": "艮山壁障",
+    "description": "Table: Magic | Field: NAME@5028"
+  },
+  "B03518": {
+    "message": "以艮山之靈形成一道壁障，受此壁障守護者刀槍不入。\n耗神40",
+    "description": "Table: Magic | Field: DESCRIPTION@5028 | Newlines: preserve 1 line break(s)"
+  },
+  "B03519": {
+    "message": "我方單體，「壁」，5回合",
+    "description": "Table: Magic | Field: PROP@5028"
+  },
+  "B03520": {
+    "message": "星沉地動",
+    "description": "Table: Magic | Field: NAME@5029"
+  },
+  "B03521": {
+    "message": "以星辰隕落、震撼大地之勢對敵人發動攻擊。\n耗神105",
+    "description": "Table: Magic | Field: DESCRIPTION@5029 | Newlines: preserve 1 line break(s)"
+  },
+  "B03522": {
+    "message": "敵方全體，減精",
+    "description": "Table: Magic | Field: PROP@5029"
+  },
+  "B03523": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@5030"
+  },
+  "B03524": {
+    "message": "雲之幻境",
+    "description": "Table: Magic | Field: NAME@5031"
+  },
+  "B03525": {
+    "message": "業火",
+    "description": "Table: Magic | Field: NAME@5032"
+  },
+  "B03526": {
+    "message": "怒炎",
+    "description": "Table: Magic | Field: NAME@5033"
+  },
+  "B03527": {
+    "message": "爆烈襲",
+    "description": "Table: Magic | Field: NAME@5034"
+  },
+  "B03528": {
+    "message": "離火",
+    "description": "Table: Magic | Field: NAME@5035"
+  },
+  "B03529": {
+    "message": "轟雷",
+    "description": "Table: Magic | Field: NAME@5036"
+  },
+  "B03530": {
+    "message": "定電",
+    "description": "Table: Magic | Field: NAME@5037"
+  },
+  "B03531": {
+    "message": "狂雷",
+    "description": "Table: Magic | Field: NAME@5038"
+  },
+  "B03532": {
+    "message": "晴嵐擊",
+    "description": "Table: Magic | Field: NAME@5039"
+  },
+  "B03533": {
+    "message": "風聲鶴唳",
+    "description": "Table: Magic | Field: NAME@5040"
+  },
+  "B03534": {
+    "message": "擲岩",
+    "description": "Table: Magic | Field: NAME@5041"
+  },
+  "B03535": {
+    "message": "流沙襲",
+    "description": "Table: Magic | Field: NAME@5042"
+  },
+  "B03536": {
+    "message": "陷空",
+    "description": "Table: Magic | Field: NAME@5043"
+  },
+  "B03537": {
+    "message": "混元風",
+    "description": "Table: Magic | Field: NAME@5701"
+  },
+  "B03538": {
+    "message": "旋風咒",
+    "description": "Table: Magic | Field: NAME@5702"
+  },
+  "B03539": {
+    "message": "邪風術",
+    "description": "Table: Magic | Field: NAME@5703"
+  },
+  "B03540": {
+    "message": "魔炎閃空",
+    "description": "Table: Magic | Field: NAME@5704"
+  },
+  "B03541": {
+    "message": "離魂咒",
+    "description": "Table: Magic | Field: NAME@5705"
+  },
+  "B03542": {
+    "message": "醉夢引",
+    "description": "Table: Magic | Field: NAME@5706"
+  },
+  "B03543": {
+    "message": "風露飲",
+    "description": "Table: Magic | Field: NAME@5707"
+  },
+  "B03544": {
+    "message": "裂巖擊",
+    "description": "Table: Magic | Field: NAME@5708"
+  },
+  "B03545": {
+    "message": "泰山壓頂",
+    "description": "Table: Magic | Field: NAME@5709"
+  },
+  "B03546": {
+    "message": "炙焰吼",
+    "description": "Table: Magic | Field: NAME@5710"
+  },
+  "B03547": {
+    "message": "魔焰焚",
+    "description": "Table: Magic | Field: NAME@5711"
+  },
+  "B03548": {
+    "message": "焚天滅地",
+    "description": "Table: Magic | Field: NAME@5712"
+  },
+  "B03549": {
+    "message": "風羽襲",
+    "description": "Table: Magic | Field: NAME@5713"
+  },
+  "B03550": {
+    "message": "揚羽流風",
+    "description": "Table: Magic | Field: NAME@5714"
+  },
+  "B03551": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5715"
+  },
+  "B03552": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5716"
+  },
+  "B03553": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5717"
+  },
+  "B03554": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5718"
+  },
+  "B03555": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5719"
+  },
+  "B03556": {
+    "message": "五靈空轉",
+    "description": "Table: Magic | Field: NAME@5720"
+  },
+  "B03557": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5721"
+  },
+  "B03558": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5722"
+  },
+  "B03559": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5723"
+  },
+  "B03560": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5724"
+  },
+  "B03561": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5725"
+  },
+  "B03562": {
+    "message": "五靈正法",
+    "description": "Table: Magic | Field: NAME@5726"
+  },
+  "B03563": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5727"
+  },
+  "B03564": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5728"
+  },
+  "B03565": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5729"
+  },
+  "B03566": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5730"
+  },
+  "B03567": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5731"
+  },
+  "B03568": {
+    "message": "五芒鎮邪破",
+    "description": "Table: Magic | Field: NAME@5732"
+  },
+  "B03569": {
+    "message": "凝露",
+    "description": "Table: Magic | Field: NAME@5733"
+  },
+  "B03570": {
+    "message": "長煙落瘴",
+    "description": "Table: Magic | Field: NAME@5734"
+  },
+  "B03571": {
+    "message": "句芒",
+    "description": "Table: Magic | Field: NAME@5735"
+  },
+  "B03572": {
+    "message": "奔雷擊",
+    "description": "Table: Magic | Field: NAME@5736"
+  },
+  "B03573": {
+    "message": "瞳幽",
+    "description": "Table: Magic | Field: NAME@5737"
+  },
+  "B03574": {
+    "message": "焚天雷",
+    "description": "Table: Magic | Field: NAME@5738"
+  },
+  "B03575": {
+    "message": "瞳幽",
+    "description": "Table: Magic | Field: NAME@5739"
+  },
+  "B03576": {
+    "message": "雷鳴慟天",
+    "description": "Table: Magic | Field: NAME@5740"
+  },
+  "B03577": {
+    "message": "御風",
+    "description": "Table: Magic | Field: NAME@5741"
+  },
+  "B03578": {
+    "message": "雨恨雲愁",
+    "description": "Table: Magic | Field: NAME@5742"
+  },
+  "B03579": {
+    "message": "夙瑤",
+    "description": "Table: Magic | Field: DESCRIPTION@5742"
+  },
+  "B03580": {
+    "message": "玄霄",
+    "description": "Table: Magic | Field: NAME@5743"
+  },
+  "B03581": {
+    "message": "燃冰焚炎",
+    "description": "Table: Magic | Field: NAME@5744"
+  },
+  "B03582": {
+    "message": "玄霄·變身",
+    "description": "Table: Magic | Field: DESCRIPTION@5744"
+  },
+  "B03583": {
+    "message": "雪舞冰封",
+    "description": "Table: Magic | Field: NAME@5745"
+  },
+  "B03584": {
+    "message": "玄霄",
+    "description": "Table: Magic | Field: DESCRIPTION@5745"
+  },
+  "B03585": {
+    "message": "燃冰焚焰",
+    "description": "Table: Magic | Field: NAME@5746"
+  },
+  "B03586": {
+    "message": "廢除仙術5747",
+    "description": "Table: Magic | Field: NAME@5747"
+  },
+  "B03587": {
+    "message": "廢除仙術5748",
+    "description": "Table: Magic | Field: NAME@5748"
+  },
+  "B03588": {
+    "message": "廢除仙術5749",
+    "description": "Table: Magic | Field: NAME@5749"
+  },
+  "B03589": {
+    "message": "廢除仙術5750",
+    "description": "Table: Magic | Field: NAME@5750"
+  },
+  "B03590": {
+    "message": "廢除仙術5751",
+    "description": "Table: Magic | Field: NAME@5751"
+  },
+  "B03591": {
+    "message": "廢除仙術5752",
+    "description": "Table: Magic | Field: NAME@5752"
+  },
+  "B03592": {
+    "message": "廢除仙術5753",
+    "description": "Table: Magic | Field: NAME@5753"
+  },
+  "B03593": {
+    "message": "晴嵐擊",
+    "description": "Table: Magic | Field: NAME@13001"
+  },
+  "B03594": {
+    "message": "擲岩",
+    "description": "Table: Magic | Field: NAME@13002"
+  },
+  "B03595": {
+    "message": "擲岩",
+    "description": "Table: Magic | Field: NAME@13003"
+  },
+  "B03596": {
+    "message": "業火",
+    "description": "Table: Magic | Field: NAME@13004"
+  },
+  "B03597": {
+    "message": "狂雷",
+    "description": "Table: Magic | Field: NAME@13005"
+  },
+  "B03598": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@13006"
+  },
+  "B03599": {
+    "message": "雲之幻境",
+    "description": "Table: Magic | Field: NAME@13007"
+  },
+  "B03600": {
+    "message": "五氣連波",
+    "description": "Table: Magic | Field: NAME@13008"
+  },
+  "B03601": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@13009"
+  },
+  "B03602": {
+    "message": "雲之幻境",
+    "description": "Table: Magic | Field: NAME@13010"
+  },
+  "B03603": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@13011"
+  },
+  "B03604": {
+    "message": "定電",
+    "description": "Table: Magic | Field: NAME@13012"
+  },
+  "B03605": {
+    "message": "狂雷",
+    "description": "Table: Magic | Field: NAME@13013"
+  },
+  "B03606": {
+    "message": "旋風咒",
+    "description": "Table: Magic | Field: NAME@13014"
+  },
+  "B03607": {
+    "message": "旋風咒",
+    "description": "Table: Magic | Field: NAME@13015"
+  },
+  "B03608": {
+    "message": "旋風咒",
+    "description": "Table: Magic | Field: NAME@13016"
+  },
+  "B03609": {
+    "message": "旋風咒",
+    "description": "Table: Magic | Field: NAME@13017"
+  },
+  "B03610": {
+    "message": "風聲鶴唳",
+    "description": "Table: Magic | Field: NAME@13018"
+  },
+  "B03611": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@13019"
+  },
+  "B03612": {
+    "message": "冰刺",
+    "description": "Table: Magic | Field: NAME@13020"
+  },
+  "B03613": {
+    "message": "雲之幻境",
+    "description": "Table: Magic | Field: NAME@13021"
+  },
+  "B03614": {
+    "message": "邪風術",
+    "description": "Table: Magic | Field: NAME@13022"
+  },
+  "B03615": {
+    "message": "業火",
+    "description": "Table: Magic | Field: NAME@13023"
+  },
+  "B03616": {
+    "message": "怒炎",
+    "description": "Table: Magic | Field: NAME@13024"
+  },
+  "B03617": {
+    "message": "業火",
+    "description": "Table: Magic | Field: NAME@13025"
+  },
+  "B03618": {
+    "message": "爆烈襲",
+    "description": "Table: Magic | Field: NAME@13026"
+  },
+  "B03619": {
+    "message": "爆烈襲",
+    "description": "Table: Magic | Field: NAME@13027"
+  },
+  "B03620": {
+    "message": "怒炎",
+    "description": "Table: Magic | Field: NAME@13028"
+  },
+  "B03621": {
+    "message": "狂雷",
+    "description": "Table: Magic | Field: NAME@13029"
+  },
+  "B03622": {
+    "message": "爆烈襲",
+    "description": "Table: Magic | Field: NAME@13030"
+  },
+  "B03623": {
+    "message": "狂雷",
+    "description": "Table: Magic | Field: NAME@13031"
+  },
+  "B03624": {
+    "message": "離火",
+    "description": "Table: Magic | Field: NAME@13032"
+  },
+  "B03625": {
+    "message": "離火",
+    "description": "Table: Magic | Field: NAME@13033"
+  },
+  "B03626": {
+    "message": "風歸雲隱",
+    "description": "Table: Magic | Field: NAME@13034"
+  },
+  "B03627": {
+    "message": "風聲鶴唳",
+    "description": "Table: Magic | Field: NAME@13035"
+  },
+  "B03628": {
+    "message": "艮山壁障",
+    "description": "Table: Magic | Field: NAME@13036"
+  },
+  "B03629": {
+    "message": "炎咒",
+    "description": "Table: Magic | Field: NAME@13037"
+  },
+  "B03630": {
+    "message": "三昧真火",
+    "description": "Table: Magic | Field: NAME@13038"
+  },
+  "B03631": {
+    "message": "承天載物",
+    "description": "Table: Magic | Field: NAME@13039"
+  },
+  "B03632": {
+    "message": "土咒",
+    "description": "Table: Magic | Field: NAME@13040"
+  },
+  "B03633": {
+    "message": "雷咒",
+    "description": "Table: Magic | Field: NAME@13041"
+  },
+  "B03634": {
+    "message": "驚雷閃",
+    "description": "Table: Magic | Field: NAME@13042"
+  },
+  "B03635": {
+    "message": "如沐春風",
+    "description": "Table: Magic | Field: NAME@13043"
+  },
+  "B03636": {
+    "message": "冰咒",
+    "description": "Table: Magic | Field: NAME@13044"
+  },
+  "B03637": {
+    "message": "風咒",
+    "description": "Table: Magic | Field: NAME@13045"
+  },
+  "B03638": {
+    "message": "風咒",
+    "description": "Table: Magic | Field: NAME@13046"
+  },
+  "B03639": {
+    "message": "技能ID",
+    "description": "Table: Skill | Field: [列名]ID"
+  },
+  "B03640": {
+    "message": "技能類別",
+    "description": "Table: Skill | Field: [列名]TYPE"
+  },
+  "B03641": {
+    "message": "技能觸發條件類別",
+    "description": "Table: Skill | Field: [列名]TRIGER"
+  },
+  "B03642": {
+    "message": "技能存在時間",
+    "description": "Table: Skill | Field: [列名]EXIST_TIME"
+  },
+  "B03643": {
+    "message": "技能函數類別ID",
+    "description": "Table: Skill | Field: [列名]FUNCTION"
+  },
+  "B03644": {
+    "message": "參數1",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_1"
+  },
+  "B03645": {
+    "message": "參數2",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_2"
+  },
+  "B03646": {
+    "message": "參數3",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_3"
+  },
+  "B03647": {
+    "message": "參數4",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_4"
+  },
+  "B03648": {
+    "message": "參數5",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_5"
+  },
+  "B03649": {
+    "message": "參數6",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_6"
+  },
+  "B03650": {
+    "message": "參數7",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_7"
+  },
+  "B03651": {
+    "message": "參數8",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_8"
+  },
+  "B03652": {
+    "message": "參數9",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_9"
+  },
+  "B03653": {
+    "message": "附加技能",
+    "description": "Table: Skill | Field: [列名]ATTACHED_SKILL"
+  },
+  "B03654": {
+    "message": "技能互斥",
+    "description": "Table: Skill | Field: [列名]MUTEX_ID"
+  },
+  "B03655": {
+    "message": "狀態圖標",
+    "description": "Table: Skill | Field: [列名]STATUS_ID"
+  },
+  "B03656": {
+    "message": "技能持續特效ID",
+    "description": "Table: Skill | Field: [列名]EF"
+  },
+  "B03657": {
+    "message": "技能持續掛載點",
+    "description": "Table: Skill | Field: [列名]BIND"
+  },
+  "B03658": {
+    "message": "技能目標特效ID",
+    "description": "Table: Skill | Field: [列名]EF1"
+  },
+  "B03659": {
+    "message": "技能目標掛載點",
+    "description": "Table: Skill | Field: [列名]BIND1"
+  },
+  "B04299": {
+    "message": "特技ID",
+    "description": "Table: Stunt | Field: [列名]ID"
+  },
+  "B04300": {
+    "message": "特技名稱",
+    "description": "Table: Stunt | Field: [列名]NAME"
+  },
+  "B04301": {
+    "message": "特技說明",
+    "description": "Table: Stunt | Field: [列名]DESCRIPTION"
+  },
+  "B04302": {
+    "message": "效果說明",
+    "description": "Table: Stunt | Field: [列名]PROP"
+  },
+  "B04303": {
+    "message": "Ai指令類型",
+    "description": "Table: Stunt | Field: [列名]AI_CMD_TYPE"
+  },
+  "B04304": {
+    "message": "目標",
+    "description": "Table: Stunt | Field: [列名]TARGET"
+  },
+  "B04305": {
+    "message": "天河等級下限",
+    "description": "Table: Stunt | Field: [列名]ePT_TIANHE_LV_LMT"
+  },
+  "B04306": {
+    "message": "菱紗等級下限",
+    "description": "Table: Stunt | Field: [列名]ePT_LINSHA_LV_LMT"
+  },
+  "B04307": {
+    "message": "夢璃等級下限",
+    "description": "Table: Stunt | Field: [列名]ePT_MENGLI_LV_LMT"
+  },
+  "B04308": {
+    "message": "紫英等級下限",
+    "description": "Table: Stunt | Field: [列名]ePT_ZIYING_LV_LMT"
+  },
+  "B04309": {
+    "message": "附加技能",
+    "description": "Table: Stunt | Field: [列名]ATTACHED_SKILL"
+  },
+  "B04310": {
+    "message": "消耗氣目前值－數值",
+    "description": "Table: Stunt | Field: [列名]CONSUMED_RAGE"
+  },
+  "B04311": {
+    "message": "消耗物品1_ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_1"
+  },
+  "B04312": {
+    "message": "消耗物品1數量",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_1_NUMBER"
+  },
+  "B04313": {
+    "message": "消耗物品2_ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_2"
+  },
+  "B04314": {
+    "message": "消耗物品2數量",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_2_NUMBER"
+  },
+  "B04315": {
+    "message": "消耗物品3_ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_3"
+  },
+  "B04316": {
+    "message": "消耗物品3數量",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_3_NUMBER"
+  },
+  "B04317": {
+    "message": "消耗物品4_ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_4"
+  },
+  "B04318": {
+    "message": "消耗物品4數量",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_4_NUMBER"
+  },
+  "B04319": {
+    "message": "消耗物品5_ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_5"
+  },
+  "B04320": {
+    "message": "消耗物品5數量",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_5_NUMBER"
+  },
+  "B04321": {
+    "message": "消耗金錢",
+    "description": "Table: Stunt | Field: [列名]CONSUMED_MONEY"
+  },
+  "B04322": {
+    "message": "必須擁有的物品ID",
+    "description": "Table: Stunt | Field: [列名]NEED_PROP_ID"
+  },
+  "B04323": {
+    "message": "必須攜帶的技能ID",
+    "description": "Table: Stunt | Field: [列名]SKILL_DEPENDED"
+  },
+  "B04324": {
+    "message": "攻擊動作類型",
+    "description": "Table: Stunt | Field: [列名]ACTTYPE"
+  },
+  "B04325": {
+    "message": "命中率追加",
+    "description": "Table: Stunt | Field: [列名]HIT_EXTRA"
+  },
+  "B04326": {
+    "message": "施放者動作ID",
+    "description": "Table: Stunt | Field: [列名]ANIMATION"
+  },
+  "B04327": {
+    "message": "施放者動作特效ID",
+    "description": "Table: Stunt | Field: [列名]EFFECT"
+  },
+  "B04328": {
+    "message": "目標方特效ID",
+    "description": "Table: Stunt | Field: [列名]TARGET_EF"
+  },
+  "B04329": {
+    "message": "目標方特效掛載點",
+    "description": "Table: Stunt | Field: [列名]TARGET_BIND"
+  },
+  "B04330": {
+    "message": "特技使用武器",
+    "description": "Table: Stunt | Field: [列名]MODEL"
+  },
+  "B04331": {
+    "message": "獵獸",
+    "description": "Table: Stunt | Field: NAME@5500"
+  },
+  "B04332": {
+    "message": "狩獵時常用的方法，獵殺野獸特別有效。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5500"
+  },
+  "B04333": {
+    "message": "提高對野獸的傷害（被動技能）",
+    "description": "Table: Stunt | Field: PROP@5500"
+  },
+  "B04334": {
+    "message": "飛羽箭",
+    "description": "Table: Stunt | Field: NAME@5501"
+  },
+  "B04335": {
+    "message": "疾箭去勢如虹，有破雲之勢。消耗10點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5501"
+  },
+  "B04336": {
+    "message": "敵方單體，減精，需要長弓",
+    "description": "Table: Stunt | Field: PROP@5501"
+  },
+  "B04337": {
+    "message": "落星式",
+    "description": "Table: Stunt | Field: NAME@5502"
+  },
+  "B04338": {
+    "message": "箭矢出如流星，疾落如雨，令人防不勝防，極難招架。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5502"
+  },
+  "B04339": {
+    "message": "敵方全體，減精，需要玉腰弓",
+    "description": "Table: Stunt | Field: PROP@5502"
+  },
+  "B04340": {
+    "message": "膝裂",
+    "description": "Table: Stunt | Field: NAME@5503"
+  },
+  "B04341": {
+    "message": "此招專射人膝，使人腿腳受傷，行走艱難。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5503"
+  },
+  "B04342": {
+    "message": "敵方單體，減精，減速5回合，需要玉腰弓",
+    "description": "Table: Stunt | Field: PROP@5503"
+  },
+  "B04343": {
+    "message": "逐月式",
+    "description": "Table: Stunt | Field: NAME@5504"
+  },
+  "B04344": {
+    "message": "射出疾箭，箭勁剛猛，去勢甚遠，幾可逐月。消耗40點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5504"
+  },
+  "B04345": {
+    "message": "敵方單體，減精，需要開元追月弓",
+    "description": "Table: Stunt | Field: PROP@5504"
+  },
+  "B04346": {
+    "message": "狂煞",
+    "description": "Table: Stunt | Field: NAME@5505"
+  },
+  "B04347": {
+    "message": "用全身真氣激發體內潛能，增加攻擊的威力，但同時也會減少防守之力。消耗20點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5505"
+  },
+  "B04348": {
+    "message": "自身，減防，加武，5回合",
+    "description": "Table: Stunt | Field: PROP@5505"
+  },
+  "B04349": {
+    "message": "慟天貫日式",
+    "description": "Table: Stunt | Field: NAME@5506"
+  },
+  "B04350": {
+    "message": "以凝冰決之氣灌於劍身，借助神器后羿射日弓，劍出有貫日之勢！消耗80點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5506"
+  },
+  "B04351": {
+    "message": "敵方全體，減精，需要后羿射日弓",
+    "description": "Table: Stunt | Field: PROP@5506"
+  },
+  "B04352": {
+    "message": "搜囊探寶",
+    "description": "Table: Stunt | Field: NAME@5507"
+  },
+  "B04353": {
+    "message": "探雲神技，輕取他人囊中寶物。消耗5點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5507"
+  },
+  "B04354": {
+    "message": "偷竊",
+    "description": "Table: Stunt | Field: PROP@5507"
+  },
+  "B04355": {
+    "message": "凌空摘星",
+    "description": "Table: Stunt | Field: NAME@5508"
+  },
+  "B04356": {
+    "message": "摘星秘法，巧襲敵方且能探囊取寶。消耗15點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5508"
+  },
+  "B04357": {
+    "message": "敵方單體，減精，偷竊",
+    "description": "Table: Stunt | Field: PROP@5508"
+  },
+  "B04358": {
+    "message": "煙雨奪魂",
+    "description": "Table: Stunt | Field: NAME@5509"
+  },
+  "B04359": {
+    "message": "虛張聲勢的招式，以煙霧迷惑敵人，迅速遁逃。消耗20點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5509"
+  },
+  "B04360": {
+    "message": "我方全體，逃跑必定成功",
+    "description": "Table: Stunt | Field: PROP@5509"
+  },
+  "B04361": {
+    "message": "乾坤一擲",
+    "description": "Table: Stunt | Field: NAME@5510"
+  },
+  "B04362": {
+    "message": "把錢作為暗器擲出，是能使敵人遭到巨大傷害的最強法術。消耗15點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5510"
+  },
+  "B04363": {
+    "message": "敵方全體，減精，需1000金錢",
+    "description": "Table: Stunt | Field: PROP@5510"
+  },
+  "B04364": {
+    "message": "五毒砂",
+    "description": "Table: Stunt | Field: NAME@5511"
+  },
+  "B04365": {
+    "message": "韓家祖傳奇毒，變幻無窮，令人聞風喪膽。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5511"
+  },
+  "B04366": {
+    "message": "敵方全體，中任意毒",
+    "description": "Table: Stunt | Field: PROP@5511"
+  },
+  "B04367": {
+    "message": "無影連劍訣",
+    "description": "Table: Stunt | Field: NAME@5512"
+  },
+  "B04368": {
+    "message": "瞬間提升自己身法，來去無蹤，出手極其迅捷，令人無還手之力。消耗40點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5512"
+  },
+  "B04369": {
+    "message": "敵方單體，減精",
+    "description": "Table: Stunt | Field: PROP@5512"
+  },
+  "B04370": {
+    "message": "沉水潤心",
+    "description": "Table: Stunt | Field: NAME@5513"
+  },
+  "B04371": {
+    "message": "奇香調和而成，以淡然寧靜的香氣使人心寧神合，除一切痛病。消耗10點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5513"
+  },
+  "B04372": {
+    "message": "我方全體，加精。需沒藥×1，丁香×1",
+    "description": "Table: Stunt | Field: PROP@5513"
+  },
+  "B04373": {
+    "message": "天玄五音",
+    "description": "Table: Stunt | Field: NAME@5514"
+  },
+  "B04374": {
+    "message": "以優美流暢的曲聲激勵人心，使人各方面的能力在一定的時間內有所提升。消耗10點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5514"
+  },
+  "B04375": {
+    "message": "我方全體，武、防、速、運、靈增加，3回合",
+    "description": "Table: Stunt | Field: PROP@5514"
+  },
+  "B04376": {
+    "message": "薰檀淨衣",
+    "description": "Table: Stunt | Field: NAME@5515"
+  },
+  "B04377": {
+    "message": "多種異香調和而成的香氣，聞之可消除一切憂慮苦痛。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5515"
+  },
+  "B04378": {
+    "message": "我方全體，解毒、異常狀態。需廣藿香×1，青木香×1",
+    "description": "Table: Stunt | Field: PROP@5515"
+  },
+  "B04379": {
+    "message": "蘇合通竅",
+    "description": "Table: Stunt | Field: NAME@5516"
+  },
+  "B04380": {
+    "message": "鳶尾、青木調和而成，有通竅避穢、保命回生之功效。消耗40點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5516"
+  },
+  "B04381": {
+    "message": "我方單體5回合內死亡後立刻復活 。需廣藿香×1，龍腦香×1，沒藥×1",
+    "description": "Table: Stunt | Field: PROP@5516"
+  },
+  "B04382": {
+    "message": "醉生夢死",
+    "description": "Table: Stunt | Field: NAME@5517"
+  },
+  "B04383": {
+    "message": "濃郁的香氣使人心醉其中，昏昏欲睡，精神不振。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5517"
+  },
+  "B04384": {
+    "message": "敵方全體，「眠」，3回合。需鳶尾香×1，龍腦香×1，乳香×1",
+    "description": "Table: Stunt | Field: PROP@5517"
+  },
+  "B04385": {
+    "message": "魂夢魅曲",
+    "description": "Table: Stunt | Field: NAME@5518"
+  },
+  "B04386": {
+    "message": "魔魅般的琴聲可影響敵方的心智，使人斃命當場，只有意志堅定才能抵禦。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5518"
+  },
+  "B04387": {
+    "message": "敵方單體，一定機率即死",
+    "description": "Table: Stunt | Field: PROP@5518"
+  },
+  "B04388": {
+    "message": "三才朝元",
+    "description": "Table: Stunt | Field: NAME@5519"
+  },
+  "B04389": {
+    "message": "將天地之氣與人合一，人即是劍、劍即是人，以劍護身，以人御劍。這是頗得瓊華劍術真意的一招。消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5519"
+  },
+  "B04390": {
+    "message": "敵方全體，減精",
+    "description": "Table: Stunt | Field: PROP@5519"
+  },
+  "B04391": {
+    "message": "四方肅斂",
+    "description": "Table: Stunt | Field: NAME@5520"
+  },
+  "B04392": {
+    "message": "化三才真元為四方之氣，凝劍護身。這是瓊華劍術中頗為高深的一招。消耗20點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5520"
+  },
+  "B04393": {
+    "message": "自身，加格擋",
+    "description": "Table: Stunt | Field: PROP@5520"
+  },
+  "B04394": {
+    "message": "化相真如劍",
+    "description": "Table: Stunt | Field: NAME@5521"
+  },
+  "B04395": {
+    "message": "以人劍合一的心法駕馭靈劍，是體現瓊華劍術真意的攻擊劍術。 消耗30點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5521"
+  },
+  "B04396": {
+    "message": "敵方單體，減精",
+    "description": "Table: Stunt | Field: PROP@5521"
+  },
+  "B04397": {
+    "message": "五靈歸宗",
+    "description": "Table: Stunt | Field: NAME@5522"
+  },
+  "B04398": {
+    "message": "斂四方五靈之力，化劍護身，乃是瓊華劍術中最高深的防身術。消耗10點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5522"
+  },
+  "B04399": {
+    "message": "自身，使攻擊者減精",
+    "description": "Table: Stunt | Field: PROP@5522"
+  },
+  "B04400": {
+    "message": "千方殘光劍",
+    "description": "Table: Stunt | Field: NAME@5523"
+  },
+  "B04401": {
+    "message": "化四方靈氣為無數劍影，以極快的速度專攻敵之要衝，是瓊華劍術中極強的招式。消耗60點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5523"
+  },
+  "B04402": {
+    "message": "敵方全體，減精，需五靈歸宗",
+    "description": "Table: Stunt | Field: PROP@5523"
+  },
+  "B04403": {
+    "message": "上清破雲劍",
+    "description": "Table: Stunt | Field: NAME@5524"
+  },
+  "B04404": {
+    "message": "天地萬物之靈所凝之劍，一出手便有雲破天開之勢。此招集瓊華劍術之大成，威力無窮。消耗40點氣。",
+    "description": "Table: Stunt | Field: DESCRIPTION@5524"
+  },
+  "B04405": {
+    "message": "敵方單體，減精，需五靈歸宗",
+    "description": "Table: Stunt | Field: PROP@5524"
+  },
+  "B04406": {
+    "message": "廢除特技5527",
+    "description": "Table: Stunt | Field: NAME@5527"
+  },
+  "B04407": {
+    "message": "廢除特技5528",
+    "description": "Table: Stunt | Field: NAME@5528"
+  },
+  "B04408": {
+    "message": "廢除特技5529",
+    "description": "Table: Stunt | Field: NAME@5529"
+  },
+  "B04409": {
+    "message": "廢除特技5530",
+    "description": "Table: Stunt | Field: NAME@5530"
+  },
+  "B04410": {
+    "message": "廢除特技5531",
+    "description": "Table: Stunt | Field: NAME@5531"
+  },
+  "B04411": {
+    "message": "廢除特技5532",
+    "description": "Table: Stunt | Field: NAME@5532"
+  },
+  "B04412": {
+    "message": "廢除特技5533",
+    "description": "Table: Stunt | Field: NAME@5533"
+  },
+  "B04413": {
+    "message": "廢除特技5534",
+    "description": "Table: Stunt | Field: NAME@5534"
+  },
+  "B04414": {
+    "message": "廢除特技5535",
+    "description": "Table: Stunt | Field: NAME@5535"
+  },
+  "B04415": {
+    "message": "廢除特技5536",
+    "description": "Table: Stunt | Field: NAME@5536"
+  },
+  "B04416": {
+    "message": "廢除特技5537",
+    "description": "Table: Stunt | Field: NAME@5537"
+  },
+  "B04417": {
+    "message": "廢除特技5538",
+    "description": "Table: Stunt | Field: NAME@5538"
+  },
+  "B04418": {
+    "message": "鬼煉狂魔",
+    "description": "Table: Stunt | Field: NAME@5539"
+  },
+  "B04419": {
+    "message": "廢除特技5540",
+    "description": "Table: Stunt | Field: NAME@5540"
+  },
+  "B04420": {
+    "message": "廢除特技5541",
+    "description": "Table: Stunt | Field: NAME@5541"
+  },
+  "B04421": {
+    "message": "廢除特技5542",
+    "description": "Table: Stunt | Field: NAME@5542"
+  },
+  "B04422": {
+    "message": "金剛咒",
+    "description": "Table: Stunt | Field: NAME@5543"
+  },
+  "B04423": {
+    "message": "廢除特技5544",
+    "description": "Table: Stunt | Field: NAME@5544"
+  },
+  "B04424": {
+    "message": "廢除特技5545",
+    "description": "Table: Stunt | Field: NAME@5545"
+  },
+  "B04425": {
+    "message": "廢除特技5546",
+    "description": "Table: Stunt | Field: NAME@5546"
+  },
+  "B04426": {
+    "message": "廢除特技5547",
+    "description": "Table: Stunt | Field: NAME@5547"
+  },
+  "B04427": {
+    "message": "廢除特技5548",
+    "description": "Table: Stunt | Field: NAME@5548"
+  },
+  "B04428": {
+    "message": "廢除特技5549",
+    "description": "Table: Stunt | Field: NAME@5549"
+  },
+  "B04429": {
+    "message": "廢除特技5550",
+    "description": "Table: Stunt | Field: NAME@5550"
+  },
+  "B04430": {
+    "message": "廢除特技5551",
+    "description": "Table: Stunt | Field: NAME@5551"
+  },
+  "B04431": {
+    "message": "廢除特技5552",
+    "description": "Table: Stunt | Field: NAME@5552"
+  },
+  "B04432": {
+    "message": "廢除特技5553",
+    "description": "Table: Stunt | Field: NAME@5553"
+  },
+  "B04433": {
+    "message": "廢除特技5554",
+    "description": "Table: Stunt | Field: NAME@5554"
+  },
+  "B04434": {
+    "message": "廢除特技5555",
+    "description": "Table: Stunt | Field: NAME@5555"
+  },
+  "B04435": {
+    "message": "廢除特技5556",
+    "description": "Table: Stunt | Field: NAME@5556"
+  },
+  "B04436": {
+    "message": "廢除特技5557",
+    "description": "Table: Stunt | Field: NAME@5557"
+  },
+  "B04437": {
+    "message": "廢除特技5558",
+    "description": "Table: Stunt | Field: NAME@5558"
+  },
+  "B04438": {
+    "message": "廢除特技5559",
+    "description": "Table: Stunt | Field: NAME@5559"
+  },
+  "B04439": {
+    "message": "廢除特技5560",
+    "description": "Table: Stunt | Field: NAME@5560"
+  },
+  "B04440": {
+    "message": "廢除特技5561",
+    "description": "Table: Stunt | Field: NAME@5561"
+  },
+  "B04441": {
+    "message": "廢除特技5562",
+    "description": "Table: Stunt | Field: NAME@5562"
+  },
+  "B04442": {
+    "message": "廢除特技5563",
+    "description": "Table: Stunt | Field: NAME@5563"
+  },
+  "B04443": {
+    "message": "封咒訣",
+    "description": "Table: Stunt | Field: NAME@5564"
+  },
+  "B04444": {
+    "message": "封咒訣",
+    "description": "Table: Stunt | Field: NAME@5565"
+  },
+  "B04445": {
+    "message": "封咒訣",
+    "description": "Table: Stunt | Field: NAME@5566"
+  },
+  "B04446": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@5567"
+  },
+  "B04447": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@5568"
+  },
+  "B04448": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@5569"
+  },
+  "B04449": {
+    "message": "入定",
+    "description": "Table: Stunt | Field: NAME@5801"
+  },
+  "B04450": {
+    "message": "鍾馗醉酒",
+    "description": "Table: Stunt | Field: NAME@5802"
+  },
+  "B04451": {
+    "message": "踏步裂地",
+    "description": "Table: Stunt | Field: NAME@5803"
+  },
+  "B04452": {
+    "message": "風邪空落",
+    "description": "Table: Stunt | Field: NAME@5804"
+  },
+  "B04453": {
+    "message": "幽冥鬼爪",
+    "description": "Table: Stunt | Field: NAME@5805"
+  },
+  "B04454": {
+    "message": "濺魂爪",
+    "description": "Table: Stunt | Field: NAME@5806"
+  },
+  "B04455": {
+    "message": "奪魂",
+    "description": "Table: Stunt | Field: NAME@5807"
+  },
+  "B04456": {
+    "message": "瓊漿醉",
+    "description": "Table: Stunt | Field: NAME@5808"
+  },
+  "B04457": {
+    "message": "酒泉飛雨",
+    "description": "Table: Stunt | Field: NAME@5809"
+  },
+  "B04458": {
+    "message": "散盡千金",
+    "description": "Table: Stunt | Field: NAME@5810"
+  },
+  "B04459": {
+    "message": "招財進寶",
+    "description": "Table: Stunt | Field: NAME@5811"
+  },
+  "B04460": {
+    "message": "灑金箋",
+    "description": "Table: Stunt | Field: NAME@5812"
+  },
+  "B04461": {
+    "message": "幻魔索",
+    "description": "Table: Stunt | Field: NAME@5813"
+  },
+  "B04462": {
+    "message": "廢除特技5814",
+    "description": "Table: Stunt | Field: NAME@5814"
+  },
+  "B04463": {
+    "message": "狂風利刃",
+    "description": "Table: Stunt | Field: NAME@5815"
+  },
+  "B04464": {
+    "message": "裂石爪",
+    "description": "Table: Stunt | Field: NAME@5816"
+  },
+  "B04465": {
+    "message": "絕影刃",
+    "description": "Table: Stunt | Field: NAME@5817"
+  },
+  "B04466": {
+    "message": "廢除特技5818",
+    "description": "Table: Stunt | Field: NAME@5818"
+  },
+  "B04467": {
+    "message": "暖霧",
+    "description": "Table: Stunt | Field: NAME@5819"
+  },
+  "B04468": {
+    "message": "裂地襲",
+    "description": "Table: Stunt | Field: NAME@5820"
+  },
+  "B04469": {
+    "message": "化神為虛",
+    "description": "Table: Stunt | Field: NAME@5821"
+  },
+  "B04470": {
+    "message": "廢除特技5822",
+    "description": "Table: Stunt | Field: NAME@5822"
+  },
+  "B04471": {
+    "message": "廢除特技5823",
+    "description": "Table: Stunt | Field: NAME@5823"
+  },
+  "B04472": {
+    "message": "斷空絕滅",
+    "description": "Table: Stunt | Field: NAME@5824"
+  },
+  "B04473": {
+    "message": "修羅絕殺",
+    "description": "Table: Stunt | Field: NAME@5825"
+  },
+  "B04474": {
+    "message": "廢除特技5826",
+    "description": "Table: Stunt | Field: NAME@5826"
+  },
+  "B04475": {
+    "message": "魔魘之舞",
+    "description": "Table: Stunt | Field: NAME@5827"
+  },
+  "B04476": {
+    "message": "廢除特技5828",
+    "description": "Table: Stunt | Field: NAME@5828"
+  },
+  "B04477": {
+    "message": "冰翔劍",
+    "description": "Table: Stunt | Field: NAME@5829"
+  },
+  "B04478": {
+    "message": "九幽淬寒劍",
+    "description": "Table: Stunt | Field: NAME@5830"
+  },
+  "B04479": {
+    "message": "望舒冰舞",
+    "description": "Table: Stunt | Field: NAME@5831"
+  },
+  "B04480": {
+    "message": "水靈引",
+    "description": "Table: Stunt | Field: NAME@5832"
+  },
+  "B04481": {
+    "message": "劍嘯九天",
+    "description": "Table: Stunt | Field: NAME@5833"
+  },
+  "B04482": {
+    "message": "羲和玄炎",
+    "description": "Table: Stunt | Field: NAME@5834"
+  },
+  "B04483": {
+    "message": "廢除特技5826",
+    "description": "Table: Stunt | Field: NAME@5836"
+  },
+  "B04484": {
+    "message": "凝冰劍",
+    "description": "Table: Stunt | Field: NAME@5837"
+  },
+  "B04485": {
+    "message": "歸元真訣",
+    "description": "Table: Stunt | Field: NAME@5838"
+  },
+  "B04486": {
+    "message": "歸元真決",
+    "description": "Table: Stunt | Field: NAME@5839"
+  },
+  "B04487": {
+    "message": "召喚冰蛤",
+    "description": "Table: Stunt | Field: NAME@5840"
+  },
+  "B04488": {
+    "message": "廢除特技5841",
+    "description": "Table: Stunt | Field: NAME@5841"
+  },
+  "B04489": {
+    "message": "召喚蟾王",
+    "description": "Table: Stunt | Field: NAME@5842"
+  },
+  "B04490": {
+    "message": "廢除特技5901",
+    "description": "Table: Stunt | Field: NAME@5901"
+  },
+  "B04491": {
+    "message": "廢除特技5902",
+    "description": "Table: Stunt | Field: NAME@5902"
+  },
+  "B04492": {
+    "message": "廢除特技5903",
+    "description": "Table: Stunt | Field: NAME@5903"
+  },
+  "B04493": {
+    "message": "廢除特技5904",
+    "description": "Table: Stunt | Field: NAME@5904"
+  },
+  "B04494": {
+    "message": "廢除特技5905",
+    "description": "Table: Stunt | Field: NAME@5905"
+  },
+  "B04495": {
+    "message": "廢除特技5906",
+    "description": "Table: Stunt | Field: NAME@5906"
+  },
+  "B04496": {
+    "message": "廢除特技5907",
+    "description": "Table: Stunt | Field: NAME@5907"
+  },
+  "B04497": {
+    "message": "毒雨",
+    "description": "Table: Stunt | Field: NAME@15001"
+  },
+  "B04498": {
+    "message": "暖霧",
+    "description": "Table: Stunt | Field: NAME@15002"
+  },
+  "B04499": {
+    "message": "刺吸術",
+    "description": "Table: Stunt | Field: NAME@15003"
+  },
+  "B04500": {
+    "message": "靈猴探寶",
+    "description": "Table: Stunt | Field: NAME@15004"
+  },
+  "B04501": {
+    "message": "野性衝撞",
+    "description": "Table: Stunt | Field: NAME@15005"
+  },
+  "B04502": {
+    "message": "廢除特技15006",
+    "description": "Table: Stunt | Field: NAME@15006"
+  },
+  "B04503": {
+    "message": "毒雨",
+    "description": "Table: Stunt | Field: NAME@15007"
+  },
+  "B04504": {
+    "message": "擺尾襲",
+    "description": "Table: Stunt | Field: NAME@15008"
+  },
+  "B04505": {
+    "message": "地裂絞殺",
+    "description": "Table: Stunt | Field: NAME@15009"
+  },
+  "B04506": {
+    "message": "廢除特技15010",
+    "description": "Table: Stunt | Field: NAME@15010"
+  },
+  "B04507": {
+    "message": "刺吸術",
+    "description": "Table: Stunt | Field: NAME@15011"
+  },
+  "B04508": {
+    "message": "絞殺籐",
+    "description": "Table: Stunt | Field: NAME@15012"
+  },
+  "B04509": {
+    "message": "虎嘯山林",
+    "description": "Table: Stunt | Field: NAME@15013"
+  },
+  "B04510": {
+    "message": "廢除特技15014",
+    "description": "Table: Stunt | Field: NAME@15014"
+  },
+  "B04511": {
+    "message": "毒焰",
+    "description": "Table: Stunt | Field: NAME@15015"
+  },
+  "B04512": {
+    "message": "金蛇狂舞",
+    "description": "Table: Stunt | Field: NAME@15016"
+  },
+  "B04513": {
+    "message": "毒瘴",
+    "description": "Table: Stunt | Field: NAME@15017"
+  },
+  "B04514": {
+    "message": "毒焰",
+    "description": "Table: Stunt | Field: NAME@15018"
+  },
+  "B04515": {
+    "message": "毒沼",
+    "description": "Table: Stunt | Field: NAME@15019"
+  },
+  "B04516": {
+    "message": "靈血咒",
+    "description": "Table: Stunt | Field: NAME@15020"
+  },
+  "B04517": {
+    "message": "靈血咒",
+    "description": "Table: Stunt | Field: NAME@15021"
+  },
+  "B04518": {
+    "message": "吸精蠱",
+    "description": "Table: Stunt | Field: NAME@15022"
+  },
+  "B04519": {
+    "message": "召鬼",
+    "description": "Table: Stunt | Field: NAME@15023"
+  },
+  "B04520": {
+    "message": "奪魂",
+    "description": "Table: Stunt | Field: NAME@15024"
+  },
+  "B04521": {
+    "message": "毒雷",
+    "description": "Table: Stunt | Field: NAME@15025"
+  },
+  "B04522": {
+    "message": "奔雷杵",
+    "description": "Table: Stunt | Field: NAME@15026"
+  },
+  "B04523": {
+    "message": "震地杵",
+    "description": "Table: Stunt | Field: NAME@15027"
+  },
+  "B04524": {
+    "message": "菩提心法",
+    "description": "Table: Stunt | Field: NAME@15028"
+  },
+  "B04525": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@15029"
+  },
+  "B04526": {
+    "message": "束身定",
+    "description": "Table: Stunt | Field: NAME@15030"
+  },
+  "B04527": {
+    "message": "佛光普照",
+    "description": "Table: Stunt | Field: NAME@15031"
+  },
+  "B04528": {
+    "message": "盾擊術",
+    "description": "Table: Stunt | Field: NAME@15032"
+  },
+  "B04529": {
+    "message": "盾擊術",
+    "description": "Table: Stunt | Field: NAME@15033"
+  },
+  "B04530": {
+    "message": "三重心嘯",
+    "description": "Table: Stunt | Field: NAME@15034"
+  },
+  "B04531": {
+    "message": "毒雨",
+    "description": "Table: Stunt | Field: NAME@15035"
+  },
+  "B04532": {
+    "message": "野性衝撞",
+    "description": "Table: Stunt | Field: NAME@15036"
+  },
+  "B04533": {
+    "message": "蠻牛角力",
+    "description": "Table: Stunt | Field: NAME@15037"
+  },
+  "B04534": {
+    "message": "狐嘯",
+    "description": "Table: Stunt | Field: NAME@15038"
+  },
+  "B04535": {
+    "message": "狐嘯",
+    "description": "Table: Stunt | Field: NAME@15039"
+  },
+  "B04536": {
+    "message": "束身定",
+    "description": "Table: Stunt | Field: NAME@15040"
+  },
+  "B04537": {
+    "message": "毒雨",
+    "description": "Table: Stunt | Field: NAME@15041"
+  },
+  "B04538": {
+    "message": "一醉千年",
+    "description": "Table: Stunt | Field: NAME@15042"
+  },
+  "B04539": {
+    "message": "吉祥如意",
+    "description": "Table: Stunt | Field: NAME@15043"
+  },
+  "B04540": {
+    "message": "籐甲術",
+    "description": "Table: Stunt | Field: NAME@15044"
+  },
+  "B04541": {
+    "message": "地裂絞殺",
+    "description": "Table: Stunt | Field: NAME@15045"
+  },
+  "B04542": {
+    "message": "甩尾襲",
+    "description": "Table: Stunt | Field: NAME@15046"
+  },
+  "B04543": {
+    "message": "毒沼",
+    "description": "Table: Stunt | Field: NAME@15047"
+  },
+  "B04544": {
+    "message": "毒雨",
+    "description": "Table: Stunt | Field: NAME@15048"
+  },
+  "B04545": {
+    "message": "籐甲術",
+    "description": "Table: Stunt | Field: NAME@15049"
+  },
+  "B04546": {
+    "message": "絞殺籐",
+    "description": "Table: Stunt | Field: NAME@15050"
+  },
+  "B04547": {
+    "message": "毒焰",
+    "description": "Table: Stunt | Field: NAME@15051"
+  },
+  "B04548": {
+    "message": "鬼降",
+    "description": "Table: Stunt | Field: NAME@15052"
+  },
+  "B04549": {
+    "message": "鬼煉狂魔",
+    "description": "Table: Stunt | Field: NAME@15053"
+  },
+  "B04550": {
+    "message": "暴怒掌擊",
+    "description": "Table: Stunt | Field: NAME@15054"
+  },
+  "B04551": {
+    "message": "捲土襲",
+    "description": "Table: Stunt | Field: NAME@15055"
+  },
+  "B04552": {
+    "message": "地裂",
+    "description": "Table: Stunt | Field: NAME@15056"
+  },
+  "B04553": {
+    "message": "烈火渾元珠",
+    "description": "Table: Stunt | Field: NAME@15057"
+  },
+  "B04554": {
+    "message": "卷羽襲",
+    "description": "Table: Stunt | Field: NAME@15058"
+  },
+  "B04555": {
+    "message": "廢除特技15059",
+    "description": "Table: Stunt | Field: NAME@15059"
+  },
+  "B04556": {
+    "message": "毒雷",
+    "description": "Table: Stunt | Field: NAME@15060"
+  },
+  "B04557": {
+    "message": "幽冥之擁",
+    "description": "Table: Stunt | Field: NAME@15061"
+  },
+  "B04558": {
+    "message": "凶冥絕殺",
+    "description": "Table: Stunt | Field: NAME@15062"
+  },
+  "B04559": {
+    "message": "吸魂咒",
+    "description": "Table: Stunt | Field: NAME@15063"
+  },
+  "B04560": {
+    "message": "忘魂咒",
+    "description": "Table: Stunt | Field: NAME@15064"
+  },
+  "B04561": {
+    "message": "吸魂咒",
+    "description": "Table: Stunt | Field: NAME@15065"
+  },
+  "B04562": {
+    "message": "鬼禁",
+    "description": "Table: Stunt | Field: NAME@15066"
+  },
+  "B04563": {
+    "message": "天雷咒",
+    "description": "Table: Stunt | Field: NAME@15067"
+  },
+  "B04564": {
+    "message": "招魂術",
+    "description": "Table: Stunt | Field: NAME@15068"
+  },
+  "B04565": {
+    "message": "嗜武心魔",
+    "description": "Table: Stunt | Field: NAME@15069"
+  },
+  "B04566": {
+    "message": "鬼殺破",
+    "description": "Table: Stunt | Field: NAME@15070"
+  },
+  "B04567": {
+    "message": "奪命擊",
+    "description": "Table: Stunt | Field: NAME@15071"
+  },
+  "B04568": {
+    "message": "吸魂咒",
+    "description": "Table: Stunt | Field: NAME@15072"
+  },
+  "B04569": {
+    "message": "毒瘴",
+    "description": "Table: Stunt | Field: NAME@15073"
+  },
+  "B04570": {
+    "message": "橫掃千軍",
+    "description": "Table: Stunt | Field: NAME@15074"
+  },
+  "B04571": {
+    "message": "暖霧",
+    "description": "Table: Stunt | Field: NAME@15075"
+  },
+  "B04572": {
+    "message": "金剛咒",
+    "description": "Table: Stunt | Field: NAME@15076"
+  },
+  "B04573": {
+    "message": "破風箭",
+    "description": "Table: Stunt | Field: NAME@15077"
+  },
+  "B04574": {
+    "message": "群星閃耀",
+    "description": "Table: Stunt | Field: NAME@15078"
+  },
+  "B04575": {
+    "message": "開山斧",
+    "description": "Table: Stunt | Field: NAME@15079"
+  },
+  "B04576": {
+    "message": "天罡戰氣",
+    "description": "Table: Stunt | Field: NAME@15080"
+  },
+  "B04577": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@15081"
+  },
+  "B04578": {
+    "message": "廢除特技15082",
+    "description": "Table: Stunt | Field: NAME@15082"
+  },
+  "B04579": {
+    "message": "束身定",
+    "description": "Table: Stunt | Field: NAME@15083"
+  },
+  "B04580": {
+    "message": "暖霧",
+    "description": "Table: Stunt | Field: NAME@15084"
+  },
+  "B04581": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@15085"
+  },
+  "B04582": {
+    "message": "刺芒劍",
+    "description": "Table: Stunt | Field: NAME@15086"
+  },
+  "B04583": {
+    "message": "太乙劍訣",
+    "description": "Table: Stunt | Field: NAME@15087"
+  },
+  "B04584": {
+    "message": "暖霧",
+    "description": "Table: Stunt | Field: NAME@15088"
+  },
+  "B04585": {
+    "message": "禁咒訣",
+    "description": "Table: Stunt | Field: NAME@15089"
+  },
+  "B04586": {
+    "message": "天罡劍陣",
+    "description": "Table: Stunt | Field: NAME@15090"
+  },
+  "B04587": {
+    "message": "鎮邪破",
+    "description": "Table: Stunt | Field: NAME@15091"
+  },
+  "B04588": {
+    "message": "吸魂咒",
+    "description": "Table: Stunt | Field: NAME@15092"
+  },
+  "B04589": {
+    "message": "水鏡",
+    "description": "Table: Stunt | Field: NAME@15093"
+  },
+  "B04590": {
+    "message": "雷壁",
+    "description": "Table: Stunt | Field: NAME@15094"
+  },
+  "B04591": {
+    "message": "雷界",
+    "description": "Table: Stunt | Field: NAME@15095"
+  },
+  "B04592": {
+    "message": "風隱",
+    "description": "Table: Stunt | Field: NAME@15096"
+  },
+  "B04593": {
+    "message": "定氣",
+    "description": "Table: Stunt | Field: NAME@15097"
+  },
+  "B04594": {
+    "message": "特效掛載",
+    "description": "Table: Stunt | Field: NAME@15098"
+  },
+  "B04595": {
+    "message": "特效掛載",
+    "description": "Table: Stunt | Field: NAME@15099"
+  },
+  "B04596": {
+    "message": "羲和斬",
+    "description": "Table: Stunt | Field: NAME@15100"
+  },
+  "B04597": {
+    "message": "定氣",
+    "description": "Table: Stunt | Field: NAME@15101"
+  },
+  "B04598": {
+    "message": "驅散",
+    "description": "Table: Stunt | Field: NAME@15102"
+  }
+}

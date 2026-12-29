@@ -1,0 +1,2718 @@
+{
+  "B00125": {
+    "message": "新手上路",
+    "description": "Table: UI | Field: [条目#0]"
+  },
+  "B00126": {
+    "message": "遊戲操作",
+    "description": "Table: UI | Field: [条目#1]"
+  },
+  "B00127": {
+    "message": "人物屬性",
+    "description": "Table: UI | Field: [条目#2]"
+  },
+  "B00128": {
+    "message": "物品系統",
+    "description": "Table: UI | Field: [条目#3]"
+  },
+  "B00129": {
+    "message": "裝備系統",
+    "description": "Table: UI | Field: [条目#4]"
+  },
+  "B00130": {
+    "message": "仙術、特技系統",
+    "description": "Table: UI | Field: [条目#5]"
+  },
+  "B00131": {
+    "message": "任務提示系統",
+    "description": "Table: UI | Field: [条目#6]"
+  },
+  "B00132": {
+    "message": "戰鬥系統",
+    "description": "Table: UI | Field: [条目#7]"
+  },
+  "B00133": {
+    "message": "交易系統",
+    "description": "Table: UI | Field: [条目#8]"
+  },
+  "B00134": {
+    "message": "鑄造系統",
+    "description": "Table: UI | Field: [条目#9]"
+  },
+  "B00135": {
+    "message": "小遊戲",
+    "description": "Table: UI | Field: [条目#10]"
+  },
+  "B00387": {
+    "message": "字符",
+    "description": "Table: GameString | Field: [列名]STRING"
+  },
+  "B00388": {
+    "message": "名稱",
+    "description": "Table: GameString | Field: STRING@0"
+  },
+  "B00389": {
+    "message": "數量",
+    "description": "Table: GameString | Field: STRING@1"
+  },
+  "B00390": {
+    "message": "類型",
+    "description": "Table: GameString | Field: STRING@2"
+  },
+  "B00391": {
+    "message": "總仙靈：%d",
+    "description": "Table: GameString | Field: STRING@3"
+  },
+  "B00392": {
+    "message": "剩餘仙靈：%d",
+    "description": "Table: GameString | Field: STRING@4"
+  },
+  "B00393": {
+    "message": "必須先學會仙術%s",
+    "description": "Table: GameString | Field: STRING@5"
+  },
+  "B00394": {
+    "message": "仙靈不足",
+    "description": "Table: GameString | Field: STRING@6"
+  },
+  "B00395": {
+    "message": "使用仙靈%d點學習仙術%s",
+    "description": "Table: GameString | Field: STRING@7"
+  },
+  "B00396": {
+    "message": "施展仙術%s",
+    "description": "Table: GameString | Field: STRING@8"
+  },
+  "B00397": {
+    "message": "學會仙術<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@9 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00398": {
+    "message": "經驗值：     %d     升級所需經驗值：  %d",
+    "description": "Table: GameString | Field: STRING@10"
+  },
+  "B00399": {
+    "message": "新增",
+    "description": "Table: GameString | Field: STRING@11"
+  },
+  "B00400": {
+    "message": "武",
+    "description": "Table: GameString | Field: STRING@12"
+  },
+  "B00401": {
+    "message": "防",
+    "description": "Table: GameString | Field: STRING@13"
+  },
+  "B00402": {
+    "message": "速",
+    "description": "Table: GameString | Field: STRING@14"
+  },
+  "B00403": {
+    "message": "運",
+    "description": "Table: GameString | Field: STRING@15"
+  },
+  "B00404": {
+    "message": "靈",
+    "description": "Table: GameString | Field: STRING@16"
+  },
+  "B00405": {
+    "message": "水",
+    "description": "Table: GameString | Field: STRING@17"
+  },
+  "B00406": {
+    "message": "火",
+    "description": "Table: GameString | Field: STRING@18"
+  },
+  "B00407": {
+    "message": "雷",
+    "description": "Table: GameString | Field: STRING@19"
+  },
+  "B00408": {
+    "message": "風",
+    "description": "Table: GameString | Field: STRING@20"
+  },
+  "B00409": {
+    "message": "土",
+    "description": "Table: GameString | Field: STRING@21"
+  },
+  "B00410": {
+    "message": "使用",
+    "description": "Table: GameString | Field: STRING@22"
+  },
+  "B00411": {
+    "message": "丟棄",
+    "description": "Table: GameString | Field: STRING@23"
+  },
+  "B00412": {
+    "message": "裝備",
+    "description": "Table: GameString | Field: STRING@24"
+  },
+  "B00413": {
+    "message": "任務提示",
+    "description": "Table: GameString | Field: STRING@25"
+  },
+  "B00414": {
+    "message": "劇情章節",
+    "description": "Table: GameString | Field: STRING@26"
+  },
+  "B00415": {
+    "message": "儲存進度",
+    "description": "Table: GameString | Field: STRING@27"
+  },
+  "B00416": {
+    "message": "讀取進度",
+    "description": "Table: GameString | Field: STRING@28"
+  },
+  "B00417": {
+    "message": "系統設定",
+    "description": "Table: GameString | Field: STRING@29"
+  },
+  "B00418": {
+    "message": "離開",
+    "description": "Table: GameString | Field: STRING@30"
+  },
+  "B00419": {
+    "message": "音樂",
+    "description": "Table: GameString | Field: STRING@31"
+  },
+  "B00420": {
+    "message": "音效",
+    "description": "Table: GameString | Field: STRING@32"
+  },
+  "B00421": {
+    "message": "自動戰鬥",
+    "description": "Table: GameString | Field: STRING@33"
+  },
+  "B00422": {
+    "message": "開",
+    "description": "Table: GameString | Field: STRING@34"
+  },
+  "B00423": {
+    "message": "關",
+    "description": "Table: GameString | Field: STRING@35"
+  },
+  "B00424": {
+    "message": "詢問",
+    "description": "Table: GameString | Field: STRING@36"
+  },
+  "B00425": {
+    "message": "價格",
+    "description": "Table: GameString | Field: STRING@37"
+  },
+  "B00426": {
+    "message": "確定",
+    "description": "Table: GameString | Field: STRING@38"
+  },
+  "B00427": {
+    "message": "取消",
+    "description": "Table: GameString | Field: STRING@39"
+  },
+  "B00428": {
+    "message": "存量",
+    "description": "Table: GameString | Field: STRING@40"
+  },
+  "B00429": {
+    "message": "精上限",
+    "description": "Table: GameString | Field: STRING@41"
+  },
+  "B00430": {
+    "message": "氣",
+    "description": "Table: GameString | Field: STRING@42"
+  },
+  "B00431": {
+    "message": "神上限",
+    "description": "Table: GameString | Field: STRING@43"
+  },
+  "B00432": {
+    "message": "確定要進行交易嗎？",
+    "description": "Table: GameString | Field: STRING@44"
+  },
+  "B00433": {
+    "message": "金錢不足",
+    "description": "Table: GameString | Field: STRING@45"
+  },
+  "B00434": {
+    "message": "您沒有那麼多<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@46 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00435": {
+    "message": "返回選單",
+    "description": "Table: GameString | Field: STRING@47"
+  },
+  "B00436": {
+    "message": "離開遊戲",
+    "description": "Table: GameString | Field: STRING@48"
+  },
+  "B00437": {
+    "message": "缺少<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@49 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00438": {
+    "message": "是否要熔鑄<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>？</dc0>",
+    "description": "Table: GameString | Field: STRING@50 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00439": {
+    "message": "熔鑄<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>成功！</dc0>",
+    "description": "Table: GameString | Field: STRING@51 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00440": {
+    "message": "花費了<colour red=255 green=187 blue=0 alpha=255>80文錢</colour>",
+    "description": "Table: GameString | Field: STRING@52 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00441": {
+    "message": "缺少<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@53 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00442": {
+    "message": "是否要對<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>鍛冶？</dc0>",
+    "description": "Table: GameString | Field: STRING@54 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00443": {
+    "message": "確定要鍛冶嗎？<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>潛力不足，鍛冶可能失敗</dc0>",
+    "description": "Table: GameString | Field: STRING@55 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00444": {
+    "message": "鍛冶失敗",
+    "description": "Table: GameString | Field: STRING@56"
+  },
+  "B00445": {
+    "message": "對<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>鍛冶成功！</dc0>",
+    "description": "Table: GameString | Field: STRING@57 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00446": {
+    "message": "此次鍛冶所花費的金錢",
+    "description": "Table: GameString | Field: STRING@58"
+  },
+  "B00447": {
+    "message": "材料不足",
+    "description": "Table: GameString | Field: STRING@59"
+  },
+  "B00448": {
+    "message": "是否要對<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>注靈？</dc0>",
+    "description": "Table: GameString | Field: STRING@60 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00449": {
+    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>的靈蘊不足</dc0>",
+    "description": "Table: GameString | Field: STRING@61 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00450": {
+    "message": "確定要替換掉<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>原有的注靈效果嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@62 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00451": {
+    "message": "對<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>注靈成功！</dc0>",
+    "description": "Table: GameString | Field: STRING@63 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00452": {
+    "message": "此次注靈所花費的金錢",
+    "description": "Table: GameString | Field: STRING@64"
+  },
+  "B00453": {
+    "message": "配方選單",
+    "description": "Table: GameString | Field: STRING@65"
+  },
+  "B00454": {
+    "message": "物理傷害",
+    "description": "Table: GameString | Field: STRING@66"
+  },
+  "B00455": {
+    "message": "水傷害",
+    "description": "Table: GameString | Field: STRING@67"
+  },
+  "B00456": {
+    "message": "火傷害",
+    "description": "Table: GameString | Field: STRING@68"
+  },
+  "B00457": {
+    "message": "雷傷害",
+    "description": "Table: GameString | Field: STRING@69"
+  },
+  "B00458": {
+    "message": "風傷害",
+    "description": "Table: GameString | Field: STRING@70"
+  },
+  "B00459": {
+    "message": "土傷害",
+    "description": "Table: GameString | Field: STRING@71"
+  },
+  "B00460": {
+    "message": "傷害吸收",
+    "description": "Table: GameString | Field: STRING@72"
+  },
+  "B00461": {
+    "message": "水吸收",
+    "description": "Table: GameString | Field: STRING@73"
+  },
+  "B00462": {
+    "message": "火吸收",
+    "description": "Table: GameString | Field: STRING@74"
+  },
+  "B00463": {
+    "message": "雷吸收",
+    "description": "Table: GameString | Field: STRING@75"
+  },
+  "B00464": {
+    "message": "風吸收",
+    "description": "Table: GameString | Field: STRING@76"
+  },
+  "B00465": {
+    "message": "土吸收",
+    "description": "Table: GameString | Field: STRING@77"
+  },
+  "B00466": {
+    "message": "傷害反彈",
+    "description": "Table: GameString | Field: STRING@78"
+  },
+  "B00467": {
+    "message": "水反彈",
+    "description": "Table: GameString | Field: STRING@79"
+  },
+  "B00468": {
+    "message": "火反彈",
+    "description": "Table: GameString | Field: STRING@80"
+  },
+  "B00469": {
+    "message": "雷反彈",
+    "description": "Table: GameString | Field: STRING@81"
+  },
+  "B00470": {
+    "message": "風反彈",
+    "description": "Table: GameString | Field: STRING@82"
+  },
+  "B00471": {
+    "message": "土反彈",
+    "description": "Table: GameString | Field: STRING@83"
+  },
+  "B00472": {
+    "message": "暴擊",
+    "description": "Table: GameString | Field: STRING@84"
+  },
+  "B00473": {
+    "message": "格擋",
+    "description": "Table: GameString | Field: STRING@85"
+  },
+  "B00474": {
+    "message": "命中",
+    "description": "Table: GameString | Field: STRING@86"
+  },
+  "B00475": {
+    "message": "破財",
+    "description": "Table: GameString | Field: STRING@87"
+  },
+  "B00476": {
+    "message": "潛力",
+    "description": "Table: GameString | Field: STRING@88"
+  },
+  "B00477": {
+    "message": "靈蘊",
+    "description": "Table: GameString | Field: STRING@89"
+  },
+  "B00478": {
+    "message": "靈屬性說明",
+    "description": "Table: GameString | Field: STRING@90"
+  },
+  "B00479": {
+    "message": "確定花費<colour red=255 green=187 blue=0 alpha=255>80文錢</colour><dc0>進行熔鑄？</dc0>",
+    "description": "Table: GameString | Field: STRING@91 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00480": {
+    "message": "確定花費<colour red=255 green=187 blue=0 alpha=255>80文錢</colour><dc0>進行鍛冶？</dc0>",
+    "description": "Table: GameString | Field: STRING@92 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00481": {
+    "message": "鍛冶需80文錢，%s潛力不足，鍛冶可能損毀裝備",
+    "description": "Table: GameString | Field: STRING@93"
+  },
+  "B00482": {
+    "message": "確定花費<colour red=255 green=187 blue=0 alpha=255>80文錢</colour><dc0>進行注靈？</dc0>",
+    "description": "Table: GameString | Field: STRING@94 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00483": {
+    "message": "注靈需80文錢，%s的%s將被替代",
+    "description": "Table: GameString | Field: STRING@95"
+  },
+  "B00484": {
+    "message": "經驗值",
+    "description": "Table: GameString | Field: STRING@96"
+  },
+  "B00485": {
+    "message": "升級所需經驗值",
+    "description": "Table: GameString | Field: STRING@97"
+  },
+  "B00486": {
+    "message": "金錢：",
+    "description": "Table: GameString | Field: STRING@98"
+  },
+  "B00487": {
+    "message": "累計遊戲時間",
+    "description": "Table: GameString | Field: STRING@99"
+  },
+  "B00488": {
+    "message": "本次遊戲時間",
+    "description": "Table: GameString | Field: STRING@100"
+  },
+  "B00489": {
+    "message": "等級",
+    "description": "Table: GameString | Field: STRING@101"
+  },
+  "B00490": {
+    "message": "靈蘊",
+    "description": "Table: GameString | Field: STRING@102"
+  },
+  "B00491": {
+    "message": "潛力",
+    "description": "Table: GameString | Field: STRING@103"
+  },
+  "B00492": {
+    "message": "確定要丟棄所有<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@104 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00493": {
+    "message": "<colour red=0 green=255 blue=255 alpha=255>%s</colour><dc0>已用完</dc0>",
+    "description": "Table: GameString | Field: STRING@105 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00494": {
+    "message": "確定要丟棄<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@106 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00495": {
+    "message": "「神」不足",
+    "description": "Table: GameString | Field: STRING@107"
+  },
+  "B00496": {
+    "message": "「氣」不足",
+    "description": "Table: GameString | Field: STRING@108"
+  },
+  "B00497": {
+    "message": "確定要<colour red=255 green=187 blue=0 alpha=255>覆蓋這個進度</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@109 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00498": {
+    "message": "是否自動戰鬥？",
+    "description": "Table: GameString | Field: STRING@110"
+  },
+  "B00499": {
+    "message": "目前無法使用",
+    "description": "Table: GameString | Field: STRING@111"
+  },
+  "B00500": {
+    "message": "確定要返回選單介面嗎？",
+    "description": "Table: GameString | Field: STRING@112"
+  },
+  "B00501": {
+    "message": "客倌，您確定要買這張圖譜嗎？",
+    "description": "Table: GameString | Field: STRING@113"
+  },
+  "B00502": {
+    "message": "客倌，您確定要買這件裝備嗎？",
+    "description": "Table: GameString | Field: STRING@114"
+  },
+  "B00503": {
+    "message": "您的行囊裡已經有太多種東西了",
+    "description": "Table: GameString | Field: STRING@115"
+  },
+  "B00504": {
+    "message": "客倌，您確定賣出這件裝備嗎？",
+    "description": "Table: GameString | Field: STRING@116"
+  },
+  "B00505": {
+    "message": "您已經有太多</colour><colour red=255 green=187 blue=0 alpha=255>%s</colour>了</colour>",
+    "description": "Table: GameString | Field: STRING@117 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00506": {
+    "message": "您沒有購買任何東西",
+    "description": "Table: GameString | Field: STRING@118"
+  },
+  "B00507": {
+    "message": "您沒有出售任何東西",
+    "description": "Table: GameString | Field: STRING@119"
+  },
+  "B00508": {
+    "message": "客倌，您確定買進這些東西嗎？",
+    "description": "Table: GameString | Field: STRING@120"
+  },
+  "B00509": {
+    "message": "客倌，您確定賣出這些東西嗎？",
+    "description": "Table: GameString | Field: STRING@121"
+  },
+  "B00510": {
+    "message": "獲得<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@122 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00511": {
+    "message": "獲得<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> ×%d</dc0>",
+    "description": "Table: GameString | Field: STRING@123 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00512": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>離開隊伍</dc0>",
+    "description": "Table: GameString | Field: STRING@124 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00513": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>加入隊伍</dc0>",
+    "description": "Table: GameString | Field: STRING@125 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00514": {
+    "message": "失去<colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@126 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00515": {
+    "message": "失去<colour red=255 green=187 blue=0 alpha=255>%s</colour> <dc0>×%d</dc0>",
+    "description": "Table: GameString | Field: STRING@127 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00516": {
+    "message": "買物品",
+    "description": "Table: GameString | Field: STRING@145"
+  },
+  "B00517": {
+    "message": "賣物品",
+    "description": "Table: GameString | Field: STRING@146"
+  },
+  "B00518": {
+    "message": "買裝備",
+    "description": "Table: GameString | Field: STRING@147"
+  },
+  "B00519": {
+    "message": "賣裝備",
+    "description": "Table: GameString | Field: STRING@148"
+  },
+  "B00520": {
+    "message": "買圖譜",
+    "description": "Table: GameString | Field: STRING@149"
+  },
+  "B00521": {
+    "message": "戰鬥",
+    "description": "Table: GameString | Field: STRING@150"
+  },
+  "B00522": {
+    "message": "地圖",
+    "description": "Table: GameString | Field: STRING@151"
+  },
+  "B00523": {
+    "message": "第一章",
+    "description": "Table: GameString | Field: STRING@152"
+  },
+  "B00524": {
+    "message": "第二章",
+    "description": "Table: GameString | Field: STRING@153"
+  },
+  "B00525": {
+    "message": "第三章",
+    "description": "Table: GameString | Field: STRING@154"
+  },
+  "B00526": {
+    "message": "第四章",
+    "description": "Table: GameString | Field: STRING@155"
+  },
+  "B00527": {
+    "message": "劇情的完成度    %.2f%%",
+    "description": "Table: GameString | Field: STRING@156"
+  },
+  "B00528": {
+    "message": "擊倒怪物種類    %.2f%%",
+    "description": "Table: GameString | Field: STRING@157"
+  },
+  "B00529": {
+    "message": "裝備收集比率    %.2f%%",
+    "description": "Table: GameString | Field: STRING@158"
+  },
+  "B00530": {
+    "message": "道具收集比率    %.2f%%",
+    "description": "Table: GameString | Field: STRING@159"
+  },
+  "B00531": {
+    "message": "開啟寶箱比率    %.2f%%",
+    "description": "Table: GameString | Field: STRING@160"
+  },
+  "B00532": {
+    "message": "戰鬥勝利比率    %.2f%%",
+    "description": "Table: GameString | Field: STRING@161"
+  },
+  "B00533": {
+    "message": "戰鬥逃跑比率    %.2f%%",
+    "description": "Table: GameString | Field: STRING@162"
+  },
+  "B00534": {
+    "message": "獲得特等戰鬥評分    %d次",
+    "description": "Table: GameString | Field: STRING@163"
+  },
+  "B00535": {
+    "message": "獲得一等戰鬥評分    %d次",
+    "description": "Table: GameString | Field: STRING@164"
+  },
+  "B00536": {
+    "message": "獲得二等戰鬥評分    %d次",
+    "description": "Table: GameString | Field: STRING@165"
+  },
+  "B00537": {
+    "message": "獲得三等戰鬥評分    %d次",
+    "description": "Table: GameString | Field: STRING@166"
+  },
+  "B00538": {
+    "message": "獲得四等戰鬥評分    %d次",
+    "description": "Table: GameString | Field: STRING@167"
+  },
+  "B00539": {
+    "message": "%d次",
+    "description": "Table: GameString | Field: STRING@168"
+  },
+  "B00540": {
+    "message": "雲天河",
+    "description": "Table: GameString | Field: STRING@169"
+  },
+  "B00541": {
+    "message": "韓菱紗",
+    "description": "Table: GameString | Field: STRING@170"
+  },
+  "B00542": {
+    "message": "柳夢璃",
+    "description": "Table: GameString | Field: STRING@171"
+  },
+  "B00543": {
+    "message": "慕容紫英",
+    "description": "Table: GameString | Field: STRING@172"
+  },
+  "B00544": {
+    "message": "全部",
+    "description": "Table: GameString | Field: STRING@173"
+  },
+  "B00545": {
+    "message": "熔鑄圖譜",
+    "description": "Table: GameString | Field: STRING@174"
+  },
+  "B00546": {
+    "message": "鍛冶圖譜",
+    "description": "Table: GameString | Field: STRING@175"
+  },
+  "B00547": {
+    "message": "注靈圖譜",
+    "description": "Table: GameString | Field: STRING@176"
+  },
+  "B00548": {
+    "message": "藥物",
+    "description": "Table: GameString | Field: STRING@177"
+  },
+  "B00549": {
+    "message": "食物",
+    "description": "Table: GameString | Field: STRING@178"
+  },
+  "B00550": {
+    "message": "材料",
+    "description": "Table: GameString | Field: STRING@179"
+  },
+  "B00551": {
+    "message": "礦石",
+    "description": "Table: GameString | Field: STRING@180"
+  },
+  "B00552": {
+    "message": "輔助物品",
+    "description": "Table: GameString | Field: STRING@181"
+  },
+  "B00553": {
+    "message": "攻擊物品",
+    "description": "Table: GameString | Field: STRING@182"
+  },
+  "B00554": {
+    "message": "劇情章節",
+    "description": "Table: GameString | Field: STRING@183"
+  },
+  "B00555": {
+    "message": "<dc0>學會</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@184 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00556": {
+    "message": "已投入仙靈：%d",
+    "description": "Table: GameString | Field: STRING@185"
+  },
+  "B00557": {
+    "message": "本次總計金錢：",
+    "description": "Table: GameString | Field: STRING@186"
+  },
+  "B00558": {
+    "message": "擁有金錢：",
+    "description": "Table: GameString | Field: STRING@187"
+  },
+  "B00559": {
+    "message": "學習（%d）",
+    "description": "Table: GameString | Field: STRING@188"
+  },
+  "B00560": {
+    "message": "委託",
+    "description": "Table: GameString | Field: STRING@189"
+  },
+  "B00561": {
+    "message": "潛力小於1，無法再進行鍛冶",
+    "description": "Table: GameString | Field: STRING@190"
+  },
+  "B00562": {
+    "message": "需要潛力",
+    "description": "Table: GameString | Field: STRING@191"
+  },
+  "B00563": {
+    "message": "需要靈蘊",
+    "description": "Table: GameString | Field: STRING@192"
+  },
+  "B00564": {
+    "message": "故事概述",
+    "description": "Table: GameString | Field: STRING@193"
+  },
+  "B00565": {
+    "message": "獲得金錢×%d",
+    "description": "Table: GameString | Field: STRING@194"
+  },
+  "B00566": {
+    "message": "獲得六個道具，經驗、金錢增加九成",
+    "description": "Table: GameString | Field: STRING@195"
+  },
+  "B00567": {
+    "message": "獲得四個道具，經驗、金錢增加六成",
+    "description": "Table: GameString | Field: STRING@196"
+  },
+  "B00568": {
+    "message": "獲得三個道具，經驗、金錢增加三成",
+    "description": "Table: GameString | Field: STRING@197"
+  },
+  "B00569": {
+    "message": "獲得一個道具",
+    "description": "Table: GameString | Field: STRING@198"
+  },
+  "B00570": {
+    "message": "無獎勵",
+    "description": "Table: GameString | Field: STRING@199"
+  },
+  "B00571": {
+    "message": "獲得經驗 %d",
+    "description": "Table: GameString | Field: STRING@200"
+  },
+  "B00572": {
+    "message": "%d級",
+    "description": "Table: GameString | Field: STRING@201"
+  },
+  "B00573": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>升到%d級</dc0>",
+    "description": "Table: GameString | Field: STRING@202 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00574": {
+    "message": "您已經有這張圖譜了",
+    "description": "Table: GameString | Field: STRING@203"
+  },
+  "B00575": {
+    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>已經有此注靈效果了</dc0>",
+    "description": "Table: GameString | Field: STRING@204 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00576": {
+    "message": "好厲害！全部都答對了哦！",
+    "description": "Table: GameString | Field: STRING@215"
+  },
+  "B00577": {
+    "message": "很遺憾……沒有全部答對",
+    "description": "Table: GameString | Field: STRING@216"
+  },
+  "B00578": {
+    "message": "確定要返回<colour red=255 green=187 blue=0 alpha=255>選單介面</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@217 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00579": {
+    "message": "新",
+    "description": "Table: GameString | Field: STRING@218"
+  },
+  "B00580": {
+    "message": "無上天機文字一",
+    "description": "Table: GameString | Field: STRING@219"
+  },
+  "B00581": {
+    "message": "無上天機文字二",
+    "description": "Table: GameString | Field: STRING@220"
+  },
+  "B00582": {
+    "message": "無上天機文字三",
+    "description": "Table: GameString | Field: STRING@221"
+  },
+  "B00583": {
+    "message": "無上天機文字四",
+    "description": "Table: GameString | Field: STRING@222"
+  },
+  "B00584": {
+    "message": "無上天機文字五",
+    "description": "Table: GameString | Field: STRING@223"
+  },
+  "B00585": {
+    "message": "無上天機文字六",
+    "description": "Table: GameString | Field: STRING@224"
+  },
+  "B00586": {
+    "message": "無上天機文字七",
+    "description": "Table: GameString | Field: STRING@225"
+  },
+  "B00587": {
+    "message": "無上天機文字八",
+    "description": "Table: GameString | Field: STRING@226"
+  },
+  "B00588": {
+    "message": "無上天機介面說明",
+    "description": "Table: GameString | Field: STRING@227"
+  },
+  "B00589": {
+    "message": "不可換人",
+    "description": "Table: GameString | Field: STRING@228"
+  },
+  "B00590": {
+    "message": "確定要<colour red=255 green=187 blue=0 alpha=255>讀取這個進度</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@229 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00591": {
+    "message": "確定要<colour red=255 green=187 blue=0 alpha=255>儲存進度</colour><dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@231 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00592": {
+    "message": "剩餘時間：%d秒",
+    "description": "Table: GameString | Field: STRING@233"
+  },
+  "B00593": {
+    "message": "少壯不努力，老大徒傷？",
+    "description": "Table: GameString | Field: STRING@234"
+  },
+  "B00594": {
+    "message": "百川東到？，何時復西歸",
+    "description": "Table: GameString | Field: STRING@235"
+  },
+  "B00595": {
+    "message": "禍兮福所依，福兮禍所？",
+    "description": "Table: GameString | Field: STRING@236"
+  },
+  "B00596": {
+    "message": "舉世皆濁我獨清，眾人皆？我獨醒",
+    "description": "Table: GameString | Field: STRING@237"
+  },
+  "B00597": {
+    "message": "塞翁失？，焉知非福",
+    "description": "Table: GameString | Field: STRING@238"
+  },
+  "B00598": {
+    "message": "剩餘步數：%d",
+    "description": "Table: GameString | Field: STRING@245"
+  },
+  "B00599": {
+    "message": "現在不可進入該場景",
+    "description": "Table: GameString | Field: STRING@246"
+  },
+  "B00600": {
+    "message": "需要<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> ×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@247 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00601": {
+    "message": "<dc0>需要不明物品×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@248 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00602": {
+    "message": "使用<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> ×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@249 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00603": {
+    "message": "<dc0>使用不明物品×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@250 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00604": {
+    "message": "獲得<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> ×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@251 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00605": {
+    "message": "失去<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> ×%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@252 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00606": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>加入隊伍</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@253 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00607": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>離開隊伍</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@254 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00608": {
+    "message": "混戰怪物%d隊",
+    "description": "Table: GameString | Field: STRING@256"
+  },
+  "B00609": {
+    "message": "評分所得",
+    "description": "Table: GameString | Field: STRING@257"
+  },
+  "B00610": {
+    "message": "鍛造",
+    "description": "Table: GameString | Field: STRING@258"
+  },
+  "B00611": {
+    "message": "敵人逃跑",
+    "description": "Table: GameString | Field: STRING@259"
+  },
+  "B00612": {
+    "message": "不可出售",
+    "description": "Table: GameString | Field: STRING@260"
+  },
+  "B00613": {
+    "message": "小遊戲勝利",
+    "description": "Table: GameString | Field: STRING@261"
+  },
+  "B00614": {
+    "message": "小遊戲失敗",
+    "description": "Table: GameString | Field: STRING@262"
+  },
+  "B00615": {
+    "message": "習得",
+    "description": "Table: GameString | Field: STRING@263"
+  },
+  "B00616": {
+    "message": "交易成功",
+    "description": "Table: GameString | Field: STRING@264"
+  },
+  "B00617": {
+    "message": "寶箱已鎖",
+    "description": "Table: GameString | Field: STRING@265"
+  },
+  "B00618": {
+    "message": "礦石不可挖取",
+    "description": "Table: GameString | Field: STRING@266"
+  },
+  "B00619": {
+    "message": "失去金錢×%d",
+    "description": "Table: GameString | Field: STRING@267"
+  },
+  "B00620": {
+    "message": "偷竊失敗",
+    "description": "Table: GameString | Field: STRING@268"
+  },
+  "B00621": {
+    "message": "敵人逃跑失敗",
+    "description": "Table: GameString | Field: STRING@269"
+  },
+  "B00622": {
+    "message": "逃跑成功",
+    "description": "Table: GameString | Field: STRING@270"
+  },
+  "B00623": {
+    "message": "逃跑失敗",
+    "description": "Table: GameString | Field: STRING@271"
+  },
+  "B00624": {
+    "message": "雜貨店",
+    "description": "Table: GameString | Field: STRING@272"
+  },
+  "B00625": {
+    "message": "藥鋪",
+    "description": "Table: GameString | Field: STRING@273"
+  },
+  "B00626": {
+    "message": "鐵匠鋪",
+    "description": "Table: GameString | Field: STRING@274"
+  },
+  "B00627": {
+    "message": "客棧",
+    "description": "Table: GameString | Field: STRING@275"
+  },
+  "B00628": {
+    "message": "食品攤",
+    "description": "Table: GameString | Field: STRING@276"
+  },
+  "B00629": {
+    "message": "儲存點",
+    "description": "Table: GameString | Field: STRING@277"
+  },
+  "B00630": {
+    "message": "住宿",
+    "description": "Table: GameString | Field: STRING@278"
+  },
+  "B00631": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>%s</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@279 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00632": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>學會</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@280 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00633": {
+    "message": "柳府",
+    "description": "Table: GameString | Field: STRING@281"
+  },
+  "B00634": {
+    "message": "弦歌台",
+    "description": "Table: GameString | Field: STRING@282"
+  },
+  "B00635": {
+    "message": "千佛塔",
+    "description": "Table: GameString | Field: STRING@283"
+  },
+  "B00636": {
+    "message": "瓊華宮",
+    "description": "Table: GameString | Field: STRING@284"
+  },
+  "B00637": {
+    "message": "幻瞑宮·表",
+    "description": "Table: GameString | Field: STRING@285"
+  },
+  "B00638": {
+    "message": "幻暝宮·裡",
+    "description": "Table: GameString | Field: STRING@286"
+  },
+  "B00639": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>八公山</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@287 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00640": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>播仙鎮</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@288 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00641": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>不周山</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@289 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00642": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>巢湖</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@290 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00643": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>酆都</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@291 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00644": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>封神陵</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@292 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00645": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>狐仙居</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@293 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00646": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>即墨</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@294 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00647": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>清風澗</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@295 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00648": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>青鸞峰</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@296 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00649": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>崑崙瓊華派</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@297 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00650": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>炎帝神農洞</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@298 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00651": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>壽陽城</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@299 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00652": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>太平村</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@300 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00653": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>太一仙徑</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@301 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00654": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>月牙村</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@302 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00655": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>月牙河谷</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@303 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00656": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>紫雲架</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@304 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00657": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>陳州</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@305 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00658": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>崑崙瓊華派</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@306 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00659": {
+    "message": "要去<colour red=255 green=187 blue=0 alpha=255>居巢國</colour> <dc0>嗎？</dc0>",
+    "description": "Table: GameString | Field: STRING@307 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00660": {
+    "message": "神",
+    "description": "Table: GameString | Field: STRING@308"
+  },
+  "B00661": {
+    "message": "夏元辰家",
+    "description": "Table: GameString | Field: STRING@312"
+  },
+  "B00662": {
+    "message": "援護",
+    "description": "Table: GameString | Field: STRING@313"
+  },
+  "B00663": {
+    "message": "長老居所",
+    "description": "Table: GameString | Field: STRING@314"
+  },
+  "B01387": {
+    "message": "界面ID",
+    "description": "Table: HelpTips | Field: [列名]WINDOW"
+  },
+  "B01388": {
+    "message": "二級標題",
+    "description": "Table: HelpTips | Field: [列名]CLASS"
+  },
+  "B01389": {
+    "message": "幫助文本",
+    "description": "Table: HelpTips | Field: [列名]TIPS"
+  },
+  "B01390": {
+    "message": "劇情變量",
+    "description": "Table: HelpTips | Field: [列名]QUEST_ID"
+  },
+  "B01391": {
+    "message": "儲存遊戲進度",
+    "description": "Table: HelpTips | Field: CLASS@1"
+  },
+  "B01392": {
+    "message": "　　遊戲玩到一半，要是想休息一下，記得要先儲存自己的遊戲進度～\n　　在遊戲內的系統界面中，點選<image set=maimai0 name=sy_xitong/><dc0>，就可以看到右側的「儲存遊戲」選項了，點下去以後，再選擇相應的進度欄，滑鼠左鍵單擊，將當前進度保存在所選欄位吧！\n　　另外，在迷宮中是無法隨時儲存遊戲進度的，只有看見特殊的發光法陣，靠近並調查它，才能進入儲存遊戲的界面。不過呢，如果大俠的包裹裡面有一種名叫「元祖星空」的神奇雪餅，就可以使用它在迷宮中隨時存檔了。當然，「元祖星空」是會被消耗的，所以請諸位大俠謹慎使用～</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@1 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01393": {
+    "message": "繼續進行遊戲",
+    "description": "Table: HelpTips | Field: CLASS@2"
+  },
+  "B01394": {
+    "message": "　　在標題界面點選<image set=maimai0 name=bt_huiyi/><dc0>，選擇相應的進度欄，滑鼠左鍵單擊，就可以讀取上一回保存的進度，繼續進行遊戲了！\n　　進入遊戲之後，也可以在系統界面裡進行存檔的讀取。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@2 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01395": {
+    "message": "離開遊戲",
+    "description": "Table: HelpTips | Field: CLASS@3"
+  },
+  "B01396": {
+    "message": "　　在標題界面，點選<image set=maimai0 name=bt_likai/><dc0>，就會退出《仙劍奇俠傳四》的程式。\n　　而在遊戲內的系統界面中，點選</dc0><image set=maimai0 name=sy_xitong/><dc0>，再點一下右側「離開遊戲」的選項，則會回到標題界面。\n　　請玩家們一定要注意身體健康，合理安排自己的遊戲時間～</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@3 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01397": {
+    "message": "系統設定",
+    "description": "Table: HelpTips | Field: CLASS@4"
+  },
+  "B01398": {
+    "message": "　　在系統界面中，點選「系統設定」選項，可以對遊戲的各方面進行個性設定，包括音量調節、是否打開自動戰鬥、是否開啟新手教學等等。\n　　另外，玩家在遊戲裡辛苦打拼的成果，也能在這裡看到相關的統計數據哦！譬如劇情的完成度、擊倒怪物的種類、物品搜集完成度等等，要是全部達到了100% ，是不是很有成就感呢？",
+    "description": "Table: HelpTips | Field: TIPS@4 | Newlines: preserve 1 line break(s)"
+  },
+  "B01399": {
+    "message": "仙劍系列簡介",
+    "description": "Table: HelpTips | Field: CLASS@5"
+  },
+  "B01400": {
+    "message": "　　對於第一次接觸「仙劍奇俠傳」系列遊戲的玩家來說，有關仙劍的各種簡介資料，都可以在標題界面的<image set=maimai0 name=bt_tanmi/><dc0>中找到，說不定可以幫助大家迅速地瞭解遊戲，更加融入成為一代大俠的歷險裡！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@5 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01401": {
+    "message": "資訊反饋",
+    "description": "Table: HelpTips | Field: CLASS@6"
+  },
+  "B01402": {
+    "message": "　　在標題界面的<image set=maimai0 name=bt_xunxi/><dc0>裡，可以找到《仙劍奇俠傳四》相關的網站和論壇，要是有什麼疑問、建議或意見，都歡迎諸位玩家來多多留言～</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@6 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01403": {
+    "message": "仙劍問答",
+    "description": "Table: HelpTips | Field: CLASS@7"
+  },
+  "B01404": {
+    "message": "　　點選標題界面的<image set=maimai0 name=bt_wenda/><dc0>，就會看到三套仙劍相關的知識問答題，其內容可是包含了仙劍系列遊戲相關的很多知識！每答對一整套題目，進入新的遊戲後就會得到相應的獎勵喲！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@7 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01405": {
+    "message": "在場景中移動",
+    "description": "Table: HelpTips | Field: CLASS@8"
+  },
+  "B01406": {
+    "message": "　　在遊戲場景中，只要一直按住滑鼠左鍵就可以控制人物向前移動，而按住滑鼠右鍵，然後移動滑鼠則可以改變人物的方向，使用鍵盤上的方向鍵或者「A」、「S」、「D」、「W」四個鍵，也能實現同樣的功能。\n　　開始遊戲時，預設的移動方式是跑步。按下<image set=maimai0 name=ma_zou2/><dc0>，或者使用鍵盤上的「R」鍵，就能很方便地切換不同的人物移動方式。玩家可以使用走、跑、快跑三種移動方式。另外，按一下鍵盤上的「F」鍵，人物會自動向前奔跑，此時按住滑鼠右鍵並移動滑鼠，或者按鍵盤上的「A」、「D」，左右方向鍵，都能控制人物轉向，而一旦點選滑鼠左鍵，或按下鍵盤「W」、向前方向鍵，則會取消自動前進。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@8 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01407": {
+    "message": "進入系統界面",
+    "description": "Table: HelpTips | Field: CLASS@9"
+  },
+  "B01408": {
+    "message": "　　在遊戲畫面的右上角，顯示著當前帶隊人物的頭像，滑鼠左鍵點選頭像就進入了遊戲的系統界面。\n　　在系統界面中，可以查看當前隊伍的成員、人物各種狀態與屬性、所攜帶的裝備物品、任務相關提示，以及設定各種系統選項、儲存讀取存檔、退出遊戲等等，可以說是玩家們使用最頻繁的一個界面了，絕對要去瞭解一下哦！\n　　使用鍵盤上的「F1」～「F7」鍵可以直接進入系統界面的各個分頁。",
+    "description": "Table: HelpTips | Field: TIPS@9 | Newlines: preserve 2 line break(s)"
+  },
+  "B01409": {
+    "message": "改變視角",
+    "description": "Table: HelpTips | Field: CLASS@10"
+  },
+  "B01410": {
+    "message": "　　在城鎮的戶外、或是在迷宮中，可以按鍵盤上的「＜」、「＞」鍵來左右轉動視角；按下鍵盤「CTRL」鍵，同時移動滑鼠，還可以上下調整視角，這樣就能輕輕鬆鬆從不同的角度欣賞風景啦～",
+    "description": "Table: HelpTips | Field: TIPS@10"
+  },
+  "B01411": {
+    "message": "小地圖",
+    "description": "Table: HelpTips | Field: CLASS@11"
+  },
+  "B01412": {
+    "message": "　　小地圖是玩家遊歷城鎮、野外旅行的重要幫手，在小地圖上會提示人物當前的位置、城鎮中的店舖分佈，當然最重要的還是幫助玩家在迷宮中辨認方向！另外，如果把滑鼠移動到小地圖上標誌出的特殊位置，會在滑鼠位置顯示更詳細的資訊。\n　　如果有人對自己的方向感充滿自信，不怎麼喜歡小地圖，也可以使用左下方的<image set=maimai0 name=ma_ditu/><dc0>，或是鍵盤上的「M」鍵，來關閉或再次打開小地圖。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@11 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01413": {
+    "message": "跳躍",
+    "description": "Table: HelpTips | Field: CLASS@12"
+  },
+  "B01414": {
+    "message": "　　在迷宮中探險時，有些地方需要各位大俠縱身一躍才能通過～\n　　當出現<image set=maimai0 name=ma_tiaoyue/><dc0>時，說明大俠們一展身手的時候到了，此時按下「SPACE」鍵就能進行跳躍。\n　　遇到溝壑、小溪之類的地方，大俠們可千萬不要腿軟！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@12 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01415": {
+    "message": "攀爬",
+    "description": "Table: HelpTips | Field: CLASS@13"
+  },
+  "B01416": {
+    "message": "　　做大俠當然也免不了爬山過梯，當場景中出現亮黃色的上下提示箭頭時，說明此處要大俠們運用靈活的四肢了，記得按滑鼠左鍵或「SPACE」鍵哦。　　在地形有些錯綜的地方，有時只有攀爬籐蔓或者梯子，才能到達上一層或下一層～",
+    "description": "Table: HelpTips | Field: TIPS@13"
+  },
+  "B01417": {
+    "message": "與NPC對話",
+    "description": "Table: HelpTips | Field: CLASS@14"
+  },
+  "B01418": {
+    "message": "　　如果把滑鼠移到場景內NPC的身上，會出現可愛的笑臉圖案，這個時候不用矜持什麼，把滑鼠左鍵按下去，就可以和對方攀談。\n　　要是面對著NPC，使用鍵盤的\n「SPACE」鍵，他也一樣會和你對話的。",
+    "description": "Table: HelpTips | Field: TIPS@14 | Newlines: preserve 2 line break(s)"
+  },
+  "B01419": {
+    "message": "場景中的儲存點",
+    "description": "Table: HelpTips | Field: CLASS@15"
+  },
+  "B01420": {
+    "message": "　　在迷宮中看見特殊的發光法陣，靠近並調查它，就能進入儲存遊戲的界面，同時還能恢復人物的「精」和「神」。\n　　如果大俠的包裹裡面有一種名叫「元祖星空」的神奇雪餅，就可以使用它在迷宮中隨時存檔。當然，「元祖星空」是會被消耗的，所以請諸位大俠謹慎使用。",
+    "description": "Table: HelpTips | Field: TIPS@15 | Newlines: preserve 1 line break(s)"
+  },
+  "B01421": {
+    "message": "場景中的寶箱",
+    "description": "Table: HelpTips | Field: CLASS@16"
+  },
+  "B01422": {
+    "message": "　　迷宮中會有各式各樣的寶箱，等著大俠們不拿白不拿，這些寶箱裡面通常會有相當不錯的物品和裝備，一定不要放過！\n　　除了小寶箱、大寶箱之外，還有特殊的上鎖寶箱和隱藏寶箱，只有當玩家的隊伍中有特定的隊員，並且通過迷宮時使用該隊員帶隊，才能開啟上鎖寶箱，發現隱藏寶箱～裡面的東西當然比一般寶箱裡的更貴重、更值錢，所以就算費點工夫，也都是值得的吧？",
+    "description": "Table: HelpTips | Field: TIPS@16 | Newlines: preserve 1 line break(s)"
+  },
+  "B01423": {
+    "message": "場景中的機關",
+    "description": "Table: HelpTips | Field: CLASS@17"
+  },
+  "B01424": {
+    "message": "　　在迷宮中探險時，偶爾要破除機關才能前進。\n　　迷宮中也會有機關需要開啟，這當然難不倒身經百戰的各位了，只需要把滑鼠移上去，然後點選左鍵，或是靠近之後按「SPACE」鍵，輕輕鬆鬆就能過關了！",
+    "description": "Table: HelpTips | Field: TIPS@17 | Newlines: preserve 1 line break(s)"
+  },
+  "B01425": {
+    "message": "迷宮場景特技",
+    "description": "Table: HelpTips | Field: CLASS@18"
+  },
+  "B01426": {
+    "message": "　　在迷宮中，使用不同的人物帶隊，就能施展他們各自的迷宮場景特技！\n　　想要切換帶隊的隊員，可以在系統界面的「隊列」頁面進行設定，也可以直接使用鍵盤上的「Tab」鍵進行切換，簡單又快捷～\n　　小地圖的一旁，會顯示<image set=maimai0 name=ma_ji1/><dc0>，用滑鼠左鍵輕輕一點，或是按鍵盤「C」鍵都可以使用。不過使用這類特技會消耗人物的「氣」，要是「氣」不足可就沒辦法用了……\n　　每個人物的迷宮場景特技都不一樣，為我方帶來的好處當然也各不相同～想要知道具體都是些什麼，就請自己試一下囉！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@18 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01427": {
+    "message": "御劍飛行",
+    "description": "Table: HelpTips | Field: CLASS@19"
+  },
+  "B01428": {
+    "message": "　　大俠們學會「御劍飛行」之後，從城鎮或者迷宮的出口離開，就會進入大地圖，點選想去的地方，無論相隔多遠，都能很快到達。\n　　在大地圖上出現的新地點，通常都是發展下一步劇情的關鍵，一定要多多留意。",
+    "description": "Table: HelpTips | Field: TIPS@19 | Newlines: preserve 1 line break(s)"
+  },
+  "B01429": {
+    "message": "截取遊戲畫面",
+    "description": "Table: HelpTips | Field: CLASS@20"
+  },
+  "B01430": {
+    "message": "　　一定有很多人在進行遊戲的時候，想要截取那些美美的畫面吧？\n　　遊戲裡當然不會少做這個功能，只要在鍵盤上按 F8 ，當前的遊戲畫面就會自動放到遊戲安裝文件夾的\nsnapshoot目錄下，這樣一來，玩家隨時都可以欣賞這些精美的圖片了～",
+    "description": "Table: HelpTips | Field: TIPS@20 | Newlines: preserve 2 line break(s)"
+  },
+  "B01431": {
+    "message": "動畫回顧",
+    "description": "Table: HelpTips | Field: CLASS@21"
+  },
+  "B01432": {
+    "message": "　　想要回味一下遊戲裡各段精彩紛呈的過場動畫，點選標題界面中的<image set=maimai0 name=bt_qianchen/><dc0>就好了，不過只有遊戲過程中已經看過的動畫，才會出現在「前塵憶夢」裡。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@21 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01433": {
+    "message": "查看人物基本屬性",
+    "description": "Table: HelpTips | Field: CLASS@22"
+  },
+  "B01434": {
+    "message": "　　在系統界面中，點選<image set=maimai0 name=sy_duilie/><dc0>，可以查看我方人物的基本狀態，包括人物等級、五靈屬性、經驗值、精、氣、神。\n　　同時玩家也可以在這個界面中，調整隊伍的隊列，將某個隊員設定成迷宮裡的領隊人物！只要點選界面中的人物畫像，然後再點選另一個人物畫像，兩個人在隊伍中的位置就互換了。在遊戲畫面中，使用鍵盤上的「Tab」鍵也能切換領隊人物。\n　　界面最左邊的人，就是當前領隊，在迷宮中，可以使用專屬他（她）的迷宮場景技能。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@22 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01435": {
+    "message": "精",
+    "description": "Table: HelpTips | Field: CLASS@23"
+  },
+  "B01436": {
+    "message": "　　「精」是人物的體力。\n　　在戰鬥中，當人物「精」為 0 時，人物就會「死亡」。所以各位大俠在施展拳腳的同時，也千萬不要忘記隨時注意自己的「精」數值！\n　　使用一些食物、藥物、或者仙術，都能回復「精」，在城鎮當中住宿，或者在迷宮的儲存點儲存，也可以回復「精」。",
+    "description": "Table: HelpTips | Field: TIPS@23 | Newlines: preserve 2 line break(s)"
+  },
+  "B01437": {
+    "message": "氣",
+    "description": "Table: HelpTips | Field: CLASS@24"
+  },
+  "B01438": {
+    "message": "　　「氣」是人物的真氣。\n　　在遊戲中，使用特技、以及迷宮場景技能，都會消耗「氣」。\n　　「氣」只有通過戰鬥時攻擊敵人或被敵人攻擊才能恢復。",
+    "description": "Table: HelpTips | Field: TIPS@24 | Newlines: preserve 2 line break(s)"
+  },
+  "B01439": {
+    "message": "神",
+    "description": "Table: HelpTips | Field: CLASS@25"
+  },
+  "B01440": {
+    "message": "　　「神」是人物的精神力。\n　　在遊戲中，使用仙術會消耗「神」。\n　　不過玩家可以通過很多方法獲得各種靈丹妙藥，只要服下這些靈藥，「神」自然就會恢復了～在城鎮當中住宿，或者在迷宮的儲存點儲存，也可以回復「神」。",
+    "description": "Table: HelpTips | Field: TIPS@25 | Newlines: preserve 2 line break(s)"
+  },
+  "B01441": {
+    "message": "經驗值和等級",
+    "description": "Table: HelpTips | Field: CLASS@26"
+  },
+  "B01442": {
+    "message": "　　經驗值是人物的戰鬥經驗，只要不斷戰鬥就能獲得。\n　　當經驗值累積到一定程度後，人物等級會有所提升。\n　　許多仙術、特技都需要人物到達一定等級後才能學會，而且不少裝備的穿戴也有等級限制。所以開始遊戲之後，提升自己的等級，是一件非常重要的事～",
+    "description": "Table: HelpTips | Field: TIPS@26 | Newlines: preserve 2 line break(s)"
+  },
+  "B01443": {
+    "message": "物品系統",
+    "description": "Table: HelpTips | Field: CLASS@27"
+  },
+  "B01444": {
+    "message": "　　在系統界面中，點選<image set=maimai0 name=sy_daoju/><dc0>，可以查看當前所擁有的物品數量、種類、屬性說明，並對物品進行使用或丟棄的操作。\n　　遊戲中的物品，分為「新增」、「恢復」、「攻擊」、「輔助」、「材料」以及「劇情」 6 個種類。\n　　在系統界面的「物品」頁面右側，可以點選不同的分類圖標，進行查看。\n　　其中，「新增」類物品的列表中，只會顯示最近獲得的物品。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@27 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01445": {
+    "message": "物品的使用與丟棄　",
+    "description": "Table: HelpTips | Field: CLASS@28"
+  },
+  "B01446": {
+    "message": "　　想要使用或丟棄某個物品，只要在物品列表中單擊它的名字，就會出現「使用」或「丟棄」的選項。\n　　選擇「使用」之後，會彈出我方人物的頭像，點選頭像，可以對該人物使用物品。\n　　而選擇了「丟棄」之後，該物品當然就會一去不復返了……所以丟棄東西之前，請玩家們一定要三思而後行～\n　　有一部分物品只能在戰鬥中使用，另外一些物品只能在平時用。「劇情」類物品較為特殊，是不可使用也不可丟棄的。",
+    "description": "Table: HelpTips | Field: TIPS@28 | Newlines: preserve 3 line break(s)"
+  },
+  "B01447": {
+    "message": "物品數量的上限",
+    "description": "Table: HelpTips | Field: CLASS@29"
+  },
+  "B01448": {
+    "message": "　　每種物品，玩家最多可以攜帶 99 個，超過的話，可就只有清理行囊，才能再裝新的進去囉～",
+    "description": "Table: HelpTips | Field: TIPS@29"
+  },
+  "B01449": {
+    "message": "裝備系統",
+    "description": "Table: HelpTips | Field: CLASS@30"
+  },
+  "B01450": {
+    "message": "　　在系統界面中，點選<image set=maimai0 name=sy_zhuangbei/><dc0>，可以查看當前擁有的裝備，以及更換我方人物身上的裝備。\n　　遊戲中的裝備，分為「新增」、「武器」、「頭部」、「身體」、「足部」以及「佩戴」 6 個種類。\n　　在系統界面的「裝備」頁面右側，可以點選不同的分類圖標，進行查看。\n　　在每個分類的裝備列表上方，有</dc0><image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>，點選可以切換隊伍中的角色，當前角色不可使用的裝備，在列表中以灰色顯示。\n　　其中，「新增」類裝備的列表中，只會顯示最近獲得的裝備。\n　　在裝備界面中，還能夠查看人物的武、防、速等屬性，這些屬性都可以通過給人物穿戴不同的裝備，而獲得提高。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@30 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01451": {
+    "message": "武",
+    "description": "Table: HelpTips | Field: CLASS@31"
+  },
+  "B01452": {
+    "message": "　　「武」是人物的攻擊力。在裝備界面中以<image set=maimai0 name=eq_wu/><dc0>表示。\n　　攻擊力高的人，使用兵器或特技攻擊敵人，造成的傷害也就越高。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@31 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01453": {
+    "message": "防",
+    "description": "Table: HelpTips | Field: CLASS@32"
+  },
+  "B01454": {
+    "message": "　　「防」是人物的防禦力。在裝備界面中以<image set=maimai0 name=eq_fang/><dc0>表示。\n　　防禦力高的人，被敵人攻擊時，所受的傷害當然也會輕減一些啦！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@32 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01455": {
+    "message": "速",
+    "description": "Table: HelpTips | Field: CLASS@33"
+  },
+  "B01456": {
+    "message": "　　「速」是人物的速度。在裝備界面中以<image set=maimai0 name=eq_su/><dc0>表示。\n　　速度越快的人，在戰鬥中，每回合行動之間的時間間隔也會越短，更容易命中敵人、以及躲避敵人的攻擊。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@33 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01457": {
+    "message": "運",
+    "description": "Table: HelpTips | Field: CLASS@34"
+  },
+  "B01458": {
+    "message": "　　「運」是人物的運氣。在裝備界面中以<image set=maimai0 name=eq_yun/><dc0>表示。\n　　運氣好的人，在戰鬥中，常常能夠命中敵人要害，給予敵方致命一擊！而且運氣越好，戰鬥中逃跑的成功機率也就越大。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@34 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01459": {
+    "message": "靈",
+    "description": "Table: HelpTips | Field: CLASS@35"
+  },
+  "B01460": {
+    "message": "　　「靈」是人物的靈力。在裝備界面中以<image set=maimai0 name=eq_ling/><dc0>表示。\n　　靈力越高的人，施展仙術的威力就越大！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@35 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01461": {
+    "message": "五靈",
+    "description": "Table: HelpTips | Field: CLASS@36"
+  },
+  "B01462": {
+    "message": "　　「五靈」是指天地元靈，包含「水、火、雷、風、土」五種，並以此順序相剋。\n　　人物的五靈屬性意味著人物對五靈的掌握程度，在裝備界面中分別以<image set=maimai0 name=eq_shui/><dc0>　</dc0><image set=maimai0 name=eq_huo/><dc0>　</dc0><image set=maimai0 name=eq_lei/><dc0>　</dc0><image set=maimai0 name=eq_feng/><dc0>　</dc0><image set=maimai0 name=eq_tu/><dc0> 表示。\n　　如果該人物對水靈的掌握程度較高，則</dc0><image set=maimai0 name=eq_shui/><dc0>後面的數值會比較高，而他（她）在戰鬥中施展水系仙術的威力也會越大，相對的，受到土系仙術傷害也會越大。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@36 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01463": {
+    "message": "裝備特殊屬性",
+    "description": "Table: HelpTips | Field: CLASS@37"
+  },
+  "B01464": {
+    "message": "　　傷害：增加攻擊的威力。「物理傷害」可增加普通攻擊以及特技的威力，而「五靈屬性傷害」則可在普通攻擊中附帶五靈傷害。\n　　吸收：包括吸收物理傷害、以及五靈屬性傷害，當吸收的比例超過100%時，受到敵方攻擊，我方的「精」反而會增加。\n　　反彈：包括反彈物理傷害、以及五靈屬性的傷害。「反彈」屬性並不會減少我方所受的攻擊，但是傷害被反彈之後，敵方也會受到一定傷害。",
+    "description": "Table: HelpTips | Field: TIPS@37 | Newlines: preserve 2 line break(s)"
+  },
+  "B01465": {
+    "message": "裝備的穿戴",
+    "description": "Table: HelpTips | Field: CLASS@38"
+  },
+  "B01466": {
+    "message": "　　只要在裝備界面中，單擊列表中的某件裝備，就可以選擇為人物穿戴上該裝備，或是丟棄該裝備。\n　　穿戴好某件裝備後，裝備的名稱會出現在列表下方、人物的裝備欄位裡。此時，如果單擊裝備欄位裡的裝備名稱，就可以卸下已經穿戴好的衣物，武器是不可以卸下的。\n　　至於怎樣在裝備界面中切換不同的我方人物，也很簡單～試試看點選列表最上方的<image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>吧！要是沒有箭頭可點，一定是因為當前隊伍裡只有一個人哦…</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@38 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01467": {
+    "message": "仙術、特技系統",
+    "description": "Table: HelpTips | Field: CLASS@39"
+  },
+  "B01468": {
+    "message": "　　在系統界面中，點選<image set=maimai0 name=sy_xianshu/><dc0>，可以查看我方人物當前掌握的仙術、特技，以及學習新的仙術。\n　　在頁面右側，點選不同的分類圖標，分別是進入特技、或五靈中某一類仙術的單獨界面，玩家實際用過就知道很簡單了～</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@39 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01469": {
+    "message": "五靈相剋",
+    "description": "Table: HelpTips | Field: CLASS@40"
+  },
+  "B01470": {
+    "message": "　　「五靈」是指天地元靈，包含「水、火、雷、風、土」五種，並以此順序相剋。\n　　戰鬥中使用的仙術也分為五種屬性。\n　　打個比方，如果敵人的五靈屬性是火，那麼我方使用水屬性的仙術攻擊，就能有事半功倍的效果哦～\n　　靈活地使用五靈仙術，往往能很大程度上決定一場戰鬥的勝負。",
+    "description": "Table: HelpTips | Field: TIPS@40 | Newlines: preserve 3 line break(s)"
+  },
+  "B01471": {
+    "message": "仙術的學習和使用",
+    "description": "Table: HelpTips | Field: CLASS@41"
+  },
+  "B01472": {
+    "message": "　　當各位大俠通過不斷戰鬥，提升自己的等級，就能夠取得越來越多的仙靈點數～\n　　只要取得足夠的仙靈點數，點選此頁面中、仙術名稱後面的<image set=maimai0 name=mg_xuexi/><dc0>，可以學會相應的仙術哦！不過每學習一個仙術，就會消耗相應的仙靈點數。\n　　一定要記住的是，當人物等級達到 99 級上限之後，就不會再獲得仙靈點數了，這也意味著，仙靈是有限的，請謹慎使用，不管是要把一種屬性的仙術全部學會，還是每種屬性的都學一些、多而不精，都完全由自己來決定，所以千萬要想清楚～\n　　想要在非戰鬥狀態時，使用某個仙術，只要單擊該仙術旁的</dc0><image set=maimai0 name=mg_shiyong/><dc0>就行了。不能在非戰鬥狀態使用的仙術，沒有對應的使用仙術按鈕。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@41 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01473": {
+    "message": "戰鬥特技",
+    "description": "Table: HelpTips | Field: CLASS@42"
+  },
+  "B01474": {
+    "message": "　　隨著我方人物等級的提升，或是情節的發展，人物能夠學會各種各樣的戰鬥特技。在「特技」頁面中，可以很清楚地查看當前掌握的特技、以及特技的效果，熟知這些，對平時的戰鬥絕對是有益無害哦！\n　　想要在非戰鬥狀態中使用特技，只要點選特技名稱，再點選彈出的「使用」按鈕就行啦！不能使用的特技，其「使用」按鈕是灰色的。",
+    "description": "Table: HelpTips | Field: TIPS@42 | Newlines: preserve 1 line break(s)"
+  },
+  "B01475": {
+    "message": "戰鬥特技與材料",
+    "description": "Table: HelpTips | Field: CLASS@43"
+  },
+  "B01476": {
+    "message": "　　注意：柳夢璃的戰鬥特技需要特殊的「香」才能施展，這些香可以在城鎮中的藥店買到，玩家們可別忘記去買～",
+    "description": "Table: HelpTips | Field: TIPS@43"
+  },
+  "B01477": {
+    "message": "任務提示",
+    "description": "Table: HelpTips | Field: CLASS@44"
+  },
+  "B01478": {
+    "message": "　　在系統界面中，點選<image set=maimai0 name=sy_renwu/><dc0>，玩家就能夠知道當前要去完成的事件，以及已經完成的事件。\n　　清晰的說明文字，加上當時情景的截圖，指示性相當明確，就算隔了一段時間再玩遊戲，玩家也能迅速地進入狀況吧？</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@44 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01479": {
+    "message": "前情概述",
+    "description": "Table: HelpTips | Field: CLASS@45"
+  },
+  "B01480": {
+    "message": "　　在系統界面的「任務提示」頁面中，點選右側的<image set=maimai0 name=ma_juqing/><dc0>，能夠查看當前已經經歷過的故事概述。\n　　如果想要回味一下以前的劇情，不妨來這裡看一看～</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@45 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01481": {
+    "message": "戰鬥的地點",
+    "description": "Table: HelpTips | Field: CLASS@46"
+  },
+  "B01482": {
+    "message": "　　在城鎮中，除非有特定的劇情，不然絕對不會發生戰鬥，所以玩家們可以放心地逛街、補給，而野外、洞穴等等的迷宮裡，有各類怪物棲息，要是和我方遭遇了，只有拚個你死我活……",
+    "description": "Table: HelpTips | Field: TIPS@46"
+  },
+  "B01483": {
+    "message": "怪物",
+    "description": "Table: HelpTips | Field: CLASS@47"
+  },
+  "B01484": {
+    "message": "　　怪物是指在迷宮中會對我方發起攻擊的角色，雙方遭遇之後，玩家們千萬不要手軟，盡全力戰鬥吧！和怪物之間的戰鬥，可是攸關性命的大事啊～",
+    "description": "Table: HelpTips | Field: TIPS@47"
+  },
+  "B01485": {
+    "message": "怪物的追蹤",
+    "description": "Table: HelpTips | Field: CLASS@48"
+  },
+  "B01486": {
+    "message": "　　怪物會在迷宮中到處「巡邏」或是守護寶物，每個怪物都有自己的守備範圍，我方進入這個範圍就會被怪物發現囉，怪物會尾隨在身後想要攻擊我方。如果不想被糾纏，可以和牠拼了，或者就邁開腳步努力逃跑吧！\n　　要注意的是，有些時候，如果被多個怪物同時追蹤，當其中一隻怪物和我方開戰後，一定範圍內追蹤的其他怪物也都會加入戰鬥！那可就大大的不妙了……不過要是能拚命把牠們都消滅，倒也是很有效率的清怪方法～",
+    "description": "Table: HelpTips | Field: TIPS@48 | Newlines: preserve 1 line break(s)"
+  },
+  "B01487": {
+    "message": "怪物的特性",
+    "description": "Table: HelpTips | Field: CLASS@49"
+  },
+  "B01488": {
+    "message": "　　有些怪物是成群出動的，進入戰鬥後，會有好幾隻，但這些怪物都比較弱小。\n　　有些怪物則喜歡單獨行動，每次戰鬥只出現一隻，這種時候玩家可不要掉以輕心，因為有膽子單打獨鬥的怪物，一定會比較強。",
+    "description": "Table: HelpTips | Field: TIPS@49 | Newlines: preserve 1 line break(s)"
+  },
+  "B01489": {
+    "message": "行動條",
+    "description": "Table: HelpTips | Field: CLASS@50"
+  },
+  "B01490": {
+    "message": "　　遊戲中的戰鬥是半即時制，進入戰鬥之後，我方和敵方的行動順序都由界面右上的行動條表示。\n　　只有當行動條上人物的小頭像達到最右端時，人物才可以行動。\n　　根據人物自身的「速」屬性，行動條上的小頭像將以不同速度由左向右移動，「速」越高，移動速度越快，相同時間內可行動的次數也就越多！",
+    "description": "Table: HelpTips | Field: TIPS@50 | Newlines: preserve 2 line break(s)"
+  },
+  "B01491": {
+    "message": "選定攻擊目標",
+    "description": "Table: HelpTips | Field: CLASS@51"
+  },
+  "B01492": {
+    "message": "　　進入戰鬥之後，當我方選定了一種攻擊方式後，再選擇想要攻擊的敵人，就可以開始攻擊了哦！\n　　當我方人物學會特定的技能或者仙術之後，也可以一次攻擊全部敵人。",
+    "description": "Table: HelpTips | Field: TIPS@51 | Newlines: preserve 1 line break(s)"
+  },
+  "B01493": {
+    "message": "普通攻擊的使用",
+    "description": "Table: HelpTips | Field: CLASS@52"
+  },
+  "B01494": {
+    "message": "　　進入戰鬥之後，點選<image set=maimai0 name=co_ji/><dc0>，可以使用手中的兵器對敵人造成傷害，這是最平常的攻擊方式。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@52 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01495": {
+    "message": "仙術的使用",
+    "description": "Table: HelpTips | Field: CLASS@53"
+  },
+  "B01496": {
+    "message": "　　進入戰鬥之後，點選<image set=maimai0 name=co_shu/><dc0>，可以使用自身已經掌握的仙術攻擊敵人。\n　　仙術分為五種屬性，以「水、火、雷、風、土」的順序相剋，如果我方使用的仙術恰好能剋制敵方屬性，就能給予敵人不小的傷害哦！\n　　施展仙術會消耗我方人物的「神」，這個時候，要記得吃些補充「神」的靈藥，把消耗掉的補回來，不然下一次進入戰鬥可就有點慘囉。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@53 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01497": {
+    "message": "特技的使用",
+    "description": "Table: HelpTips | Field: CLASS@54"
+  },
+  "B01498": {
+    "message": "　　進入戰鬥之後，點選<image set=maimai0 name=co_teji/><dc0>，可以使用自身已經掌握的特技攻擊敵人。\n　　每個人物都有自己獨特的戰鬥特技，這些特技作用各異、威力強大，如果使用得當，甚至會有扭轉戰局的效果！\n　　施展特技會消耗人物的「氣」，「氣」一旦用掉，想要補充，就得通過在戰鬥中攻擊敵人、或是被敵人攻擊來慢慢增長。如此來之不易，特技一定要留到關鍵時刻才使用哦！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@54 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01499": {
+    "message": "物品的使用",
+    "description": "Table: HelpTips | Field: CLASS@55"
+  },
+  "B01500": {
+    "message": "　　在戰鬥中，點選<image set=maimai0 name=co_wu/><dc0>，就能從行囊裡拿出各種物品來使用了。\n　　物品依照用途分為恢復類、攻擊類和輔助類，合理地使用它們一定能令戰鬥變得輕鬆起來。</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@55 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01501": {
+    "message": "防禦的使用",
+    "description": "Table: HelpTips | Field: CLASS@56"
+  },
+  "B01502": {
+    "message": "　　在戰鬥中，點選<image set=maimai0 name=co_fang/><dc0>，可以減少人物下一次被攻擊時所受的傷害。\n　　當人物的「精」不足時，自我防禦往往能夠令我方爭取到一些時間，用來使用恢復類的靈藥哦！</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@56 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01503": {
+    "message": "逃跑",
+    "description": "Table: HelpTips | Field: CLASS@57"
+  },
+  "B01504": {
+    "message": "　　惹不起總還躲的起，遇到很強的敵人，打不過時，就馬上點選<image set=maimai0 name=co_tao/><dc0>，策略性地逃命吧～\n　　不過逃跑也會有失敗的可能性，要是沒成功，可能會陷入更危險的境地……另外，Boss戰是無法逃跑的，大家只有打起精神來，和敵人拼了！ </dc0>",
+    "description": "Table: HelpTips | Field: TIPS@57 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01505": {
+    "message": "連擊",
+    "description": "Table: HelpTips | Field: CLASS@58"
+  },
+  "B01506": {
+    "message": "　　「連擊」是指幾個人聯手攻擊同一個敵人。\n　　在戰鬥中，當我方的行動滿足一定條件時，就會被判定為可以連擊，這時候眼疾手快，按下滑鼠左鍵或「SPACE」鍵，就能夠達成連擊。連擊的成功的話，該次攻擊一定會命中敵人！",
+    "description": "Table: HelpTips | Field: TIPS@58 | Newlines: preserve 1 line break(s)"
+  },
+  "B01507": {
+    "message": "偷襲",
+    "description": "Table: HelpTips | Field: CLASS@59"
+  },
+  "B01508": {
+    "message": "　　在迷宮中，當我方從怪物的背後對其展開攻擊，就可以造成「偷襲」的狀況。\n　　偷襲者進入戰鬥後，能優先進行攻擊！這可是不小的優勢！\n　　不過怪物也一樣可以偷襲我方啦，所以在迷宮裡前進，可得眼觀六路、耳聽八方～",
+    "description": "Table: HelpTips | Field: TIPS@59 | Newlines: preserve 2 line break(s)"
+  },
+  "B01509": {
+    "message": "戰鬥勝利與失敗",
+    "description": "Table: HelpTips | Field: CLASS@60"
+  },
+  "B01510": {
+    "message": "　　想要贏得戰鬥的勝利，通常只有一個途徑，就是把敵人全部打倒！接下來就等著拿經驗值和戰利品吧～\n　　要是反過來，我方被敵人全部打倒，就會出現遊戲結束的畫面了……不過沒關係，趕快讀取存檔，重整旗鼓之後，再去挑戰吧，最後的勝利一定是屬於玩家的！",
+    "description": "Table: HelpTips | Field: TIPS@60 | Newlines: preserve 1 line break(s)"
+  },
+  "B01511": {
+    "message": "戰鬥中死亡",
+    "description": "Table: HelpTips | Field: CLASS@61"
+  },
+  "B01512": {
+    "message": "　　無論敵我雙方，在戰鬥中受到攻擊，「精」耗損到 0 時，就會判定為死亡。\n　　此時我方隊友可以使用物品、仙術或是特技，「復活」該人物。\n　　如果直到戰鬥結束，該人物一直保持「死亡」狀態，則還是會自動「復活」，只是拿不到這一場的經驗值了，而且「精」和「神」會變成只有 1。",
+    "description": "Table: HelpTips | Field: TIPS@61 | Newlines: preserve 2 line break(s)"
+  },
+  "B01513": {
+    "message": "戰鬥中更換隊員",
+    "description": "Table: HelpTips | Field: CLASS@62"
+  },
+  "B01514": {
+    "message": "　　一場戰鬥中，我方可以有三名隊員上場，當隊伍中還有第四名隊員時，會把他（她）當作後備。\n　　假如有後備隊員，玩家就可以在戰鬥中點選<image set=maimai0 name=co_huanren/><dc0>，進行場上隊員的更換。將受傷的人換下，讓狀態良好的人上場戰鬥，是很常見的技巧。\n　　另外，當場上三人的「精」全部為 0 時，後備隊員會自動替換上場。不管救人還是攻擊敵人，這可能都是最後的機會，如果沒有善加利用，等待玩家的說不定就是這場戰鬥的失敗……</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@62 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01515": {
+    "message": "戰鬥中的特殊情況",
+    "description": "Table: HelpTips | Field: CLASS@63"
+  },
+  "B01516": {
+    "message": "　　在戰鬥中，存在著一些特殊的狀況。\n　　所有普通攻擊都有一定的機率命中敵人要害，這樣就會對敵人造成致命一擊，稱為「暴擊」。\n　　我方隊員有一定機率「閃躲」或是「格擋」敵人的攻擊。\n　　另外，隨著情節的發展，我方隊員之間的感情越來越深厚，若是其中一人面臨危險，會出現另一人主動替他抵擋敵方攻擊的情況，這就是「援護」了。",
+    "description": "Table: HelpTips | Field: TIPS@63 | Newlines: preserve 3 line break(s)"
+  },
+  "B01517": {
+    "message": "戰鬥中的有害狀態",
+    "description": "Table: HelpTips | Field: CLASS@64"
+  },
+  "B01518": {
+    "message": "　　在戰鬥中，怪物可能會使我方人物陷入有害的異常狀態，譬如封咒、睡眠等等，此時我方可以使用物品或特技來解除這些異常狀態。\n　　當然，我方也可以給敵人施加有害狀態～多進行各種有趣的嘗試吧！\n\n　　遊戲中的有害狀態包括：\n　　定　麻痺，角色處於不可操作狀態\n　　封　封咒，不能使用物品和仙術\n　　禁　禁忌，不能使用物品和特技\n　　眠　催眠，角色處於不可操作狀態，受攻擊可解除\n　　狂　瘋狂，角色不分敵我，只會攻擊，並且攻擊力加倍\n　　亂　混亂，角色不分敵我，不受控制，做戰鬥中除了使用物品以外的任何事情",
+    "description": "Table: HelpTips | Field: TIPS@64 | Newlines: preserve 9 line break(s)"
+  },
+  "B01519": {
+    "message": "戰鬥中的有益狀態",
+    "description": "Table: HelpTips | Field: CLASS@65"
+  },
+  "B01520": {
+    "message": "　　在戰鬥中，玩家們可以使用物品或仙術，給自身或隊友施加各種有益狀態，譬如反彈敵人的攻擊、隱身等等，這會讓我方如虎添翼，戰力大增！\n　　不過，當敵方也給自身施加有益狀態後，各位玩家可就得多多小心囉，一不留神會被打很慘……\n\n　　遊戲中的有益狀態包括：\n　　鏡　攻擊反射，任何打擊自己的物理攻擊都會傷害到對方身上\n　　壁　防壁，物理攻擊無效\n　　界　結界，仙術攻擊無效\n　　隱　隱形，任何攻擊、恢復都無效\n　　寧　吸收，所有受到的仙術傷害都會轉化為自己的「精」\n　　生　自動復活，角色在戰鬥中死亡時，自動復活",
+    "description": "Table: HelpTips | Field: TIPS@65 | Newlines: preserve 9 line break(s)"
+  },
+  "B01521": {
+    "message": "五毒",
+    "description": "Table: HelpTips | Field: CLASS@66"
+  },
+  "B01522": {
+    "message": "　　五毒指的是五種不同屬性的毒，雖然不像仙術或特技那樣給人威力很強的感覺，但毒性卻比較猛，我方中毒之後如果不以物品或特技及時解毒，對戰鬥會產生相當不利的影響！\n　　我方也能給敵方下毒，不過要注意的是，不少Boss都有「避毒」屬性，用這種戰術對付他們是無效的。\n　　\n　　五毒共同的負面效果是令中毒者每回合減少「精」，此外還有它們各自的特性：\n　　水毒　　無論使用仙術、物品或特技，都無法使中毒者回復「精」\n　　火毒　　中毒者每回合減少一定比例的「精」\n　　雷毒　　中毒者發動普通攻擊，減少自身的「精」\n　　風毒　　中毒者每回合減少一定比例的「神」\n　　土毒　　使用任何物品都無法使中毒者回復「神」",
+    "description": "Table: HelpTips | Field: TIPS@66 | Newlines: preserve 8 line break(s)"
+  },
+  "B01523": {
+    "message": "戰鬥評分",
+    "description": "Table: HelpTips | Field: CLASS@67"
+  },
+  "B01524": {
+    "message": "　　玩家們的每一場戰鬥都能獲得戰鬥評分，評分總共分為五等，獲得的等級越高，當然是對玩家實力的肯定，除此之外，高等級的評分還能令玩家得到額外的戰鬥獎勵！\n　　想要取得高分，前提是多嘗試各種各樣有趣的方式進行戰鬥。不過大原則還是很簡單的～\n　　玩家在戰鬥中使用任何手段攻擊敵人、或是使用物品，都能獲得加分，其他還有一些額外的事項會獲得加分，譬如一回合全滅敵人、或是整場戰鬥中我方人物無一人死亡等等。\n　　需要注意的是，戰鬥中我方人物死亡，或是逃跑失敗，都是會被扣分的……\n　　而且當主角的等級和怪物等級相差過多時，也會有相應的加分或扣分。",
+    "description": "Table: HelpTips | Field: TIPS@67 | Newlines: preserve 4 line break(s)"
+  },
+  "B01525": {
+    "message": "自動戰鬥",
+    "description": "Table: HelpTips | Field: CLASS@68"
+  },
+  "B01526": {
+    "message": "　　如果有玩家不喜歡打打殺殺，或是覺得戰鬥有點累，就嘗試一下用「自動戰鬥」來偷懶吧～自動戰鬥是由系統控制人物戰鬥，直接計算出戰鬥結果。若是一定時間內無法分出勝負，則會自動逃跑。使用自動戰鬥可以大幅度加快遊戲節奏！\n　　遊戲開始時，自動戰鬥預設為關閉，玩家可以在系統界面的系統設定頁面自行選擇，包括是否打開自動戰鬥，或者是每次戰鬥前都詢問是否自動戰鬥。\n　　當然，Boss戰是不能用自動戰鬥偷懶的，而且自動戰鬥也有戰鬥失敗的可能，所以要是玩家和怪物的實力相差太大，一定要謹慎使用這個功能啊。",
+    "description": "Table: HelpTips | Field: TIPS@68 | Newlines: preserve 2 line break(s)"
+  },
+  "B01527": {
+    "message": "交易的地點",
+    "description": "Table: HelpTips | Field: CLASS@69"
+  },
+  "B01528": {
+    "message": "　　遊戲中，所有城鎮都有店舖，也都是買賣裝備和物品的場所。\n　　跋山涉水，到了一個新的地方，玩家也該犒賞一下自己了～身上吃的、用的，都在店舖裡準備充足，才好對應今後更強的挑戰啊。\n　　在遊戲中的某個特殊的地方，會出現一位秘密商人，販賣一些極其稀有的物品～諸位玩家若有心的話，就在遊戲當中仔細找找這位神秘的商人吧～",
+    "description": "Table: HelpTips | Field: TIPS@69 | Newlines: preserve 2 line break(s)"
+  },
+  "B01529": {
+    "message": "藥店",
+    "description": "Table: HelpTips | Field: CLASS@70"
+  },
+  "B01530": {
+    "message": "　　藥店出售各種恢復物品及秘香，如果身上帶的金創藥、還神丹或者龍腦香、丁香不夠了，就來這裡光顧吧。",
+    "description": "Table: HelpTips | Field: TIPS@70"
+  },
+  "B01531": {
+    "message": "食品攤",
+    "description": "Table: HelpTips | Field: CLASS@71"
+  },
+  "B01532": {
+    "message": "　　各地的食品攤都會出售一些當地的風味小吃，想要嘗試天下美食的玩家，就可以藉機大飽口福囉！\n　　食物能夠恢復我方的「精」和「神」，可惜在戰鬥中，沒那個時間細嚼慢咽，所以食物是不能在戰鬥時使用的。",
+    "description": "Table: HelpTips | Field: TIPS@71 | Newlines: preserve 1 line break(s)"
+  },
+  "B01533": {
+    "message": "雜貨店",
+    "description": "Table: HelpTips | Field: CLASS@72"
+  },
+  "B01534": {
+    "message": "　　雜貨店理所當然會出售各式各樣的東西～包括攻擊物品、輔助物品、防具、佩戴，以及防具的熔鑄圖譜，可以說是玩家進入城鎮之後，一定要去逛逛的地方！",
+    "description": "Table: HelpTips | Field: TIPS@72"
+  },
+  "B01535": {
+    "message": "鐵匠舖",
+    "description": "Table: HelpTips | Field: CLASS@73"
+  },
+  "B01536": {
+    "message": "　　鐵匠舖出售的是各種武器、礦石、以及武器的熔鑄圖譜，劇情發生到一定時候，還能請老闆幫忙鑄造裝備呢，重要性也就不言而喻了。",
+    "description": "Table: HelpTips | Field: TIPS@73"
+  },
+  "B01537": {
+    "message": "客棧",
+    "description": "Table: HelpTips | Field: CLASS@74"
+  },
+  "B01538": {
+    "message": "　　在客棧住宿可以回復我方的「精」和「神」，常常在外奔波、風餐露宿，回到城鎮裡時，怎麼說也得好好休息一下吧？",
+    "description": "Table: HelpTips | Field: TIPS@74"
+  },
+  "B01539": {
+    "message": "委託任務",
+    "description": "Table: HelpTips | Field: CLASS@75"
+  },
+  "B01540": {
+    "message": "　　各店舖的老闆掌櫃常年忙於舖子裡生意，難免有些急事瑣事麻煩事無法親自處理，這個時候，就要靠各位大俠幫忙了哦！\n　　和有些店舖的老闆對話，會出現「委託」的選項，點選「委託」，就可以接受店舖的委託任務。如能順利完成委託，不僅僅能買到平時買不了的好東西，說不定還能得到意想不到的獎勵呢！",
+    "description": "Table: HelpTips | Field: TIPS@75 | Newlines: preserve 1 line break(s)"
+  },
+  "B01541": {
+    "message": "鑄造系統",
+    "description": "Table: HelpTips | Field: CLASS@76"
+  },
+  "B01542": {
+    "message": "　　顧名思義，這個系統就是讓各位大俠們自己動手，造就出更好的武器裝備。\n　　鑄造系統分為熔鑄、鍛冶、注靈三個子系統，乍一聽可能有點小小的複雜，但其實一點都不會，因為每個子系統都有各自的功用，分工明確，絕無混淆，一學就會上手了～\n　　鑄造所有的東西，都需要先有圖譜，存夠了錢就去店舖裡買吧！",
+    "description": "Table: HelpTips | Field: TIPS@76 | Newlines: preserve 2 line break(s)"
+  },
+  "B01543": {
+    "message": "熔鑄的作用",
+    "description": "Table: HelpTips | Field: CLASS@77"
+  },
+  "B01544": {
+    "message": "　　熔鑄是根據已有的熔鑄圖譜，將原材料製作成一件全新的武器或防具！\n　　通過熔鑄獲得的裝備，比同一時期店舖裡賣的裝備要好哦～只要玩家們平時多注意搜集不同的礦石，作為熔鑄材料，一定能做出一件很棒的裝備！",
+    "description": "Table: HelpTips | Field: TIPS@77 | Newlines: preserve 1 line break(s)"
+  },
+  "B01545": {
+    "message": "熔鑄的方法",
+    "description": "Table: HelpTips | Field: CLASS@78"
+  },
+  "B01546": {
+    "message": "　　在各個城鎮的鐵匠舖內，玩家可以委託老闆幫忙熔鑄裝備，花費少少的 80 文錢就好囉～\n　　當遊戲進行到中後期，發生過特定的劇情後，就能夠在系統界面中隨時熔鑄了，讓玩家更加便利地打造自己的神兵利器！",
+    "description": "Table: HelpTips | Field: TIPS@78 | Newlines: preserve 1 line break(s)"
+  },
+  "B01547": {
+    "message": "鍛冶的作用",
+    "description": "Table: HelpTips | Field: CLASS@79"
+  },
+  "B01548": {
+    "message": "　　鍛冶是根據已有的鍛冶圖譜，使用材料對裝備進行強化，讓該裝備的基本屬性變得更好。\n　　譬如一把「武 + 20」的劍，通過鍛冶，可能會變成「武 + 40」。\n　　各種各樣的礦石是鍛冶必須的材料，玩家們要記得多搜集一些哦。",
+    "description": "Table: HelpTips | Field: TIPS@79 | Newlines: preserve 2 line break(s)"
+  },
+  "B01549": {
+    "message": "鍛冶的方法",
+    "description": "Table: HelpTips | Field: CLASS@80"
+  },
+  "B01550": {
+    "message": "　　在各個城鎮的鐵匠舖內，玩家可以委託老闆幫忙鍛冶裝備，花費少少的 80 文錢就好囉～\n　　當遊戲進行到中後期，發生過特定的劇情後，就能夠在系統界面中隨時鍛冶了，讓玩家更加便利地打造自己的神兵利器！",
+    "description": "Table: HelpTips | Field: TIPS@80 | Newlines: preserve 1 line break(s)"
+  },
+  "B01551": {
+    "message": "裝備與潛力",
+    "description": "Table: HelpTips | Field: CLASS@81"
+  },
+  "B01552": {
+    "message": "　　每件裝備都有屬於自己的「潛力」，鍛冶各種效果上去，會消耗裝備的潛力值。當鍛冶所需的潛力值大於裝備現有潛力值的時候，鍛冶有可能會失敗，用以鍛冶的材料將被消耗，玩家們千萬要謹慎哦！\n　　當一件裝備的潛力值等於、小於 0 時，就沒有辦法再對其進行鍛冶了。",
+    "description": "Table: HelpTips | Field: TIPS@81 | Newlines: preserve 1 line break(s)"
+  },
+  "B01553": {
+    "message": "鍛冶的適用範圍",
+    "description": "Table: HelpTips | Field: CLASS@82"
+  },
+  "B01554": {
+    "message": "　　不同的鍛冶效果適用於不同的裝備，譬如說，加「武」的鍛冶效果當然不能給衣裳用，加「防」的效果則是不能用在武器上。具體的適用範圍，每張鍛冶圖譜裡都寫的清清楚楚，仔細看就好啦～",
+    "description": "Table: HelpTips | Field: TIPS@82"
+  },
+  "B01555": {
+    "message": "注靈的作用",
+    "description": "Table: HelpTips | Field: CLASS@83"
+  },
+  "B01556": {
+    "message": "　　注靈是根據已有的注靈圖譜，將一些特殊物品中的靈力注入現有裝備中，從而賦予裝備特殊的屬性。\n　　譬如一把普通的劍，通過注靈，可以讓它在擊中敵人時，有一定機率將敵人定身，是不是很帥呢？\n　　各種帶有靈氣的物品，是注靈所需的材料，它們可以是法器、寶石，也可以是怪物身上的毛皮、利爪。這些東西在戰鬥中會從怪物身上掉落，玩家可不要把它們隨便丟棄哦！",
+    "description": "Table: HelpTips | Field: TIPS@83 | Newlines: preserve 2 line break(s)"
+  },
+  "B01557": {
+    "message": "裝備與靈蘊",
+    "description": "Table: HelpTips | Field: CLASS@84"
+  },
+  "B01558": {
+    "message": "　　每件裝備都有屬於自己的「靈蘊」，必須在裝備的靈蘊值大於、等於注靈所需靈蘊值時，才可以進行注靈。\n　　一件裝備上只能存在一個注靈效果，但可以對其反覆注靈，新的效果會取代以前的效果。玩家多多嘗試不同的玩法吧～",
+    "description": "Table: HelpTips | Field: TIPS@84 | Newlines: preserve 1 line break(s)"
+  },
+  "B01559": {
+    "message": "注靈的適用範圍",
+    "description": "Table: HelpTips | Field: CLASS@85"
+  },
+  "B01560": {
+    "message": "　　不同的注靈效果適用於不同的裝備，譬如增加五靈防禦屬性的效果就只能用於防具，而無法用於武器。\n　　具體的適用範圍，每張注靈圖譜裡都寫的清清楚楚，仔細看就好啦～",
+    "description": "Table: HelpTips | Field: TIPS@85 | Newlines: preserve 1 line break(s)"
+  },
+  "B01561": {
+    "message": "預覽圖",
+    "description": "Table: PreviewInfo | Field: [列名]PREVIEW"
+  },
+  "B01562": {
+    "message": "描述",
+    "description": "Table: PreviewInfo | Field: [列名]DESC"
+  },
+  "B01563": {
+    "message": "文件名",
+    "description": "Table: PreviewInfo | Field: [列名]FILE"
+  },
+  "B01564": {
+    "message": "片頭動畫1",
+    "description": "Table: PreviewInfo | Field: DESC@0"
+  },
+  "B01565": {
+    "message": "眼見家傳寶劍發生奇異變化，天河驚訝揮劍，劍氣激發，竟在瞬間毀了整個墓室！",
+    "description": "Table: PreviewInfo | Field: DESC@1"
+  },
+  "B01566": {
+    "message": "片頭動畫2",
+    "description": "Table: PreviewInfo | Field: DESC@2"
+  },
+  "B01567": {
+    "message": "正當菱紗受傷，天河打算拚死力戰風邪獸之時！忽有一英武少年御劍而來，瞬間便將妖怪斬於劍下！",
+    "description": "Table: PreviewInfo | Field: DESC@3"
+  },
+  "B01568": {
+    "message": "天河等人跟隨懷朔御劍高飛，遨遊空中自在逍遙～",
+    "description": "Table: PreviewInfo | Field: DESC@4"
+  },
+  "B01569": {
+    "message": "天河等人趕跑了為禍一方的狐仙，整個即墨縣張燈結綵，萬家同慶，熱鬧非凡～",
+    "description": "Table: PreviewInfo | Field: DESC@5"
+  },
+  "B01570": {
+    "message": "楚碧痕催動法力同炙炎石身合，一心要成為仙身，卻遭逢驚變，魂飛魄散，空留寒氣淩人的梭羅果……",
+    "description": "Table: PreviewInfo | Field: DESC@6"
+  },
+  "B01571": {
+    "message": "天河強闖妖界，遭反噬身受重傷，幸有紫英及時趕到，才免於一難。",
+    "description": "Table: PreviewInfo | Field: DESC@7"
+  },
+  "B01572": {
+    "message": "混戰之中，瓊華派弟子對紫英痛下殺手，懷朔捨身相護，身受重傷，命在旦夕。",
+    "description": "Table: PreviewInfo | Field: DESC@8"
+  },
+  "B01573": {
+    "message": "天河出其不意，騰身欲奪望舒劍，然而玄霄隨手施為，便將天河擋下！",
+    "description": "Table: PreviewInfo | Field: DESC@9"
+  },
+  "B01574": {
+    "message": "天河逆天而行，全力張弓射劍，天河劍挾后羿射日弓之力，終將整個瓊華派化為煙塵，免去一場浩劫！",
+    "description": "Table: PreviewInfo | Field: DESC@10"
+  },
+  "B01575": {
+    "message": "結局動畫",
+    "description": "Table: PreviewInfo | Field: DESC@11"
+  },
+  "B01576": {
+    "message": "製作群",
+    "description": "Table: PreviewInfo | Field: DESC@12"
+  },
+  "B01577": {
+    "message": "原畫1",
+    "description": "Table: PreviewInfo | Field: DESC@100"
+  },
+  "B01578": {
+    "message": "原畫2",
+    "description": "Table: PreviewInfo | Field: DESC@101"
+  },
+  "B01579": {
+    "message": "原畫3",
+    "description": "Table: PreviewInfo | Field: DESC@102"
+  },
+  "B01580": {
+    "message": "原畫4",
+    "description": "Table: PreviewInfo | Field: DESC@103"
+  },
+  "B01581": {
+    "message": "原畫5",
+    "description": "Table: PreviewInfo | Field: DESC@104"
+  },
+  "B01582": {
+    "message": "原畫6",
+    "description": "Table: PreviewInfo | Field: DESC@105"
+  },
+  "B01583": {
+    "message": "原畫7",
+    "description": "Table: PreviewInfo | Field: DESC@106"
+  },
+  "B01584": {
+    "message": "原畫8",
+    "description": "Table: PreviewInfo | Field: DESC@107"
+  },
+  "B01585": {
+    "message": "原畫9",
+    "description": "Table: PreviewInfo | Field: DESC@108"
+  },
+  "B01586": {
+    "message": "原畫10",
+    "description": "Table: PreviewInfo | Field: DESC@109"
+  },
+  "B01587": {
+    "message": "界面",
+    "description": "Table: Introduction | Field: [列名]NAME"
+  },
+  "B01588": {
+    "message": "介紹",
+    "description": "Table: Introduction | Field: [列名]INTRODUCTION"
+  },
+  "B01589": {
+    "message": "仙劍足跡",
+    "description": "Table: Introduction | Field: NAME@1"
+  },
+  "B01590": {
+    "message": "<font name= systemBold>1988年</font><dc0>\n　　1988年4月大宇資訊有限公司於臺北市重慶北路正式成立，為第一家專業從事中文PC GAME開發的公司，當時公司僅僅有兩位職員與一百萬台幣的註冊資金。\n\n</dc0><font name= systemBold>1993年</font><dc0>\n　　大宇開始開發一款武俠題材的角色扮演遊戲——《仙劍奇俠傳》。雖然當時的市場上武俠遊戲正在走下坡路，但是大宇卻看準了這塊市場，在那個被歐美和日本遊戲壟斷的時代，一款好玩的中文武俠遊戲正是本土的遊戲玩家迫切期待著的遊戲。隨著《仙劍奇俠傳》的開發人員從1個人逐漸增加到16個人的製作團隊，遊戲內容也越來越充實完善，在經過兩年零四個月的孕育之後……\n\n</dc0><font name= systemBold>1995年</font><dc0>\n　　《仙劍奇俠傳》DOS版發售。\n　　產品上市之後即引起業內轟動，得到玩家廣泛好評，並在多家專業媒體的遊戲排行榜上名列前茅，其中在《新遊戲時代》的PC GAME 排行上曾經連續蟬聯十四個月的冠軍。\n\n</dc0><font name= systemBold>2001年</font><dc0>\n　　《新仙劍奇俠傳》、《仙劍客棧》先後誕生，並得到玩家再次青睞。《新仙劍奇俠傳》更是榮獲了多項遊戲金獎。\n\n</dc0><font name= systemBold>2003年</font><dc0>\n　　《仙劍奇俠傳二》、《仙劍奇俠傳三》問世。其中，《仙劍奇俠傳三》在上市之後的一年內，共獲得十多項遊戲產業大獎，繼《仙劍奇俠傳》之後，成為仙劍歷史上又一部遊戲巨作！\n\n</dc0><font name= systemBold>2004年</font><dc0>\n　　銜接一代與三代的《仙劍奇俠傳三外傳－問情篇》正式上市，其銷售量又創歷史新高，榮獲了多項遊戲產業大獎。\n\n</dc0><font name= systemBold>2005年</font><dc0>\n　　上海軟星研發團隊開始了《仙劍奇俠傳四》的開發籌備工作。從項目提案到遊戲風格確定等等，每一項都經過審慎的討論與評估，其中也不乏各種有趣的創意湧現，力求未來能夠呈現出更好、更精彩的一作在玩家面前。\n　　同年，在《仙劍奇俠傳》系列數十萬正版玩家的熱情支持下，《仙劍奇俠傳四》項目正式啟動。聽取了多方玩家的意見之後，《仙劍奇俠傳四》將以先進的遊戲引擎、全新的遊戲畫面、感人至深的故事劇情譜寫出五靈六界新的詩篇。\n\n</dc0><font name= systemBold>2007年夏</font><dc0>\n　　讓我們相約在細雨清風的仙劍世界之中，和仙劍的諸位主角們一起踏上縹緲變幻的「尋仙」之旅，再一次感受仙劍所帶來的、永恆不變的深情和感動！</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@1 | Newlines: preserve 24 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01591": {
+    "message": "仙劍家族",
+    "description": "Table: Introduction | Field: NAME@2"
+  },
+  "B01592": {
+    "message": "<font name= systemBold>1995年7月\n仙劍奇俠傳DOS版\n獲獎紀錄：</font><dc0>\n1996 第三屆多媒體 KING TITLE 金袋獎——遊戲類金袋獎\n1996 CEM STAR 電腦育樂多媒體展——最佳國內角色扮演類\n\n</dc0><font name= systemBold>1996年\n仙劍奇俠傳WIN95版\n獲獎紀錄：</font><dc0>\n1997 電腦玩家第一屆遊戲金像獎——票選最佳國產遊戲、最佳音樂、最佳售後服務\n1998 CEM STAR 電腦育樂多媒體展——最佳角色扮演類獎\n\n</dc0><font name= systemBold>1999年\n仙劍奇俠傳Sega Saturn版</font><font name= systemBold>\n\n2001年7月\n新仙劍奇俠傳（月如/靈兒版）\n獲獎紀錄：</font><dc0>\n2002 GAME STAR 遊戲之星——國內自製角色扮演類獎\n\n</dc0><font name= systemBold>2001年8月\n仙劍客棧</font><font name= systemBold>\n\n2002年1月\n仙劍奇俠傳永恆回憶錄</font><font name= systemBold>\n\n2003年1月\n仙劍奇俠傳二（一版/週年慶版）</font><font name= systemBold>\n\n2003年7月\n仙劍奇俠傳三（預購版/首批版/精裝版）\n獲獎紀錄：</font><dc0>\n2003 中國遊戲產業報告暨「互聯星空」2003年中國十大最受歡迎的民族遊戲\n2003 中國遊戲產業報告暨「互聯星空」2003年中國十大最受歡迎的單機遊戲\n2003 第六屆電腦玩家遊戲 金像獎最佳國產遊戲獎\n2003 第六屆電腦玩家遊戲 金像獎最佳遊戲畫面獎\n2003 第六屆電腦玩家遊戲 金像獎讀者評選最佳國產遊戲獎\n2003 年度媒體編輯聯合評選 2003年度最佳本土原創作品\n2003 臺灣數位內容競賽 專家評審 數位內容產品獎\n2004 GAMESTAR 遊戲之星 玩家票選最佳單機遊戲獎\n2004 GAMESTAR 遊戲之星 專家評審最佳製作人獎\n《電子競技世界》欄目與《GAMESPOT》聯合評選2003年度最佳國產遊戲獎\n中國出版工作者協會第二屆中華杯多媒體作品大獎賽 技術獎\n《電腦商情報》遊戲天地「天地風雲」玩家投票2003年最佳國產遊戲獎\n\n</dc0><font name= systemBold>2003年11月\n仙劍奇俠傳mobile</font><font name= systemBold>\n\n2004年7月\n仙劍奇俠傳三外傳—問情篇（繁體普通版/精裝版）</font><font name= systemBold>\n\n2004年11月\n仙劍奇俠傳三外傳—問情篇（簡體普通版/豪華版）\n獲獎紀錄：</font><dc0>\n2005 GAMESTAR 遊戲之星 專家評審最佳製作人獎\n2005 GAMESTAR 遊戲之星 專家評審最佳角色扮演獎\n2005 GAMESTAR 遊戲之星 專家評審最佳音樂音效獎\n第一屆中國遊戲產業年會 2004 中國十大最受歡迎單機遊戲獎\n\n</dc0><font name= systemBold>2007年\n仙劍奇俠傳四</font>",
+    "description": "Table: Introduction | Field: INTRODUCTION@2 | Newlines: preserve 60 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01593": {
+    "message": "世界本源",
+    "description": "Table: Introduction | Field: NAME@3"
+  },
+  "B01594": {
+    "message": "　　天地處於「混沌」狀態，有「盤古」生於其間。\n　　盤古身體不斷成長，原來的混沌狀態不能容納其身體而分裂，「清氣」上升為天，「濁氣」沉降為地。\n　　盤古死後，其精、氣、神分化成三位大神，分別為伏羲、神農、女媧。被稱為「三皇」。原本蘊藏在盤古身體內的「靈力」逸散，分解為水、火、雷、風、土「五靈」，散於天地之間。而盤古之心懸於天地之間成為連接天地的紐帶，並與天界清氣所鍾之地連接，因清濁交匯而生「神樹」，成為天界生命之源。\n　　因天地間生靈太少，三皇分別以不同形式創造生靈。\n　　伏羲以神樹吸收神界清氣所結的果實為軀體，注入自己強大的精力，創造出「神」。由於神樹果實來源稀少，因此神的數量極少，但靈力強大。神不耐大地濁氣，因此居於天，形成「神界」。神雖然有男女之分，但交合繁衍後神之本體會失去靈力逐漸死亡，並不能增加神的數量，因此伏羲嚴令禁止神交合繁衍。\n　　神農以大地土石草木為體，灌注自身氣力，創造出「獸」（包括走獸昆蟲）。神農注重數量和能力，因此獸的種類與數量繁多，壽命各有不同，且能力多樣，但是多數「獸」心智並未開蒙。\n　　女媧以土、水混合，附以自身血液和靈力，用楊柳枝條點化，依自己模樣塑造，創造出「人」。人體態優美，富有智能，但體力較遜，雖然沒有特別的能力，但領悟力極強。\n　　神居於天，人獸居於地，另有「鬼界」作為人、獸等生靈的輪迴中轉之所。數萬年來相安無事。後因人、獸過度繁衍，時有衝突。",
+    "description": "Table: Introduction | Field: INTRODUCTION@3 | Newlines: preserve 7 line break(s)"
+  },
+  "B01595": {
+    "message": "六界形成",
+    "description": "Table: Introduction | Field: NAME@4"
+  },
+  "B01596": {
+    "message": "　　三皇之一的神農在人間暴斃，一說因嚐百草中毒而死，另說是因為他與獸交合繁育後代而死。不久，獸類中出現了一個具有極高智能的統御者——蚩尤。\n　　蚩尤率領獸族向人類開戰，意圖獨佔大地。人類取得神族援手，在神將軒轅氏的指揮下擊敗蚩尤大軍。蚩尤拼盡餘力，打開異界通道，將殘部送達異界。\n　　蚩尤殘部在異界逐漸修煉成魔，「魔界」也逐漸形成。而蚩尤所打開的通道，後世稱之為「神魔之井」。神魔之井是連通神魔兩界的唯一通道，但神魔兩方在裡面設有重重障礙，並派重兵防守，嚴禁兩界生靈通過。\n　　此役之後，伏羲以對抗魔界為名，在神界建立了等級制度，並自封為「天帝」。伏羲規定神的地位高於人類，由神族統治大地，而人類必須侍奉神，受神的支配。\n　　數萬年後，神族漸漸腐敗，人類對神的積怨已久，終於爆發起義。天帝下令鎮壓，遭到人類頑強抵抗。天帝惱怒，下令女媧毀滅人類，重新創造敬神的新人類。女媧抗命不從，並下凡維護人類。天帝除去女媧神籍，派神將毀滅大地，很多人類遭到屠殺。\n　　女媧率領人類對抗神界，補天地，阻洪水，挽救了殘存人類的命運。天帝省思後覺得神也有不對之處，於是下令所有神族回到天界，封閉天界之門，下令神族不得任意到人界，從此人神二界完全隔絕。不久女媧力竭死去，後代一直留在人間，世代守護人類。\n　　獸類中偶有經過修煉，激發出自身繼承的神農力量，而成為有特殊能力的「妖」，而人類經過修煉也能激發出自身繼承的女媧靈力，而成為「仙」。\n　　妖和仙的形成除了和天賦以及修煉有關外，還和地氣有關。因此天上便有了「仙界」，人間也有十大洞天、三十六小洞天、七十二福地等「仙界」，其中最著名的仙界就是盤古之心所在的「蜀山」以及天上仙界下方的「崑崙山」。\n　　相對應的，雖然看起來妖類都單獨行動，但群妖聚居的妖界也是確實存在的，妖界之所在，乃是一處比蜀山更靠近盤古之心的處所，謂之「裡蜀山」。除此之外，人間也分佈著大大小小的妖類聚居之所，但規模都不可和裡蜀山同日而語。",
+    "description": "Table: Introduction | Field: INTRODUCTION@4 | Newlines: preserve 8 line break(s)"
+  },
+  "B01597": {
+    "message": "奇聞軼事",
+    "description": "Table: Introduction | Field: NAME@5"
+  },
+  "B01598": {
+    "message": "<font name= systemBold>女媧族</font><dc0>\n　　女媧來到人間後和人間男子通婚繁衍出的種族。世代單傳，並且代代都是女子，女媧族人結婚生子之後便會漸漸死去，其靈力被下一代完全繼承。女媧族之所以有這樣的宿命，是否因為神、人通婚的關係，沒有人能解釋。\n\n</dc0><font name= systemBold>仙獸</font><dc0>\n　　某些獸類因為神仙施法或採用了修仙的修煉方式，有可能成為介於妖、仙之間，更近似於仙的「仙獸」。多數仙獸是作為神仙的坐騎或僕役存在的，也有少數是通過自身修煉繁衍形成的，如五毒獸一族便是如此。\n\n</dc0><font name= systemBold>妖獸</font><dc0>\n　　有些獸類天生具有高強的靈力和近似於人的智能，他們的能力近似於妖，但又不完全是妖，因此稱為「妖獸」。相傳妖獸是蚩尤及其兄弟遺留在人間的後裔。大多數妖獸混跡於群妖之中，常常是一方妖類的統領。也有一些妖獸不和其牠妖類、獸類往來，獨自居住在牠們自己的世界。\n\n</dc0><font name= systemBold>靈</font><dc0>\n　　六界之中被各種法術所操縱、不具形體之物，便稱為「靈」，譬如鬼界的「鬼靈」，仙界的「仙靈」，另有人間道法符咒所操縱的「符靈」。在施法者的法術遭破解之後，這些「靈」就會歸於虛空。\n\n</dc0><font name= systemBold>六界秘密</font><dc0>\n　　1.蚩尤的來歷：蚩尤具有獸的本能、人的智能、神的力量，被猜測是神農和獸的後裔。\n　　2.神交合之後會失去靈力的原因：天帝伏羲一直對此諱莫如深，只是下令禁止神彼此交合。　　3.伏羲停止對人類用兵的原因：真如傳言所說般，是伏羲認為神界行事有所不妥嗎？\n　　4.女媧族的宿命：女媧族世代單傳，且代代都是癡情女子，她們到底身負何種宿命？\n　　5.崑崙通仙之路：崑崙眾山峰之上，有天光投下處，便是傳說的通仙道路，凡人若能進入，便可肉身成仙。只是如何進入這通仙之路，卻是眾說紛紜，並無定論。\n　　6.魔界之秘：相對於神界的神樹以及伏羲統御的強大神界，蚩尤殘部如何在異界修煉成魔？神界為何不主動攻打新生的魔界，反而在神魔之井佈下重兵防守？魔界又是依憑什麼條件能不斷對神界挑釁呢？\n　　7.神農的死因與後代：以神農之能，會因嚐百草中毒而死？還是如同女媧與神界禁令一般，因為繁育後代而死？女媧一族世代守護人類，並且擁有為情所困的宿命，但是神農的後代又是如何？\n　　8.魔尊之名：人界不少妖與妖獸枉自稱魔，亦有狂妄自大者自號「魔尊」，足見妖的等級混亂，但魔界又是如何？伏羲在神界建立了等級制度，並自封為「天帝」，相對而言，魔界的等級制度與魔界之統御者長久以來始終成謎。傳說魔尊重樓與神將飛蓬曾多次私戰，最終引發神界緝拿神將飛蓬。魔尊之名是目前已知的魔界最高等級。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@5 | Newlines: preserve 19 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01599": {
+    "message": "仙境探幽",
+    "description": "Table: Introduction | Field: NAME@6"
+  },
+  "B01600": {
+    "message": "<font name= systemBold>蜀山</font><dc0>\n　　數千年前，神界地氣異變，神樹爆長萬丈，根系如垂天之雲，深入盤古之心。盤古之心輻聚周邊土石，逐漸擴大，形成懸空之山，是為「蜀山」。\n　　一千三百年後，蜀山地氣奇異、靈氣極盛之象為一些方士所見，蜀山即成為人間傳說中的仙山。修仙之人在此結廬修煉，但並無宗派，眾人修煉之法各有不同，偶有人成仙。\n　　蜀山修仙之人對修仙之法各有己見，總有分歧，最終發生紛爭。經過上千年的多番爭執和外敵威逼之後，注重內功和劍術，求積德而不求升仙的修仙之法成為蜀山眾人修仙的主要法則，蜀山仙劍派也因此成立。\n\n</dc0><font name= systemBold>鎖妖塔</font><dc0>\n　　南朝皇帝梁武帝信奉佛教，斥蜀山為邪魔外道，招集無數高僧、法師上蜀山修建佛塔。當時山中諸多修仙之輩奮力抗爭，梁武帝人馬慘敗，其修建的佛塔被蜀山仙劍派改建為赫赫有名的「鎖妖塔」，作為囚禁妖類之所。\n　　日後神界為嘉獎蜀山仙劍派除妖衛道之功，賜化妖水，降下結界，塔中諸妖再難逃遁，而鎖妖塔也成為蜀山「神授仙權」的象徵。\n\n</dc0><font name= systemBold>地脈</font><dc0>\n　　地為人間根基，乃盤古身軀化成。凡人體經脈，在大地中都有一一對應之存在，被稱為「地脈」。蜀山為連接人、妖、仙、神四界的重地，同樣也是地脈的中心，地脈十二正經皆匯集於蜀山。\n　　地脈十二正經互為陰陽表裡，平衡人間陰陽之氣，維繫蜀山懸於天地之間而不墮。地脈與五靈對應，會因天地間五靈的多寡聚散而變動，陰陽交泰，生生不息。\n\n</dc0><font name= systemBold>崑崙</font><dc0>\n　　天上仙界位於崑崙山正上方，從下到上分有九層。每一層次之間相隔萬里，其上居住著不同等級的天仙。\n　　天上仙界山外有山，五色雲霧繚繞其間，一派巍峨神聖之景。仙界之中有八處最大的宮殿，依次為「碧玉堂」、「瓊華宮」、「懸圃宮」、「閬風巔」、「天墉城」、「紫翠丹房」、「玉英宮」和「崑崙宮」，眾仙居於其中，各司其職。\n　　崑崙山脈位於天上仙界的正下方，自古有通仙之路，被人間奉為聖山。諸多修仙之人到崑崙山結廬，這些人入世不多，彼此之間往來也並不頻繁。\n　　源起崑崙的修仙之法眾多，其中一種便是所謂的「人劍合一」，除修煉各種道家劍法仙術之外，尚需根據自身修為冶煉手中所持的寶劍。自身的仙術修為必須和劍中靈力、劍氣相匹配，才能真正達到「人劍合一」的修行境界。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@6 | Newlines: preserve 17 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01601": {
+    "message": "妖界探聞",
+    "description": "Table: Introduction | Field: NAME@7"
+  },
+  "B01602": {
+    "message": "<font name= systemBold>裡蜀山</font><dc0>\n　　在蜀山鎖妖塔中關押的妖類發現鎖妖塔底部的結界較易突破。天地時序運轉到特定時刻，靈力強大的妖物就可以突破塔底仙術結界，逃出鎖妖塔，進入蜀山山體內部。逃出鎖妖塔的妖物依靠盤古之心散發的靈氣為食，修煉更為迅速，蜀山山體之內的妖物也因此而逐漸聚集增多。\n　　在蜀山山體內部，妖建立了頗具規模的裡蜀山世界，裡蜀山便是六界之中的最大妖界。除了通過鎖妖塔底部結界之外，尚有其它方法進入裡蜀山，但只有靈力強大的妖類才能做到。\n\n</dc0><font name= systemBold>人間妖界</font><dc0>\n　　除了裡蜀山之外，人間尚有其牠妖類聚居的場所，但規模皆不可與裡蜀山同日而語。\n　　一般的妖類皆獨來獨往，並無種族、親友的觀念，即使在群妖聚居的妖界，也很少有妖根據妖的種族不同而劃分勢力，妖往往是憑藉實力在所居之處生存。但六界之中也有一些妖極其眷戀自身的族人，從不與其牠妖類同住，也很少踏足人間。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@7 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01603": {
+    "message": "仙劍一",
+    "description": "Table: Introduction | Field: NAME@8"
+  },
+  "B01604": {
+    "message": "　　平凡的客棧小伙計李逍遙因為機緣巧合結識了女媧族後裔趙靈兒。趙靈兒所居之仙靈島意外遭人襲擊，李逍遙遂擔任起護送靈兒往苗疆尋母的重任。\n　　在旅程中，李逍遙先後結識了雖刁蠻卻練就一身好武藝的南武林盟主之女林月如，以及聰慧機敏的可愛苗女阿奴。贏得趙靈兒、林月如、阿奴三位姑娘芳心的李逍遙始終信守保護趙靈兒並幫助她尋找母親的承諾，不畏萬難、千里迢迢來到苗疆。\n　　在趙靈兒幫助苗人祈雨解旱、懲奸除惡的過程之中，趙靈兒的身世之謎以及她母親的下落，也終究水落石出。此時，拜月教主的陰謀擺在眾人的眼前，李逍遙、趙靈兒等人卻不知這與拜月教主的一戰，將會鑄成一段永恆的悲劇……",
+    "description": "Table: Introduction | Field: INTRODUCTION@8 | Newlines: preserve 2 line break(s)"
+  },
+  "B01605": {
+    "message": "仙劍二",
+    "description": "Table: Introduction | Field: NAME@9"
+  },
+  "B01606": {
+    "message": "　　在一代故事結束的八年之後，神州大地因鎖妖塔崩毀、妖魔盡出而混亂不堪。此時幸有千葉禪師出現，他四處傳道佈施、救災救人，成為與蜀山仙劍派掌門人李逍遙齊名的正道領袖。另一方面，邪惡勢力的魔族掌旗使也趁機擴展勢力，進行一項可怕的陰謀，意圖染指人間。\n　　在這樣一個背景下，李逍遙同村鄰居——王小虎踏上了江湖的旅程，與幾位女主角結識並展開新的冒險。在不自覺中，他們被捲入一連串安排好的陰謀，在千葉禪師的幫助下，對抗可怕的魔頭……",
+    "description": "Table: Introduction | Field: INTRODUCTION@9 | Newlines: preserve 1 line break(s)"
+  },
+  "B01607": {
+    "message": "仙劍三",
+    "description": "Table: Introduction | Field: NAME@10"
+  },
+  "B01608": {
+    "message": "　　神將軍「飛蓬」與魔尊「重樓」因為兩界的衝突而屢屢交手，一直難分勝負，兩人逐漸有惺惺相惜之意。重樓提出要和飛蓬在自己發現的一處新仙界中決鬥，一較高下，飛蓬礙於神界天規而猶豫再三，最終經不起重樓的誘惑而答允。\n　　兩人勢均力敵，比試曠日持久，最終驚動了天庭，天帝派天兵捉拿飛蓬問罪，飛蓬因感知到追兵將至而分心，佩劍被重樓打落人間而落敗……\n　　飛蓬被神界貶為凡人，經過多次轉世成為渝州永安當伙計「景天」。同時，重樓自魔界窺探人間，偶然發現飛蓬的轉世如此卑微平凡，心中動念想要幫助景天。\n　　重樓無意中毀壞了鎖妖塔，得到了飛蓬在人間第一世——姜國太子「龍陽」鑄煉的魔劍，並將其送到了景天手中。\n　　景天在得到魔劍的同時，結識了唐門小姐唐雪見，從此改變了自己的生活。開始，景天被捲入唐雪見家族的內部鬥爭以及唐門和霹靂堂的爭鬥之中，而後遇到蜀山棄徒徐長卿及其未婚妻紫萱，走上了協助蜀山尋找五靈珠、封印鎖妖塔的漫漫征途。一直隱藏在魔劍中的鬼魂化身而出，竟然是景天前世龍陽的妹妹龍葵。\n　　幾人的情愛糾葛，生離死別反覆交織糾纏，雪見的離奇身世，紫萱不為人知的秘密，龍葵長久以來的心中願望……伴隨著封印鎖妖塔的爭鬥，一層層的逐漸揭開。",
+    "description": "Table: Introduction | Field: INTRODUCTION@10 | Newlines: preserve 5 line break(s)"
+  },
+  "B01609": {
+    "message": "仙三外傳",
+    "description": "Table: Introduction | Field: NAME@11"
+  },
+  "B01610": {
+    "message": "　　故事發生在三代之後的十多年。\n　　年少氣盛的南宮煌為蜀山派弟子常紀的養子，在蜀山長大，但卻並未拜入門下，從小受盡蜀山門人的奚落。\n　　火靈地脈無故開啟，而地脈中瘴氣充斥，專剋蜀山仙法，進入地脈的弟子及長老一干人等，無一生還！掌門徐長卿無奈，遂拜託非蜀山仙劍派門下的南宮煌幫忙打通地脈，以解蜀山之難。南宮煌因此而踏上了穿越地脈，出入表、裡蜀山的漫漫征途。\n　　在打通地脈的經歷之中，南宮煌結識了性情豪邁的怪力少女溫慧、嬌小可人的女子王蓬絮、不善言詞行事木訥的青年雷元戈以及身染劇毒、外冷內熱的裡蜀山妖界少主星璇。一干人等少年心性，愛情、親情、友情交織，剪不斷，理還亂。而隨著地脈漸漸打通，隱藏在這場災難危機背後的創世天道與宿命悲情，也都一一呈現眾人眼前。",
+    "description": "Table: Introduction | Field: INTRODUCTION@11 | Newlines: preserve 3 line break(s)"
+  },
+  "B01611": {
+    "message": "劍的起源",
+    "description": "Table: Introduction | Field: NAME@12"
+  },
+  "B01612": {
+    "message": "　　歷代仙劍的主角都和「劍」有著不解之緣。李逍遙的無塵劍、沈欺霜的冰青劍、景天的魔劍和鎮妖劍，都是極有淵源的。而仙劍世界中的仙家諸派，也都以劍為尊。蜀山仙劍派弟子御劍江湖自不必說，蓬萊御劍堂顧名思義，也是用劍的道門，而峨嵋派仙霞五奇五名弟子所使用的寶劍，每一柄都有非同尋常的來歷。\n　　「劍」是仙劍世界中不可或缺的神兵利器，劍是仙劍文化乃至於中國古代仙俠文化的一個代表。\n　　劍素有「百兵之君」的美稱。「軒轅採首山之銅，鑄劍，以天之古字題名」，因此劍是軒轅帝所創。\n　　中國歷代之中，習劍之風唐代最盛。當時，劍被文人墨客視為飾物，常以此抒發淩雲壯志或表現尚武英姿。大詩人李白少年習劍，25歲「仗劍去國，辭親遠遊」；而杜甫的「檢書燒燭短，看劍引杯長」和王維的「一身轉戰三千里，一劍曾動百萬師」等名詩佳句，也從側面體現了唐代的習劍之風。\n　　與此同時，劍與道教結下不解之緣，是道士們手中的法器之一，「神劍」、「仙劍」等都是法力無邊的聖物。而仙劍之中的劍，不僅僅是俠客斬妖除魔的利器、仙人往來天地的憑藉、更是一種仙俠文化的體現，它代表了仙劍精神，代表了六界之中，一股始終不滅的浩然正氣！",
+    "description": "Table: Introduction | Field: INTRODUCTION@12 | Newlines: preserve 4 line break(s)"
+  },
+  "B01613": {
+    "message": "鑄劍密法",
+    "description": "Table: Introduction | Field: NAME@13"
+  },
+  "B01614": {
+    "message": "　　劍為百兵之君，在古代，劍曾一度是權力、正義和力量的象徵。古人鑄劍往往需開山裂石、驚天動地甚至於神仙降臨。而鑄劍的工藝，則被視為一種極高的技藝，優秀的鑄劍大師不僅僅能得到帝王的賞識和尊重，更能名傳千古，流芳百世。\n　　鑄劍須配合天時，一年中以春秋兩季最佳。夏天太熱，冬天太冷，皆會影響材質。農曆五月稱「毒月」，聚積各種毒氣；農曆七月則為「鬼月」，代表至邪之氣，這兩月中，皆不可鑄劍。\n　　春秋時期最著名的鑄劍大師為歐冶子，他所鑄的名劍包括龍淵、泰阿、工布、湛盧、純鉤等春秋時期乃至於整個中國古代最為著名的幾把寶劍。\n　　而在《仙劍奇俠傳四》中，崑崙講究人劍合一的修煉之法，盛行鑄劍養劍之風，派中的鑄劍台、洗劍池等，規模空前宏大，中國古代鑄劍文化由此略見一斑。",
+    "description": "Table: Introduction | Field: INTRODUCTION@13 | Newlines: preserve 3 line break(s)"
+  },
+  "B01615": {
+    "message": "劍術大師",
+    "description": "Table: Introduction | Field: NAME@14"
+  },
+  "B01616": {
+    "message": "　　劍術，顧名思義為用劍的方法和技巧。《莊子·說劍篇》、《吳越春秋·卷九》等，都是古時著名的劍術著作，《漢書·藝文志》更是載有《劍道》三十八篇。在諸多劍術名著中，自然而然少不了眾位古代的劍術名家，而其中最為著名的，莫過於以下三位：\n\n<font name= systemBold>越女</font><dc0>\n　　越女是春秋時期的劍術大師。越王勾踐欲興兵伐吳，大臣范蠡遂請來隱居的越女教授越王和士兵劍術。著名的《越女論劍》即越女傳授於越王勾踐的劍術要義。相傳範蠡請出越女，在往越國京城的途中遇到一位白髮老者，老者要求和越女比劍，兩人折枝代劍，越女抵擋老翁三招，之後一招進攻，老翁不敵，飛身上樹化猿而遁。\n\n</dc0><font name= systemBold>公孫大娘</font><dc0>\n　　唐朝的劍術注重美觀，與實戰已大不相同，持劍而舞成為一種社會風尚，友人宴飲時也會舞劍助興。公孫大娘是唐代開元盛世時的唐宮第一舞人，善舞劍器，舞姿驚動天下。公孫大娘錦衣玉貌，矯若遊龍，一曲劍器，揮灑出大唐盛世萬千氣象。杜甫曾有《觀公孫大娘弟子舞劍器行》描述公孫大娘的舞姿。當時的草書大家張旭，也從公孫大娘的劍舞得到啟發，而在書法上大有長進。\n\n</dc0><font name= systemBold>裴旻</font><dc0>\n　　裴旻是唐代最著名的劍舞大師，斐旻的劍術、李白的詩和張旭的草書在唐代被稱為「三絕」。《獨異志》記載裴旻舞劍：「走馬如飛，左旋右抽，擲劍入雲，高數十丈，若電光下射，旻引手執鞘承之，劍透空而下，觀者數千人，無不悚怵。」唐代畫家吳道子觀裴旻舞劍，畫《除災患變》，並說此畫乃是自己最得意的作品。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@14 | Newlines: preserve 9 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01617": {
+    "message": "上古名劍",
+    "description": "Table: Introduction | Field: NAME@15"
+  },
+  "B01618": {
+    "message": "　　在古人心中，劍既然是權力、正義和力量的象徵，那麼著名的寶劍自然是流芳百世，更有專門的傳記來記錄歷朝歷代所鑄成的名劍。《越絕外傳·記寶劍》、《古今刀劍錄》等，都是古代著名的名劍傳記，在鑄劍之風鼎盛的春秋時期，如《吳越春秋》這般的傳記中，也存有大量關於當世名劍的記載，此處僅挑選幾柄最為著名的寶劍簡單介紹：\n\n<font name= systemBold>七星劍</font><dc0>\n　　由歐冶子和干將兩大劍師聯手所鑄。歐冶子和干將為鑄此劍，鑿開茨山，放出山中溪水，引至鑄劍爐旁成北斗七星環列的七個池中，由此所鑄之劍名「七星」。《吳越春秋》：「伍子胥過，解劍與漁夫曰：此劍中有北斗七星文，其值百金。」\n\n</dc0><font name= systemBold>承影劍</font><dc0>\n　　為春秋時衛人孔周所藏。《列子· 湯問》：「孔周曰：『吾有三劍，惟子所擇。……二曰承影，味爽之交，日夕昏有之際，北面察之，淡炎焉若有物存，莫有其狀。其觸物也，竊然有聲，經物而物不見』。」《文苑英華·唐并州都督鄂國公尉遲恭碑銘》：「蛟分承影，雁落忘歸。」相傳承影劍極其纖細優雅，彷彿無形之劍一般。\n\n</dc0><font name= systemBold>純鈞劍</font><dc0>\n　　《越絕書·外傳記寶劍》：「……揚其華，如芙蓉始出，觀其紋，爛如列星之行，觀其光，渾渾如水之溢於塘，觀其斷，巖巖如瑣石，觀其才，煥煥如冰釋，此所謂純鈞也。」相傳歐冶子鑄此劍時，赤堇山山破出錫，若耶江江水乾涸而出銅，鑄劍時，由雷公打鐵，雨娘淋水，蛟龍捧爐，天帝裝炭。歐冶子與眾神鑄磨十年，才鑄成此劍。\n\n</dc0><font name= systemBold>泰阿劍</font><dc0>\n　　相傳為歐冶子、干將所鑄。也作「太阿」、「太哥」。《越絕書》：「欲知泰阿，觀其釽，巍巍翼翼，如流水之波」。《戰國策·韓策一》：「韓卒之劍戟，……龍淵、太阿，皆陸斷馬牛，水擊鵠雁」。《史記·李斯列傳》：「服太阿之劍．乘纖離之馬」。敦煌遺書《王陵變文》：「不可別物，請大王腰間太哥寶劍。」 相傳泰阿劍鑄成於楚國，晉王聞而求之，不得，遂興師圍楚之城，三年不解。楚國糧絕，朝中大臣無人有退兵之法，楚王聞之，引泰阿之劍，登城指揮三軍，泰阿出鞘之時，晉軍瞬間灰飛煙滅。後楚王詢問方士王鬍子，是劍之威，還是楚王之威？方士則說，泰阿劍固然具有神威，但也需憑藉楚王之聖德才可發揮。\n\n</dc0><font name= systemBold>湛瀘劍</font><dc0>\n　　歐冶子為越王所鑄五劍之一，相傳湛瀘劍鑄成之時，「精光貫天，日月爭耀，星斗避彩，鬼神悲號。」，而其鋒利則有「一劍揮落巨石分」之說。傳說越王勾踐戰敗，無奈將湛瀘劍進貢給吳王夫差，然而吳王無道，湛瀘劍竟自行離開，飛至當世的名君楚王身邊。從此，湛瀘劍化身為正義和仁德的代表，為後世之人傳頌。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@15 | Newlines: preserve 15 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01619": {
+    "message": "六界寶劍",
+    "description": "Table: Introduction | Field: NAME@16"
+  },
+  "B01620": {
+    "message": "　　在仙劍世界之中，也有寶劍無數，如南武林盟主林天南所持之龍泉劍、仙霞五奇排行第一的齊弄霞所配之古厥劍、蜀山仙劍派第二十三代掌門徐長卿所配之星辰劍，以及妖界少主星璇所持之五雷鎮法劍等等，而最具傳奇性的仙劍寶劍，卻是如下幾柄：\n\n<font name= systemBold>雙龍劍</font><dc0>\n　　雙龍劍劍脊之上的龍紋因飲血而具靈性，化身成妖，為劍聖獨孤宇雲所降服，投入鎖妖塔中。雙龍的妖性在塔中為化妖水所化，雙龍劍亦現出原形，較之從前更具靈力，終成神兵利刃。女媧後裔趙靈兒被困鎖妖塔底，李逍遙入塔救人，得此劍後將其轉贈趙靈兒，雙龍劍從此為趙靈兒所有。\n\n</dc0><font name= systemBold>冰青劍</font><dc0>\n　　仙霞派清柔師太收五名弟子，並稱「仙霞五奇」。五名弟子所用佩劍由清柔師太所贈，皆非凡兵，其中仙霞五奇排行第四的沈欺霜所用，即冰青劍。冰青劍劍身為萬年寒冰所鑄，劍出有凜冽寒氣，令人不敢逼視。後冰青劍為孔麟所毀，沈欺霜入冰火洞，在洞底的冰火蓮池中重鑄此劍。\n\n</dc0><font name= systemBold>鎮妖劍</font><dc0>\n　　鎮妖劍原是神將飛蓬的佩劍。飛蓬和魔尊重樓競武，因分神而使手中佩劍被打落人間。此後飛蓬因私鬥而被罰下界為人，鎮妖劍則流落人間，為蜀山仙劍派所得。仙劍派弟子唯敬持鎮妖劍入鎖妖塔，以鎮妖劍的無上靈力鎮壓天妖皇，鎮妖劍從此留在鎖妖塔底。後來景天受蜀山仙劍派清微掌門所託，入塔取回鎮妖劍，此劍才得以重見天日。\n\n</dc0><font name= systemBold>魔劍</font><dc0>\n　　魔劍乃古姜國太子龍陽依祖傳的魔劍手卷所鑄。據載，魔劍可將人的怨氣變成自身靈力、仇恨、戰意、怨念等，都是魔劍力量的源泉。龍陽希望可憑魔劍打退強敵楊國，但劍未鑄成，國已先破。公主龍葵投身鑄劍爐，楊國士兵將龍陽及姜國皇宮中的諸多守衛投入鑄劍爐焚燒，由此產生的極大怨念使魔劍天成。魔劍脫出鑄劍爐，以自身強大的靈力將方圓百里化作廢墟，楊國國力因此役而受重創，不久國滅。\n　　自此之後，魔劍不知所蹤，直至蜀山仙劍派第三代掌門在位之時，魔劍重出人間，四處作亂，蜀山掌門降服魔劍，並將其鎮於鎖妖塔頂。</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@16 | Newlines: preserve 13 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01621": {
+    "message": "製作人員",
+    "description": "Table: Introduction | Field: NAME@17"
+  },
+  "B01622": {
+    "message": "出品人：李永進　姚壯憲\n\n監製：張毅君\n\n製作人：張孝全\n\n企劃總監：張毅君\n主企劃：邵芸\n企劃執行製作：邵芸\n執行企劃：李寧\n腳本製作企劃：林淩　石義\n戰鬥系統企劃：陳聿聰　魏慶　胡一惠\n企劃：張雲天\n\n程式技術總監：董廣浩\n主程式：董廣浩\n戰鬥.輔助系統程式：張勁松\n特效系統程式：陳治國\n\n美術總監：張孝全\n主美術：姜軍基\n美術執行製作：姜軍基\n美術二維指導：鄭雯\n原創設定美術：程婕　謝宇丹　三草信息\n執行製作美術：鄭雯　黎順德　朱時杰　劉陳凱　馬麗芳　浦旻娟　程平　鄭晶\n影像.動畫美術：辛昀　黃懿　劉天天　上彩數碼\n\n項目後製總監：李想\n\n宣傳協力：李想　傅思建　曾星於　蔡婕　徐鳴　賈卓倫\n\n音樂：駱集益（Musit）　周志華（Musit）　吳欣睿　曾志豪　連方辰（胡琴）\n王若馨（笛）\n\n片頭動畫統籌 ：沈育賢\n動畫.後製剪輯：亞瑪影像科技　沈育賢　李偉成\n片頭動畫音樂 ：駱集益\n片頭動畫音效 ：亞瑪影像科技\n\n測試：張露　葛慧瑩　李一碩　蔡至隆　陳亮　居慧　郭曉靜　金順承　張瓅　陳乾斌　李旭之\n陳靜　葛淩燕　楊佳威　林東潤　沈敬順　劉宣君　劉宛倩　郭彥廷　顏國忠　許慧瑩\n\n特別感謝：唐人電影國際有限公司及麥振鴻先生提供仙劍奇俠傳電視劇部分背景音樂\n\n特別感謝：Desiree　吳東興　silent_kid　雨影紛飄　ZM　玄翼　偽。學姊\n\n感謝：億幻空間　逍遙自在　風鈴草　蕭遙　逍遙2001　情怨·醉焰　yeller　hehw250\n美奴兒·蒼穹　江小羽　小李子　少帥　癜果　蜀山劍客　冰遙　wxh虎　室韋包子　海濱小豬\nmasson　基路亞　雪落無聲　薩克·基拉　(Just~*)宇　愚笨的蘑菇　巨鼠　陳茂盛　吳昀贇\n單淩　伍昕　俞耀　黃懿雋　張拯　謝輝　唐亮　肖杰　何旭　榮榮　朱瑋　顧振華　王楓\n前塵一夢　達摩巫師　紅飛袖",
+    "description": "Table: Introduction | Field: INTRODUCTION@17 | Newlines: preserve 50 line break(s)"
+  },
+  "B01623": {
+    "message": "相關網站",
+    "description": "Table: Introduction | Field: NAME@18"
+  },
+  "B01624": {
+    "message": "軟星科技（上海）有限公司\nSoftstar Technology (ShangHai) Co., Ltd\n\n　　軟星科技（上海）有限公司為臺灣大宇資訊股份有限公司於2001年在上海浦東設立之子公司，主要經營項目為各類遊戲軟件、娛樂軟件開發與製作。\n　　上海軟星秉持總公司優秀的管理模式，並且自行發展出獨有之項目成本控制、項目質量控制、研發專業紀律等等增強執行力的正規研發管理方式。於2007年正式成為大宇集團中獲利最優、研發製程與成本最精準、研發團隊素質成長最快速以及將系列作品運營最優化的子公司。上海軟星目前已在3D技術與網路遊戲獲得成果，並開始邁向國際市場。\n　　上海軟星以世界知名的RenderWare引擎及自己製作開發的GameBox引擎為主要製作平台。公司自2001年創辦以來先後獨立全程研發《漢朝與羅馬》、《仙劍奇俠傳三》、《仙劍奇俠傳三外傳-問情篇》、《阿貓阿狗2》四款單機遊戲，以及《阿貓阿狗大作戰Online》一款網路遊戲。其中《仙劍奇俠傳三》及《仙劍奇俠傳三外傳-問情篇》更在2006年取得了兩岸累積銷量百萬套以上的驚人佳績，且在華人地區獲得數十次重要獎項。\n　　目前，上海軟星在2007年完成《仙劍奇俠傳四》的開發之後，將會全力投入讓玩家倍感驚喜的～《仙劍奇俠傳Online2》、《仙劍奇俠傳五》以及仙劍奇俠傳舊作完善工程。預計將在2008、2009、2010年令所有玩家持續遨遊在一個共同的、美輪美奐的、代表中華民族的古典仙劍世界中！\n\n軟星科技（上海）網址：http://www.softstar.sh.cn/\n軟星科技（上海）招聘信箱：job@softstar.sh.cn；softstarjob@yahoo.com.cn；\nsoftstarjob@hotmail.com\n大宇資訊網址：http://www.joypark.com.tw/\n\n《仙劍奇俠傳四》官方網站：http://www.softstar.sh.cn/pal4\n《仙劍奇俠傳四》官方Blog：http://blog.sina.com.cn/pal4",
+    "description": "Table: Introduction | Field: INTRODUCTION@18 | Newlines: preserve 14 line break(s)"
+  },
+  "B01625": {
+    "message": "問題",
+    "description": "Table: GameQuestion | Field: [列名]QUESTION"
+  },
+  "B01626": {
+    "message": "答案1",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_1"
+  },
+  "B01627": {
+    "message": "答案2",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_2"
+  },
+  "B01628": {
+    "message": "答案3",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_3"
+  },
+  "B01629": {
+    "message": "正確答案",
+    "description": "Table: GameQuestion | Field: [列名]RIGHT_ANSWER"
+  },
+  "B01630": {
+    "message": "所屬題庫",
+    "description": "Table: GameQuestion | Field: [列名]WINDOW"
+  },
+  "B01631": {
+    "message": "1、大宇資訊開發的第一款武俠題材RPG是？",
+    "description": "Table: GameQuestion | Field: QUESTION@1"
+  },
+  "B01632": {
+    "message": "《仙劍奇俠傳DOS版》",
+    "description": "Table: GameQuestion | Field: ANSWER_1@1"
+  },
+  "B01633": {
+    "message": "《大富翁》",
+    "description": "Table: GameQuestion | Field: ANSWER_2@1"
+  },
+  "B01634": {
+    "message": "《阿貓阿狗》",
+    "description": "Table: GameQuestion | Field: ANSWER_3@1"
+  },
+  "B01635": {
+    "message": "2、《仙劍奇俠傳DOS版》的開發耗時？",
+    "description": "Table: GameQuestion | Field: QUESTION@2"
+  },
+  "B01636": {
+    "message": "十年",
+    "description": "Table: GameQuestion | Field: ANSWER_1@2"
+  },
+  "B01637": {
+    "message": "六個月",
+    "description": "Table: GameQuestion | Field: ANSWER_2@2"
+  },
+  "B01638": {
+    "message": "兩年零四個月",
+    "description": "Table: GameQuestion | Field: ANSWER_3@2"
+  },
+  "B01639": {
+    "message": "3、引起業內轟動的《仙劍奇俠傳DOS版》發售於？",
+    "description": "Table: GameQuestion | Field: QUESTION@3"
+  },
+  "B01640": {
+    "message": "1995年",
+    "description": "Table: GameQuestion | Field: ANSWER_1@3"
+  },
+  "B01641": {
+    "message": "公元前500年",
+    "description": "Table: GameQuestion | Field: ANSWER_2@3"
+  },
+  "B01642": {
+    "message": "2001年",
+    "description": "Table: GameQuestion | Field: ANSWER_3@3"
+  },
+  "B01643": {
+    "message": "4、目前為止，仙劍系列中的外傳性質作品是？",
+    "description": "Table: GameQuestion | Field: QUESTION@4"
+  },
+  "B01644": {
+    "message": "《仙劍奇俠傳三》",
+    "description": "Table: GameQuestion | Field: ANSWER_1@4"
+  },
+  "B01645": {
+    "message": "《仙劍奇俠傳三外傳-問情篇》",
+    "description": "Table: GameQuestion | Field: ANSWER_2@4"
+  },
+  "B01646": {
+    "message": "《仙劍奇俠傳四》",
+    "description": "Table: GameQuestion | Field: ANSWER_3@4"
+  },
+  "B01647": {
+    "message": "5、《新仙劍奇俠傳》分為哪兩個版本？",
+    "description": "Table: GameQuestion | Field: QUESTION@5"
+  },
+  "B01648": {
+    "message": "大米版/大麥版",
+    "description": "Table: GameQuestion | Field: ANSWER_1@5"
+  },
+  "B01649": {
+    "message": "中文版/英文版",
+    "description": "Table: GameQuestion | Field: ANSWER_2@5"
+  },
+  "B01650": {
+    "message": "月如版/靈兒版",
+    "description": "Table: GameQuestion | Field: ANSWER_3@5"
+  },
+  "B01651": {
+    "message": "6、《仙劍奇俠傳DOS版》的研發人員最初有？",
+    "description": "Table: GameQuestion | Field: QUESTION@6"
+  },
+  "B01652": {
+    "message": "1人",
+    "description": "Table: GameQuestion | Field: ANSWER_1@6"
+  },
+  "B01653": {
+    "message": "100人",
+    "description": "Table: GameQuestion | Field: ANSWER_2@6"
+  },
+  "B01654": {
+    "message": "50人",
+    "description": "Table: GameQuestion | Field: ANSWER_3@6"
+  },
+  "B01655": {
+    "message": "7、1999年發售的仙劍系列作品是？",
+    "description": "Table: GameQuestion | Field: QUESTION@7"
+  },
+  "B01656": {
+    "message": "《仙劍奇俠傳三》",
+    "description": "Table: GameQuestion | Field: ANSWER_1@7"
+  },
+  "B01657": {
+    "message": "《仙劍奇俠傳Sega Saturn》",
+    "description": "Table: GameQuestion | Field: ANSWER_2@7"
+  },
+  "B01658": {
+    "message": "《仙劍奇俠傳WIN95版》",
+    "description": "Table: GameQuestion | Field: ANSWER_3@7"
+  },
+  "B01659": {
+    "message": "8、仙劍系列最新作是？",
+    "description": "Table: GameQuestion | Field: QUESTION@8"
+  },
+  "B01660": {
+    "message": "《仙劍武鬥紀——重樓傳》",
+    "description": "Table: GameQuestion | Field: ANSWER_1@8"
+  },
+  "B01661": {
+    "message": "《仙劍大富翁》",
+    "description": "Table: GameQuestion | Field: ANSWER_2@8"
+  },
+  "B01662": {
+    "message": "《仙劍奇俠傳四》",
+    "description": "Table: GameQuestion | Field: ANSWER_3@8"
+  },
+  "B01663": {
+    "message": "9、《仙劍奇俠傳四》的研發者是？",
+    "description": "Table: GameQuestion | Field: QUESTION@9"
+  },
+  "B01664": {
+    "message": "一顆星星",
+    "description": "Table: GameQuestion | Field: ANSWER_1@9"
+  },
+  "B01665": {
+    "message": "上海軟星",
+    "description": "Table: GameQuestion | Field: ANSWER_2@9"
+  },
+  "B01666": {
+    "message": "磨鱒重樓",
+    "description": "Table: GameQuestion | Field: ANSWER_3@9"
+  },
+  "B01667": {
+    "message": "10、仙劍系列最大的特點之一是？",
+    "description": "Table: GameQuestion | Field: QUESTION@10"
+  },
+  "B01668": {
+    "message": "故事感人至深",
+    "description": "Table: GameQuestion | Field: ANSWER_1@10"
+  },
+  "B01669": {
+    "message": "風格奇詭多變",
+    "description": "Table: GameQuestion | Field: ANSWER_2@10"
+  },
+  "B01670": {
+    "message": "人物搞笑耍寶",
+    "description": "Table: GameQuestion | Field: ANSWER_3@10"
+  },
+  "B01671": {
+    "message": "1、仙一中最令人揪心的是？",
+    "description": "Table: GameQuestion | Field: QUESTION@11"
+  },
+  "B01672": {
+    "message": "李逍遙、趙靈兒、林月如之間的情愛癡纏",
+    "description": "Table: GameQuestion | Field: ANSWER_1@11"
+  },
+  "B01673": {
+    "message": "拜月教主的野心",
+    "description": "Table: GameQuestion | Field: ANSWER_2@11"
+  },
+  "B01674": {
+    "message": "水魔獸最後被殺了",
+    "description": "Table: GameQuestion | Field: ANSWER_3@11"
+  },
+  "B01675": {
+    "message": "2、仙一中李逍遙護送趙靈兒啟程是為了？",
+    "description": "Table: GameQuestion | Field: QUESTION@12"
+  },
+  "B01676": {
+    "message": "婚後蜜月旅行",
+    "description": "Table: GameQuestion | Field: ANSWER_1@12"
+  },
+  "B01677": {
+    "message": "家鄉饑荒，出來逃難",
+    "description": "Table: GameQuestion | Field: ANSWER_2@12"
+  },
+  "B01678": {
+    "message": "尋找趙靈兒的母親",
+    "description": "Table: GameQuestion | Field: ANSWER_3@12"
+  },
+  "B01679": {
+    "message": "3、仙一中林家替林月如找夫婿的方法是？",
+    "description": "Table: GameQuestion | Field: QUESTION@13"
+  },
+  "B01680": {
+    "message": "拋繡球",
+    "description": "Table: GameQuestion | Field: ANSWER_1@13"
+  },
+  "B01681": {
+    "message": "從林家家僕中選",
+    "description": "Table: GameQuestion | Field: ANSWER_2@13"
+  },
+  "B01682": {
+    "message": "比武招親",
+    "description": "Table: GameQuestion | Field: ANSWER_3@13"
+  },
+  "B01683": {
+    "message": "4、仙二中的李逍遙，已經？",
+    "description": "Table: GameQuestion | Field: QUESTION@14"
+  },
+  "B01684": {
+    "message": "成為蜀山仙劍派的掌門",
+    "description": "Table: GameQuestion | Field: ANSWER_1@14"
+  },
+  "B01685": {
+    "message": "和趙靈兒去仙靈島上隱居",
+    "description": "Table: GameQuestion | Field: ANSWER_2@14"
+  },
+  "B01686": {
+    "message": "將女兒李憶如培養成為一代女俠",
+    "description": "Table: GameQuestion | Field: ANSWER_3@14"
+  },
+  "B01687": {
+    "message": "5、仙二結局中，女主角之一蘇媚？",
+    "description": "Table: GameQuestion | Field: QUESTION@15"
+  },
+  "B01688": {
+    "message": "嫁予王小虎",
+    "description": "Table: GameQuestion | Field: ANSWER_1@15"
+  },
+  "B01689": {
+    "message": "變回狐狸的原形",
+    "description": "Table: GameQuestion | Field: ANSWER_2@15"
+  },
+  "B01690": {
+    "message": "香消玉隕",
+    "description": "Table: GameQuestion | Field: ANSWER_3@15"
+  },
+  "B01691": {
+    "message": "6、仙三故事的主題是？",
+    "description": "Table: GameQuestion | Field: QUESTION@16"
+  },
+  "B01692": {
+    "message": "經商",
+    "description": "Table: GameQuestion | Field: ANSWER_1@16"
+  },
+  "B01693": {
+    "message": "輪迴",
+    "description": "Table: GameQuestion | Field: ANSWER_2@16"
+  },
+  "B01694": {
+    "message": "神魔大戰",
+    "description": "Table: GameQuestion | Field: ANSWER_3@16"
+  },
+  "B01695": {
+    "message": "7、仙三片頭動畫中，被魔尊重樓毀壞的是？",
+    "description": "Table: GameQuestion | Field: QUESTION@17"
+  },
+  "B01696": {
+    "message": "渝州澡堂",
+    "description": "Table: GameQuestion | Field: ANSWER_1@17"
+  },
+  "B01697": {
+    "message": "唐家堡大門",
+    "description": "Table: GameQuestion | Field: ANSWER_2@17"
+  },
+  "B01698": {
+    "message": "蜀山鎖妖塔",
+    "description": "Table: GameQuestion | Field: ANSWER_3@17"
+  },
+  "B01699": {
+    "message": "8、仙三中，和主角景天前世今生交纏的兩柄劍是？",
+    "description": "Table: GameQuestion | Field: QUESTION@18"
+  },
+  "B01700": {
+    "message": "木劍、星辰劍",
+    "description": "Table: GameQuestion | Field: ANSWER_1@18"
+  },
+  "B01701": {
+    "message": "鎮妖劍、魔劍",
+    "description": "Table: GameQuestion | Field: ANSWER_2@18"
+  },
+  "B01702": {
+    "message": "這是劍、天河劍",
+    "description": "Table: GameQuestion | Field: ANSWER_3@18"
+  },
+  "B01703": {
+    "message": "9、仙三外傳中出現的妖界「裡蜀山」，位於？",
+    "description": "Table: GameQuestion | Field: QUESTION@19"
+  },
+  "B01704": {
+    "message": "蜀山的中心",
+    "description": "Table: GameQuestion | Field: ANSWER_1@19"
+  },
+  "B01705": {
+    "message": "上海浦東",
+    "description": "Table: GameQuestion | Field: ANSWER_2@19"
+  },
+  "B01706": {
+    "message": "九重天上",
+    "description": "Table: GameQuestion | Field: ANSWER_3@19"
+  },
+  "B01707": {
+    "message": "10、仙三外傳中，赤炎的悲劇始於？",
+    "description": "Table: GameQuestion | Field: QUESTION@20"
+  },
+  "B01708": {
+    "message": "誤食有毒食物",
+    "description": "Table: GameQuestion | Field: ANSWER_1@20"
+  },
+  "B01709": {
+    "message": "去當鋪賒賬太多",
+    "description": "Table: GameQuestion | Field: ANSWER_2@20"
+  },
+  "B01710": {
+    "message": "相國小姐假嫁擒妖，赤炎被投入鎖妖塔",
+    "description": "Table: GameQuestion | Field: ANSWER_3@20"
+  },
+  "B01711": {
+    "message": "1、仙一主角李逍遙在故事剛開始時，給人的印象是？",
+    "description": "Table: GameQuestion | Field: QUESTION@21"
+  },
+  "B01712": {
+    "message": "家財萬貫的土財主",
+    "description": "Table: GameQuestion | Field: ANSWER_1@21"
+  },
+  "B01713": {
+    "message": "覺得書中自有顏如玉的書呆",
+    "description": "Table: GameQuestion | Field: ANSWER_2@21"
+  },
+  "B01714": {
+    "message": "被嬸嬸的鍋子敲醒的發夢少年",
+    "description": "Table: GameQuestion | Field: ANSWER_3@21"
+  },
+  "B01715": {
+    "message": "2、仙一中苗女阿奴最擅長的是？",
+    "description": "Table: GameQuestion | Field: QUESTION@22"
+  },
+  "B01716": {
+    "message": "烤香噴噴的豬腿",
+    "description": "Table: GameQuestion | Field: ANSWER_1@22"
+  },
+  "B01717": {
+    "message": "施放毒蠱",
+    "description": "Table: GameQuestion | Field: ANSWER_2@22"
+  },
+  "B01718": {
+    "message": "打掃房間",
+    "description": "Table: GameQuestion | Field: ANSWER_3@22"
+  },
+  "B01719": {
+    "message": "3、仙一中的趙靈兒身份不同尋常，她是？",
+    "description": "Table: GameQuestion | Field: QUESTION@23"
+  },
+  "B01720": {
+    "message": "女媧族後裔",
+    "description": "Table: GameQuestion | Field: ANSWER_1@23"
+  },
+  "B01721": {
+    "message": "皇帝流落民間的女兒",
+    "description": "Table: GameQuestion | Field: ANSWER_2@23"
+  },
+  "B01722": {
+    "message": "心性冷酷的武林高手",
+    "description": "Table: GameQuestion | Field: ANSWER_3@23"
+  },
+  "B01723": {
+    "message": "4、仙二中的沈欺霜和另外四個女子，被稱為？",
+    "description": "Table: GameQuestion | Field: QUESTION@24"
+  },
+  "B01724": {
+    "message": "廣東五虎",
+    "description": "Table: GameQuestion | Field: ANSWER_1@24"
+  },
+  "B01725": {
+    "message": "仙霞五奇",
+    "description": "Table: GameQuestion | Field: ANSWER_2@24"
+  },
+  "B01726": {
+    "message": "五靈豬",
+    "description": "Table: GameQuestion | Field: ANSWER_3@24"
+  },
+  "B01727": {
+    "message": "5、仙二中的千葉禪師，其實是？",
+    "description": "Table: GameQuestion | Field: QUESTION@25"
+  },
+  "B01728": {
+    "message": "正道領袖",
+    "description": "Table: GameQuestion | Field: ANSWER_1@25"
+  },
+  "B01729": {
+    "message": "乞幫幫主",
+    "description": "Table: GameQuestion | Field: ANSWER_2@25"
+  },
+  "B01730": {
+    "message": "大反派",
+    "description": "Table: GameQuestion | Field: ANSWER_3@25"
+  },
+  "B01731": {
+    "message": "6、仙三主角景天，其最強的技能是？",
+    "description": "Table: GameQuestion | Field: QUESTION@26"
+  },
+  "B01732": {
+    "message": "武鬥",
+    "description": "Table: GameQuestion | Field: ANSWER_1@26"
+  },
+  "B01733": {
+    "message": "斂財",
+    "description": "Table: GameQuestion | Field: ANSWER_2@26"
+  },
+  "B01734": {
+    "message": "撒嬌",
+    "description": "Table: GameQuestion | Field: ANSWER_3@26"
+  },
+  "B01735": {
+    "message": "7、仙三中的唐雪見，其容貌與神女夕瑤一樣，是因為",
+    "description": "Table: GameQuestion | Field: QUESTION@27"
+  },
+  "B01736": {
+    "message": "夕瑤依自己容貌，以神樹果實造出雪見",
+    "description": "Table: GameQuestion | Field: ANSWER_1@27"
+  },
+  "B01737": {
+    "message": "其他人的幻覺",
+    "description": "Table: GameQuestion | Field: ANSWER_2@27"
+  },
+  "B01738": {
+    "message": "兩人是孿生姐妹",
+    "description": "Table: GameQuestion | Field: ANSWER_3@27"
+  },
+  "B01739": {
+    "message": "8、仙三外傳中，出現了一個極其悲情的Boss，他是？",
+    "description": "Table: GameQuestion | Field: QUESTION@28"
+  },
+  "B01740": {
+    "message": "虎皮精波羅大王",
+    "description": "Table: GameQuestion | Field: ANSWER_1@28"
+  },
+  "B01741": {
+    "message": "火魔獸",
+    "description": "Table: GameQuestion | Field: ANSWER_2@28"
+  },
+  "B01742": {
+    "message": "裡蜀山之主燎日",
+    "description": "Table: GameQuestion | Field: ANSWER_3@28"
+  },
+  "B01743": {
+    "message": "9、仙三外傳主角南宮煌，在戰鬥中會變身成？",
+    "description": "Table: GameQuestion | Field: QUESTION@29"
+  },
+  "B01744": {
+    "message": "青蛙",
+    "description": "Table: GameQuestion | Field: ANSWER_1@29"
+  },
+  "B01745": {
+    "message": "狼",
+    "description": "Table: GameQuestion | Field: ANSWER_2@29"
+  },
+  "B01746": {
+    "message": "粉紅豬",
+    "description": "Table: GameQuestion | Field: ANSWER_3@29"
+  },
+  "B01747": {
+    "message": "10、五毒獸通過修煉，可以產生？",
+    "description": "Table: GameQuestion | Field: QUESTION@30"
+  },
+  "B01748": {
+    "message": "五魔獸",
+    "description": "Table: GameQuestion | Field: ANSWER_1@30"
+  },
+  "B01749": {
+    "message": "五毒珠",
+    "description": "Table: GameQuestion | Field: ANSWER_2@30"
+  },
+  "B01750": {
+    "message": "五靈珠",
+    "description": "Table: GameQuestion | Field: ANSWER_3@30"
+  },
+  "B01751": {
+    "message": "內容",
+    "description": "Table: Tutorial | Field: [列名]STRING"
+  },
+  "B01752": {
+    "message": "隊列界面：\n　　在此界面中可以查看我方人物的基本狀態，包括人物等級、五靈屬性、經驗值、精、氣、神。\n　　同時玩家也可以在這個界面中，調整隊伍的隊列，將某個隊員設定成迷宮裡的領隊人物！只要點選界面中的人物畫像，然後再點選另一個人物畫像，兩個人在隊伍中的位置就互換了。\n　　界面最左邊的人，就是當前領隊，在迷宮中，可以使用專屬他（她）的迷宮場景技能。",
+    "description": "Table: Tutorial | Field: STRING@1 | Newlines: preserve 3 line break(s)"
+  },
+  "B01753": {
+    "message": "物品界面：\n　　在此界面可以查看當前所擁有的物品數量、種類、屬性說明，並對物品進行使用或丟棄的操作。\n　　遊戲中的物品，分為「新增」、「恢復」、「攻擊」、「輔助」、「材料」以及「劇情」 6 個種類。\n　　在此頁面右側，可以點選不同的分類圖標，進行查看。其中，「新增」類物品的列表中，只會顯示最近獲得的物品。\n　　想要使用或丟棄某個物品，只要在物品列表中單擊它的名字，就會出現「使用」或「丟棄」的選項。\n　　選擇「使用」之後，會彈出我方人物的頭像，點選頭像，可以對該人物使用物品。而選擇了「丟棄」之後，該物品當然就會一去不復返了……所以丟棄東西之前，請玩家們一定要三思而後行～\n　　有一部分物品只能在戰鬥中使用，另外一些物品只能在平時用。「劇情」類物品較為特殊，是不可使用也不可丟棄的。",
+    "description": "Table: Tutorial | Field: STRING@2 | Newlines: preserve 6 line break(s)"
+  },
+  "B01754": {
+    "message": "裝備界面：\n　　在此界面中可以查看當前擁有的裝備，以及更換我方人物身上的裝備。\n　　遊戲中的裝備，分為「新增」、「武器」、「頭部」、「身體」、「足部」以及「佩戴」 6 個種類。\n　　在頁面右側，可以點選不同的分類圖標，進行查看。其中，「新增」類裝備的列表中，只會顯示最近獲得的裝備。\n　　在此界面還能查看人物的武、防、速等屬性，這些屬性都可以通過給人物穿戴不同的裝備，而獲得提高。\n　　單擊列表中的某件裝備，就可以選擇為人物穿戴上該裝備，或是丟棄該裝備。穿戴好某件裝備後，裝備的名稱會出現在列表下方、人物的裝備欄位裡。此時，如果單擊裝備欄位裡的裝備名稱，就可以卸下已經穿戴好的裝備，不過武器是不能卸下的。\n　　至於怎樣在裝備界面中切換不同的我方人物，也很簡單～試試看點選列表最上方的<image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>吧！要是沒有箭頭可點，一定是因為當前隊伍裡只有一個人。</dc0>",
+    "description": "Table: Tutorial | Field: STRING@3 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01755": {
+    "message": "特技界面：\n　　在此界面中可以查看我方人物當前掌握的特技，使用當前掌握的特技。\n　　隨著我方人物等級的提升，或是情節的發展，人物能夠學會各種各樣的戰鬥特技。在「特技」頁面中，可以很清楚地查看當前掌握的特技、以及特技的效果，熟知這些，對平時的戰鬥絕對是有益無害哦！想要在非戰鬥狀態中使用特技，只要點選特技名稱，再點選彈出的「使用」按鈕就行啦！不能使用的特技，其「使用」按鈕是灰色的。",
+    "description": "Table: Tutorial | Field: STRING@4 | Newlines: preserve 2 line break(s)"
+  },
+  "B01756": {
+    "message": "　　熔鑄是根據已有的熔鑄圖譜，將原材料製作成一件全新的武器或防具！\n　　通過熔鑄獲得的裝備，比同一時期店舖裡賣的裝備要好哦～不過熔鑄需要圖譜，圖譜可以在各種商店裡買到。\n　　在各個城鎮的鐵匠舖內，玩家可以委託老闆幫忙熔鑄裝備，花費少少的 80 文錢就好囉～\n　　當遊戲進行到中後期，發生過特定的劇情後，就能夠在系統界面中隨時熔鑄了，讓玩家更加便利地打造自己的神兵利器！",
+    "description": "Table: Tutorial | Field: STRING@5 | Newlines: preserve 3 line break(s)"
+  },
+  "B01757": {
+    "message": "任務和劇情界面：\n　　在此界面中，能夠看到當前要去完成的事件，以及已經完成的事件。\n　　清晰的說明文字，加上當時情景的截圖，指示性相當明確，就算隔了一段時間再玩遊戲，玩家也能迅速地進入狀況吧？\n　　在此界面中，點選右側的<image set=maimai0 name=ma_juqing/><dc0>，能夠查看當前已經經歷過的故事概述。如果想要回味一下以前的劇情，不妨來這裡看一看～</dc0>",
+    "description": "Table: Tutorial | Field: STRING@6 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01758": {
+    "message": "系統界面：\n　　在此界面中可以讀取遊戲、儲存遊戲，對遊戲的各方面進行個性設定，包括音量調節、是否打開自動戰鬥、是否開啟新手教學等等。\n　　點選頁面右側的按鈕，即可進入儲存遊戲、讀取遊戲、系統設定界面，如果玩累了，再點一下右側「離開遊戲」的選項，則會回到標題界面。請玩家們一定要注意自身健康，合理安排自己的遊戲時間～\n　　另外，玩家在遊戲裡辛苦打拼的成果，也能在這裡看到相關的統計數據哦！譬如劇情的完成度、擊倒怪物的種類、物品搜集完成度等等，要是全部達到了100% ，是不是很有成就感呢？",
+    "description": "Table: Tutorial | Field: STRING@7 | Newlines: preserve 3 line break(s)"
+  },
+  "B01759": {
+    "message": "　　遊戲中，所有城鎮都有店舖，也就是買賣裝備和物品的場所。\n　　跋山涉水，到了一個新的地方，玩家也該犒賞一下自己了～身上吃的、用的，都在店舖裡準備充足，才好對應今後更強的挑戰啊。\n　　藥店出售各種恢復物品和熏香；雜貨店理所當然會出售各式各樣的東西～包括攻擊物品、輔助物品、防具、佩戴，以及防具的熔鑄圖譜；鐵匠舖出售的是各種武器、礦石、以及武器的熔鑄圖譜，還能請老闆幫忙鑄造裝備呢，重要性也就不言而喻了。\n　　在遊戲中某個特殊的地方，會出現一位神秘商人，販賣一些極其稀有的物品。諸位玩家若有心的話，就在遊戲當中仔細找找這位神秘的商人吧～\n　　在購買物品的界面中，點選<image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>可以在同一大類的商品中切換不同的小類，例如武器就分為「劍」和「雙劍」，圖譜也有不同的種類，記得要逛仔細些喲！\n　　另外，各店舖老闆還會給予特定的委託任務，如能順利完成委託，不僅僅能買到平時買不了的好東西，說不定還能得到意想不到的獎勵呢！</dc0>",
+    "description": "Table: Tutorial | Field: STRING@8 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01760": {
+    "message": "戰鬥界面：\n　　在迷宮中與怪物邂逅，之後便進入了戰鬥狀態。\n　　遊戲中的戰鬥是半即時制，進入戰鬥之後，我方和敵方的行動順序都由界面右上的行動條表示。只有當行動條上人物的小頭像達到最右端時，人物才可以行動。\n　　當人物可以行動時，畫面中會出現一個指令盤，點選指令盤上的相應的指令按鈕，即可對當前行動人物下達戰鬥指令進行戰鬥。\n　　如果有玩家不喜歡打打殺殺，或是覺得戰鬥有點累，就嘗試一下用「自動戰鬥」來偷懶吧～自動戰鬥是由系統控制人物戰鬥，直接計算出戰鬥結果。若是一定時間內無法分出勝負，則會自動逃跑。使用自動戰鬥可以大幅度加快遊戲節奏！\n　　遊戲開始時，自動戰鬥預設為關閉，玩家可以在系統界面的系統設定頁面自行選擇，包括是否打開自動戰鬥，或者是每次戰鬥前都詢問是否自動戰鬥。\n　　當然，Boss戰是不能用自動戰鬥偷懶的，而且自動戰鬥也有戰鬥失敗的可能，所以要是玩家和怪物的實力相差太大，一定要謹慎使用這個功能啊。",
+    "description": "Table: Tutorial | Field: STRING@9 | Newlines: preserve 6 line break(s)"
+  },
+  "B01761": {
+    "message": "主界面：\n　　在遊戲場景中，只要一直按住滑鼠左鍵就可以控制人物向前移動，而按住滑鼠右鍵，然後移動滑鼠則可以改變人物的方向，使用鍵盤上的方向鍵或者「A」、「S」、「D」、「W」四個鍵，也能實現同樣的功能。\n　　開始遊戲時，預設的移動方式是跑步。按下<image set=maimai0 name=ma_zou2/><dc0>，或者使用鍵盤上的「R」鍵，就能很方便地切換不同的人物移動方式。玩家可以使用走、跑、快跑三種移動方式。\n　　在畫面的右上角，顯示著當前帶隊人物的頭像，滑鼠左鍵點選頭像就進入了遊戲的系統界面。\n　　玩家們冒險的時候，如果遇到任何疑難雜症，都可以點選畫面右上角的</dc0><image set=maimai0 name=ma_bangzhu/><dc0>，其中的各種提示解答就相當於一本內置說明書，能幫忙解決各式各樣的問題。 \n　　在系統界面中，可以查看當前隊伍的成員、人物各種狀態與屬性、所攜帶的裝備物品、任務相關提示，以及設定各種系統選項、儲存讀取存檔、退出遊戲等等，可以說是玩家們使用最頻繁的一個界面了，絕對要去瞭解一下！\n　　另外，使用鍵盤上的「F1」～「F7」鍵可以直接進入系統界面的各個分頁。\n　　在城鎮的戶外、或是在迷宮中，可以按鍵盤上的「＜」、「＞」鍵來左右轉動視角；按下鍵盤「CTRL」鍵，同時移動滑鼠，還可以上下調整視角，這樣就能輕輕鬆鬆從不同的角度欣賞風景啦～</dc0>",
+    "description": "Table: Tutorial | Field: STRING@10 | Newlines: preserve 7 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01762": {
+    "message": "仙劍問答界面：\n　　在此界面中，是三套仙劍相關的知識問答題，其內容可是包含了仙劍系列相關的很多知識，每答對一整套題目，進入新的遊戲後就會得到相應的獎勵喲！",
+    "description": "Table: Tutorial | Field: STRING@11 | Newlines: preserve 1 line break(s)"
+  },
+  "B01763": {
+    "message": "　　這個機關好像得考考玩家的詩文功底了。\n　　看小遊戲畫面最下方，詩句缺了一個字喲，再看看上面淩亂的字塊，應該是要找到缺失的那個字，並且把它移動到下方的缺口，機關就能打開了～",
+    "description": "Table: Tutorial | Field: STRING@12 | Newlines: preserve 1 line break(s)"
+  },
+  "B01764": {
+    "message": "　　前方有一些散落在各處的石版，似乎帶著很強的靈力，只有按照正確的方式將這些石版拼湊起來，才能打開新的通路。",
+    "description": "Table: Tutorial | Field: STRING@13"
+  },
+  "B01765": {
+    "message": "　　前方有一些散落在各處的石版，似乎帶著很強的靈力，只有按照正確的方式將這些石版拼湊起來，才能打開新的通路。",
+    "description": "Table: Tutorial | Field: STRING@14"
+  },
+  "B01766": {
+    "message": "　　鍛冶是根據已有的鍛冶圖譜，使用材料對裝備進行強化，讓該裝備的基本屬性變得更好。\n　　在各個城鎮的鐵匠舖內，玩家可以委託老闆幫忙鍛冶裝備，花費少少的 80 文錢就好囉～\n　　當遊戲進行到中後期，發生過特定的劇情後，就能夠在系統界面中隨時鍛冶了，讓玩家更加便利地打造自己的神兵利器！\n　　每件裝備都有屬於自己的「潛力」，鍛冶會消耗裝備的潛力值。當鍛冶所需的潛力值大於裝備現有潛力值的時候，鍛冶有可能會失敗，用來鍛冶的材料也就被消耗了，玩家們千萬要謹慎！當一件裝備的潛力值等於、小於 0 時，就沒有辦法再對其進行鍛冶了。",
+    "description": "Table: Tutorial | Field: STRING@15 | Newlines: preserve 3 line break(s)"
+  },
+  "B01767": {
+    "message": "　　注靈是根據已有的注靈圖譜，將一些特殊物品中的靈力注入現有裝備中，從而賦予裝備特殊的屬性。\n　　每件裝備都有屬於自己的「靈蘊」，必須在裝備的靈蘊值大於、等於注靈所需靈蘊值時，才可以進行注靈。\n　　一件裝備上只能存在一個注靈效果，但可以對其反覆注靈，新的效果會取代以前的效果。玩家多多嘗試不同的玩法吧～",
+    "description": "Table: Tutorial | Field: STRING@16 | Newlines: preserve 2 line break(s)"
+  },
+  "B01768": {
+    "message": "　　現在，已經從平靜安全的場所進入了不怎麼太平的迷宮當中！各位初來乍到的大俠們，可要準備好手上的武器，教訓那些隨時會衝上來的怪物們！此事攸關生死，對怪物稍有手軟，就可能「勝敗乃兵家常事，大俠請重新來過」了哦！\n　　如果有大俠容易在迷宮中迷路……不必擔心，可以點選畫面左下角的<image set=maimai0 name=ma_lubiao/><dc0>，在當前站立的位置放置一個路標，在同一迷宮區域中，最多可以放10個路標，怎麼樣，不會再迷路了吧？\n　　在迷宮中看見特殊的發光法陣，靠近並調查它，就能進入儲存遊戲的界面。如果大俠的包裹裡面有一種名叫「元祖星空」的神奇雪餅，就可以使用它在迷宮中隨時存檔。當然，「元祖星空」是會被消耗的，諸位大俠可要謹慎使用。\n　　每個怪物都有自己的守備範圍，我方進入這個範圍就會被怪物發現囉，怪物會尾隨在身後想要攻擊我方。如果不想被糾纏，可以和牠拼了，或者就邁開腳步努力逃跑吧！有些時候，如果被多個怪物同時追蹤，當其中一隻怪物和我方開戰後，一定範圍內追蹤的其他怪物也都會加入戰鬥！\n　　另外，我們的野人雲天河，打獵的本事可是一等一的好～在迷宮中點選畫面左下角的</dc0><image set=maimai0 name=ma_ji1/><dc0>，可以使用他的迷宮技能——放捕獸夾！一不小心踩上捕獸夾的怪物嘛，只有乖乖站在原地不能動嘍！這時候，想逃想戰想偷襲……隨便怎樣都可以啦！不過要注意，使用迷宮技能會消耗人物的「氣」，「氣」不足就無法使用。最後，放置的捕獸夾過一段時間就會消失。</dc0>",
+    "description": "Table: Tutorial | Field: STRING@17 | Newlines: preserve 4 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01769": {
+    "message": "　　不同的人物擁有各自不同的特長絕活。相比雲天河會放置捕獸夾，韓菱紗則能探索迷宮中的寶箱，將寶箱的位置在小地圖上顯示出來，並持續一定的時間。如果遇到上鎖的寶箱，也只有韓菱紗才能打開！更厲害的是，有些地方還藏著看不見的隱藏寶箱，只有韓菱紗才能把它們找出來！\n　　想要使用韓菱紗的迷宮技能，就讓她來帶隊走迷宮吧！可以在系統界面的隊列頁中指定當前帶隊的角色，也可以直接按下鍵盤上的「TAB」鍵來切換當前帶隊角色。",
+    "description": "Table: Tutorial | Field: STRING@18 | Newlines: preserve 1 line break(s)"
+  },
+  "B01770": {
+    "message": "　　柳夢璃的迷宮技能是在場景中施放秘香，不慎被秘香影響的怪物，在陷入戰鬥時會處於「亂」的狀態，對我方可是大大的有利呢！\n　　不過，要注意的是，無論是在迷宮中施放秘香，還是在戰鬥使用特技，都需要特殊的「香」才能施展，這些香可以在城鎮中的藥店買到，玩家們可別忘記去買～",
+    "description": "Table: Tutorial | Field: STRING@19 | Newlines: preserve 1 line break(s)"
+  },
+  "B01771": {
+    "message": "　　慕容紫英擅鑄劍養劍之道，只要有他在隊伍裡，就再也不用花錢請別人幫忙鑄劍了～直接打開系統界面，點選<image set=maimai0 name=sy_zhuzao/><dc0>，隨時隨地都可根據已有的圖譜，使用已有的材料進行各種鑄造哦！\n　　另外，擅長鑄劍的紫英當然也十分擅長辨識礦石，在迷宮中使用紫英的迷宮特技，可以把當前場景中礦石的位置在小地圖上顯示出來，並持續一定時間。另外，一些別人無法掘取的珍貴礦石，也只有紫英才能獲得呢！</dc0>",
+    "description": "Table: Tutorial | Field: STRING@20 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01772": {
+    "message": "　　現在，要收集九十九罈「一口夢千年」，拿回來倒進仙翁爺爺背後的酒缶裡頭～看看這裡四處都是酒葫蘆，要找九十九罈酒，應該不難吧？\n　　只要按下鍵盤上的空格鍵，就會出現跳躍聚氣條，聚氣越多，跳得越遠～即使是浮在空中的酒葫蘆，也能輕鬆拿到喲！\n　　不過呢，也要小心一些，別在這兒轉悠太久了，要是很長時間都沒給仙翁爺爺帶去足夠的酒，仙翁爺爺可是會發脾氣的……",
+    "description": "Table: Tutorial | Field: STRING@21 | Newlines: preserve 2 line break(s)"
+  },
+  "B01773": {
+    "message": "　　現在，隊伍中已經有四位同伴了哦！如果進入系統界面的隊列頁，可以看到全部四位同伴的狀態。其中，位於界面中從左到右的前三名同伴，將會在戰鬥中出場作戰。\n　　當然，大俠們可以根據自己的喜好，在隊列界面中調整出場的三名夥伴。另外呢，在進入戰鬥以後，各個出場夥伴的頭像下面都會有<image set=maimai0 name=co_huanren/><dc0>，當我方行動時，只要點選相應人物頭像下的</dc0><image set=maimai0 name=co_huanren/><dc0>，就能把後備夥伴換上場啦！</dc0>",
+    "description": "Table: Tutorial | Field: STRING@22 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01774": {
+    "message": "　　迷宮中有一種特殊的怪物，不小心撞上牠的話，就要眼疾手快，在螢幕下方的浮標達到指示條正中央時，迅速按下鍵盤上的「SPACE」鍵，否則的話，可是會被雷劈的哦！",
+    "description": "Table: Tutorial | Field: STRING@23"
+  },
+  "B01775": {
+    "message": "　　迷宮中有一種旋風般的怪物，不小心撞上牠的話，就要眼疾手快，在螢幕下方的浮標達到指示條正中央的時，迅速按下鍵盤上的「SPACE」鍵，否則的話，可是會被旋風捲起來，跑不動路哦！",
+    "description": "Table: Tutorial | Field: STRING@24"
+  },
+  "B01776": {
+    "message": "　　迷宮中有一種小冰刺般的怪物，不小心撞上了之後，整個人都會被冰起來！這個時候就要根據螢幕提示，不停按鍵盤的「SPACE」鍵，盡快讓冰塊融化，否則的話，會不停減少帶隊人物的「精」，而且還不能行動！",
+    "description": "Table: Tutorial | Field: STRING@25"
+  },
+  "B01777": {
+    "message": "仙術界面：\n　　在即將彈出的仙術界面中，可以查看我方人物當前掌握的仙術、學習新的仙術，使用已學會的仙術。\n　　在頁面右側，點選不同的分類圖標，分別是進入特技、或五靈中某一類仙術的單獨界面，玩家實際用過就知道很簡單了～\n　　當各位大俠通過不斷戰鬥，提升自己的等級，就能夠取得仙靈點數～積累夠一定的仙靈點數之後，點選此頁面中仙術名稱後面的<image set=maimai0 name=mg_xuexi/><dc0>，可以學會相應的仙術哦！不過每學習一個仙術，就會消耗相應的仙靈點數。\n　　一定要記住的是，當人物等級達到 99 級上限之後，就不會再獲得仙靈點數了，這也意味著，仙靈是有限的，請謹慎使用，不管是要把一種屬性的仙術全部學會，還是每種屬性的都學一些、多而不精，都完全由自己來決定，所以千萬要想清楚～\n　　想要在非戰鬥狀態時使用某個仙術，只要單擊該仙術旁的</dc0><image set=maimai0 name=mg_shiyong/><dc0>就行了。不能在非戰鬥狀態使用的仙術，沒有對應的使用仙術按鈕。</dc0>",
+    "description": "Table: Tutorial | Field: STRING@26 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  }
+}

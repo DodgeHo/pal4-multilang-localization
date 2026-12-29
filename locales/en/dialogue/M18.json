@@ -1,0 +1,306 @@
+{
+  "D02658": {
+    "message": "Mingzhao: Thought these yaoguais were tough, but they're nothing special!",
+    "description": "Script: M18.csb (#1/76) | Next: 元越：哈哈！要说厉害，只有掌门和玄霄师叔才称得上，他们俩闭关修炼过后，不是一下就破了那个结界吗？"
+  },
+  "D02659": {
+    "message": "Yuanyue: Haha! If we're talking about power, only Sect Leader and Martial Uncle Xuanxiao truly qualify. After their secluded cultivation, didn't they break that barrier in one go?",
+    "description": "Script: M18.csb (#2/76) | Prev: 明召：还以为这些妖怪有多厉害呢，不过如此！ | Next: 虚凉：所以说，我们是养精蓄锐，这些妖怪却是在故弄玄虚，还以为进了结界会遇到什么强手，结果都是这样弱。不管是杀妖"
+  },
+  "D02660": {
+    "message": "Xuliang: So, we're conserving our strength, while these yaoguais are just putting on a show. Thought we'd encounter some tough opponents inside the barrier, but they're all so weak. Whether it's killing yaoguais or seizing the amethyst crystals, it's almost too easy!",
+    "description": "Script: M18.csb (#3/76) | Prev: 元越：哈哈！要说厉害，只有掌门和玄霄师叔才称得上，他们俩闭关修炼过后，不是一下就破了那个结界吗？ | Next: 柳梦璃：你们！你们简直太过份了！！"
+  },
+  "D02661": {
+    "message": "Liu Mengli: You! All of you are simply too much!!",
+    "description": "Script: M18.csb (#4/76) | Prev: 虚凉：所以说，我们是养精蓄锐，这些妖怪却是在故弄玄虚，还以为进了结界会遇到什么强手，结果都是这样弱。不管是杀妖 | Next: 明召：咦？这儿怎会有人？难道是妖怪变的？！"
+  },
+  "D02662": {
+    "message": "Mingzhao: Huh? Why are there people here? Could they be yaoguais in disguise?!",
+    "description": "Script: M18.csb (#5/76) | Prev: 柳梦璃：你们！你们简直太过份了！！ | Next: 元越：慢着！连紫英师弟都在！他们是本派弟子？！"
+  },
+  "D02663": {
+    "message": "Yuanyue: Wait! Even Martial Brother Ziying is here! Are they disciples of our sect?!",
+    "description": "Script: M18.csb (#6/76) | Prev: 明召：咦？这儿怎会有人？难道是妖怪变的？！ | Next: 虚凉：难道他们早就趁乱杀了进来，想要抢功？"
+  },
+  "D02664": {
+    "message": "Xuliang: Could they have already infiltrated during the chaos to steal credit?",
+    "description": "Script: M18.csb (#7/76) | Prev: 元越：慢着！连紫英师弟都在！他们是本派弟子？！ | Next: 柳梦璃：你们都滚！滚出幻瞑界！这里不是你们该来的地方！！"
+  },
+  "D02665": {
+    "message": "Liu Mengli: All of you, get out! Get out of Twilight Realm! This is no place for you!!",
+    "description": "Script: M18.csb (#8/76) | Prev: 虚凉：难道他们早就趁乱杀了进来，想要抢功？ | Next: 元越：你说什么？居然这样对同门讲话？难道是脑子不清醒了？！"
+  },
+  "D02666": {
+    "message": "Yuanyue: What did you say? How dare you speak to a fellow disciple like that? Are you out of your mind?!",
+    "description": "Script: M18.csb (#9/76) | Prev: 柳梦璃：你们都滚！滚出幻瞑界！这里不是你们该来的地方！！ | Next: 柳梦璃：再往前一步，我就不客气了！"
+  },
+  "D02667": {
+    "message": "Liu Mengli: Take one more step, and I won't be polite!",
+    "description": "Script: M18.csb (#10/76) | Prev: 元越：你说什么？居然这样对同门讲话？难道是脑子不清醒了？！ | Next: 明召：你！岂有此理！"
+  },
+  "D02668": {
+    "message": "Mingzhao: You! How preposterous!",
+    "description": "Script: M18.csb (#11/76) | Prev: 柳梦璃：再往前一步，我就不客气了！ | Next: 重伤的貘：……少……主……"
+  },
+  "D02669": {
+    "message": "Severely Injured Baku: ...Young... Mistress...",
+    "description": "Script: M18.csb (#12/76) | Prev: 明召：你！岂有此理！ | Next: 柳梦璃：我、我在这里！"
+  },
+  "D02670": {
+    "message": "Liu Mengli: I, I'm here!",
+    "description": "Script: M18.csb (#13/76) | Prev: 重伤的貘：……少……主…… | Next: 重伤的貘：……少主……我……我……为了保护…………才……战死……没有给……爹……娘……丢…………脸…………"
+  },
+  "D02671": {
+    "message": "Severely Injured Baku: ...Young Mistress... I... I... to protect... fought to the death... didn't disgrace... parents...",
+    "description": "Script: M18.csb (#14/76) | Prev: 柳梦璃：我、我在这里！ | Next: 柳梦璃：……当然没有……你、你已经很勇敢了…………"
+  },
+  "D02672": {
+    "message": "Liu Mengli: Of course not... you, you've already been very brave...",
+    "description": "Script: M18.csb (#15/76) | Prev: 重伤的貘：……少主……我……我……为了保护…………才……战死……没有给……爹……娘……丢…………脸………… | Next: 元越：你们！听到没？那妖怪，叫那个女的“少主”？"
+  },
+  "D02673": {
+    "message": "Yuanyue: You! Hear that? That yaoguai, called that woman 'Young Mistress'?",
+    "description": "Script: M18.csb (#16/76) | Prev: 柳梦璃：……当然没有……你、你已经很勇敢了………… | Next: 虚凉：原来……那女的也是妖怪！难怪会对我们讲那种话！"
+  },
+  "D02674": {
+    "message": "Xuliang: So... that woman is also a yaoguai! No wonder she said those things to us!",
+    "description": "Script: M18.csb (#17/76) | Prev: 元越：你们！听到没？那妖怪，叫那个女的“少主”？ | Next: 明召：不对啊！既然如此，紫英师叔怎会与妖怪在一起？！"
+  },
+  "D02675": {
+    "message": "Mingzhao: That's not right! If so, why would Martial Uncle Ziying be with yaoguais?!",
+    "description": "Script: M18.csb (#18/76) | Prev: 虚凉：原来……那女的也是妖怪！难怪会对我们讲那种话！ | Next: 慕容紫英：…………"
+  },
+  "D02676": {
+    "message": "Murong Ziying: ......",
+    "description": "Script: M18.csb (#19/76) | Prev: 明召：不对啊！既然如此，紫英师叔怎会与妖怪在一起？！ | Next: 虚凉：师弟……莫非你是与妖孽虚与委蛇，想要伺机动手将之铲除？"
+  },
+  "D02677": {
+    "message": "Xuliang: Martial Brother... Could it be you're pretending to cooperate with the yaoguai, waiting for a chance to eliminate them?",
+    "description": "Script: M18.csb (#20/76) | Prev: 慕容紫英：………… | Next: 元越：哈哈，何必如此大费周章？我们师兄弟联手，妖孽根本不堪一击！"
+  },
+  "D02678": {
+    "message": "Yuanyue: Haha, why go to such lengths? With us brothers joining forces, yaos are no match at all!",
+    "description": "Script: M18.csb (#21/76) | Prev: 虚凉：师弟……莫非你是与妖孽虚与委蛇，想要伺机动手将之铲除？ | Next: 明召：对！先杀了妖女，再杀其他的！"
+  },
+  "D02679": {
+    "message": "Mingzhao: Right! Kill the yaoguai first, then deal with the others!",
+    "description": "Script: M18.csb (#22/76) | Prev: 元越：哈哈，何必如此大费周章？我们师兄弟联手，妖孽根本不堪一击！ | Next: 明青：元越师叔，我们来帮你！"
+  },
+  "D02680": {
+    "message": "Mingqing: Martial Uncle Yuanyue, we're here to help you!",
+    "description": "Script: M18.csb (#23/76) | Prev: 明召：对！先杀了妖女，再杀其他的！ | Next: 明戍：师叔师兄，我等奉掌门之命，也来此地除妖了！"
+  },
+  "D02681": {
+    "message": "Ming Shu: Martial Uncle, Martial Brothers, we have been ordered by the sect leader to eliminate yaos here as well!",
+    "description": "Script: M18.csb (#24/76) | Prev: 明青：元越师叔，我们来帮你！ | Next: 怀朔：那是紫英师叔！还有天河他们！"
+  },
+  "D02682": {
+    "message": "Huaishuo: That's Martial Uncle Ziying! And Tianhe and the others!",
+    "description": "Script: M18.csb (#25/76) | Prev: 明戍：师叔师兄，我等奉掌门之命，也来此地除妖了！ | Next: 元越：诸位师侄来得甚好，这便随我们一同荡尽妖孽！"
+  },
+  "D02683": {
+    "message": "Yuanyue: Fellow disciples, your arrival is most timely. Now follow us to eradicate these evil creatures!",
+    "description": "Script: M18.csb (#26/76) | Prev: 怀朔：那是紫英师叔！还有天河他们！ | Next: 柳梦璃：你们！——"
+  },
+  "D02684": {
+    "message": "Liu Mengli: You all!-",
+    "description": "Script: M18.csb (#27/76) | Prev: 元越：诸位师侄来得甚好，这便随我们一同荡尽妖孽！ | Next: 元越：紫英！你还愣着干什么，赶快给那妖女一剑！"
+  },
+  "D02685": {
+    "message": "Yuanyue: Ziying! What are you standing there for? Quickly give that evil woman a sword strike!",
+    "description": "Script: M18.csb (#28/76) | Prev: 柳梦璃：你们！—— | Next: 怀朔：……？！"
+  },
+  "D02686": {
+    "message": "Huaishuo: ...?!",
+    "description": "Script: M18.csb (#29/76) | Prev: 元越：紫英！你还愣着干什么，赶快给那妖女一剑！ | Next: 虚凉：唉！急死我也！莫非你是被妖女施了迷魂法术？！"
+  },
+  "D02687": {
+    "message": "Xuliang: Ah! I'm going crazy with worry! Could it be that you've been bewitched by that evil woman?!",
+    "description": "Script: M18.csb (#30/76) | Prev: 怀朔：……？！ | Next: 元越：不管他了，我们动手！"
+  },
+  "D02688": {
+    "message": "Yuanyue: Forget him, let's do it!",
+    "description": "Script: M18.csb (#31/76) | Prev: 虚凉：唉！急死我也！莫非你是被妖女施了迷魂法术？！ | Next: 柳梦璃：紫英……！"
+  },
+  "D02689": {
+    "message": "Liu Mengli: Ziying...!",
+    "description": "Script: M18.csb (#32/76) | Prev: 元越：不管他了，我们动手！ | Next: 慕容紫英：……师兄，请你们回去，离开幻瞑界。"
+  },
+  "D02690": {
+    "message": "Murong Ziying: ... Martial Brothers, please return, leave the Twilight Realm.",
+    "description": "Script: M18.csb (#33/76) | Prev: 柳梦璃：紫英……！ | Next: 元越：什么？！"
+  },
+  "D02691": {
+    "message": "Yuanyue: What?!",
+    "description": "Script: M18.csb (#34/76) | Prev: 慕容紫英：……师兄，请你们回去，离开幻瞑界。 | Next: 明召：好哇！慕容紫英，你今日这般古怪，原来早已自甘堕落，做了妖孽的同党！"
+  },
+  "D02692": {
+    "message": "Mingzhao: Well! Murong Ziying, so your strangeness today is because you've willingly sunk so low, becoming an accomplice of yaoguais!",
+    "description": "Script: M18.csb (#35/76) | Prev: 元越：什么？！ | Next: 虚凉：可恶！我们饶不了你！"
+  },
+  "D02693": {
+    "message": "Xuliang: Damn it! We won't let you off!",
+    "description": "Script: M18.csb (#36/76) | Prev: 明召：好哇！慕容紫英，你今日这般古怪，原来早已自甘堕落，做了妖孽的同党！ | Next: 慕容紫英：……你们、别逼我！我不想对同门挥剑，但也不会退开！"
+  },
+  "D02694": {
+    "message": "Murong Ziying: ... You, don't push me! I don't want to swing my sword at fellow disciples, but I won't back down either!",
+    "description": "Script: M18.csb (#37/76) | Prev: 虚凉：可恶！我们饶不了你！ | Next: 韩菱纱：紫英……"
+  },
+  "D02695": {
+    "message": "Han Lingsha: Ziying...",
+    "description": "Script: M18.csb (#38/76) | Prev: 慕容紫英：……你们、别逼我！我不想对同门挥剑，但也不会退开！ | Next: 元越：走开！你这叛徒！我们要为老掌门和十九年前死去的同门报仇！"
+  },
+  "D02696": {
+    "message": "Yuanyue: Get away! You traitor! We will avenge the old sect leader and the fellow disciples who died nineteen years ago!",
+    "description": "Script: M18.csb (#39/76) | Prev: 韩菱纱：紫英…… | Next: 怀朔：等等！你们别动手！不可以动手！那是、那是紫英师叔啊！"
+  },
+  "D02697": {
+    "message": "Huaishuo: Wait! Don't fight! You mustn't fight! That's... that's Martial Uncle Ziying!",
+    "description": "Script: M18.csb (#40/76) | Prev: 元越：走开！你这叛徒！我们要为老掌门和十九年前死去的同门报仇！ | Next: 慕容紫英：怀朔！！"
+  },
+  "D02698": {
+    "message": "Murong Ziying: Huaishuo!!",
+    "description": "Script: M18.csb (#41/76) | Prev: 怀朔：等等！你们别动手！不可以动手！那是、那是紫英师叔啊！ | Next: 元越：我、我不是故意的！是怀朔自己不好，突然冲了出来！"
+  },
+  "D02699": {
+    "message": "Yuanyue: I... I didn't mean to! It was Huaishuo's own fault, suddenly rushing out!",
+    "description": "Script: M18.csb (#42/76) | Prev: 慕容紫英：怀朔！！ | Next: 明戍：……对、对啊，他袒护叛徒，岂不就是袒护妖孽！"
+  },
+  "D02700": {
+    "message": "Ming Shu: ...Right, right! He shielded a traitor, which is practically shielding a yaoguai!",
+    "description": "Script: M18.csb (#43/76) | Prev: 元越：我、我不是故意的！是怀朔自己不好，突然冲了出来！ | Next: 云天河：闭嘴！你敢再说一遍！！"
+  },
+  "D02701": {
+    "message": "Yun Tianhe: Shut up! How dare you say that again!!",
+    "description": "Script: M18.csb (#44/76) | Prev: 明戍：……对、对啊，他袒护叛徒，岂不就是袒护妖孽！ | Next: 怀朔：……师叔……天河……不用争了……"
+  },
+  "D02702": {
+    "message": "Huaishuo: ...Martial Uncle... Tianhe... no need to argue...",
+    "description": "Script: M18.csb (#45/76) | Prev: 云天河：闭嘴！你敢再说一遍！！ | Next: 慕容紫英：怀朔！"
+  },
+  "D02703": {
+    "message": "Murong Ziying: Huaishuo!",
+    "description": "Script: M18.csb (#46/76) | Prev: 怀朔：……师叔……天河……不用争了…… | Next: 怀朔：……还好……师叔你没事，不然璇玑要把我骂死了……"
+  },
+  "D02704": {
+    "message": "Huaishuo: ...Thank goodness... Martial Uncle, you're alright. Otherwise, Xuanji would have scolded me to death...",
+    "description": "Script: M18.csb (#47/76) | Prev: 慕容紫英：怀朔！ | Next: 怀朔：……呵呵，我总算也保护了师叔一回……以前下山，不管发生什么事……都是师叔保护我们……"
+  },
+  "D02705": {
+    "message": "Huaishuo: ...Hehe, I finally protected Martial Uncle once... Before when we went down the mountain, no matter what happened... it was always Martial Uncle protecting us...",
+    "description": "Script: M18.csb (#48/76) | Prev: 怀朔：……还好……师叔你没事，不然璇玑要把我骂死了…… | Next: 慕容紫英：怀朔！你先别说话！我马上给你疗伤……"
+  },
+  "D02706": {
+    "message": "Murong Ziying: Huaishuo! Don't speak yet! I'll heal your wounds immediately...",
+    "description": "Script: M18.csb (#49/76) | Prev: 怀朔：……呵呵，我总算也保护了师叔一回……以前下山，不管发生什么事……都是师叔保护我们…… | Next: 柳梦璃：让我看看！"
+  },
+  "D02707": {
+    "message": "Liu Mengli: Let me see!",
+    "description": "Script: M18.csb (#50/76) | Prev: 慕容紫英：怀朔！你先别说话！我马上给你疗伤…… | Next: 柳梦璃：……这个伤、这个伤……"
+  },
+  "D02708": {
+    "message": "Liu Mengli: ... This wound, this wound...",
+    "description": "Script: M18.csb (#51/76) | Prev: 柳梦璃：让我看看！ | Next: 怀朔：我知道的……没用了……那一剑正中心脉，就算是大罗金仙也医不好……"
+  },
+  "D02709": {
+    "message": "Huaishuo: I know... it's useless... that sword strike pierced my heart meridian; even a great immortal couldn't heal it...",
+    "description": "Script: M18.csb (#52/76) | Prev: 柳梦璃：……这个伤、这个伤…… | Next: 慕容紫英：你、你为什么要冲出来！！"
+  },
+  "D02710": {
+    "message": "Murong Ziying: You, why did you rush out!!",
+    "description": "Script: M18.csb (#53/76) | Prev: 怀朔：我知道的……没用了……那一剑正中心脉，就算是大罗金仙也医不好…… | Next: 怀朔：……师叔……我……我只是个无用之人……只要师叔你没事就好……"
+  },
+  "D02711": {
+    "message": "Huaishuo: ...Martial Uncle... I... I'm just useless... As long as you're safe, Martial Uncle...",
+    "description": "Script: M18.csb (#54/76) | Prev: 慕容紫英：你、你为什么要冲出来！！ | Next: 慕容紫英：什么无用之人！不许你这么说……"
+  },
+  "D02712": {
+    "message": "Murong Ziying: What useless! Don't you dare say that...",
+    "description": "Script: M18.csb (#55/76) | Prev: 怀朔：……师叔……我……我只是个无用之人……只要师叔你没事就好…… | Next: 怀朔：我是说真的……我很小的时候……就被师父带上山修行，村子里那么多小孩……只有我一个人被剑仙看中……大家……"
+  },
+  "D02713": {
+    "message": "Huaishuo: I'm telling the truth... When I was very young... I was taken up Kunlun mountain by my master to cultivate. Among all the children in the village... I was the only one chosen by the Sword Immortal... Everyone... envied me...",
+    "description": "Script: M18.csb (#56/76) | Prev: 慕容紫英：什么无用之人！不许你这么说…… | Next: 韩菱纱：怀朔……你、你先别说了，歇息一下，等你的伤好了，要说多久都可以……"
+  },
+  "D02714": {
+    "message": "Han Lingsha: Huaishuo... you, stop talking for now, rest a bit. Once your wounds heal, you can talk as long as you want...",
+    "description": "Script: M18.csb (#57/76) | Prev: 怀朔：我是说真的……我很小的时候……就被师父带上山修行，村子里那么多小孩……只有我一个人被剑仙看中……大家…… | Next: 怀朔：不……让我说吧……以后……再也没机会了……"
+  },
+  "D02715": {
+    "message": "Huaishuo: No... Let me say it... Later... There won't be another chance...",
+    "description": "Script: M18.csb (#58/76) | Prev: 韩菱纱：怀朔……你、你先别说了，歇息一下，等你的伤好了，要说多久都可以…… | Next: 怀朔：……自从上山以后……我常常想念亲人……尤其是……在家乡的小妹……"
+  },
+  "D02716": {
+    "message": "Huaishuo: ...Since coming up Kunlun... I often miss my family... especially... my little sister back home...",
+    "description": "Script: M18.csb (#59/76) | Prev: 怀朔：不……让我说吧……以后……再也没机会了…… | Next: 怀朔：……我想下山……可是……我不敢辜负师父的期望……好多年过去……修为……还是一点长进都没有……"
+  },
+  "D02717": {
+    "message": "Huaishuo: ...I want to leave the mountain... But... I dare not betray Master's expectations... Many years have passed... my cultivation... still hasn't improved at all...",
+    "description": "Script: M18.csb (#60/76) | Prev: 怀朔：……自从上山以后……我常常想念亲人……尤其是……在家乡的小妹…… | Next: 慕容紫英：胡说……你在同辈弟子中，已经够好了……"
+  },
+  "D02718": {
+    "message": "Murong Ziying: Nonsense... Among your peers, you are already good enough...",
+    "description": "Script: M18.csb (#61/76) | Prev: 怀朔：……我想下山……可是……我不敢辜负师父的期望……好多年过去……修为……还是一点长进都没有…… | Next: 怀朔：……呵呵……师叔，想不到你也会说谎骗人……"
+  },
+  "D02719": {
+    "message": "Huaishuo: ...Hehe... Martial Uncle, never thought you'd lie too...",
+    "description": "Script: M18.csb (#62/76) | Prev: 慕容紫英：胡说……你在同辈弟子中，已经够好了…… | Next: 怀朔：……我死了以后……师叔……请你……把我的骨灰……带回故乡……"
+  },
+  "D02720": {
+    "message": "Huaishuo: ...After I die... Uncle... please... take my ashes... back to my hometown...",
+    "description": "Script: M18.csb (#63/76) | Prev: 怀朔：……呵呵……师叔，想不到你也会说谎骗人…… | Next: 怀朔：其实……这样也好……你们不要怪罪其他人……我但愿来世……不要再修仙……过最……最平凡的日子……"
+  },
+  "D02721": {
+    "message": "Huaishuo: Actually... this is great in a way... Don't blame anyone else... I wish in my next life... not to seek the immortality again... to live the most... most ordinary life...",
+    "description": "Script: M18.csb (#64/76) | Prev: 怀朔：……我死了以后……师叔……请你……把我的骨灰……带回故乡…… | Next: 怀朔：……只是……对不起璇玑……她得自己……照顾自己……如今也没有……其他师兄弟……再照顾她了……"
+  },
+  "D02722": {
+    "message": "Huaishuo: ...It's just... sorry, Xuanji... She'll have to... take care of herself... Now there are no... other Martial siblings... to look after her anymore...",
+    "description": "Script: M18.csb (#65/76) | Prev: 怀朔：其实……这样也好……你们不要怪罪其他人……我但愿来世……不要再修仙……过最……最平凡的日子…… | Next: 怀朔：……因为……自从掌门出关……不少……弟子……受不了本门……行事……都……一一……下山……去……了…………"
+  },
+  "D02723": {
+    "message": "Huaishuo: ... Because... since the sect leader emerged from seclusion... many... disciples... couldn't bear our sect's... actions... and have... one by one... left Kunlun mountain...",
+    "description": "Script: M18.csb (#66/76) | Prev: 怀朔：……只是……对不起璇玑……她得自己……照顾自己……如今也没有……其他师兄弟……再照顾她了…… | Next: 云天河：…………"
+  },
+  "D02724": {
+    "message": "Yun Tianhe: ......",
+    "description": "Script: M18.csb (#67/76) | Prev: 怀朔：……因为……自从掌门出关……不少……弟子……受不了本门……行事……都……一一……下山……去……了………… | Next: 慕容紫英：你们——！！"
+  },
+  "D02725": {
+    "message": "Murong Ziying: You-!!",
+    "description": "Script: M18.csb (#68/76) | Prev: 云天河：………… | Next: 虚凉：你、你想做什么？！都说了！不是我们的错！"
+  },
+  "D02726": {
+    "message": "Xuliang: What, what are you doing?! I told you! It's not our fault!",
+    "description": "Script: M18.csb (#69/76) | Prev: 慕容紫英：你们——！！ | Next: 慕容紫英：不可原谅！！既然你们要打，我奉陪！"
+  },
+  "D02727": {
+    "message": "Murong Ziying: Unforgivable!! Since you want to fight, I'll!",
+    "description": "Script: M18.csb (#70/76) | Prev: 虚凉：你、你想做什么？！都说了！不是我们的错！ | Next: 云天河：……就算把那些人打跑，怀朔也不会再回来了……"
+  },
+  "D02728": {
+    "message": "Yun Tianhe: ... Even if we drive those people away, Huaishuo won't come back...",
+    "description": "Script: M18.csb (#71/76) | Prev: 慕容紫英：不可原谅！！既然你们要打，我奉陪！ | Next: 慕容紫英：走！我们一起把琼华派弟子赶出幻瞑界！"
+  },
+  "D02729": {
+    "message": "Murong Ziying: Let's go! Together, we'll drive the Qionghua Sect disciples out of Twilight Realm!",
+    "description": "Script: M18.csb (#72/76) | Prev: 云天河：……就算把那些人打跑，怀朔也不会再回来了…… | Next: 柳梦璃：紫英……？！"
+  },
+  "D02730": {
+    "message": "Liu Mengli: Ziying...?!",
+    "description": "Script: M18.csb (#73/76) | Prev: 慕容紫英：走！我们一起把琼华派弟子赶出幻瞑界！ | Next: 慕容紫英：……其实，刚才有一瞬间，我真的很想杀了他们，但是……我不想变得和他们一样，只要有一个冠冕堂皇的理由，"
+  },
+  "D02731": {
+    "message": "Murong Ziying: ...Actually, for a moment, I really wanted to kill them... but I don't want to become like them-using a righteous excuse to kill even fellow disciples or martial siblings... I...",
+    "description": "Script: M18.csb (#74/76) | Prev: 柳梦璃：紫英……？！ | Next: 韩菱纱：……紫英，你什么也别说了……我们都明白的……"
+  },
+  "D02732": {
+    "message": "Han Lingsha: ... Ziying, don't say anything more... We all understand...",
+    "description": "Script: M18.csb (#75/76) | Prev: 慕容紫英：……其实，刚才有一瞬间，我真的很想杀了他们，但是……我不想变得和他们一样，只要有一个冠冕堂皇的理由， | Next: 云天河：<colour red=255 green=187 blue=0 alpha=255>我们去出口！找琼"
+  },
+  "D02733": {
+    "message": "Yun Tianhe:<colour red=255 green=187 blue=0 alpha=255> Let's go to the exit! Find the Qionghua Sect people, find the Sect Leader!</colour><dc0>Tell them to stop attacking the Twilight Realm!</dc0>",
+    "description": "Script: M18.csb (#76/76) | Prev: 韩菱纱：……紫英，你什么也别说了……我们都明白的…… | Tags: preserve all <...> markup tags exactly"
+  }
+}

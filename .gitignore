@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+.crowdin_*_state.json
+dist/
+export_out/
+.DS_Store
+Thumbs.db

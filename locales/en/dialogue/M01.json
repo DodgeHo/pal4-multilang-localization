@@ -1,0 +1,1478 @@
+{
+  "D00001": {
+    "message": "Yun Tianhe: (This place is so dark, never been in here before-)",
+    "description": "Script: M01.csb (#1/369) | Next: 云天河：（那是……？）"
+  },
+  "D00002": {
+    "message": "Yun Tianhe: (That's...?)",
+    "description": "Script: M01.csb (#2/369) | Prev: 云天河：（这地方好暗，以前都没进来过——） | Next: 云天河：（……爹说过的机关？）"
+  },
+  "D00003": {
+    "message": "Yun Tianhe: (...The mechanism father mentioned?)",
+    "description": "Script: M01.csb (#3/369) | Prev: 云天河：（那是……？） | Next: 云天河：（爹说只要有这机关，其他人绝对不会闯到洞里。）"
+  },
+  "D00004": {
+    "message": "Yun Tianhe: (Father said with this mechanism, no one else could ever break into the cave.)",
+    "description": "Script: M01.csb (#4/369) | Prev: 云天河：（……爹说过的机关？） | Next: 云天河：……不～会～吧！！"
+  },
+  "D00005": {
+    "message": "Yun Tianhe: ... No~ way!!",
+    "description": "Script: M01.csb (#5/369) | Prev: 云天河：（爹说只要有这机关，其他人绝对不会闯到洞里。） | Next: 云天河：刚才闯进来的那只，难不成就是爹说过的“妖怪”？……“猪妖”？"
+  },
+  "D00006": {
+    "message": "Yun Tianhe: That thing that barged in earlier, could it be what Father called a 'yaoguai'? ...Is that a 'pig fiend'?",
+    "description": "Script: M01.csb (#6/369) | Prev: 云天河：……不～会～吧！！ | Next: 云天河：所以才会开机关？！"
+  },
+  "D00007": {
+    "message": "Yun Tianhe: So that's why the mechanism opened?!",
+    "description": "Script: M01.csb (#7/369) | Prev: 云天河：刚才闯进来的那只，难不成就是爹说过的“妖怪”？……“猪妖”？ | Next: 云天河：糟了、糟了！<colour red=255 green=187 blue=0 alpha=255>猪妖"
+  },
+  "D00008": {
+    "message": "Yun Tianhe: Oh no, oh no!<colour red=255 green=187 blue=0 alpha=255> A pig fiend has broken into the Stone Sink Cave,</colour><dc0> if Father finds out, I'm done for! How could this happen?!</dc0>",
+    "description": "Script: M01.csb (#8/369) | Prev: 云天河：所以才会开机关？！ | Next: 云天河：死猪妖，看我饶不了你！把你抓来烤上十遍八遍！！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00009": {
+    "message": "Yun Tianhe: Damn pig fiend, I won't let you off! I'll catch you and roast you dozen times over!!",
+    "description": "Script: M01.csb (#9/369) | Prev: 云天河：糟了、糟了！<colour red=255 green=187 blue=0 alpha=255>猪妖 | Next: 云天河：……可是，又没见过妖怪，不知道打不打得过……"
+  },
+  "D00010": {
+    "message": "Yun Tianhe: ... But... I've never seen a yaoguai before, I don't know if I can fight it...",
+    "description": "Script: M01.csb (#10/369) | Prev: 云天河：死猪妖，看我饶不了你！把你抓来烤上十遍八遍！！ | Next: 云天河：不行！打不过也要打，妖怪厉不厉害不知道，但爹生起气来我可是知道的。"
+  },
+  "D00011": {
+    "message": "Yun Tianhe: No! Even if I can't win, I have to fight. I don't know if yaoguais are powerful, but I know how angry Father gets.",
+    "description": "Script: M01.csb (#11/369) | Prev: 云天河：……可是，又没见过妖怪，不知道打不打得过…… | Next: 云天河：死猪妖，快给我出来呀！"
+  },
+  "D00012": {
+    "message": "Yun Tianhe: Damn pig fiend, come out right now!",
+    "description": "Script: M01.csb (#12/369) | Prev: 云天河：不行！打不过也要打，妖怪厉不厉害不知道，但爹生起气来我可是知道的。 | Next: 云天河：（……不太妙！越往里走地面的土越少，都看不清猪妖的脚印了——）"
+  },
+  "D00013": {
+    "message": "Yun Tianhe: (...Not good! The further in I go, the less soil on the ground, and I can barely see the pig fiend's footprints-)",
+    "description": "Script: M01.csb (#13/369) | Prev: 云天河：死猪妖，快给我出来呀！ | Next: 云天河：（咦？！）"
+  },
+  "D00014": {
+    "message": "Yun Tianhe: (Huh?!)",
+    "description": "Script: M01.csb (#14/369) | Prev: 云天河：（……不太妙！越往里走地面的土越少，都看不清猪妖的脚印了——） | Next: 云天河：（在那边！！死猪妖！看你往哪跑！）"
+  },
+  "D00015": {
+    "message": "Yun Tianhe: (Over there!! Damn pig fiend! See where you run!)",
+    "description": "Script: M01.csb (#15/369) | Prev: 云天河：（咦？！） | Next: ？？：啊！！谁这么卑鄙，居然放冷箭！"
+  },
+  "D00016": {
+    "message": "???: Ah!! Who's so despicable, firing a sneak arrow!",
+    "description": "Script: M01.csb (#16/369) | Prev: 云天河：（在那边！！死猪妖！看你往哪跑！） | Next: 云天河：（那是……）"
+  },
+  "D00017": {
+    "message": "Yun Tianhe: (That's...)",
+    "description": "Script: M01.csb (#17/369) | Prev: ？？：啊！！谁这么卑鄙，居然放冷箭！ | Next: ？？：咦？！——喂喂喂，到底有没有常识啊，把剑当箭射！"
+  },
+  "D00018": {
+    "message": "??: Huh?!-Hey hey hey, do you have any common sense, shooting a sword like an arrow!",
+    "description": "Script: M01.csb (#18/369) | Prev: 云天河：（那是……） | Next: ？？：可恶——！"
+  },
+  "D00019": {
+    "message": "??: Damn-!",
+    "description": "Script: M01.csb (#19/369) | Prev: ？？：咦？！——喂喂喂，到底有没有常识啊，把剑当箭射！ | Next: 少女：我说，你谁啊？难道是住在这里的山顶野人？居然趁别人不注意偷袭！阴～险～！！"
+  },
+  "D00020": {
+    "message": "Young Girl: Hey, who are you? A mountain barbarian living here? Sneak attacking when others aren't looking! How underhanded!!",
+    "description": "Script: M01.csb (#20/369) | Prev: ？？：可恶——！ | Next: 云天河：…………你……不是吧？怎么还会说人话？"
+  },
+  "D00021": {
+    "message": "Yun Tianhe: ...... You... no way? How can you still speak human language?",
+    "description": "Script: M01.csb (#21/369) | Prev: 少女：我说，你谁啊？难道是住在这里的山顶野人？居然趁别人不注意偷袭！阴～险～！！ | Next: 少女：这可奇怪了～你还不是一样站在这里同我说话？还是说～你是野猴子变的妖怪？"
+  },
+  "D00022": {
+    "message": "Young Girl: How strange~ Aren't you standing here talking to me too? Or are you~ a monster transformed from a wild monkey?",
+    "description": "Script: M01.csb (#22/369) | Prev: 云天河：…………你……不是吧？怎么还会说人话？ | Next: 云天河：你才是妖怪！我不饶你——"
+  },
+  "D00023": {
+    "message": "Yun Tianhe: You're the monster! I won't spare you-",
+    "description": "Script: M01.csb (#23/369) | Prev: 少女：这可奇怪了～你还不是一样站在这里同我说话？还是说～你是野猴子变的妖怪？ | Next: 少女：喂，你、你别靠过来啊！"
+  },
+  "D00024": {
+    "message": "Young Girl: Hey, you, don't come any closer!",
+    "description": "Script: M01.csb (#24/369) | Prev: 云天河：你才是妖怪！我不饶你—— | Next: 少女：哼～比蛮力我可拼不过你，姑娘我有要事在身，不奉陪了！"
+  },
+  "D00025": {
+    "message": "Young Girl: Hmph~ I can't match your brute strength. This lady has important business-I'm not sticking around!",
+    "description": "Script: M01.csb (#25/369) | Prev: 少女：喂，你、你别靠过来啊！ | Next: 少女：看招～烟雨夺魂！"
+  },
+  "D00026": {
+    "message": "Young Girl: Take this~Misty Rain!",
+    "description": "Script: M01.csb (#26/369) | Prev: 少女：哼～比蛮力我可拼不过你，姑娘我有要事在身，不奉陪了！ | Next: 云天河：……呛死人了！！"
+  },
+  "D00027": {
+    "message": "Yun Tianhe: ...it's choking me!!",
+    "description": "Script: M01.csb (#27/369) | Prev: 少女：看招～烟雨夺魂！ | Next: 云天河：糟糕，被它逃了……"
+  },
+  "D00028": {
+    "message": "Yun Tianhe: Darn, it got away...",
+    "description": "Script: M01.csb (#28/369) | Prev: 云天河：……呛死人了！！ | Next: 云天河：（这支剑……奇怪～怎么还会发光？……那我以后夜里不是都不用点灯了？）"
+  },
+  "D00029": {
+    "message": "Yun Tianhe: (This sword... Weird~ why is it still glowing?... Does that mean I won't need a light at night anymore?)",
+    "description": "Script: M01.csb (#29/369) | Prev: 云天河：糟糕，被它逃了…… | Next: 云天河：（啊！光又消失了？……）"
+  },
+  "D00030": {
+    "message": "Yun Tianhe: (Ah! The light disappeared again?...)",
+    "description": "Script: M01.csb (#30/369) | Prev: 云天河：（这支剑……奇怪～怎么还会发光？……那我以后夜里不是都不用点灯了？） | Next: 云天河：（死猪妖不但会变人形、会说人话，还使出奇怪的妖法，按爹说的，道行已经挺高了……）"
+  },
+  "D00031": {
+    "message": "Yun Tianhe: (Dead pig fiend not only has human form, speaks human language, but uses strange demon arts. According to Father, its cultivation is quite high...)",
+    "description": "Script: M01.csb (#31/369) | Prev: 云天河：（啊！光又消失了？……） | Next: 云天河：（……不怕，就算弓箭对付不了它，还有爹教我的剑术，好在木剑我也一直带在身边～那猪妖绝对逃不掉！）"
+  },
+  "D00032": {
+    "message": "Yun Tianhe: (...Not afraid, even if arrows can't deal with it, there's still the sword techniques Father taught me. Good thing I've always kept the wooden sword with me~ That pig fiend definitely won't escape!)",
+    "description": "Script: M01.csb (#32/369) | Prev: 云天河：（死猪妖不但会变人形、会说人话，还使出奇怪的妖法，按爹说的，道行已经挺高了……） | Next: 云天河：（整个石沉溪洞都跑遍了，也没瞧见那只猪妖，难不成逃到洞外去了？）"
+  },
+  "D00033": {
+    "message": "Yun Tianhe: (Searched the entire Stone Sink Cave, didn't see that pig fiend, could it have escaped outside the cave?)",
+    "description": "Script: M01.csb (#33/369) | Prev: 云天河：（……不怕，就算弓箭对付不了它，还有爹教我的剑术，好在木剑我也一直带在身边～那猪妖绝对逃不掉！） | Next: 云天河：（呼～但愿爹在阴间偶尔打打瞌睡，没瞧见这里发生的事，不然我可惨了。）"
+  },
+  "D00034": {
+    "message": "Yun Tianhe: (Whew~ I hope Father dozes off occasionally in the Netherworld and didn't see what happened here, or I'm in trouble.)",
+    "description": "Script: M01.csb (#34/369) | Prev: 云天河：（整个石沉溪洞都跑遍了，也没瞧见那只猪妖，难不成逃到洞外去了？） | Next: 云天河：（爹说他和娘葬在洞中，连我都不清楚在哪，他总是神神秘秘的——）"
+  },
+  "D00035": {
+    "message": "Yun Tianhe: (My Father said he and Mother are buried in the cave, even I don't know exactly where; he's always been so mysterious-)",
+    "description": "Script: M01.csb (#35/369) | Prev: 云天河：（呼～但愿爹在阴间偶尔打打瞌睡，没瞧见这里发生的事，不然我可惨了。） | Next: 云天河：（石沉溪洞……爹……）"
+  },
+  "D00036": {
+    "message": "Yun Tianhe: (Stone Sink Cave... Father...)",
+    "description": "Script: M01.csb (#36/369) | Prev: 云天河：（爹说他和娘葬在洞中，连我都不清楚在哪，他总是神神秘秘的——） | Next: 云天河：……唉……"
+  },
+  "D00037": {
+    "message": "Yun Tianhe: ... Sigh...",
+    "description": "Script: M01.csb (#37/369) | Prev: 云天河：（石沉溪洞……爹……） | Next: 云天河：……我命在我也，不在于天……似懂非懂，有点难懂……还是别懂了……"
+  },
+  "D00038": {
+    "message": "Yun Tianhe: ... My fate lies with me, not with heaven... I sort of get it, but it's hard to understand... better not to understand...",
+    "description": "Script: M01.csb (#38/369) | Prev: 云天河：……唉…… | Next: 少女：啊！！怎么、你比我先到？！"
+  },
+  "D00039": {
+    "message": "Young Girl: Ah!! How, how did you get here before me?!",
+    "description": "Script: M01.csb (#39/369) | Prev: 云天河：……我命在我也，不在于天……似懂非懂，有点难懂……还是别懂了…… | Next: 云天河：来的正好，看你这回往哪逃！"
+  },
+  "D00040": {
+    "message": "Yun Tianhe: Perfect timing, see where you'll run this time!",
+    "description": "Script: M01.csb (#40/369) | Prev: 少女：啊！！怎么、你比我先到？！ | Next: 少女：烟雨夺——咦？！"
+  },
+  "D00041": {
+    "message": "Young Girl: Misty Ra-Huh?!",
+    "description": "Script: M01.csb (#41/369) | Prev: 云天河：来的正好，看你这回往哪逃！ | Next: 少女：不可能！我明明记得还剩一个！！"
+  },
+  "D00042": {
+    "message": "Young Girl: Impossible! I clearly remember there was one left!!",
+    "description": "Script: M01.csb (#42/369) | Prev: 少女：烟雨夺——咦？！ | Next: 云天河：死猪妖，别想再用古怪的妖法！今天的晚饭已经决定！就是你了！"
+  },
+  "D00043": {
+    "message": "Yun Tianhe: Damn pig fiend, don't think you can use your weird demon arts again! Tonight's dinner is decided! It's you!",
+    "description": "Script: M01.csb (#43/369) | Prev: 少女：不可能！我明明记得还剩一个！！ | Next: 云天河：怎么会……"
+  },
+  "D00044": {
+    "message": "Yun Tianhe: How could...",
+    "description": "Script: M01.csb (#44/369) | Prev: 云天河：死猪妖，别想再用古怪的妖法！今天的晚饭已经决定！就是你了！ | Next: 云天河：这把剑……"
+  },
+  "D00045": {
+    "message": "Yun Tianhe: This sword...",
+    "description": "Script: M01.csb (#45/369) | Prev: 云天河：怎么会…… | Next: 少女：可恶！还好我闪得快！真想要我的命吗？！"
+  },
+  "D00046": {
+    "message": "Young Girl: Damn it! Good thing I dodged fast! Did you really want to kill me?!",
+    "description": "Script: M01.csb (#46/369) | Prev: 云天河：这把剑…… | Next: 少女：你到底是哪里来的野人啊！带着一把怪剑，还会自己飞来飞去！"
+  },
+  "D00047": {
+    "message": "Young Girl: Where on earth did you come from, you barbarian! Carrying a strange sword that flies around by itself!",
+    "description": "Script: M01.csb (#47/369) | Prev: 少女：可恶！还好我闪得快！真想要我的命吗？！ | Next: 云天河：我、我也不知道，以前从来没有这样过……"
+  },
+  "D00048": {
+    "message": "Yun Tianhe: I, I don't know either, never happened before...",
+    "description": "Script: M01.csb (#48/369) | Prev: 少女：你到底是哪里来的野人啊！带着一把怪剑，还会自己飞来飞去！ | Next: 云天河：又是发光，又是自己飞回来……"
+  },
+  "D00049": {
+    "message": "Yun Tianhe: Glowing, flying back on its own...",
+    "description": "Script: M01.csb (#49/369) | Prev: 云天河：我、我也不知道，以前从来没有这样过…… | Next: 少女：你刚才说我什么？你说的最后一句！"
+  },
+  "D00050": {
+    "message": "Young Girl: What did you just say about me? The last thing you said!",
+    "description": "Script: M01.csb (#50/369) | Prev: 云天河：又是发光，又是自己飞回来…… | Next: 云天河：你是我的晚饭！"
+  },
+  "D00051": {
+    "message": "Yun Tianhe: You're my dinner!",
+    "description": "Script: M01.csb (#51/369) | Prev: 少女：你刚才说我什么？你说的最后一句！ | Next: 少女：不对，是你说的倒数第二句！"
+  },
+  "D00052": {
+    "message": "Young Girl: No, it's the second-to-last sentence you said!",
+    "description": "Script: M01.csb (#52/369) | Prev: 云天河：你是我的晚饭！ | Next: 云天河：你是猪妖！"
+  },
+  "D00053": {
+    "message": "Yun Tianhe: You're a pig fiend!",
+    "description": "Script: M01.csb (#53/369) | Prev: 少女：不对，是你说的倒数第二句！ | Next: 少女：你你你——！！洗干净你的耳朵听好了，本姑娘“韩菱纱”，好歹也算一个如花似玉的少女，几时成了你嘴里的“猪腰"
+  },
+  "D00054": {
+    "message": "Young Girl: You, you, you-!! Listen carefully with clean ears! This young lady has a name 'Han Lingsha'. I am a blooming and jade-like maiden no less. When did I become the 'pig thing' or 'pig wing' in your mouth!",
+    "description": "Script: M01.csb (#54/369) | Prev: 云天河：你是猪妖！ | Next: 云天河：少、女？"
+  },
+  "D00055": {
+    "message": "Yun Tianhe: Young, lady?",
+    "description": "Script: M01.csb (#55/369) | Prev: 少女：你你你——！！洗干净你的耳朵听好了，本姑娘“韩菱纱”，好歹也算一个如花似玉的少女，几时成了你嘴里的“猪腰 | Next: 韩菱纱：而且还说我是你的晚饭，下流淫贼！你想对我做什么？！"
+  },
+  "D00056": {
+    "message": "Han Lingsha: And you even said I was your dinner, you lecherous scoundrel! What do you want to do to me?!",
+    "description": "Script: M01.csb (#56/369) | Prev: 云天河：少、女？ | Next: 云天河：你……是女人？爹说过的那种？"
+  },
+  "D00057": {
+    "message": "Yun Tianhe: You... are a woman? The kind Father talked about?",
+    "description": "Script: M01.csb (#57/369) | Prev: 韩菱纱：而且还说我是你的晚饭，下流淫贼！你想对我做什么？！ | Next: 韩菱纱：越说越过份！你倒是说说我哪点不像女人！"
+  },
+  "D00058": {
+    "message": "Han Lingsha: You're going too far! Tell me, what part of me isn't like a woman!",
+    "description": "Script: M01.csb (#58/369) | Prev: 云天河：你……是女人？爹说过的那种？ | Next: 云天河：……是女人，那就不是猪妖啰……"
+  },
+  "D00059": {
+    "message": "Yun Tianhe: ... a woman, not a pig fiend then...",
+    "description": "Script: M01.csb (#59/369) | Prev: 韩菱纱：越说越过份！你倒是说说我哪点不像女人！ | Next: 韩菱纱：（……骗、骗人的吧？这人到底是从哪冒出来的呆子，好像连女人也没见过，看起来又不像假的……）"
+  },
+  "D00060": {
+    "message": "Han Lingsha: (...No way, is this for real? Where did this clueless fool come from? He acts like he's never even seen a woman before, and it doesn't seem fake...)",
+    "description": "Script: M01.csb (#60/369) | Prev: 云天河：……是女人，那就不是猪妖啰…… | Next: 山猪：…………"
+  },
+  "D00061": {
+    "message": "Wild Boar: ............",
+    "description": "Script: M01.csb (#61/369) | Prev: 韩菱纱：（……骗、骗人的吧？这人到底是从哪冒出来的呆子，好像连女人也没见过，看起来又不像假的……） | Next: 云天河：…………"
+  },
+  "D00062": {
+    "message": "Yun Tianhe: ......",
+    "description": "Script: M01.csb (#62/369) | Prev: 山猪：………… | Next: 云天河：山、山猪…………"
+  },
+  "D00063": {
+    "message": "Yun Tianhe: Boar...the boar?...",
+    "description": "Script: M01.csb (#63/369) | Prev: 云天河：………… | Next: 韩菱纱：…………"
+  },
+  "D00064": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: M01.csb (#64/369) | Prev: 云天河：山、山猪………… | Next: 韩菱纱：哦～我明白了，你追着山猪进山洞，后来遇上我，所以就弄错了，对不对？"
+  },
+  "D00065": {
+    "message": "Han Lingsha: Oh~ I get it. You chased the boar into the cave, then met me, so you got confused, right?",
+    "description": "Script: M01.csb (#65/369) | Prev: 韩菱纱：………… | Next: 云天河：我弄错了？……好、好像是……"
+  },
+  "D00066": {
+    "message": "Yun Tianhe: I got it wrong?... Oh, seems like I did...",
+    "description": "Script: M01.csb (#66/369) | Prev: 韩菱纱：哦～我明白了，你追着山猪进山洞，后来遇上我，所以就弄错了，对不对？ | Next: 云天河：(奇怪……她不是猪妖，那门的机关是哪只猪打开的？！)"
+  },
+  "D00067": {
+    "message": "Yun Tianhe: (Strange... she's not a pig fiend, so which pig opened the door mechanism?!)",
+    "description": "Script: M01.csb (#67/369) | Prev: 云天河：我弄错了？……好、好像是…… | Next: 云天河：你，刚才有没有受伤？"
+  },
+  "D00068": {
+    "message": "Yun Tianhe: You, were you hurt just now?",
+    "description": "Script: M01.csb (#68/369) | Prev: 云天河：(奇怪……她不是猪妖，那门的机关是哪只猪打开的？！) | Next: 韩菱纱：哼，可算想起来了，还不过来扶我一把，闪得太急，脚都扭到了。"
+  },
+  "D00069": {
+    "message": "Han Lingsha: Hmph, finally remembered. Come over and give me a hand up. I dodged too quickly and twisted my ankle.",
+    "description": "Script: M01.csb (#69/369) | Prev: 云天河：你，刚才有没有受伤？ | Next: 云天河：扶你？"
+  },
+  "D00070": {
+    "message": "Yun Tianhe: Give you a hand?",
+    "description": "Script: M01.csb (#70/369) | Prev: 韩菱纱：哼，可算想起来了，还不过来扶我一把，闪得太急，脚都扭到了。 | Next: 云天河：那不行！我爹说过，男女授受不亲，不能乱摸的。"
+  },
+  "D00071": {
+    "message": "Yun Tianhe: That won't do! My father said, men and women should not touch each other casually.",
+    "description": "Script: M01.csb (#71/369) | Prev: 云天河：扶你？ | Next: 韩菱纱：你！想得美！谁让你摸了，是扶、扶我一下！"
+  },
+  "D00072": {
+    "message": "Han Lingsha: You! Dream on! Who said you could touch me? It's to give a hand, to help me up!",
+    "description": "Script: M01.csb (#72/369) | Prev: 云天河：那不行！我爹说过，男女授受不亲，不能乱摸的。 | Next: 云天河：好吧，我这可是为了帮你……"
+  },
+  "D00073": {
+    "message": "Yun Tianhe: Alright, I'm doing this to help you...",
+    "description": "Script: M01.csb (#73/369) | Prev: 韩菱纱：你！想得美！谁让你摸了，是扶、扶我一下！ | Next: 韩菱纱：哼～谢啦。"
+  },
+  "D00074": {
+    "message": "Han Lingsha: Hmph~ Thanks.",
+    "description": "Script: M01.csb (#74/369) | Prev: 云天河：好吧，我这可是为了帮你…… | Next: 韩菱纱：我说，看你这样，好像完全没见过什么世面，连女人都没见过，应该也不是山脚下村子里的人吧？"
+  },
+  "D00075": {
+    "message": "Han Lingsha: I say, looking at you, it seems you've never seen much of the world, not even women. You probably aren't from the village at the foot of the mountain either, right?",
+    "description": "Script: M01.csb (#75/369) | Prev: 韩菱纱：哼～谢啦。 | Next: 云天河：我一直住在山上。"
+  },
+  "D00076": {
+    "message": "Yun Tianhe: I've always lived in the mountains.",
+    "description": "Script: M01.csb (#76/369) | Prev: 韩菱纱：我说，看你这样，好像完全没见过什么世面，连女人都没见过，应该也不是山脚下村子里的人吧？ | Next: 韩菱纱：难怪从没见过女孩子～真不知道你爹怎么和你说的！"
+  },
+  "D00077": {
+    "message": "Han Lingsha: No wonder you've never seen a girl before~ I really don't know what your father told you!",
+    "description": "Script: M01.csb (#77/369) | Prev: 云天河：我一直住在山上。 | Next: 云天河：说什么？"
+  },
+  "D00078": {
+    "message": "Yun Tianhe: Told what?",
+    "description": "Script: M01.csb (#78/369) | Prev: 韩菱纱：难怪从没见过女孩子～真不知道你爹怎么和你说的！ | Next: 韩菱纱：说“男女授受不亲”之类的啊。"
+  },
+  "D00079": {
+    "message": "Han Lingsha: Something like 'men and women not touching each other'.",
+    "description": "Script: M01.csb (#79/369) | Prev: 云天河：说什么？ | Next: 云天河：他、我爹说，女孩子的胸和男孩子的不一样，软软的，不可以随便乱摸。"
+  },
+  "D00080": {
+    "message": "Yun Tianhe: Well, my father said, a girl's chest is different from a boy's, soft, we can't just touch it casually.",
+    "description": "Script: M01.csb (#80/369) | Prev: 韩菱纱：说“男女授受不亲”之类的啊。 | Next: 韩菱纱：你！淫贼啊！原以为你爹是个儒酸文人，竟然教出你这种傻瓜，没想到也是个胡言乱语之徒。"
+  },
+  "D00081": {
+    "message": "Han Lingsha: You! Lecher! I thought your father was a pedantic scholar, raising a fool like you, but it turns out he's also a raving lunatic.",
+    "description": "Script: M01.csb (#81/369) | Prev: 云天河：他、我爹说，女孩子的胸和男孩子的不一样，软软的，不可以随便乱摸。 | Next: 云天河：住口！虽然我听不太懂你在说什么，不过不许说我爹的坏话，他是天底下最厉害的人！"
+  },
+  "D00082": {
+    "message": "Yun Tianhe: Shut up! I don't really understand what you're saying, but don't speak ill of Father; he's the most amazing person in the world!",
+    "description": "Script: M01.csb (#82/369) | Prev: 韩菱纱：你！淫贼啊！原以为你爹是个儒酸文人，竟然教出你这种傻瓜，没想到也是个胡言乱语之徒。 | Next: 韩菱纱：好了好了～别气，算我讲错总行了吧？"
+  },
+  "D00083": {
+    "message": "Han Lingsha: Alright, alright~ Don't be mad, I admit I am wrong, okay?",
+    "description": "Script: M01.csb (#83/369) | Prev: 云天河：住口！虽然我听不太懂你在说什么，不过不许说我爹的坏话，他是天底下最厉害的人！ | Next: 韩菱纱：你一直说这个山洞叫“石沉溪洞”，是不是知道这里的秘密？告诉我好不好？"
+  },
+  "D00084": {
+    "message": "Han Lingsha: You always call this cave 'Stone Sink Cave'. Do you know its secret? Tell me, please?",
+    "description": "Script: M01.csb (#84/369) | Prev: 韩菱纱：好了好了～别气，算我讲错总行了吧？ | Next: 云天河：你是故意闯进来的？我爹说过，不能让别人进到石沉溪洞。"
+  },
+  "D00085": {
+    "message": "Yun Tianhe: Did you break in on purpose? Father said not to let anyone into Stone Sink Cave.",
+    "description": "Script: M01.csb (#85/369) | Prev: 韩菱纱：你一直说这个山洞叫“石沉溪洞”，是不是知道这里的秘密？告诉我好不好？ | Next: 云天河：看来猪没开机关，是你把机关打开闯进来的，你到底想干什么？！"
+  },
+  "D00086": {
+    "message": "Yun Tianhe: Looks like the pig didn't trigger the mechanism. You opened it and barged in. What exactly do you want?!",
+    "description": "Script: M01.csb (#86/369) | Prev: 云天河：你是故意闯进来的？我爹说过，不能让别人进到石沉溪洞。 | Next: 韩菱纱：我……"
+  },
+  "D00087": {
+    "message": "Han Lingsha: I...",
+    "description": "Script: M01.csb (#87/369) | Prev: 云天河：看来猪没开机关，是你把机关打开闯进来的，你到底想干什么？！ | Next: 云天河：（嗯？！有杀气！）"
+  },
+  "D00088": {
+    "message": "Yun Tianhe: (Hmm?! Killing intent!)",
+    "description": "Script: M01.csb (#88/369) | Prev: 韩菱纱：我…… | Next: 云天河：（难道…………这女的要杀我？！）"
+  },
+  "D00089": {
+    "message": "Yun Tianhe: (Could it be... this woman wants to kill me?!)",
+    "description": "Script: M01.csb (#89/369) | Prev: 云天河：（嗯？！有杀气！） | Next: 韩菱纱：喂喂喂～怎么说的好好的，你翻脸跟翻书一样？"
+  },
+  "D00090": {
+    "message": "Han Lingsha: Hey hey hey~ How come you're suddenly turning on me like flipping a page in a book?",
+    "description": "Script: M01.csb (#90/369) | Prev: 云天河：（难道…………这女的要杀我？！） | Next: 韩菱纱：洞口那里又没写不让人进，我哪知道呀，你说对不对？"
+  },
+  "D00091": {
+    "message": "Han Lingsha: There was no sign at the cave entrance saying we couldn't enter, so how was I supposed to know? Right?",
+    "description": "Script: M01.csb (#91/369) | Prev: 韩菱纱：喂喂喂～怎么说的好好的，你翻脸跟翻书一样？ | Next: 云天河：话不能这么说吧……你、你到底想怎样？"
+  },
+  "D00092": {
+    "message": "Yun Tianhe: Can't say that... You, what exactly do you want?",
+    "description": "Script: M01.csb (#92/369) | Prev: 韩菱纱：洞口那里又没写不让人进，我哪知道呀，你说对不对？ | Next: 韩菱纱：这样好了，我告诉你我来这儿的原因，你就说出你知道的秘密好不好？"
+  },
+  "D00093": {
+    "message": "Han Lingsha: How about this, I'll tell you why I'm here, and you tell me the secret you know, okay?",
+    "description": "Script: M01.csb (#93/369) | Prev: 云天河：话不能这么说吧……你、你到底想怎样？ | Next: 韩菱纱：这就扯平了，谁也不吃亏～"
+  },
+  "D00094": {
+    "message": "Han Lingsha: That evens things out, no one loses~",
+    "description": "Script: M01.csb (#94/369) | Prev: 韩菱纱：这样好了，我告诉你我来这儿的原因，你就说出你知道的秘密好不好？ | Next: 云天河：我——"
+  },
+  "D00095": {
+    "message": "Yun Tianhe: I-",
+    "description": "Script: M01.csb (#95/369) | Prev: 韩菱纱：这就扯平了，谁也不吃亏～ | Next: ？？：嘘为云雨，嘻为雷霆。通天彻地，出幽入明，千变万化，何者非我！"
+  },
+  "D00096": {
+    "message": "???: A whisper becomes cloud and rain, a laugh becomes thunder. Piercing heaven and earth, emerging from darkness into light, ever-changing-what is not me!",
+    "description": "Script: M01.csb (#96/369) | Prev: 云天河：我—— | Next: 韩菱纱：呀！这、这是什么？！鬼吗？"
+  },
+  "D00097": {
+    "message": "Han Lingsha: Yikes! Wh-what is this?! A ghost?",
+    "description": "Script: M01.csb (#97/369) | Prev: ？？：嘘为云雨，嘻为雷霆。通天彻地，出幽入明，千变万化，何者非我！ | Next: 云天河：……不知道，难道杀气是他发出的？"
+  },
+  "D00098": {
+    "message": "Yun Tianhe: ... I don't know, could the killing intent be coming from him?",
+    "description": "Script: M01.csb (#98/369) | Prev: 韩菱纱：呀！这、这是什么？！鬼吗？ | Next: 韩菱纱：我、我看他好像很凶，我们先跑吧！"
+  },
+  "D00099": {
+    "message": "Han Lingsha: I-I think he looks really fierce, let's run first!",
+    "description": "Script: M01.csb (#99/369) | Prev: 云天河：……不知道，难道杀气是他发出的？ | Next: 云天河：为什么要跑？我爹凶起来比他凶多了。"
+  },
+  "D00100": {
+    "message": "Yun Tianhe: Why run? My Father gets fiercer than him when he's angry.",
+    "description": "Script: M01.csb (#100/369) | Prev: 韩菱纱：我、我看他好像很凶，我们先跑吧！ | Next: ？？：吾乃魁召，奉主人之命镇守此地，凡擅自闯入者，令其立毙当场！"
+  },
+  "D00101": {
+    "message": "??: I am Kuizhao, ordered by my master to guard this place. Any who trespass shall be slain on the spot!",
+    "description": "Script: M01.csb (#101/369) | Prev: 云天河：为什么要跑？我爹凶起来比他凶多了。 | Next: 韩菱纱：立毙当场？！山顶野人，小心啦！"
+  },
+  "D00102": {
+    "message": "Han Lingsha: Slain on the spot?! Mountain barbarian, be careful!",
+    "description": "Script: M01.csb (#102/369) | Prev: ？？：吾乃魁召，奉主人之命镇守此地，凡擅自闯入者，令其立毙当场！ | Next: 韩菱纱：不行！这样砍上几百年也伤不了他！只好用那一招了，死马当活马医……"
+  },
+  "D00103": {
+    "message": "Han Lingsha: No good! Chopping like this for centuries won't harm him! Have to use that move, as a desperate gamble...",
+    "description": "Script: M01.csb (#103/369) | Prev: 韩菱纱：立毙当场？！山顶野人，小心啦！ | Next: 韩菱纱：喂，你静下心来听我念咒，<colour red=255 green=187 blue=0 alpha="
+  },
+  "D00104": {
+    "message": "Han Lingsha: Hey, calm down and listen to me chant the spell,<colour red=255 green=187 blue=0 alpha=255> let's use immortal arts together to deal with him!</colour>",
+    "description": "Script: M01.csb (#104/369) | Prev: 韩菱纱：不行！这样砍上几百年也伤不了他！只好用那一招了，死马当活马医…… | Next: 云天河：什么仙术？我不会啊！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00105": {
+    "message": "Yun Tianhe: What immortal arts? I don't know any!",
+    "description": "Script: M01.csb (#105/369) | Prev: 韩菱纱：喂，你静下心来听我念咒，<colour red=255 green=187 blue=0 alpha= | Next: 韩菱纱：呆子～所以才让你静下心来听我念，临阵磨枪，总比等死强！"
+  },
+  "D00106": {
+    "message": "Han Lingsha: Silly~ That's why I want you to calm down and listen to me recite. Sharpening your spear in front of battle is better than waiting to die!",
+    "description": "Script: M01.csb (#106/369) | Prev: 云天河：什么仙术？我不会啊！ | Next: 韩菱纱：道贯三才为一气耳，天以气而运行，地以气而发生，阴阳以气而惨舒，风雷以气而动荡，人身以气而呼吸，道法以气"
+  },
+  "D00107": {
+    "message": "Han Lingsha: The Dao permeates the three powers-heaven, earth, and humanity-as one Qi. Heaven moves by Qi, earth generates by Qi, yin and yang contract and expand by Qi, wind and thunder surge by Qi, the human body breathes by Qi, and Taoist arts connect by Qi.",
+    "description": "Script: M01.csb (#107/369) | Prev: 韩菱纱：呆子～所以才让你静下心来听我念，临阵磨枪，总比等死强！ | Next: 云天河：你、你念慢一点，太快了我记不下来！"
+  },
+  "D00108": {
+    "message": "Yun Tianhe: Y-you, say it slower, too fast, I can't remember!",
+    "description": "Script: M01.csb (#108/369) | Prev: 韩菱纱：道贯三才为一气耳，天以气而运行，地以气而发生，阴阳以气而惨舒，风雷以气而动荡，人身以气而呼吸，道法以气 | Next: 韩菱纱：水之润下，无孔不入；火之炎上，无物不焚；雷之肃敛，无坚不摧；风之肆拂，无阻不透；土之养化，无物不融！"
+  },
+  "D00109": {
+    "message": "Han Lingsha: Water moistens downward, seeping everywhere; fire blazes upward, burning all; thunder gathers sternly, crushing all hardness; wind sweeps freely, penetrating all barriers; earth nurtures and transforms, merging with all things!",
+    "description": "Script: M01.csb (#109/369) | Prev: 云天河：你、你念慢一点，太快了我记不下来！ | Next: 韩菱纱：唉，不是让你静下心来吗？不要这么乱七八糟好不好……"
+  },
+  "D00110": {
+    "message": "Han Lingsha: Sigh, didn't I tell you to calm down? Must you be such a mess...?",
+    "description": "Script: M01.csb (#110/369) | Prev: 韩菱纱：水之润下，无孔不入；火之炎上，无物不焚；雷之肃敛，无坚不摧；风之肆拂，无阻不透；土之养化，无物不融！ | Next: 韩菱纱：好了！我们尽全力打倒他！"
+  },
+  "D00111": {
+    "message": "Han Lingsha: Alright! Let's give it our all to defeat him!",
+    "description": "Script: M01.csb (#111/369) | Prev: 韩菱纱：唉，不是让你静下心来吗？不要这么乱七八糟好不好…… | Next: 韩菱纱：（……不行，太厉害了……我心愿还没了，怎么能死在这里……还是和来路不明的山顶野人一起……）"
+  },
+  "D00112": {
+    "message": "Han Lingsha: (...No, this is too much... I haven't fulfilled my wish yet, how can I die here... and with an unknown mountain barbarian here...)",
+    "description": "Script: M01.csb (#112/369) | Prev: 韩菱纱：好了！我们尽全力打倒他！ | Next: 云天河：厉害……我跟你拼了！看箭！"
+  },
+  "D00113": {
+    "message": "Yun Tianhe: Impressive... I'll fight you to the death! Take this arrow!",
+    "description": "Script: M01.csb (#113/369) | Prev: 韩菱纱：（……不行，太厉害了……我心愿还没了，怎么能死在这里……还是和来路不明的山顶野人一起……） | Next: 韩菱纱：你…………！"
+  },
+  "D00114": {
+    "message": "Han Lingsha: You...... !",
+    "description": "Script: M01.csb (#114/369) | Prev: 云天河：厉害……我跟你拼了！看箭！ | Next: 魁召：望舒……"
+  },
+  "D00115": {
+    "message": "Kuizhao: Wangshu...",
+    "description": "Script: M01.csb (#115/369) | Prev: 韩菱纱：你…………！ | Next: 魁召：原来是主人驾临。"
+  },
+  "D00116": {
+    "message": "Kuizhao: So it is Master who has arrived.",
+    "description": "Script: M01.csb (#116/369) | Prev: 魁召：望舒…… | Next: 云天河：啊！主人？！"
+  },
+  "D00117": {
+    "message": "Yun Tianhe: Ah! Master?!",
+    "description": "Script: M01.csb (#117/369) | Prev: 魁召：原来是主人驾临。 | Next: 魁召：无怪乎吾感应到“望舒之气”而醒觉，初时以为错认，故言行犯上，望主人恕罪。"
+  },
+  "D00118": {
+    "message": "Kuizhao: No wonder I sensed 'Wangshu' and awoke. At first I thought I was mistaken, hence my disrespectful words and actions. I beg my master's forgiveness.",
+    "description": "Script: M01.csb (#118/369) | Prev: 云天河：啊！主人？！ | Next: 魁召：魁召告退。"
+  },
+  "D00119": {
+    "message": "Kuizhao: Kuizhao takes my leave.",
+    "description": "Script: M01.csb (#119/369) | Prev: 魁召：无怪乎吾感应到“望舒之气”而醒觉，初时以为错认，故言行犯上，望主人恕罪。 | Next: 韩菱纱：……消失了？"
+  },
+  "D00120": {
+    "message": "Han Lingsha: ... Disappeared?",
+    "description": "Script: M01.csb (#120/369) | Prev: 魁召：魁召告退。 | Next: 云天河：呼～好险……"
+  },
+  "D00121": {
+    "message": "Yun Tianhe: Whew~ that was close...",
+    "description": "Script: M01.csb (#121/369) | Prev: 韩菱纱：……消失了？ | Next: 韩菱纱：……你好厉害～原来你早知道那个怪物害怕弓和……剑！"
+  },
+  "D00122": {
+    "message": "Han Lingsha: ... You're amazing~ So you already knew that monster was afraid of bows and... swords!",
+    "description": "Script: M01.csb (#122/369) | Prev: 云天河：呼～好险…… | Next: 云天河：它害不害怕我可不知道，反正用砍的打不赢，射死它不就得了？"
+  },
+  "D00123": {
+    "message": "Yun Tianhe: Whether it's scared or not, I don't know. Anyway, if you can't win by slashing, just shoot it dead, right?",
+    "description": "Script: M01.csb (#123/369) | Prev: 韩菱纱：……你好厉害～原来你早知道那个怪物害怕弓和……剑！ | Next: 韩菱纱：什么嘛……搞半天还是傻瓜一个，以为你多威风呢……"
+  },
+  "D00124": {
+    "message": "Han Lingsha: What the... after all that, you're still a fool. I thought you were so impressive...",
+    "description": "Script: M01.csb (#124/369) | Prev: 云天河：它害不害怕我可不知道，反正用砍的打不赢，射死它不就得了？ | Next: 云天河：什么？"
+  },
+  "D00125": {
+    "message": "Yun Tianhe: What?",
+    "description": "Script: M01.csb (#125/369) | Prev: 韩菱纱：什么嘛……搞半天还是傻瓜一个，以为你多威风呢…… | Next: 韩菱纱：没、没有啦，我是说这个山洞够古怪的，居然会有这种东西。"
+  },
+  "D00126": {
+    "message": "Han Lingsha: N-no, I mean this cave is strange enough to have something like this.",
+    "description": "Script: M01.csb (#126/369) | Prev: 云天河：什么？ | Next: 云天河：……"
+  },
+  "D00127": {
+    "message": "Yun Tianhe: ...",
+    "description": "Script: M01.csb (#127/369) | Prev: 韩菱纱：没、没有啦，我是说这个山洞够古怪的，居然会有这种东西。 | Next: 韩菱纱：喂，怎么了？好歹刚才那么威风，现在又变呆呆的，不会是吓傻了吧？"
+  },
+  "D00128": {
+    "message": "Han Lingsha: Hey, what's wrong? You were so impressive just now, now you're all dazed again, not scared silly, are you?",
+    "description": "Script: M01.csb (#128/369) | Prev: 云天河：…… | Next: 韩菱纱：<colour red=255 green=187 blue=0 alpha=255>……是密室？！<"
+  },
+  "D00129": {
+    "message": "Han Lingsha: <colour red=255 green=187 blue=0 alpha=255>...A secret chamber?!</colour>",
+    "description": "Script: M01.csb (#129/369) | Prev: 韩菱纱：喂，怎么了？好歹刚才那么威风，现在又变呆呆的，不会是吓傻了吧？ | Next: 韩菱纱：这地上的……好像是……道家的符咒！这么说来，刚才那个是用法力驱使的符灵？！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00130": {
+    "message": "Han Lingsha: This on the ground... looks like... a Taoist talisman! So, that earlier thing was a talisman spirit driven by magic?!",
+    "description": "Script: M01.csb (#130/369) | Prev: 韩菱纱：<colour red=255 green=187 blue=0 alpha=255>……是密室？！< | Next: 韩菱纱：太好了！我就知道剑仙的传说果然是真的！"
+  },
+  "D00131": {
+    "message": "Han Lingsha: Great! I knew the Sword Immortal legends were true!",
+    "description": "Script: M01.csb (#131/369) | Prev: 韩菱纱：这地上的……好像是……道家的符咒！这么说来，刚才那个是用法力驱使的符灵？！ | Next: 云天河：剑……仙？"
+  },
+  "D00132": {
+    "message": "Yun Tianhe: Sword... immortal?",
+    "description": "Script: M01.csb (#132/369) | Prev: 韩菱纱：太好了！我就知道剑仙的传说果然是真的！ | Next: 韩菱纱：是啊，就是仙人嘛，会很多法术，飞来飞去的那种～"
+  },
+  "D00133": {
+    "message": "Han Lingsha: Yes, they're immortals, know many spells, the kind that fly around~",
+    "description": "Script: M01.csb (#133/369) | Prev: 云天河：剑……仙？ | Next: 韩菱纱：你爹说不定也是剑仙的有缘之人，他不许别人进这个山洞，想必是担心泄露了剑仙的行踪吧？"
+  },
+  "D00134": {
+    "message": "Han Lingsha: Your father might also be someone destined to meet the Sword Immortal. He forbids others from entering this cave, probably worried about revealing the Sword Immortal's whereabouts, right?",
+    "description": "Script: M01.csb (#134/369) | Prev: 韩菱纱：是啊，就是仙人嘛，会很多法术，飞来飞去的那种～ | Next: 云天河：……这我不知道，爹可没交代过。"
+  },
+  "D00135": {
+    "message": "Yun Tianhe: ... I don't know about that, Father never mentioned it.",
+    "description": "Script: M01.csb (#135/369) | Prev: 韩菱纱：你爹说不定也是剑仙的有缘之人，他不许别人进这个山洞，想必是担心泄露了剑仙的行踪吧？ | Next: 韩菱纱：哎～一问三不知，真没劲！可我瞧你那支古怪的剑，也许就是剑仙之物呢。"
+  },
+  "D00136": {
+    "message": "Han Lingsha: Sigh~ You know nothing, how dull! But that strange sword of yours might be an immortal's artifact.",
+    "description": "Script: M01.csb (#136/369) | Prev: 云天河：……这我不知道，爹可没交代过。 | Next: 云天河：你怎么知道？连我爹都没交代过。"
+  },
+  "D00137": {
+    "message": "Yun Tianhe: How do you know? Even my father never told me.",
+    "description": "Script: M01.csb (#137/369) | Prev: 韩菱纱：哎～一问三不知，真没劲！可我瞧你那支古怪的剑，也许就是剑仙之物呢。 | Next: 韩菱纱：嘻嘻，傻瓜，不然刚才那些符灵干嘛怕它？"
+  },
+  "D00138": {
+    "message": "Han Lingsha: Hehe, silly, otherwise why were those talisman spirits afraid of it?",
+    "description": "Script: M01.csb (#138/369) | Prev: 云天河：你怎么知道？连我爹都没交代过。 | Next: 韩菱纱：再说一般的剑长不过三尺左右，这把剑却超出许多，最怪异的是，剑柄和剑身之间没有剑格，要怎么握啊？江湖规矩"
+  },
+  "D00139": {
+    "message": "Han Lingsha: Besides, ordinary swords are about three chi long at most, but this one is much longer. The strangest part is there's no guard between the hilt and the blade-how do you even hold it? By martial arts customs, decorative swords have tassels, while combat swords don't. If we say your sword is a 'combat sword', it doesn't quite fit...",
+    "description": "Script: M01.csb (#139/369) | Prev: 韩菱纱：嘻嘻，傻瓜，不然刚才那些符灵干嘛怕它？ | Next: 云天河：剑不是只分用来砍的和用来射的吗？"
+  },
+  "D00140": {
+    "message": "Yun Tianhe: Aren't swords only divided into ones for slashing and ones for shooting?",
+    "description": "Script: M01.csb (#140/369) | Prev: 韩菱纱：再说一般的剑长不过三尺左右，这把剑却超出许多，最怪异的是，剑柄和剑身之间没有剑格，要怎么握啊？江湖规矩 | Next: 韩菱纱：大～错～特～错！除了你这种山顶野人，谁会把剑拿来射！"
+  },
+  "D00141": {
+    "message": "Han Lingsha: Dead~ wrong! Except for a mountain barbarian like you, who would shoot with a sword!",
+    "description": "Script: M01.csb (#141/369) | Prev: 云天河：剑不是只分用来砍的和用来射的吗？ | Next: 韩菱纱：寻常剑以铁铜打造，再好一点也不过是乌金、玄铁，你这把倒是非金非玉，看不出质地。"
+  },
+  "D00142": {
+    "message": "Han Lingsha: Ordinary swords are made of iron or bronze, better ones from black gold or dark iron. Yours seems neither metal nor jade, can't tell the material.",
+    "description": "Script: M01.csb (#142/369) | Prev: 韩菱纱：大～错～特～错！除了你这种山顶野人，谁会把剑拿来射！ | Next: 云天河：那个……用来砍的剑不是用木头做的吗？"
+  },
+  "D00143": {
+    "message": "Yun Tianhe: That... Aren't swords for chopping made of wood?",
+    "description": "Script: M01.csb (#143/369) | Prev: 韩菱纱：寻常剑以铁铜打造，再好一点也不过是乌金、玄铁，你这把倒是非金非玉，看不出质地。 | Next: 韩菱纱：不一样不一样，那只是小孩子耍着玩的。"
+  },
+  "D00144": {
+    "message": "Han Lingsha: It's not the same, not the same. That's just child's play.",
+    "description": "Script: M01.csb (#144/369) | Prev: 云天河：那个……用来砍的剑不是用木头做的吗？ | Next: 韩菱纱：对了，这把剑叫什么名字啊？"
+  },
+  "D00145": {
+    "message": "Han Lingsha: Right, what's the name of this sword?",
+    "description": "Script: M01.csb (#145/369) | Prev: 韩菱纱：不一样不一样，那只是小孩子耍着玩的。 | Next: 云天河：哦，这我爹交代过～这是剑！"
+  },
+  "D00146": {
+    "message": "Yun Tianhe: Oh, my Father told me about this~ It-is-a Sword!",
+    "description": "Script: M01.csb (#146/369) | Prev: 韩菱纱：对了，这把剑叫什么名字啊？ | Next: 韩菱纱：你耍我呢？我也知道这是剑，我问它有没有名字。"
+  },
+  "D00147": {
+    "message": "Han Lingsha: Are you teasing me? I know it's a sword, I'm asking if it has a name.",
+    "description": "Script: M01.csb (#147/369) | Prev: 云天河：哦，这我爹交代过～这是剑！ | Next: 云天河：我说了，它的名字就叫“这是剑”。"
+  },
+  "D00148": {
+    "message": "Yun Tianhe: I said, its name is 'It-is-a Sword'.",
+    "description": "Script: M01.csb (#148/369) | Prev: 韩菱纱：你耍我呢？我也知道这是剑，我问它有没有名字。 | Next: 韩菱纱：嘻嘻，怎么可能～我看这把剑即便不是神兵，也算利器，哪会取这种蠢名字？"
+  },
+  "D00149": {
+    "message": "Han Lingsha: Hehe, as if~ Even if this sword isn't a divine weapon, it's still a fine blade. Who'd give it such a silly name?",
+    "description": "Script: M01.csb (#149/369) | Prev: 云天河：我说了，它的名字就叫“这是剑”。 | Next: 云天河：名字是爹亲口说的。"
+  },
+  "D00150": {
+    "message": "Yun Tianhe: The name was told to me by Father himself.",
+    "description": "Script: M01.csb (#150/369) | Prev: 韩菱纱：嘻嘻，怎么可能～我看这把剑即便不是神兵，也算利器，哪会取这种蠢名字？ | Next: 云天河：有一回我问他，既然木头做的剑叫“木剑”，那这把蓝色的剑又叫什么。"
+  },
+  "D00151": {
+    "message": "Yun Tianhe: Once I asked him, since a sword made of wood is called 'wooden sword', then what's this blue sword called.",
+    "description": "Script: M01.csb (#151/369) | Prev: 云天河：名字是爹亲口说的。 | Next: 云天河：爹那天心情好像不怎么好，脸上都不笑，就说名字有什么重要，今天你叫“云天河”，明天也可以改叫“云阿三”，"
+  },
+  "D00152": {
+    "message": "Yun Tianhe: Dad seemed in a bad mood that day, not smiling at all. He just said, 'What's so important about a name? Today you're called Yun Tianhe, tomorrow you could change it to Yun A'san, but you'd still be you'. It's the same with the sword. You can call it whatever you like. If it's too much trouble, just call it 'It-is-a Sword'-simple and easy to remember.",
+    "description": "Script: M01.csb (#152/369) | Prev: 云天河：有一回我问他，既然木头做的剑叫“木剑”，那这把蓝色的剑又叫什么。 | Next: 韩菱纱：哈、哈哈～你爹真有意思！"
+  },
+  "D00153": {
+    "message": "Han Lingsha: Ha, haha~ Your dad is really interesting!",
+    "description": "Script: M01.csb (#153/369) | Prev: 云天河：爹那天心情好像不怎么好，脸上都不笑，就说名字有什么重要，今天你叫“云天河”，明天也可以改叫“云阿三”， | Next: 云天河：不对，他是厉害，我打赢了山里那只吊睛白老虎，也还是打不赢他！"
+  },
+  "D00154": {
+    "message": "Yun Tianhe: No, he's strong. I beat the striped white tiger in the mountains, but I still couldn't beat him!",
+    "description": "Script: M01.csb (#154/369) | Prev: 韩菱纱：哈、哈哈～你爹真有意思！ | Next: 韩菱纱：（……又在说傻话了……）"
+  },
+  "D00155": {
+    "message": "Han Lingsha: (...Talking nonsense again...)",
+    "description": "Script: M01.csb (#155/369) | Prev: 云天河：不对，他是厉害，我打赢了山里那只吊睛白老虎，也还是打不赢他！ | Next: 韩菱纱：好好好，你说得都对，如果他这么厉害，说不定真的认识剑仙，这个山洞里也有大秘密。"
+  },
+  "D00156": {
+    "message": "Han Lingsha: Alright, alright, you're right. If he's that amazing, maybe he really knows Sword Immortals, and this cave holds big secrets too.",
+    "description": "Script: M01.csb (#156/369) | Prev: 韩菱纱：（……又在说傻话了……） | Next: 韩菱纱：喂，我们来都来了，入了宝山哪有空手而回的？嘻嘻，走啦～"
+  },
+  "D00157": {
+    "message": "Han Lingsha: Hey, we're already here. How can we leave a treasure mountain empty-handed? Hehe, let's go~",
+    "description": "Script: M01.csb (#157/369) | Prev: 韩菱纱：好好好，你说得都对，如果他这么厉害，说不定真的认识剑仙，这个山洞里也有大秘密。 | Next: 云天河：等一下，你不能乱闯！"
+  },
+  "D00158": {
+    "message": "Yun Tianhe: Wait, you can't just barge in!",
+    "description": "Script: M01.csb (#158/369) | Prev: 韩菱纱：喂，我们来都来了，入了宝山哪有空手而回的？嘻嘻，走啦～ | Next: 韩菱纱：喂，快来看！这玉石好漂亮！像有光在里面流动一样。"
+  },
+  "D00159": {
+    "message": "Han Lingsha: Hey, come look! This jade is so beautiful! It's like light is flowing inside.",
+    "description": "Script: M01.csb (#159/369) | Prev: 云天河：等一下，你不能乱闯！ | Next: 韩菱纱：不过呢，依我看修这个墓的人是个大大的外行，洞外就有瀑布河流，穴前去水可是大忌，俗话说“穴前水去不聚，则"
+  },
+  "D00160": {
+    "message": "Han Lingsha: However, in my opinion, the person who built this tomb was a complete amateur. There's a waterfall and river right outside the cave; having water flow away from the tomb entrance is a major taboo. As the saying goes, 'If water flows away from the tomb, it disperses the vital energy'.",
+    "description": "Script: M01.csb (#160/369) | Prev: 韩菱纱：喂，快来看！这玉石好漂亮！像有光在里面流动一样。 | Next: 韩菱纱：（最古怪的还是这些冰，和我以前在冰川古墓里见过的一样，硬得不得了……只可惜这回出门前没准备，那些宝贝也"
+  },
+  "D00161": {
+    "message": "Han Lingsha: (The strangest thing is still this ice. It's exactly like what I saw before in the glacier tomb-incredibly hard... Too bad I didn't prepare before leaving this time, and I didn't bring those treasures with me. Otherwise, I could definitely break through the ice layer... There must be something mysterious inside this coffin...)",
+    "description": "Script: M01.csb (#161/369) | Prev: 韩菱纱：不过呢，依我看修这个墓的人是个大大的外行，洞外就有瀑布河流，穴前去水可是大忌，俗话说“穴前水去不聚，则 | Next: 云天河：这里…………难道就是爹和娘的墓室？"
+  },
+  "D00162": {
+    "message": "Yun Tianhe: This place... Could it be my father and mother's tomb chamber?",
+    "description": "Script: M01.csb (#162/369) | Prev: 韩菱纱：（最古怪的还是这些冰，和我以前在冰川古墓里见过的一样，硬得不得了……只可惜这回出门前没准备，那些宝贝也 | Next: 韩菱纱：好冷……整个山洞就这儿最冷，还莫名其妙结了这么厚的冰……"
+  },
+  "D00163": {
+    "message": "Han Lingsha: So cold... This is the coldest spot in the whole cave, and there's inexplicably such thick ice here...",
+    "description": "Script: M01.csb (#163/369) | Prev: 云天河：这里…………难道就是爹和娘的墓室？ | Next: 韩菱纱：对了，你刚才说什么？什么爹和娘？"
+  },
+  "D00164": {
+    "message": "Han Lingsha: Right, what did you just say? Something about dad and mom?",
+    "description": "Script: M01.csb (#164/369) | Prev: 韩菱纱：好冷……整个山洞就这儿最冷，还莫名其妙结了这么厚的冰…… | Next: 云天河：我爹说过，他死了以后要和我娘合葬在这里，他不想被打扰，连我也是第一次——"
+  },
+  "D00165": {
+    "message": "Yun Tianhe: My father said that after he died, he wanted to be buried here with my mother. He didn't want to be disturbed. Even I'm here for the first time-",
+    "description": "Script: M01.csb (#165/369) | Prev: 韩菱纱：对了，你刚才说什么？什么爹和娘？ | Next: 韩菱纱：慢慢慢慢——慢！"
+  },
+  "D00166": {
+    "message": "Han Lingsha: Slow slow slow-slow!",
+    "description": "Script: M01.csb (#166/369) | Prev: 云天河：我爹说过，他死了以后要和我娘合葬在这里，他不想被打扰，连我也是第一次—— | Next: 韩菱纱：你、你说清楚！这是你爹娘的墓室？"
+  },
+  "D00167": {
+    "message": "Han Lingsha: Y-you, explain clearly! This is your parents' tomb chamber?",
+    "description": "Script: M01.csb (#167/369) | Prev: 韩菱纱：慢慢慢慢——慢！ | Next: 云天河：嗯……"
+  },
+  "D00168": {
+    "message": "Yun Tianhe: Mm...",
+    "description": "Script: M01.csb (#168/369) | Prev: 韩菱纱：你、你说清楚！这是你爹娘的墓室？ | Next: 韩菱纱：那那那那——那么～这两副棺木里就是他们的尸骨？！"
+  },
+  "D00169": {
+    "message": "Han Lingsha: Th-th-th-th-that means... these two coffins contain their remains?!",
+    "description": "Script: M01.csb (#169/369) | Prev: 云天河：嗯…… | Next: 云天河：应该是吧……除非这个山洞里还有其他的墓室。"
+  },
+  "D00170": {
+    "message": "Yun Tianhe: Should be... Unless there are other tomb chambers in this cave.",
+    "description": "Script: M01.csb (#170/369) | Prev: 韩菱纱：那那那那——那么～这两副棺木里就是他们的尸骨？！ | Next: 韩菱纱：咦？！你看，后面山壁上好像还有……字？"
+  },
+  "D00171": {
+    "message": "Han Lingsha: Huh?! Look, on the mountain wall behind, there seem to be... words?",
+    "description": "Script: M01.csb (#171/369) | Prev: 云天河：应该是吧……除非这个山洞里还有其他的墓室。 | Next: 韩菱纱：是用剑锋刻上去的！……"
+  },
+  "D00172": {
+    "message": "Han Lingsha: It was carved with the sword's edge! ...",
+    "description": "Script: M01.csb (#172/369) | Prev: 韩菱纱：咦？！你看，后面山壁上好像还有……字？ | Next: 云天河：写的是……啥意思？"
+  },
+  "D00173": {
+    "message": "Yun Tianhe: It says... what does it mean?",
+    "description": "Script: M01.csb (#173/369) | Prev: 韩菱纱：是用剑锋刻上去的！…… | Next: 韩菱纱：前面两句……说的是秦始皇、汉武帝求仙问道的事，后面两句嘛，我也不太明白……"
+  },
+  "D00174": {
+    "message": "Han Lingsha: The first two lines... talk about Qin Shi Huang and Emperor Wu of Han seeking immortality. The last two, I'm not too sure either...",
+    "description": "Script: M01.csb (#174/369) | Prev: 云天河：写的是……啥意思？ | Next: 云天河：秦始皇、汉武帝？又是什么人？"
+  },
+  "D00175": {
+    "message": "Yun Tianhe: Qin Shi Huang, Emperor Wu of Han? Who are they?",
+    "description": "Script: M01.csb (#175/369) | Prev: 韩菱纱：前面两句……说的是秦始皇、汉武帝求仙问道的事，后面两句嘛，我也不太明白…… | Next: 韩菱纱：唔……真看不出你这样一个山顶野人，居然……"
+  },
+  "D00176": {
+    "message": "Han Lingsha: Hmm...I truly can't believe that a mountain barbarian like you would actually...",
+    "description": "Script: M01.csb (#176/369) | Prev: 云天河：秦始皇、汉武帝？又是什么人？ | Next: 韩菱纱：你爹和你娘难道就是传说中的剑仙？"
+  },
+  "D00177": {
+    "message": "Han Lingsha: Your father and mother, could they be the legendary Sword Immortals?",
+    "description": "Script: M01.csb (#177/369) | Prev: 韩菱纱：唔……真看不出你这样一个山顶野人，居然…… | Next: 云天河：剑仙是什么？"
+  },
+  "D00178": {
+    "message": "Yun Tianhe: What's a Sword Immortal?",
+    "description": "Script: M01.csb (#178/369) | Prev: 韩菱纱：你爹和你娘难道就是传说中的剑仙？ | Next: 韩菱纱：你、你再仔细想想，你爹真的没有说起过“剑仙”之类的话吗？"
+  },
+  "D00179": {
+    "message": "Han Lingsha: Y-you, think carefully. Did your father really never mention anything about 'sword immortals' or the like?",
+    "description": "Script: M01.csb (#179/369) | Prev: 云天河：剑仙是什么？ | Next: 云天河：爹只教我练剑，说长大以后不至于受人欺负。"
+  },
+  "D00180": {
+    "message": "Yun Tianhe: Father only taught me sword practice, said when I grew up I wouldn't be bullied.",
+    "description": "Script: M01.csb (#180/369) | Prev: 韩菱纱：你、你再仔细想想，你爹真的没有说起过“剑仙”之类的话吗？ | Next: 韩菱纱：（……你这一身蛮力，像个野人，又学了剑术，不欺负别人已经是万幸了……）"
+  },
+  "D00181": {
+    "message": "Han Lingsha: (...With your brute strength, like a barbarian, and now learning swordsmanship, not bullying others is already a blessing...)",
+    "description": "Script: M01.csb (#181/369) | Prev: 云天河：爹只教我练剑，说长大以后不至于受人欺负。 | Next: 韩菱纱：方才看你使剑，不像懂得以气御剑，真正的剑仙都可御剑而飞，瞬息千里，寻常人一辈子也做不到这样的事。"
+  },
+  "D00182": {
+    "message": "Han Lingsha: Just now, watching you wield the sword, it didn't seem like you know how to control the sword with qi. True Sword Immortals can fly on their swords, covering thousands of miles in an instant-something ordinary people could never achieve in a lifetime.",
+    "description": "Script: M01.csb (#182/369) | Prev: 韩菱纱：（……你这一身蛮力，像个野人，又学了剑术，不欺负别人已经是万幸了……） | Next: 云天河：以气御剑？"
+  },
+  "D00183": {
+    "message": "Yun Tianhe: Control sword with qi?",
+    "description": "Script: M01.csb (#183/369) | Prev: 韩菱纱：方才看你使剑，不像懂得以气御剑，真正的剑仙都可御剑而飞，瞬息千里，寻常人一辈子也做不到这样的事。 | Next: 云天河：这个爹说过的，他说那是很难达到的境界，还不如学点强身的剑术杀杀野猪来得实在，至少不会饿肚子。"
+  },
+  "D00184": {
+    "message": "Yun Tianhe: Dad mentioned this before. He said it's a very hard state to achieve, and it's better to learn some practical swordsmanship for self-defense and hunting wild boars-at least you won't go hungry.",
+    "description": "Script: M01.csb (#184/369) | Prev: 云天河：以气御剑？ | Next: 韩菱纱：（……高人的行事当真古怪。）"
+  },
+  "D00185": {
+    "message": "Han Lingsha: (...Behaviours of a Master are truly strange.)",
+    "description": "Script: M01.csb (#185/369) | Prev: 云天河：这个爹说过的，他说那是很难达到的境界，还不如学点强身的剑术杀杀野猪来得实在，至少不会饿肚子。 | Next: 韩菱纱：哎～用膝盖想都知道，你肯定也不明白仙术是什么，不过资质倒是很好。我刚才念的那些咒法也是从一本古书上看来"
+  },
+  "D00186": {
+    "message": "Han Lingsha: Hey~ It's obvious even to a fool that you don't understand what immortal arts are either, though your aptitude is quite good. Those spells I just recited are from an ancient book I read. I haven't practiced long, and I wouldn't have told you if not for dealing with those Talisman Spirits!",
+    "description": "Script: M01.csb (#186/369) | Prev: 韩菱纱：（……高人的行事当真古怪。） | Next: 云天河：我又不想知道，听你那样念，我胡乱想一通，手脚都不受控制了。"
+  },
+  "D00187": {
+    "message": "Yun Tianhe: I didn't want to know. Hearing you chant like that, my thoughts went wild, and my limbs stopped obeying me.",
+    "description": "Script: M01.csb (#187/369) | Prev: 韩菱纱：哎～用膝盖想都知道，你肯定也不明白仙术是什么，不过资质倒是很好。我刚才念的那些咒法也是从一本古书上看来 | Next: 韩菱纱：你这大呆子，天底下多少人做梦都想学的五灵仙术，被你讲成这样，少得了便宜卖乖～"
+  },
+  "D00188": {
+    "message": "Han Lingsha: You big fool, the Five Element Immortal Arts that countless people in the world dream of learning, you describe them like that. Don't act coy after getting a bargain~",
+    "description": "Script: M01.csb (#188/369) | Prev: 云天河：我又不想知道，听你那样念，我胡乱想一通，手脚都不受控制了。 | Next: 云天河：哦。"
+  },
+  "D00189": {
+    "message": "Yun Tianhe: Oh.",
+    "description": "Script: M01.csb (#189/369) | Prev: 韩菱纱：你这大呆子，天底下多少人做梦都想学的五灵仙术，被你讲成这样，少得了便宜卖乖～ | Next: 韩菱纱：什么“哦”，你装傻啊？一副有听没懂的样子……"
+  },
+  "D00190": {
+    "message": "Han Lingsha: What 'oh'? Are you playing dumb? Looking like you heard but didn't understand...",
+    "description": "Script: M01.csb (#190/369) | Prev: 云天河：哦。 | Next: 云天河：我是没太懂……"
+  },
+  "D00191": {
+    "message": "Yun Tianhe: I didn't quite get it...",
+    "description": "Script: M01.csb (#191/369) | Prev: 韩菱纱：什么“哦”，你装傻啊？一副有听没懂的样子…… | Next: 韩菱纱：喂，我把我知道的都告诉你了，换你说说剑仙前辈的事了！"
+  },
+  "D00192": {
+    "message": "Han Lingsha: Hey, I've told you everything I know. Now it's your turn to talk about the Sword Immortal senior!",
+    "description": "Script: M01.csb (#192/369) | Prev: 云天河：我是没太懂…… | Next: 云天河：剑仙……前辈？"
+  },
+  "D00193": {
+    "message": "Yun Tianhe: Sword Immortal... senior?",
+    "description": "Script: M01.csb (#193/369) | Prev: 韩菱纱：喂，我把我知道的都告诉你了，换你说说剑仙前辈的事了！ | Next: 韩菱纱：就是你爹和你娘嘛。"
+  },
+  "D00194": {
+    "message": "Han Lingsha: I mean your dad and your mom.",
+    "description": "Script: M01.csb (#194/369) | Prev: 云天河：剑仙……前辈？ | Next: 云天河：哦……"
+  },
+  "D00195": {
+    "message": "Yun Tianhe: Oh...",
+    "description": "Script: M01.csb (#195/369) | Prev: 韩菱纱：就是你爹和你娘嘛。 | Next: 云天河：我没见过我娘，听爹说，她生下我之后没多久就死了，她是世上最好的人。"
+  },
+  "D00196": {
+    "message": "Yun Tianhe: I never met my mom. Dad said she died not long after giving birth to me. She was the best person in the world.",
+    "description": "Script: M01.csb (#196/369) | Prev: 云天河：哦…… | Next: 韩菱纱：……那你爹真有福气。"
+  },
+  "D00197": {
+    "message": "Han Lingsha: ...Then your father is truly fortunate.",
+    "description": "Script: M01.csb (#197/369) | Prev: 云天河：我没见过我娘，听爹说，她生下我之后没多久就死了，她是世上最好的人。 | Next: 云天河：爹经常咳嗽，咳出来都是血——"
+  },
+  "D00198": {
+    "message": "Yun Tianhe: Dad often coughed, and it was always blood-",
+    "description": "Script: M01.csb (#198/369) | Prev: 韩菱纱：……那你爹真有福气。 | Next: 韩菱纱：啊！！这么重的病？！"
+  },
+  "D00199": {
+    "message": "Han Lingsha: Ah!! Such a serious illness?!",
+    "description": "Script: M01.csb (#199/369) | Prev: 云天河：爹经常咳嗽，咳出来都是血—— | Next: 云天河：爹他总是待在屋子里，很少出来，他怕冷。"
+  },
+  "D00200": {
+    "message": "Yun Tianhe: Dad always stayed inside, rarely came out, he was afraid of cold.",
+    "description": "Script: M01.csb (#200/369) | Prev: 韩菱纱：啊！！这么重的病？！ | Next: 韩菱纱：……也许、也许我弄错了，剑仙怎么还会生病……"
+  },
+  "D00201": {
+    "message": "Han Lingsha: ... Maybe, maybe I'm mistaken. How could Sword Immortals still get sick...",
+    "description": "Script: M01.csb (#201/369) | Prev: 云天河：爹他总是待在屋子里，很少出来，他怕冷。 | Next: 云天河：那个……你、我们快些离开吧，不然爹要生气了。"
+  },
+  "D00202": {
+    "message": "Yun Tianhe: That... You... let's leave quickly, otherwise Father will get angry.",
+    "description": "Script: M01.csb (#202/369) | Prev: 韩菱纱：……也许、也许我弄错了，剑仙怎么还会生病…… | Next: 韩菱纱：嘻～什么这个那个，我又不是没名字，叫我“菱纱”就好了。"
+  },
+  "D00203": {
+    "message": "Han Lingsha: Hehe~ What's with 'this and that'? I do have a name. Just call me 'Lingsha'.",
+    "description": "Script: M01.csb (#203/369) | Prev: 云天河：那个……你、我们快些离开吧，不然爹要生气了。 | Next: 云天河：哦，菱、菱纱。"
+  },
+  "D00204": {
+    "message": "Yun Tianhe: Oh, Ling, Lingsha.",
+    "description": "Script: M01.csb (#204/369) | Prev: 韩菱纱：嘻～什么这个那个，我又不是没名字，叫我“菱纱”就好了。 | Next: 韩菱纱：嘻嘻，不是菱菱纱，是菱纱～傻瓜！"
+  },
+  "D00205": {
+    "message": "Han Lingsha: Hehe, not LingLingsha, it's Lingsha~ Silly!",
+    "description": "Script: M01.csb (#205/369) | Prev: 云天河：哦，菱、菱纱。 | Next: 韩菱纱：我们先出去吧，在这儿人都要冻成冰了！"
+  },
+  "D00206": {
+    "message": "Han Lingsha: Let's get out first, staying here we'll freeze into ice!",
+    "description": "Script: M01.csb (#206/369) | Prev: 韩菱纱：嘻嘻，不是菱菱纱，是菱纱～傻瓜！ | Next: 云天河：咦？！"
+  },
+  "D00207": {
+    "message": "Yun Tianhe: Huh?!",
+    "description": "Script: M01.csb (#207/369) | Prev: 韩菱纱：我们先出去吧，在这儿人都要冻成冰了！ | Next: 韩菱纱：怎么了？"
+  },
+  "D00208": {
+    "message": "Han Lingsha: What's wrong?",
+    "description": "Script: M01.csb (#208/369) | Prev: 云天河：咦？！ | Next: 韩菱纱：呀！这把剑怎么回事？"
+  },
+  "D00209": {
+    "message": "Han Lingsha: Ah! What's wrong with this sword?",
+    "description": "Script: M01.csb (#209/369) | Prev: 韩菱纱：怎么了？ | Next: 云天河：我也不知道！它突然就变这样了！"
+  },
+  "D00210": {
+    "message": "Yun Tianhe: I don't know either! It suddenly became like this!",
+    "description": "Script: M01.csb (#210/369) | Prev: 韩菱纱：呀！这把剑怎么回事？ | Next: 云天河：……咳、咳咳……"
+  },
+  "D00211": {
+    "message": "Yun Tianhe: ..., cough, cough...",
+    "description": "Script: M01.csb (#211/369) | Prev: 云天河：我也不知道！它突然就变这样了！ | Next: 云天河：不～是～吧——！！"
+  },
+  "D00212": {
+    "message": "Yun Tianhe: No~ way-!!",
+    "description": "Script: M01.csb (#212/369) | Prev: 云天河：……咳、咳咳…… | Next: 韩菱纱：……唔，好痛…………"
+  },
+  "D00213": {
+    "message": "Han Lingsha: ...Ouch, that hurts...",
+    "description": "Script: M01.csb (#213/369) | Prev: 云天河：不～是～吧——！！ | Next: 云天河：爹和娘的墓室被我一剑毁了！！"
+  },
+  "D00214": {
+    "message": "Yun Tianhe: My parents' tomb chamber was destroyed by my sword!!",
+    "description": "Script: M01.csb (#214/369) | Prev: 韩菱纱：……唔，好痛………… | Next: 韩菱纱：……脚好像被石头砸到了……"
+  },
+  "D00215": {
+    "message": "Han Lingsha: ... My foot seems to have been hit by a stone...",
+    "description": "Script: M01.csb (#215/369) | Prev: 云天河：爹和娘的墓室被我一剑毁了！！ | Next: 韩菱纱：你帮我一下好不好？"
+  },
+  "D00216": {
+    "message": "Han Lingsha: Can you help me out?",
+    "description": "Script: M01.csb (#216/369) | Prev: 韩菱纱：……脚好像被石头砸到了…… | Next: 云天河：我把爹和娘的墓室毁了…………！！"
+  },
+  "D00217": {
+    "message": "Yun Tianhe: I destroyed my father and mother's tomb chamber...!!",
+    "description": "Script: M01.csb (#217/369) | Prev: 韩菱纱：你帮我一下好不好？ | Next: 韩菱纱：……喂………你先冷静一下……"
+  },
+  "D00218": {
+    "message": "Han Lingsha: ... Hey... calm down first...",
+    "description": "Script: M01.csb (#218/369) | Prev: 云天河：我把爹和娘的墓室毁了…………！！ | Next: 云天河：怎么办怎么办怎么办啊…………"
+  },
+  "D00219": {
+    "message": "Yun Tianhe: What do we do what do we do what do we do...",
+    "description": "Script: M01.csb (#219/369) | Prev: 韩菱纱：……喂………你先冷静一下…… | Next: 韩菱纱：我说……能不能先静一静？"
+  },
+  "D00220": {
+    "message": "Han Lingsha: I say... can we quiet down first?",
+    "description": "Script: M01.csb (#220/369) | Prev: 云天河：怎么办怎么办怎么办啊………… | Next: 云天河：惨了惨了惨了……"
+  },
+  "D00221": {
+    "message": "Yun Tianhe: Oh no, oh no, oh no...",
+    "description": "Script: M01.csb (#221/369) | Prev: 韩菱纱：我说……能不能先静一静？ | Next: 韩菱纱：可恶……"
+  },
+  "D00222": {
+    "message": "Han Lingsha: Damn it...",
+    "description": "Script: M01.csb (#222/369) | Prev: 云天河：惨了惨了惨了…… | Next: 云天河：……好痛啊……"
+  },
+  "D00223": {
+    "message": "Yun Tianhe: ... It hurts so much...",
+    "description": "Script: M01.csb (#223/369) | Prev: 韩菱纱：可恶…… | Next: 韩菱纱：我都说了，让你冷静一下！"
+  },
+  "D00224": {
+    "message": "Han Lingsha: I told you, calm down!",
+    "description": "Script: M01.csb (#224/369) | Prev: 云天河：……好痛啊…… | Next: 韩菱纱：这样大吼大叫也没用，这事情我也有错，要不是我闯进这个山洞，说不定……说不定什么都不会发生了……如果你怕"
+  },
+  "D00225": {
+    "message": "Han Lingsha: Shouting like this won't help either. I'm also at fault in this matter. If I hadn't barged into this cave, perhaps... perhaps nothing would have happened... If you're afraid of being scolded by your parents, at most I'll share the blame with you!",
+    "description": "Script: M01.csb (#225/369) | Prev: 韩菱纱：我都说了，让你冷静一下！ | Next: 云天河：那怎么行？我爹说不可以骂女孩子。"
+  },
+  "D00226": {
+    "message": "Yun Tianhe: That won't do! My father said you can't scold girls.",
+    "description": "Script: M01.csb (#226/369) | Prev: 韩菱纱：这样大吼大叫也没用，这事情我也有错，要不是我闯进这个山洞，说不定……说不定什么都不会发生了……如果你怕 | Next: 韩菱纱：那更好了，你爹要是不忍心骂我，说不定对你也只随便说上两句。"
+  },
+  "D00227": {
+    "message": "Han Lingsha: Even better then. If your father can't bear to scold me, he might only say a few words to you as well.",
+    "description": "Script: M01.csb (#227/369) | Prev: 云天河：那怎么行？我爹说不可以骂女孩子。 | Next: 云天河：……不可能，你不知道他发起脾气来…………"
+  },
+  "D00228": {
+    "message": "Yun Tianhe: ... Impossible, you don't know how he gets when he loses his temper...",
+    "description": "Script: M01.csb (#228/369) | Prev: 韩菱纱：那更好了，你爹要是不忍心骂我，说不定对你也只随便说上两句。 | Next: 韩菱纱：那我们把石头搬开，找找你爹娘的尸骨！"
+  },
+  "D00229": {
+    "message": "Han Lingsha: Then let's move the stones, look for your parents' remains!",
+    "description": "Script: M01.csb (#229/369) | Prev: 云天河：……不可能，你不知道他发起脾气来………… | Next: 云天河：……还是不要了。"
+  },
+  "D00230": {
+    "message": "Yun Tianhe: ..., better not.",
+    "description": "Script: M01.csb (#230/369) | Prev: 韩菱纱：那我们把石头搬开，找找你爹娘的尸骨！ | Next: 云天河：这么大的石头压下来，里面不晓得变成什么样，如果再进去打扰，爹肯定打死我，我还是等他出现骂我好了。"
+  },
+  "D00231": {
+    "message": "Yun Tianhe: Such big rocks fell; who knows what it's like inside. If I go in and disturb, Father would definitely beat me to death. I'd better wait for him to appear and scold me.",
+    "description": "Script: M01.csb (#231/369) | Prev: 云天河：……还是不要了。 | Next: 韩菱纱：（这……算什么歪理啊？野人和一般人想的就是不同……）"
+  },
+  "D00232": {
+    "message": "Han Lingsha: (This... what kind of nonsense is this? Barbarian and ordinary people think so differently...)",
+    "description": "Script: M01.csb (#232/369) | Prev: 云天河：这么大的石头压下来，里面不晓得变成什么样，如果再进去打扰，爹肯定打死我，我还是等他出现骂我好了。 | Next: 云天河：啊，菱纱，你刚才有没有受伤？"
+  },
+  "D00233": {
+    "message": "Yun Tianhe: Ah, Lingsha, were you hurt just now?",
+    "description": "Script: M01.csb (#233/369) | Prev: 韩菱纱：（这……算什么歪理啊？野人和一般人想的就是不同……） | Next: 韩菱纱：哼～总算想到我了？喊你又不理，到现在才问，我的伤早好了！"
+  },
+  "D00234": {
+    "message": "Han Lingsha: Hmph~ Finally thought of me? I called you and you ignored me, only asking now. My injury healed ages ago!",
+    "description": "Script: M01.csb (#234/369) | Prev: 云天河：啊，菱纱，你刚才有没有受伤？ | Next: 云天河：伤能好这么快？那肯定是小伤～"
+  },
+  "D00235": {
+    "message": "Yun Tianhe: Wounds heal that fast? Then it must be a minor injury~",
+    "description": "Script: M01.csb (#235/369) | Prev: 韩菱纱：哼～总算想到我了？喊你又不理，到现在才问，我的伤早好了！ | Next: 云天河：唉……"
+  },
+  "D00236": {
+    "message": "Yun Tianhe: Sigh...",
+    "description": "Script: M01.csb (#236/369) | Prev: 云天河：伤能好这么快？那肯定是小伤～ | Next: 韩菱纱：你！……"
+  },
+  "D00237": {
+    "message": "Han Lingsha: You!...",
+    "description": "Script: M01.csb (#237/369) | Prev: 云天河：唉…… | Next: 韩菱纱：（傻瓜傻瓜傻瓜！连气话都听不出来，就不会再多问一句吗？）"
+  },
+  "D00238": {
+    "message": "Han Lingsha: (Idiot idiot idiot! Can't even tell it's an angry remark, couldn't you ask one more question?)",
+    "description": "Script: M01.csb (#238/369) | Prev: 韩菱纱：你！…… | Next: 云天河：……怎么办呀？爹和娘的墓室……"
+  },
+  "D00239": {
+    "message": "Yun Tianhe: ... What to do? Father and Mother's tomb chamber...",
+    "description": "Script: M01.csb (#239/369) | Prev: 韩菱纱：（傻瓜傻瓜傻瓜！连气话都听不出来，就不会再多问一句吗？） | Next: 韩菱纱：（算了，他够可怜的，说起来我也有错……）"
+  },
+  "D00240": {
+    "message": "Han Lingsha: (Forget it, he's pitiful enough. Actually, I'm partly to blame...)",
+    "description": "Script: M01.csb (#240/369) | Prev: 云天河：……怎么办呀？爹和娘的墓室…… | Next: 韩菱纱：喂，那接下来怎么办？"
+  },
+  "D00241": {
+    "message": "Han Lingsha: Hey, so what do we do next?",
+    "description": "Script: M01.csb (#241/369) | Prev: 韩菱纱：（算了，他够可怜的，说起来我也有错……） | Next: 云天河：……你把东西给我先。"
+  },
+  "D00242": {
+    "message": "Yun Tianhe: ... Give me the thing first.",
+    "description": "Script: M01.csb (#242/369) | Prev: 韩菱纱：喂，那接下来怎么办？ | Next: 韩菱纱：什么东西啊～莫名其妙。"
+  },
+  "D00243": {
+    "message": "Han Lingsha: What thing? That's nonsense.",
+    "description": "Script: M01.csb (#243/369) | Prev: 云天河：……你把东西给我先。 | Next: 云天河：墓室里的那块石头，你不是拿出来了吗？我要挖个坑把它埋了，陪着爹娘。"
+  },
+  "D00244": {
+    "message": "Yun Tianhe: That stone from the tomb chamber, you took it out, right? I want to dig a hole and bury it, to keep my parents company.",
+    "description": "Script: M01.csb (#244/369) | Prev: 韩菱纱：什么东西啊～莫名其妙。 | Next: 韩菱纱：你、你哪只眼睛看见我拿，逃出来的时候谁还顾的上那个。"
+  },
+  "D00245": {
+    "message": "Han Lingsha: Whi-which eye of yours saw me take it? Who would care about that when escaping?",
+    "description": "Script: M01.csb (#245/369) | Prev: 云天河：墓室里的那块石头，你不是拿出来了吗？我要挖个坑把它埋了，陪着爹娘。 | Next: 云天河：我不可能看错，你要再不拿出来，就算男女授受不亲，我也要自己找啰！"
+  },
+  "D00246": {
+    "message": "Yun Tianhe: I couldn't have seen wrong, if you don't take it out, even if men and women shouldn't touch each other, I'll search for it myself!",
+    "description": "Script: M01.csb (#246/369) | Prev: 韩菱纱：你、你哪只眼睛看见我拿，逃出来的时候谁还顾的上那个。 | Next: 韩菱纱：…………哼，怕了你了，给你就是！……反正还有你没看见的……"
+  },
+  "D00247": {
+    "message": "Han Lingsha: ...... Hmph, you win. Here, take it! ...Anyway, there are still things you haven't seen...",
+    "description": "Script: M01.csb (#247/369) | Prev: 云天河：我不可能看错，你要再不拿出来，就算男女授受不亲，我也要自己找啰！ | Next: 韩菱纱：没……我说这是上好的古玉，才不是什么石头，你真不识货！"
+  },
+  "D00248": {
+    "message": "Han Lingsha: No... I said this is fine ancient jade, not some rock. You really have no taste!",
+    "description": "Script: M01.csb (#248/369) | Prev: 韩菱纱：…………哼，怕了你了，给你就是！……反正还有你没看见的…… | Next: 韩菱纱：你不会真要埋了吧？"
+  },
+  "D00249": {
+    "message": "Han Lingsha: You're not really going to bury it, are you?",
+    "description": "Script: M01.csb (#249/369) | Prev: 韩菱纱：没……我说这是上好的古玉，才不是什么石头，你真不识货！ | Next: 云天河：是啊。"
+  },
+  "D00250": {
+    "message": "Yun Tianhe: Yeah.",
+    "description": "Script: M01.csb (#250/369) | Prev: 韩菱纱：你不会真要埋了吧？ | Next: 云天河：哼！我每天都要换个地方埋，不能再让你找到，不信你试试！"
+  },
+  "D00251": {
+    "message": "Yun Tianhe: Hmph! I'll bury it in a different place every day, so you can't find it again, just you try!",
+    "description": "Script: M01.csb (#251/369) | Prev: 云天河：是啊。 | Next: 韩菱纱：（谁要玩这种小孩子的游戏……幼稚……）"
+  },
+  "D00252": {
+    "message": "Han Lingsha: (...Who wants to play such childish games... So immature...)",
+    "description": "Script: M01.csb (#252/369) | Prev: 云天河：哼！我每天都要换个地方埋，不能再让你找到，不信你试试！ | Next: 韩菱纱：（这块玉有点蹊跷，真被这野人埋了，线索就断了……）"
+  },
+  "D00253": {
+    "message": "Han Lingsha: (This jade is a bit suspicious. If this barbarian really buries it, the clue will be cut off...)",
+    "description": "Script: M01.csb (#253/369) | Prev: 韩菱纱：（谁要玩这种小孩子的游戏……幼稚……） | Next: 韩菱纱：喂，你说自己一直住山上，要不要跟我下山？"
+  },
+  "D00254": {
+    "message": "Han Lingsha: Hey, you said you've always lived on the mountain. Want to come down with me?",
+    "description": "Script: M01.csb (#254/369) | Prev: 韩菱纱：（这块玉有点蹊跷，真被这野人埋了，线索就断了……） | Next: 云天河：为什么？山上和山下都是一样过日子，又没不一样。"
+  },
+  "D00255": {
+    "message": "Yun Tianhe: Why? Life on the mountain and below is the same, there's no difference.",
+    "description": "Script: M01.csb (#255/369) | Prev: 韩菱纱：喂，你说自己一直住山上，要不要跟我下山？ | Next: 韩菱纱：傻瓜，当然大大的不一样！"
+  },
+  "D00256": {
+    "message": "Han Lingsha: Fool, of course it's totally different!",
+    "description": "Script: M01.csb (#256/369) | Prev: 云天河：为什么？山上和山下都是一样过日子，又没不一样。 | Next: 韩菱纱：我呢～从小立誓要寻遍天下的宝物和传说，山脚下有人告诉我，十几年前这附近出现过一男一女两位剑仙，扶危济困"
+  },
+  "D00257": {
+    "message": "Han Lingsha: As for me~ since childhood, I've vowed to search for all the world's treasures and legends. Someone at the foot of the mountain told me that over a decade ago, a male and female sword immortal appeared in this area, helping the distressed and aiding the needy. That's why I toiled up Qingluan Peak without complaint, hoping to meet the legendary sword immortals.",
+    "description": "Script: M01.csb (#257/369) | Prev: 韩菱纱：傻瓜，当然大大的不一样！ | Next: 韩菱纱：最后剑仙没找着，倒遇上你这个什么都不懂的野人。"
+  },
+  "D00258": {
+    "message": "Han Lingsha: Ended up not finding a sword immortal, but meeting you, a barbarian who knows nothing.",
+    "description": "Script: M01.csb (#258/369) | Prev: 韩菱纱：我呢～从小立誓要寻遍天下的宝物和传说，山脚下有人告诉我，十几年前这附近出现过一男一女两位剑仙，扶危济困 | Next: 云天河：你说的那些我是不懂，懂了也没啥用啊。"
+  },
+  "D00259": {
+    "message": "Yun Tianhe: I don't understand the things you said, and even if I did, it wouldn't be much use.",
+    "description": "Script: M01.csb (#259/369) | Prev: 韩菱纱：最后剑仙没找着，倒遇上你这个什么都不懂的野人。 | Next: 韩菱纱：哎，和你说不清。不过你都没想过下山了解你爹娘的过去吗？"
+  },
+  "D00260": {
+    "message": "Han Lingsha: Ah, I can't explain it to you. But haven't you ever thought of going down the mountain to learn about your parents' past?",
+    "description": "Script: M01.csb (#260/369) | Prev: 云天河：你说的那些我是不懂，懂了也没啥用啊。 | Next: 云天河：我爹和我娘……不就是这样了？"
+  },
+  "D00261": {
+    "message": "Yun Tianhe: Father and Mother... weren't it just like this?",
+    "description": "Script: M01.csb (#261/369) | Prev: 韩菱纱：哎，和你说不清。不过你都没想过下山了解你爹娘的过去吗？ | Next: 韩菱纱：什么这样！你爹那么厉害就很不寻常了，更何况一般人过世，说穿就是挖个坑埋了，除非有权有势才弄得神神秘秘，"
+  },
+  "D00262": {
+    "message": "Han Lingsha: What's this! Your father being so powerful is already unusual. Besides, when ordinary people pass away, it's basically digging a hole to bury them. Unless one has power and influence, things are made mysterious. Your parents' origins definitely aren't simple!",
+    "description": "Script: M01.csb (#262/369) | Prev: 云天河：我爹和我娘……不就是这样了？ | Next: 云天河：……是吗？"
+  },
+  "D00263": {
+    "message": "Yun Tianhe: ... Is that so?",
+    "description": "Script: M01.csb (#263/369) | Prev: 韩菱纱：什么这样！你爹那么厉害就很不寻常了，更何况一般人过世，说穿就是挖个坑埋了，除非有权有势才弄得神神秘秘， | Next: 韩菱纱：听我的没错～你把剑和古玉带上，下山四处走走，说不定哪一天遇上你爹娘以前认识的人，就能知道他们过去的事了"
+  },
+  "D00264": {
+    "message": "Han Lingsha: Listen to me~ Take the sword and the ancient jade, travel around the mountains, and maybe one day you'll meet someone who knew your parents before, and you can learn about their past.",
+    "description": "Script: M01.csb (#264/369) | Prev: 云天河：……是吗？ | Next: 云天河：听起来不错，但是……"
+  },
+  "D00265": {
+    "message": "Yun Tianhe: Sounds good, but...",
+    "description": "Script: M01.csb (#265/369) | Prev: 韩菱纱：听我的没错～你把剑和古玉带上，下山四处走走，说不定哪一天遇上你爹娘以前认识的人，就能知道他们过去的事了 | Next: 韩菱纱：还但是？"
+  },
+  "D00266": {
+    "message": "Han Lingsha: But still?",
+    "description": "Script: M01.csb (#266/369) | Prev: 云天河：听起来不错，但是…… | Next: 韩菱纱：我先说好，我还要去找其他的宝物和传说，没那么多时间好耽搁，天黑以前肯定要下山。你爹要打要骂，我都毫无怨"
+  },
+  "D00267": {
+    "message": "Han Lingsha: Let me make this clear first-I still need to search for other treasures and legends, so I don't have much time to waste. We must definitely come down the mountain before dark. If your father wants to scold or punish me, I won't complain at all. But if he shows up after dark and you're left alone, I won't be able to help you then.",
+    "description": "Script: M01.csb (#267/369) | Prev: 韩菱纱：还但是？ | Next: 韩菱纱：哎，你自己想清楚，你不是说你爹很凶吗？又说他很喜欢你娘？"
+  },
+  "D00268": {
+    "message": "Han Lingsha: Hey, think it through yourself. Didn't you say your father was very strict? And that he loved your mother dearly?",
+    "description": "Script: M01.csb (#268/369) | Prev: 韩菱纱：我先说好，我还要去找其他的宝物和传说，没那么多时间好耽搁，天黑以前肯定要下山。你爹要打要骂，我都毫无怨 | Next: 云天河：是啊，这有什么好想的？"
+  },
+  "D00269": {
+    "message": "Yun Tianhe: Yeah, what's there to think about?",
+    "description": "Script: M01.csb (#269/369) | Prev: 韩菱纱：哎，你自己想清楚，你不是说你爹很凶吗？又说他很喜欢你娘？ | Next: 韩菱纱：墓室里也有你娘，现在墓室毁了，你觉得你爹会不会因为你娘的缘故，比以前更凶呢？"
+  },
+  "D00270": {
+    "message": "Han Lingsha: Your mother is also in the tomb chamber. Now that the tomb chamber is destroyed, do you think your father might be even fiercer than before because of your mother?",
+    "description": "Script: M01.csb (#270/369) | Prev: 云天河：是啊，这有什么好想的？ | Next: 云天河：我……这个……你别……"
+  },
+  "D00271": {
+    "message": "Yun Tianhe: I... This... you shouldn't...",
+    "description": "Script: M01.csb (#271/369) | Prev: 韩菱纱：墓室里也有你娘，现在墓室毁了，你觉得你爹会不会因为你娘的缘故，比以前更凶呢？ | Next: 韩菱纱：真想像不到你爹会如何大发雷霆……"
+  },
+  "D00272": {
+    "message": "Han Lingsha: Hard to imagine how furious your father would be...",
+    "description": "Script: M01.csb (#272/369) | Prev: 云天河：我……这个……你别…… | Next: 云天河：啊……"
+  },
+  "D00273": {
+    "message": "Yun Tianhe: Ah...",
+    "description": "Script: M01.csb (#273/369) | Prev: 韩菱纱：真想像不到你爹会如何大发雷霆…… | Next: 韩菱纱：人生气就很恐怖了，鬼生气那不就是更恐怖？"
+  },
+  "D00274": {
+    "message": "Han Lingsha: When people get angry it's scary, but when ghosts get angry, isn't that even scarier?",
+    "description": "Script: M01.csb (#274/369) | Prev: 云天河：啊…… | Next: 云天河：这……"
+  },
+  "D00275": {
+    "message": "Yun Tianhe: This...",
+    "description": "Script: M01.csb (#275/369) | Prev: 韩菱纱：人生气就很恐怖了，鬼生气那不就是更恐怖？ | Next: 韩菱纱：这附近虽说幽静，但山上的阴气也是很重的，我看瀑布旁那棵古树盘根错节，俗话说“木下有鬼”，阴寒至极……我"
+  },
+  "D00276": {
+    "message": "Han Lingsha: Although it's quiet around here, the mountain's yin energy is quite heavy. I see that ancient tree by the waterfall with its tangled roots. As the saying goes, 'ghosts under trees', it's extremely yin and cold... I'm really worried for you!",
+    "description": "Script: M01.csb (#276/369) | Prev: 云天河：这…… | Next: 云天河：我……"
+  },
+  "D00277": {
+    "message": "Yun Tianhe: I...",
+    "description": "Script: M01.csb (#277/369) | Prev: 韩菱纱：这附近虽说幽静，但山上的阴气也是很重的，我看瀑布旁那棵古树盘根错节，俗话说“木下有鬼”，阴寒至极……我 | Next: 韩菱纱：哎，替你担心也没用，多保重吧，我下山去了。"
+  },
+  "D00278": {
+    "message": "Han Lingsha: Sigh, worrying about you won't help. Take good care of yourself. I'm heading down the mountain.",
+    "description": "Script: M01.csb (#278/369) | Prev: 云天河：我…… | Next: 云天河：你等一下！"
+  },
+  "D00279": {
+    "message": "Yun Tianhe: Wait a moment!",
+    "description": "Script: M01.csb (#279/369) | Prev: 韩菱纱：哎，替你担心也没用，多保重吧，我下山去了。 | Next: 韩菱纱：又怎么了？"
+  },
+  "D00280": {
+    "message": "Han Lingsha: What now?",
+    "description": "Script: M01.csb (#280/369) | Prev: 云天河：你等一下！ | Next: 云天河：……和你下山，真的能知道我爹和我娘过去的事吗？"
+  },
+  "D00281": {
+    "message": "Yun Tianhe: ... Can I really learn about my father and mother's past by going down the mountain with you?",
+    "description": "Script: M01.csb (#281/369) | Prev: 韩菱纱：又怎么了？ | Next: 韩菱纱：我也不知道，不过天大地大，巧合之事也是很多的，总比在山上机会大得多吧～"
+  },
+  "D00282": {
+    "message": "Han Lingsha: I don't know either, but the world is vast, and coincidences happen. It's still a better chance than up in the mountains~",
+    "description": "Script: M01.csb (#282/369) | Prev: 云天河：……和你下山，真的能知道我爹和我娘过去的事吗？ | Next: 云天河：好吧，我和你一起走！<colour red=255 green=187 blue=0 alpha=25"
+  },
+  "D00283": {
+    "message": "Yun Tianhe: Alright, I'll go with you!<colour red=255 green=187 blue=0 alpha=255> Let's go back and pack our things now!</colour>",
+    "description": "Script: M01.csb (#283/369) | Prev: 韩菱纱：我也不知道，不过天大地大，巧合之事也是很多的，总比在山上机会大得多吧～ | Next: 韩菱纱：咦？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00284": {
+    "message": "Han Lingsha: Huh?",
+    "description": "Script: M01.csb (#284/369) | Prev: 云天河：好吧，我和你一起走！<colour red=255 green=187 blue=0 alpha=25 | Next: 云天河：快点！"
+  },
+  "D00285": {
+    "message": "Yun Tianhe: Hurry up!",
+    "description": "Script: M01.csb (#285/369) | Prev: 韩菱纱：咦？ | Next: 韩菱纱：（决定就决定了，用不着这么心急吧？还是怕他爹晚上找来？……哈哈！真是没见过更傻的人了。）"
+  },
+  "D00286": {
+    "message": "Han Lingsha: (The decision's made, no need to be so hasty, right? Or are you afraid his dad will come looking tonight? ...Haha! I've never seen anyone sillier.)",
+    "description": "Script: M01.csb (#286/369) | Prev: 云天河：快点！ | Next: Cool-J：啥事儿，有事儿尽管说，说了也没啥，啥事儿这么难？"
+  },
+  "D00287": {
+    "message": "Cool-J: What's up? If you have something to say, just say it, it's no big deal, what's so difficult?",
+    "description": "Script: M01.csb (#287/369) | Prev: 韩菱纱：（决定就决定了，用不着这么心急吧？还是怕他爹晚上找来？……哈哈！真是没见过更傻的人了。） | Next: Cool-J：仙剑四好玩哦，会有很多惊喜的，呵呵，不过要做好充分的准备，去尽情体验吧～！"
+  },
+  "D00288": {
+    "message": "Cool-J: Pal4 is fun, lots of surprises, hehe, but be well prepared to fully experience it~!",
+    "description": "Script: M01.csb (#288/369) | Prev: Cool-J：啥事儿，有事儿尽管说，说了也没啥，啥事儿这么难？ | Next: Cool-J：和你说句心里话，真的是心里话，写代码有没有感觉最重要的就是键盘。"
+  },
+  "D00289": {
+    "message": "Cool-J: Let me tell you something from the heart, really from the heart. When coding, doesn't the keyboard feel like the most important thing?",
+    "description": "Script: M01.csb (#289/369) | Prev: Cool-J：仙剑四好玩哦，会有很多惊喜的，呵呵，不过要做好充分的准备，去尽情体验吧～！ | Next: Cool-J：哟呵～来啦，即然来了就是客，这里位置不太多，看喜欢哪儿，找个地方休息一下吧。"
+  },
+  "D00290": {
+    "message": "Cool-J: Yo~ You're here. Since you've come, you're guests. We don't have many seats here, so find a spot you like and rest up.",
+    "description": "Script: M01.csb (#290/369) | Prev: Cool-J：和你说句心里话，真的是心里话，写代码有没有感觉最重要的就是键盘。 | Next: 凤梨罐头：如果你和我对话超过四句，我就会告诉你关于仙四游戏中的最大秘密。"
+  },
+  "D00291": {
+    "message": "Pineapple Can: If you talk to me for more than four lines, I'll tell you the biggest secret in the PAL4 game.",
+    "description": "Script: M01.csb (#291/369) | Prev: Cool-J：哟呵～来啦，即然来了就是客，这里位置不太多，看喜欢哪儿，找个地方休息一下吧。 | Next: 凤梨罐头：其实当主角比当路人甲好玩，可是企划大人不让我当主角，我只好跑来当路人甲了。"
+  },
+  "D00292": {
+    "message": "Pineapple Can: Actually, being the protagonist is more fun than being an extra, but the planner wouldn't let me be the protagonist, so I had to come here and be an extra.",
+    "description": "Script: M01.csb (#292/369) | Prev: 凤梨罐头：如果你和我对话超过四句，我就会告诉你关于仙四游戏中的最大秘密。 | Next: 凤梨罐头：其实当怪物也比当路人甲好玩，可是怪物又没有对白……"
+  },
+  "D00293": {
+    "message": "Pineapple Can: Actually being a monster is more fun than being an extra, but monsters don't have lines...",
+    "description": "Script: M01.csb (#293/369) | Prev: 凤梨罐头：其实当主角比当路人甲好玩，可是企划大人不让我当主角，我只好跑来当路人甲了。 | Next: 凤梨罐头：好了，让我告诉你这个游戏的大秘密，那就是，如果你在游戏里和一个水滴状的NPC对话超过四句，他就会告诉"
+  },
+  "D00294": {
+    "message": "Pineapple Can: Alright, let me tell you the big secret of this game. That is, if you talk to a teardrop-shaped NPC in the game for more than four lines, he will tell you the biggest secret about Pal 4!",
+    "description": "Script: M01.csb (#294/369) | Prev: 凤梨罐头：其实当怪物也比当路人甲好玩，可是怪物又没有对白…… | Next: Baickl：告诉你个秘密，我有个绰号叫“电影男”。"
+  },
+  "D00295": {
+    "message": "Baickl: I'll tell you a secret-I have a nickname: 'Movie Guy'.",
+    "description": "Script: M01.csb (#295/369) | Prev: 凤梨罐头：好了，让我告诉你这个游戏的大秘密，那就是，如果你在游戏里和一个水滴状的NPC对话超过四句，他就会告诉 | Next: Baickl：如果你下次看到“血星之刃”的话，记得一定要还他5000G，都穷疯了。"
+  },
+  "D00296": {
+    "message": "Baickl: If you see 'Blood Star Blade' next time, remember to return his 5000G. He's completely broke.",
+    "description": "Script: M01.csb (#296/369) | Prev: Baickl：告诉你个秘密，我有个绰号叫“电影男”。 | Next: Baickl：用English和我说话，please！"
+  },
+  "D00297": {
+    "message": "Baickl: Speak to me in English, please!",
+    "description": "Script: M01.csb (#297/369) | Prev: Baickl：如果你下次看到“血星之刃”的话，记得一定要还他5000G，都穷疯了。 | Next: 异世界的lulu：这次也许是你赢了，但是，请记住，有朝一日踏上了我的地盘，爱吃月饼的谢夫洛德将再也不能帮你了，"
+  },
+  "D00298": {
+    "message": "Lulu from Another World: This time maybe you won, but remember, one day when you step onto my turf, the mooncake-loving Save/Load won't be able to help you anymore. By then... ahahahaha...",
+    "description": "Script: M01.csb (#298/369) | Prev: Baickl：用English和我说话，please！ | Next: 工长君：仙四汇聚很多人两年间夜以继日的心血。上软只有六岁，光是追上大宇十九岁就很吃力，感谢正版用户的支持，但是"
+  },
+  "D00299": {
+    "message": "Gong-Chang-Jun: Pal4 gathers the painstaking efforts of many people working day and night for two years. Softstar is only six years old; just catching up to Daewoo's nineteen years is a struggle. Thanks to the support of legitimate users, but Softstar dares not compare with foreign masterpieces.",
+    "description": "Script: M01.csb (#299/369) | Prev: 异世界的lulu：这次也许是你赢了，但是，请记住，有朝一日踏上了我的地盘，爱吃月饼的谢夫洛德将再也不能帮你了， | Next: 工长君：为何不让楼儿出现？因为上软有希望继楼儿、景儿、煌儿之后，继续创作出更多让玩家喜爱的儿子女儿……甚至BO"
+  },
+  "D00300": {
+    "message": "Gong-Chang-Jun: Why not let Lou'er appear? Because Softstar hopes to continue creating more sons and daughters-even BOSSes-that players will love after Lou'er, Jing'er, and Huang'er... a house full of descendants! Laugh~",
+    "description": "Script: M01.csb (#300/369) | Prev: 工长君：仙四汇聚很多人两年间夜以继日的心血。上软只有六岁，光是追上大宇十九岁就很吃力，感谢正版用户的支持，但是 | Next: 工长君：与仙剑有许多缘分，阴差阳错接手制作后，看尽研发悲欢离合的沧桑变化。有一天我也会成为一名过客而离去，但这"
+  },
+  "D00301": {
+    "message": "Gong-Chang-Jun: I've had many ties with Xianjian. By a twist of fate, I took over its production and witnessed all the vicissitudes of development-joys and sorrows, meetings and partings. One day I too will become a passerby and leave, but my feelings for Xianjian over these years will never be forgotten.",
+    "description": "Script: M01.csb (#301/369) | Prev: 工长君：为何不让楼儿出现？因为上软有希望继楼儿、景儿、煌儿之后，继续创作出更多让玩家喜爱的儿子女儿……甚至BO | Next: 工长君：仙剑，是一款百万玩家喜爱的游戏，我们应该用真心去灌溉，而非将利己之心放在首位，否则如何奢望玩家要为仙剑"
+  },
+  "D00302": {
+    "message": "Gong-Chang-Jun: The Legend of Sword and Fairy is a game loved by millions of players. We should nurture it with sincerity, not put self-interest first. Otherwise, how can we expect players to be moved by the story of The Legend of Sword and Fairy?",
+    "description": "Script: M01.csb (#302/369) | Prev: 工长君：与仙剑有许多缘分，阴差阳错接手制作后，看尽研发悲欢离合的沧桑变化。有一天我也会成为一名过客而离去，但这 | Next: 叫我老K：我不叫“老K”，叫我的时候要叫全名“叫我老K”而不是“老K”。"
+  },
+  "D00303": {
+    "message": "Call me Lao K: I'm not 'Lao K'. When you call me, use my full name 'Call me Lao K', not just 'Lao K'.",
+    "description": "Script: M01.csb (#303/369) | Prev: 工长君：仙剑，是一款百万玩家喜爱的游戏，我们应该用真心去灌溉，而非将利己之心放在首位，否则如何奢望玩家要为仙剑 | Next: 叫我老K：sky king cover ground tiger ^____^"
+  },
+  "D00304": {
+    "message": "Call me Lao K: sky king cover ground tiger ^____^",
+    "description": "Script: M01.csb (#304/369) | Prev: 叫我老K：我不叫“老K”，叫我的时候要叫全名“叫我老K”而不是“老K”。 | Next: 叫我老K：和某个人对话一百次也不会……"
+  },
+  "D00305": {
+    "message": "Call me Lao K: Even if you talk to a certain person a hundred times, it won't...",
+    "description": "Script: M01.csb (#305/369) | Prev: 叫我老K：sky king cover ground tiger ^____^ | Next: 某树：静静待在角落，思考一些永远不会去做的人设和剧情，那就像把人类鲜活的灵魂浸泡在虫尸化成的血水里，咕嘟嘟冒出"
+  },
+  "D00306": {
+    "message": "Mou Shu: Quietly staying in a corner, contemplating character designs and plots that will never be made-it's like soaking a human's vivid soul in a pool of blood formed from insect corpses, bubbling gududu~ Hmm, please call me 'Necromancer Mou Shu'~",
+    "description": "Script: M01.csb (#306/369) | Prev: 叫我老K：和某个人对话一百次也不会…… | Next: 某树：某天，我经过监制大人的办公桌，看到一只很可爱的粉红猪，于是仙四序章的雏形就诞生鸟～"
+  },
+  "D00307": {
+    "message": "Mou Shu: One day, I passed by the producer's desk and saw a very cute pink pig. Then the prototype of the prologue of Pal 4 was born~",
+    "description": "Script: M01.csb (#307/369) | Prev: 某树：静静待在角落，思考一些永远不会去做的人设和剧情，那就像把人类鲜活的灵魂浸泡在虫尸化成的血水里，咕嘟嘟冒出 | Next: 某树：家有肥猫一只，未及弱冠，容姿端正，兼有Cosplay加菲猫之潜质，欲寻一知书达理、温柔婉约的母猫做未婚妻"
+  },
+  "D00308": {
+    "message": "Mou Shu: I have a plump cat, not yet of age, with decent looks and potential for Cosplaying Garfield. Seeking a well-educated, gentle, and graceful female cat as a fiancée. Interested parties, please contact its owner-me-via dream.",
+    "description": "Script: M01.csb (#308/369) | Prev: 某树：某天，我经过监制大人的办公桌，看到一只很可爱的粉红猪，于是仙四序章的雏形就诞生鸟～ | Next: 御前带两把刀：尊重正版，抵制盗版，我们的成长需要您的支持！"
+  },
+  "D00309": {
+    "message": "Two-Swords-Before-the-Emperor: Respect genuine copies, resist piracy-our growth needs your support!",
+    "description": "Script: M01.csb (#309/369) | Prev: 某树：家有肥猫一只，未及弱冠，容姿端正，兼有Cosplay加菲猫之潜质，欲寻一知书达理、温柔婉约的母猫做未婚妻 | Next: 御前带两把刀：感谢家人和朋友们多年来的理解与支持，让我能够专心制作游戏。"
+  },
+  "D00310": {
+    "message": "Two-Swords-Before-the-Emperor: Thanks to my family and friends for years of understanding and support, allowing me to focus on making games.",
+    "description": "Script: M01.csb (#310/369) | Prev: 御前带两把刀：尊重正版，抵制盗版，我们的成长需要您的支持！ | Next: Kaibi：花生～～西瓜～～可乐～～粽子～～好吃～～期待仙剑OL2～～"
+  },
+  "D00311": {
+    "message": "Kaibi: Peanuts~~ Watermelon~~ Cola~~ Zongzi~~ Delicious~~ Looking forward to Chinese Paladin OL2~~",
+    "description": "Script: M01.csb (#311/369) | Prev: 御前带两把刀：感谢家人和朋友们多年来的理解与支持，让我能够专心制作游戏。 | Next: Kaibi：要是一天能睡三十六小时该多好～～无限梦游中～～～"
+  },
+  "D00312": {
+    "message": "Kaibi: If only I could sleep 36 hours a day~~ Infinite daydreaming~~~",
+    "description": "Script: M01.csb (#312/369) | Prev: Kaibi：花生～～西瓜～～可乐～～粽子～～好吃～～期待仙剑OL2～～ | Next: Kaibi：最近得了BUG迷恋症，看到BUG就想去DE一下～～"
+  },
+  "D00313": {
+    "message": "Kaibi: Recently got BUG obsession syndrome, whenever I see a BUG I just want to DE it~~",
+    "description": "Script: M01.csb (#313/369) | Prev: Kaibi：要是一天能睡三十六小时该多好～～无限梦游中～～～ | Next: Kaibi：我是史上最大的BUG～～"
+  },
+  "D00314": {
+    "message": "Kaibi: I am the biggest BUG in history~~",
+    "description": "Script: M01.csb (#314/369) | Prev: Kaibi：最近得了BUG迷恋症，看到BUG就想去DE一下～～ | Next: 冰块史莱姆：行走江湖历练人生，各地的小吃一定要尝尝。说起来好久没有吃烤肉了……"
+  },
+  "D00315": {
+    "message": "Ice Slime: Traveling the world to gain experience, you must try local snacks everywhere. Speaking of which, it's been a while since I had roast meat...",
+    "description": "Script: M01.csb (#315/369) | Prev: Kaibi：我是史上最大的BUG～～ | Next: 冰块史莱姆：行走江湖历练人生，难免会遇到凶险，止血草、鼠儿果、无忧梦铃一定要常备。"
+  },
+  "D00316": {
+    "message": "Ice Slime: When traveling the jianghu and experiencing life, danger is inevitable. Always keep Mending Herbs, Moonberries, and Carefree Dream Bells on hand.",
+    "description": "Script: M01.csb (#316/369) | Prev: 冰块史莱姆：行走江湖历练人生，各地的小吃一定要尝尝。说起来好久没有吃烤肉了…… | Next: 赝月：刚才不小心烤焦了一份翅膀，结果它抗议我烤的烂，扑腾几下，自己飞走了……如果你看见一对冒着热气、香喷喷的焦"
+  },
+  "D00317": {
+    "message": "Yanyue: Just now, I accidentally burnt a pair of wings, and it protested my poor roasting, fluttered a few times, and flew away on its own... If you see a pair of steaming, fragrant burnt wings, could you come back and tell me?",
+    "description": "Script: M01.csb (#317/369) | Prev: 冰块史莱姆：行走江湖历练人生，难免会遇到凶险，止血草、鼠儿果、无忧梦铃一定要常备。 | Next: 赝月：想做自己喜欢的事情总要付出代价，你愿意每天面对枯燥无聊的文档报表混吃等死，还是愿意带着满满的爱，每天面对"
+  },
+  "D00318": {
+    "message": "Yanyue: Doing what you love always comes at a cost. Would you rather face boring documents and reports every day, idling away until death, or work late into the night with a heart full of love, facing the handsome Tianhe?",
+    "description": "Script: M01.csb (#318/369) | Prev: 赝月：刚才不小心烤焦了一份翅膀，结果它抗议我烤的烂，扑腾几下，自己飞走了……如果你看见一对冒着热气、香喷喷的焦 | Next: 赝月：思想的邪恶也好，内心的粉红也好，我都承认，但这些都不能阻止我对《仙剑奇侠传四》深深的爱！"
+  },
+  "D00319": {
+    "message": "Yanyue: Whether it's the evil of thought or the pinkness of the heart, I admit it all, but none of this can stop my deep love for 'The Legend of Sword and Fairy 4'!",
+    "description": "Script: M01.csb (#319/369) | Prev: 赝月：想做自己喜欢的事情总要付出代价，你愿意每天面对枯燥无聊的文档报表混吃等死，还是愿意带着满满的爱，每天面对 | Next: 赝月：小天河、小紫英，人家都很喜欢嘛～为什么主管一定要人家选一个“最”喜欢捏～～～蹲到角落画圈圈……"
+  },
+  "D00320": {
+    "message": "Yanyue: Little Tianhe, little Ziying, I like them both~ Why must the supervisor make me choose a 'most' favorite~~~ Crouching in a corner drawing circles...",
+    "description": "Script: M01.csb (#320/369) | Prev: 赝月：思想的邪恶也好，内心的粉红也好，我都承认，但这些都不能阻止我对《仙剑奇侠传四》深深的爱！ | Next: 士东：其实菱纱初遇天河时没躲过那一剑，其实玄霄早就冻出了重感冒，其实秘室倒塌的时候，没有一颗水滴逃出来，其实一"
+  },
+  "D00321": {
+    "message": "Shi Dong: Actually, when Lingsha first met Tianhe, she didn't dodge that sword. Actually, Xuanxiao had long caught a severe cold from the freezing. Actually, when the secret chamber collapsed, not a single drop of water escaped. Actually, everything is an illusion~",
+    "description": "Script: M01.csb (#321/369) | Prev: 赝月：小天河、小紫英，人家都很喜欢嘛～为什么主管一定要人家选一个“最”喜欢捏～～～蹲到角落画圈圈…… | Next: 士东：前两天我感觉头很痛，就晃了晃脑袋，结果倒出好多水来……"
+  },
+  "D00322": {
+    "message": "Shi Dong: The other day I had a bad headache, so I shook my head, and a lot of water came out...",
+    "description": "Script: M01.csb (#322/369) | Prev: 士东：其实菱纱初遇天河时没躲过那一剑，其实玄霄早就冻出了重感冒，其实秘室倒塌的时候，没有一颗水滴逃出来，其实一 | Next: 士东：当我第一次看见冰块里面的玄霄，我就已经拜倒在霄蜀黍的天蚕睡袍之下！"
+  },
+  "D00323": {
+    "message": "Shi Dong: The first time I saw Xuanxiao encased in ice, I was already captivated by Uncle Xiao's heavenly silk sleeping robe!",
+    "description": "Script: M01.csb (#323/369) | Prev: 士东：前两天我感觉头很痛，就晃了晃脑袋，结果倒出好多水来…… | Next: 士东：你能给我点橘子味的果汁么？我自己是蓝莓味的……"
+  },
+  "D00324": {
+    "message": "Shi Dong: Can you give me some orange-flavored juice? Mine is blueberry-flavored...",
+    "description": "Script: M01.csb (#324/369) | Prev: 士东：当我第一次看见冰块里面的玄霄，我就已经拜倒在霄蜀黍的天蚕睡袍之下！ | Next: 阿洽洽：这个洞太小，所以这次他们不让我把坦克开进来，呜呜呜……T^T"
+  },
+  "D00325": {
+    "message": "A chacha: This cave is too small, so this time they didn't let me drive the tank in, woo... T^T",
+    "description": "Script: M01.csb (#325/369) | Prev: 士东：你能给我点橘子味的果汁么？我自己是蓝莓味的…… | Next: 阿洽洽：这阵子一直和美术讨论仙术、特技的表现，最后效果比想象中要好得多呢！希望你喜欢。"
+  },
+  "D00326": {
+    "message": "A chacha: Lately, I've been discussing with the art team about immortal arts and special effects. The final result is much better than expected! Hope you like it.",
+    "description": "Script: M01.csb (#326/369) | Prev: 阿洽洽：这个洞太小，所以这次他们不让我把坦克开进来，呜呜呜……T^T | Next: 阿洽洽：想买Wii、想买PSP、想买macbook……但最后都想想而已，嗯！这就叫“有欲无求”？"
+  },
+  "D00327": {
+    "message": "A chacha: Want to buy a Wii, want to buy a PSP, want to buy a MacBook... but in the end, it's all just wishful thinking. Hmm! Is this called 'having desires but no pursuit'?",
+    "description": "Script: M01.csb (#327/369) | Prev: 阿洽洽：这阵子一直和美术讨论仙术、特技的表现，最后效果比想象中要好得多呢！希望你喜欢。 | Next: 阿洽洽：身边结婚的朋友越来越多，甚至有些都有小孩了。聚会中也开始讨论“爸妈经”，还真让人无法适应。"
+  },
+  "D00328": {
+    "message": "A chacha: More and more friends are getting married, some even have kids. Gatherings now discuss 'parenting tips'-hard to adjust to.",
+    "description": "Script: M01.csb (#328/369) | Prev: 阿洽洽：想买Wii、想买PSP、想买macbook……但最后都想想而已，嗯！这就叫“有欲无求”？ | Next: 某云天：（唱）我不是云天河，我不会武功，我只要小纱纱，完美的爱情。"
+  },
+  "D00329": {
+    "message": "Some Yun Tian: (Singing) I'm not Yun Tianhe, I don't know kung fu, I just want little Sha Sha, a perfect love.",
+    "description": "Script: M01.csb (#329/369) | Prev: 阿洽洽：身边结婚的朋友越来越多，甚至有些都有小孩了。聚会中也开始讨论“爸妈经”，还真让人无法适应。 | Next: 某云天：（唱）看见猪妖，我不怕不怕啦～想起小纱纱，我不怕不怕不怕啦～梦璃最美，我每天看得见，可爱还属璇玑妹妹～"
+  },
+  "D00330": {
+    "message": "Some Yun Tian: (singing) Seeing pig fiends, I'm not afraid, not afraid~ Thinking of little Shasha, I'm not afraid, not afraid, not afraid~ Mengli is the prettiest, I see her every day, but Xuanji is the cutest~",
+    "description": "Script: M01.csb (#330/369) | Prev: 某云天：（唱）我不是云天河，我不会武功，我只要小纱纱，完美的爱情。 | Next: 某云天： 都说我“花心”，其实是我“很花心思”而已～"
+  },
+  "D00331": {
+    "message": "Some Yun Tian: They all say I'm 'fickle-hearted', but actually, I just 'put a lot of thought into it'~",
+    "description": "Script: M01.csb (#331/369) | Prev: 某云天：（唱）看见猪妖，我不怕不怕啦～想起小纱纱，我不怕不怕不怕啦～梦璃最美，我每天看得见，可爱还属璇玑妹妹～ | Next: 某云天： 现实里何尝没有“菱纱、梦璃”呢？我就认识这么一个女孩……嗯嗯，想要电话号码吗？"
+  },
+  "D00332": {
+    "message": "Some Yun Tian: Aren't there 'Lingsha, Mengli' in reality? I know such a girl... Hmm, want her phone number?",
+    "description": "Script: M01.csb (#332/369) | Prev: 某云天： 都说我“花心”，其实是我“很花心思”而已～ | Next: 笑犬：……企鹅……企鹅到底是白底黑边的鸟，还是黑底白肚子的鸟？"
+  },
+  "D00333": {
+    "message": "Xiao Quan: ...Penguin... is a penguin a bird with a white body and black edges, or a black body with a white belly?",
+    "description": "Script: M01.csb (#333/369) | Prev: 某云天： 现实里何尝没有“菱纱、梦璃”呢？我就认识这么一个女孩……嗯嗯，想要电话号码吗？ | Next: 笑犬：………………我常常在想，嘴炮，到底是嘴上有炮，还是炮上长嘴？？？"
+  },
+  "D00334": {
+    "message": "Xiao Quan: ...I often wonder, 'lip cannon'-does it mean a cannon on the lips, or lips growing on a cannon???",
+    "description": "Script: M01.csb (#334/369) | Prev: 笑犬：……企鹅……企鹅到底是白底黑边的鸟，还是黑底白肚子的鸟？ | Next: 笑犬：…………如果我们的精神真的能透过游戏传达给你……"
+  },
+  "D00335": {
+    "message": "Xiao Quan: ........If our spirits can truly reach you through the game...",
+    "description": "Script: M01.csb (#335/369) | Prev: 笑犬：………………我常常在想，嘴炮，到底是嘴上有炮，还是炮上长嘴？？？ | Next: 笑犬：……盗版的，这句送你……众人皆醒汝独昏，人皆食毂君食屎。"
+  },
+  "D00336": {
+    "message": "Xiao Quan: ...A pirated copy, this line's for you... While all others are awake, you alone are muddled; while all others eat grain, you alone eat shit.",
+    "description": "Script: M01.csb (#336/369) | Prev: 笑犬：…………如果我们的精神真的能透过游戏传达给你…… | Next: 基将军：“同一个仙剑，同一个梦想”，听起来是不是有点耳熟呢？呵呵，重在参与嘛～"
+  },
+  "D00337": {
+    "message": "General Ji: 'One Pal, One Dream'. Sounds a bit familiar, doesn't it? Hehe, participation is what matters~",
+    "description": "Script: M01.csb (#337/369) | Prev: 笑犬：……盗版的，这句送你……众人皆醒汝独昏，人皆食毂君食屎。 | Next: 基将军：从前有只家猪，喜欢爬山，爬着爬着突然有一天就变成山猪了。"
+  },
+  "D00338": {
+    "message": "General Ji: Once there was a domestic pig who loved climbing mountains. One day, after climbing and climbing, it turned into a wild boar.",
+    "description": "Script: M01.csb (#338/369) | Prev: 基将军：“同一个仙剑，同一个梦想”，听起来是不是有点耳熟呢？呵呵，重在参与嘛～ | Next: 基将军：你是风儿我是沙，他是天河我是菱纱；说起来我也长得不差，为什么你每次跑迷宫都用天河那个呆瓜……"
+  },
+  "D00339": {
+    "message": "General Ji: You're the wind, I'm the sand; he's Tianhe, I'm Lingsha. Honestly, I'm not bad-looking either, so why do you always use that clueless Tianhe in mazes...",
+    "description": "Script: M01.csb (#339/369) | Prev: 基将军：从前有只家猪，喜欢爬山，爬着爬着突然有一天就变成山猪了。 | Next: 基将军：适度游戏益脑，沉迷游戏伤身～注意劳逸结合:）"
+  },
+  "D00340": {
+    "message": "General Ji: Moderate gaming benefits the brain, excessive gaming harms the body~ Remember to balance work and rest :)",
+    "description": "Script: M01.csb (#340/369) | Prev: 基将军：你是风儿我是沙，他是天河我是菱纱；说起来我也长得不差，为什么你每次跑迷宫都用天河那个呆瓜…… | Next: 胃妖：话说某树家那只大脸猫，不知怎么喂养的，一个月可以长出一斤肉，现在已经是十一斤重的“小”猫了……而且居然还"
+  },
+  "D00341": {
+    "message": "Wei Yao: Speaking of that big-faced cat from Mou Shu's house, I don't know how they feed it, but it can gain one jin of meat a month. Now it's already an eleven-jin 'little' cat... and it even grew a raccoon dog's big tail!",
+    "description": "Script: M01.csb (#341/369) | Prev: 基将军：适度游戏益脑，沉迷游戏伤身～注意劳逸结合:） | Next: 胃妖：嘿嘿～～我买了好多猫罐头，改天把某树家的胖猫骗出来，翻它个肚皮朝天！……你是谁，不要偷听别人说话，也不要"
+  },
+  "D00342": {
+    "message": "Wei Yao: Hehe~~ I bought lots of cat cans. Someday, I'll trick that fat cat from Mou Shu's house out and flip it belly-up! ... Who are you? Don't eavesdrop, and don't even think about stopping me!",
+    "description": "Script: M01.csb (#342/369) | Prev: 胃妖：话说某树家那只大脸猫，不知怎么喂养的，一个月可以长出一斤肉，现在已经是十一斤重的“小”猫了……而且居然还 | Next: 胃妖：我虽然叫“胃妖”，但吃的一点也不多，真的，真的，真的！绝对没有骗人！！"
+  },
+  "D00343": {
+    "message": "Wei Yao: Even though I'm called 'Stomach Yao', I really don't eat much, really, really, really! I'm absolutely not lying!!",
+    "description": "Script: M01.csb (#343/369) | Prev: 胃妖：嘿嘿～～我买了好多猫罐头，改天把某树家的胖猫骗出来，翻它个肚皮朝天！……你是谁，不要偷听别人说话，也不要 | Next: 胃妖：我们家的饭很好吃哦，真是又高兴又苦恼——吃习惯家里的饭，外面的就吃不下了，怎么办……家里要是不高兴做给我"
+  },
+  "D00344": {
+    "message": "Wei Yao: Our family's meals are so delicious, it's both a joy and a worry-once you're used to home cooking, you can't eat outside food anymore. What to do... If my family ever stops cooking for me............ Please don't let that happen!",
+    "description": "Script: M01.csb (#344/369) | Prev: 胃妖：我虽然叫“胃妖”，但吃的一点也不多，真的，真的，真的！绝对没有骗人！！ | Next: 巨云侠：看大侠一身行头，是打算踏上遥远的旅程吧，看来你已经闯过了不少劫难。不急的话，到是可以在此好好歇歇哦XD"
+  },
+  "D00345": {
+    "message": "Ju Yunxia: Judging by your gear, you're planning a long journey, it seems you've already overcome many trials. If you're not in a hurry, you can rest well here XD~~~",
+    "description": "Script: M01.csb (#345/369) | Prev: 胃妖：我们家的饭很好吃哦，真是又高兴又苦恼——吃习惯家里的饭，外面的就吃不下了，怎么办……家里要是不高兴做给我 | Next: 巨云侠：能在此地见到用剑如此之快的少侠，算是给我最大的安慰。其实用剑不需要力气，想斩也斩不下去，在下巨云到是很"
+  },
+  "D00346": {
+    "message": "Ju Yunxia: Being able to meet a young hero who uses a sword so swiftly here is the greatest comfort to me. Actually, using a sword doesn't require strength; wanting to slash but unable to slash down. I, Ju Yun, would very much like to have a battle with you, young hero.",
+    "description": "Script: M01.csb (#346/369) | Prev: 巨云侠：看大侠一身行头，是打算踏上遥远的旅程吧，看来你已经闯过了不少劫难。不急的话，到是可以在此好好歇歇哦XD | Next: 巨云侠：又在用语言思考了，鸟儿想飞却不飞，唉～～难得有这种清静，你在笑吗？等你看了结局一切就明白了～～"
+  },
+  "D00347": {
+    "message": "Ju Yunxia: Thinking with words again. The bird wants to fly but doesn't fly, sigh~~ It's rare to have such tranquility. Are you smiling? You'll understand everything once you see the ending~~",
+    "description": "Script: M01.csb (#347/369) | Prev: 巨云侠：能在此地见到用剑如此之快的少侠，算是给我最大的安慰。其实用剑不需要力气，想斩也斩不下去，在下巨云到是很 | Next: 巨云侠：我把每天的工作，像写日记一样记下来。会明白任何一件事都有去做的理由和意义，而没有意义或是不想做的事，好"
+  },
+  "D00348": {
+    "message": "Ju Yunxia: I record my daily work like a diary. You'll come to understand that everything has its reason and meaning to be done, and things without meaning or that you don't want to do seem to become fewer and fewer. Great hero, don't delay too long either. Hurry to the other side of the mountain. I hope we can meet again.",
+    "description": "Script: M01.csb (#348/369) | Prev: 巨云侠：又在用语言思考了，鸟儿想飞却不飞，唉～～难得有这种清静，你在笑吗？等你看了结局一切就明白了～～ | Next: 阿德：告诉你个天机哦，其实在下就是那只可爱的小山猪的声优，我的目标就是把猪叫演绎到极致，OH，YEAH！"
+  },
+  "D00349": {
+    "message": "Ade: Let me tell you a heavenly secret-I am actually the voice actor for that adorable little wild boar. My goal is to perfect the art of pig squealing, OH, YEAH!",
+    "description": "Script: M01.csb (#349/369) | Prev: 巨云侠：我把每天的工作，像写日记一样记下来。会明白任何一件事都有去做的理由和意义，而没有意义或是不想做的事，好 | Next: 地瓜：只要你一转身，我就会给你丢个死死团的诅咒……囧囧囧……"
+  },
+  "D00350": {
+    "message": "Sweet Potato: As soon as you turn around, I'll curse you with the Forever Alone curse... awkward awkward awkward...",
+    "description": "Script: M01.csb (#350/369) | Prev: 阿德：告诉你个天机哦，其实在下就是那只可爱的小山猪的声优，我的目标就是把猪叫演绎到极致，OH，YEAH！ | Next: Vampirefox：感谢您对《仙剑奇侠传四》的支持与厚爱！！！"
+  },
+  "D00351": {
+    "message": "Vampirefox: Thank you for your support and love for \"Chinese Paladin: Sword and Fairy 4\"!!!",
+    "description": "Script: M01.csb (#351/369) | Prev: 地瓜：只要你一转身，我就会给你丢个死死团的诅咒……囧囧囧…… | Next: Vampirefox：警告！与我对话完毕5分钟后仙4盗版盘片将自动销毁，如有需要请在5分钟内存档并将盘片取出以"
+  },
+  "D00352": {
+    "message": "Vampirefox: Warning! After completing this conversation, the pirated disc of Pal 4 will automatically self-destruct in 5 minutes. If needed, please save your game within 5 minutes and remove the disc to avoid damaging your optical drive. Thank you for your cooperation!",
+    "description": "Script: M01.csb (#352/369) | Prev: Vampirefox：感谢您对《仙剑奇侠传四》的支持与厚爱！！！ | Next: 寸身言：告诉你哦，我在八公山北边的海边小镇碰到一个小姑娘，好可爱哦！我正准备买花去看她，可惜现在加班没时间啊…"
+  },
+  "D00353": {
+    "message": "Cun Shenyan: Let me tell you, I met a little girl at a seaside town north of Mount. Bagong, so adorable! I was just about to buy flowers to visit her, but unfortunately, I'm working overtime now and have no time... When the game is released, I'll definitely buy a genuine copy to give her.",
+    "description": "Script: M01.csb (#353/369) | Prev: Vampirefox：警告！与我对话完毕5分钟后仙4盗版盘片将自动销毁，如有需要请在5分钟内存档并将盘片取出以 | Next: 寸身言：梦璃粉丝团，菱纱歌迷会现在招募粉丝中，报名请排队。报名条件必须会跳草裙舞。不会的跟我学，12，12，1"
+  },
+  "D00354": {
+    "message": "Cun Shenyan: Mengli Fan Club, Lingsha Fan Club now recruiting! Please queue to sign up. Must know how to hula dance. If not, learn from me: 12, 12, 123...",
+    "description": "Script: M01.csb (#354/369) | Prev: 寸身言：告诉你哦，我在八公山北边的海边小镇碰到一个小姑娘，好可爱哦！我正准备买花去看她，可惜现在加班没时间啊… | Next: 寸身言：这里太危险，你们还是快回去吧。被我们美术看到了，一定拿你们做模特。"
+  },
+  "D00355": {
+    "message": "Cun Shenyan: It's too dangerous here, you should go back quickly. If our art team sees you, they'll definitely use you as models.",
+    "description": "Script: M01.csb (#355/369) | Prev: 寸身言：梦璃粉丝团，菱纱歌迷会现在招募粉丝中，报名请排队。报名条件必须会跳草裙舞。不会的跟我学，12，12，1 | Next: 豆腐：我爱的人名花有主，爱我的人不堪入目……"
+  },
+  "D00356": {
+    "message": "Doufu: The one I love is taken, the one who loves me is unsightly...",
+    "description": "Script: M01.csb (#356/369) | Prev: 寸身言：这里太危险，你们还是快回去吧。被我们美术看到了，一定拿你们做模特。 | Next: 豆腐：这年头要找个媳妇太难了，都说天上能掉老婆，那我怎么从来没捡到过……要是真能掉老婆下来，那最好掉个柳MM给"
+  },
+  "D00357": {
+    "message": "Doufu: It's too hard to find a wife these days. They say wives can fall from the sky, but I've never picked one up... If a wife really could fall, I hope it's Miss Liu for me, hahaha!",
+    "description": "Script: M01.csb (#357/369) | Prev: 豆腐：我爱的人名花有主，爱我的人不堪入目…… | Next: 天天猫：我们的灵魂在游戏中跳跃，我们的游戏是梦想之源。"
+  },
+  "D00358": {
+    "message": "Tian Tian Mao: Our souls leap in the game, our game is the source of dreams.",
+    "description": "Script: M01.csb (#358/369) | Prev: 豆腐：这年头要找个媳妇太难了，都说天上能掉老婆，那我怎么从来没捡到过……要是真能掉老婆下来，那最好掉个柳MM给 | Next: 天天猫：玩家们欢笑而来，也将欢笑而去，只留下水中幻像，和存在者的证言。"
+  },
+  "D00359": {
+    "message": "Tian Tian Mao: Players come with laughter, and will leave with laughter, leaving only illusions in the water and the testimony of those who exist.",
+    "description": "Script: M01.csb (#359/369) | Prev: 天天猫：我们的灵魂在游戏中跳跃，我们的游戏是梦想之源。 | Next: 天堂我恨神：上天是公平的，得到一些的同时必然会失去另一些。至于是否值得，只有等经过时间的洗礼后才能得到答案。所"
+  },
+  "D00360": {
+    "message": "Heaven-I-hate-god: Heaven is fair; gaining something inevitably means losing something else. As for whether it's worth it, only time can tell. So, doing what you want to do as your present self is the way to go!",
+    "description": "Script: M01.csb (#360/369) | Prev: 天天猫：玩家们欢笑而来，也将欢笑而去，只留下水中幻像，和存在者的证言。 | Next: 天堂我恨神：等游戏出来了，忙完了就去找个老婆，听说春天把老婆埋在地里，秋天就有一大堆老婆了。嘿嘿……"
+  },
+  "D00361": {
+    "message": "Heaven-I-hate-god: Once the game is out and I'm done with work, I'll go find a wife. I heard if you bury a wife in the ground in spring, you'll have a whole bunch of wives by autumn. Hehe...",
+    "description": "Script: M01.csb (#361/369) | Prev: 天堂我恨神：上天是公平的，得到一些的同时必然会失去另一些。至于是否值得，只有等经过时间的洗礼后才能得到答案。所 | Next: 天堂我恨神：好想吃地道的回锅肉啊！"
+  },
+  "D00362": {
+    "message": "Heaven-I-hate-god: I really want to eat authentic twice-cooked pork!",
+    "description": "Script: M01.csb (#362/369) | Prev: 天堂我恨神：等游戏出来了，忙完了就去找个老婆，听说春天把老婆埋在地里，秋天就有一大堆老婆了。嘿嘿…… | Next: 天堂我恨神：想知道我最大的爱好吗？那就是一觉睡到晌午，没人打扰。哈哈，人生一大乐趣啊！"
+  },
+  "D00363": {
+    "message": "Heaven-I-hate-god: Want to know my greatest hobby? It's sleeping in until noon without anyone disturbing me. Haha, one of life's great pleasures!",
+    "description": "Script: M01.csb (#363/369) | Prev: 天堂我恨神：好想吃地道的回锅肉啊！ | Next: 伊维鲁：小仓抹茶意大利面一份，不加韭菜。"
+  },
+  "D00364": {
+    "message": "Iviru: One Ogura matcha pasta, no chives.",
+    "description": "Script: M01.csb (#364/369) | Prev: 天堂我恨神：想知道我最大的爱好吗？那就是一觉睡到晌午，没人打扰。哈哈，人生一大乐趣啊！ | Next: Niko：请支持正版，谢谢！"
+  },
+  "D00365": {
+    "message": "Niko: Please support the official version, thank you!",
+    "description": "Script: M01.csb (#365/369) | Prev: 伊维鲁：小仓抹茶意大利面一份，不加韭菜。 | Next: 鲸鱼：什么？你想知道我主人的大名？！！！"
+  },
+  "D00366": {
+    "message": "Whale: What? You want to know my master's great name?!!!",
+    "description": "Script: M01.csb (#366/369) | Prev: Niko：请支持正版，谢谢！ | Next: 鲸鱼：不说。"
+  },
+  "D00367": {
+    "message": "Whale: Won't say.",
+    "description": "Script: M01.csb (#367/369) | Prev: 鲸鱼：什么？你想知道我主人的大名？！！！ | Next: 鲸鱼：咕噜咕噜……（吐泡泡）"
+  },
+  "D00368": {
+    "message": "Whale: Glug glug... (blowing bubbles)",
+    "description": "Script: M01.csb (#368/369) | Prev: 鲸鱼：不说。 | Next: 鲸鱼：其实我是汪汪旺旺财。"
+  },
+  "D00369": {
+    "message": "Whale: Actually, I'm Wang Wang Wang Wangcai.",
+    "description": "Script: M01.csb (#369/369) | Prev: 鲸鱼：咕噜咕噜……（吐泡泡）"
+  }
+}

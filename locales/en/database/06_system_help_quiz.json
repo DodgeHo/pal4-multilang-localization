@@ -1,0 +1,2718 @@
+{
+  "B00125": {
+    "message": "Beginner's Guide",
+    "description": "Table: UI | Field: [条目#0]"
+  },
+  "B00126": {
+    "message": "Game Controls",
+    "description": "Table: UI | Field: [条目#1]"
+  },
+  "B00127": {
+    "message": "Characters Attribute",
+    "description": "Table: UI | Field: [条目#2]"
+  },
+  "B00128": {
+    "message": "Item System",
+    "description": "Table: UI | Field: [条目#3]"
+  },
+  "B00129": {
+    "message": "Equipment System",
+    "description": "Table: UI | Field: [条目#4]"
+  },
+  "B00130": {
+    "message": "Spell & Skill System",
+    "description": "Table: UI | Field: [条目#5]"
+  },
+  "B00131": {
+    "message": "Quest Hint System",
+    "description": "Table: UI | Field: [条目#6]"
+  },
+  "B00132": {
+    "message": "Battle System",
+    "description": "Table: UI | Field: [条目#7]"
+  },
+  "B00133": {
+    "message": "Trading System",
+    "description": "Table: UI | Field: [条目#8]"
+  },
+  "B00134": {
+    "message": "Forging System",
+    "description": "Table: UI | Field: [条目#9]"
+  },
+  "B00135": {
+    "message": "Mini-Game",
+    "description": "Table: UI | Field: [条目#10]"
+  },
+  "B00387": {
+    "message": "Characters",
+    "description": "Table: GameString | Field: [列名]STRING"
+  },
+  "B00388": {
+    "message": "Name",
+    "description": "Table: GameString | Field: STRING@0"
+  },
+  "B00389": {
+    "message": "Quantity",
+    "description": "Table: GameString | Field: STRING@1"
+  },
+  "B00390": {
+    "message": "Type",
+    "description": "Table: GameString | Field: STRING@2"
+  },
+  "B00391": {
+    "message": "TotalSpirits: %d",
+    "description": "Table: GameString | Field: STRING@3"
+  },
+  "B00392": {
+    "message": "Remaining Spirits: %d",
+    "description": "Table: GameString | Field: STRING@4"
+  },
+  "B00393": {
+    "message": "Must first learn the spell %s",
+    "description": "Table: GameString | Field: STRING@5"
+  },
+  "B00394": {
+    "message": "Insufficient Spirit Points",
+    "description": "Table: GameString | Field: STRING@6"
+  },
+  "B00395": {
+    "message": "Use learns spell %s with %d Spirit points",
+    "description": "Table: GameString | Field: STRING@7"
+  },
+  "B00396": {
+    "message": "Cast spell %s",
+    "description": "Table: GameString | Field: STRING@8"
+  },
+  "B00397": {
+    "message": "Learned Spell <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@9 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00398": {
+    "message": "EXP:     %d     EXP for Upgrade:  %d",
+    "description": "Table: GameString | Field: STRING@10"
+  },
+  "B00399": {
+    "message": "New",
+    "description": "Table: GameString | Field: STRING@11"
+  },
+  "B00400": {
+    "message": "Physical",
+    "description": "Table: GameString | Field: STRING@12"
+  },
+  "B00401": {
+    "message": "Defense",
+    "description": "Table: GameString | Field: STRING@13"
+  },
+  "B00402": {
+    "message": "Speed",
+    "description": "Table: GameString | Field: STRING@14"
+  },
+  "B00403": {
+    "message": "Luck",
+    "description": "Table: GameString | Field: STRING@15"
+  },
+  "B00404": {
+    "message": "Will",
+    "description": "Table: GameString | Field: STRING@16"
+  },
+  "B00405": {
+    "message": "Water",
+    "description": "Table: GameString | Field: STRING@17"
+  },
+  "B00406": {
+    "message": "Fire",
+    "description": "Table: GameString | Field: STRING@18"
+  },
+  "B00407": {
+    "message": "Thunder",
+    "description": "Table: GameString | Field: STRING@19"
+  },
+  "B00408": {
+    "message": "Wind",
+    "description": "Table: GameString | Field: STRING@20"
+  },
+  "B00409": {
+    "message": "Earth",
+    "description": "Table: GameString | Field: STRING@21"
+  },
+  "B00410": {
+    "message": "Use",
+    "description": "Table: GameString | Field: STRING@22"
+  },
+  "B00411": {
+    "message": "Discard",
+    "description": "Table: GameString | Field: STRING@23"
+  },
+  "B00412": {
+    "message": "Equip",
+    "description": "Table: GameString | Field: STRING@24"
+  },
+  "B00413": {
+    "message": "Quest Hint",
+    "description": "Table: GameString | Field: STRING@25"
+  },
+  "B00414": {
+    "message": "Plot Chapter",
+    "description": "Table: GameString | Field: STRING@26"
+  },
+  "B00415": {
+    "message": "Save Progress",
+    "description": "Table: GameString | Field: STRING@27"
+  },
+  "B00416": {
+    "message": "Load Progress",
+    "description": "Table: GameString | Field: STRING@28"
+  },
+  "B00417": {
+    "message": "System Settings",
+    "description": "Table: GameString | Field: STRING@29"
+  },
+  "B00418": {
+    "message": "Leave",
+    "description": "Table: GameString | Field: STRING@30"
+  },
+  "B00419": {
+    "message": "Music",
+    "description": "Table: GameString | Field: STRING@31"
+  },
+  "B00420": {
+    "message": "Sound Effect",
+    "description": "Table: GameString | Field: STRING@32"
+  },
+  "B00421": {
+    "message": "Auto Battle",
+    "description": "Table: GameString | Field: STRING@33"
+  },
+  "B00422": {
+    "message": "ON",
+    "description": "Table: GameString | Field: STRING@34"
+  },
+  "B00423": {
+    "message": "OFF",
+    "description": "Table: GameString | Field: STRING@35"
+  },
+  "B00424": {
+    "message": "Ask",
+    "description": "Table: GameString | Field: STRING@36"
+  },
+  "B00425": {
+    "message": "Price",
+    "description": "Table: GameString | Field: STRING@37"
+  },
+  "B00426": {
+    "message": "Confirm",
+    "description": "Table: GameString | Field: STRING@38"
+  },
+  "B00427": {
+    "message": "Cancel",
+    "description": "Table: GameString | Field: STRING@39"
+  },
+  "B00428": {
+    "message": "Stock",
+    "description": "Table: GameString | Field: STRING@40"
+  },
+  "B00429": {
+    "message": "HP Max",
+    "description": "Table: GameString | Field: STRING@41"
+  },
+  "B00430": {
+    "message": "TP",
+    "description": "Table: GameString | Field: STRING@42"
+  },
+  "B00431": {
+    "message": "MP Max",
+    "description": "Table: GameString | Field: STRING@43"
+  },
+  "B00432": {
+    "message": "Confirm Trade?",
+    "description": "Table: GameString | Field: STRING@44"
+  },
+  "B00433": {
+    "message": "Insufficient Money",
+    "description": "Table: GameString | Field: STRING@45"
+  },
+  "B00434": {
+    "message": "You don't have enough <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@46 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00435": {
+    "message": "Return to Title",
+    "description": "Table: GameString | Field: STRING@47"
+  },
+  "B00436": {
+    "message": "Leave Game",
+    "description": "Table: GameString | Field: STRING@48"
+  },
+  "B00437": {
+    "message": "Insufficient <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@49 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00438": {
+    "message": "Smelt  <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@50 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00439": {
+    "message": "Smelt <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> successful!</dc0>",
+    "description": "Table: GameString | Field: STRING@51 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00440": {
+    "message": "Spent <colour red=255 green=187 blue=0 alpha=255>80 Wen</colour>",
+    "description": "Table: GameString | Field: STRING@52 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00441": {
+    "message": "Insufficient <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@53 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00442": {
+    "message": "Forge <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@54 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00443": {
+    "message": "Confirm Forge? <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>\n\nInsufficient Potential, forging may fail.</dc0>",
+    "description": "Table: GameString | Field: STRING@55 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00444": {
+    "message": "Forge Failed",
+    "description": "Table: GameString | Field: STRING@56"
+  },
+  "B00445": {
+    "message": "Successfully forged <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>!</dc0>",
+    "description": "Table: GameString | Field: STRING@57 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00446": {
+    "message": "Money spent on this forge",
+    "description": "Table: GameString | Field: STRING@58"
+  },
+  "B00447": {
+    "message": "Material Insufficient",
+    "description": "Table: GameString | Field: STRING@59"
+  },
+  "B00448": {
+    "message": "Do you want to infuse \n\n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@60 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00449": {
+    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>'s Spirit Essence is insufficient</dc0>",
+    "description": "Table: GameString | Field: STRING@61 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00450": {
+    "message": "Replace Confirm with <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> and overwrite its existing infusion?</dc0>",
+    "description": "Table: GameString | Field: STRING@62 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00451": {
+    "message": "Successfully infused <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>!</dc0>",
+    "description": "Table: GameString | Field: STRING@63 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00452": {
+    "message": "Money spent on this infuse",
+    "description": "Table: GameString | Field: STRING@64"
+  },
+  "B00453": {
+    "message": "Recipe Title",
+    "description": "Table: GameString | Field: STRING@65"
+  },
+  "B00454": {
+    "message": "Physical Damage",
+    "description": "Table: GameString | Field: STRING@66"
+  },
+  "B00455": {
+    "message": "Water damage",
+    "description": "Table: GameString | Field: STRING@67"
+  },
+  "B00456": {
+    "message": "Fire damage",
+    "description": "Table: GameString | Field: STRING@68"
+  },
+  "B00457": {
+    "message": "Thunder Damage",
+    "description": "Table: GameString | Field: STRING@69"
+  },
+  "B00458": {
+    "message": "Wind Damage",
+    "description": "Table: GameString | Field: STRING@70"
+  },
+  "B00459": {
+    "message": "Earth damage",
+    "description": "Table: GameString | Field: STRING@71"
+  },
+  "B00460": {
+    "message": "Damage Absorb",
+    "description": "Table: GameString | Field: STRING@72"
+  },
+  "B00461": {
+    "message": "Water Absorb",
+    "description": "Table: GameString | Field: STRING@73"
+  },
+  "B00462": {
+    "message": "Fire Absorb",
+    "description": "Table: GameString | Field: STRING@74"
+  },
+  "B00463": {
+    "message": "Thunder Absorb",
+    "description": "Table: GameString | Field: STRING@75"
+  },
+  "B00464": {
+    "message": "Wind Absorb",
+    "description": "Table: GameString | Field: STRING@76"
+  },
+  "B00465": {
+    "message": "Earth Absorb",
+    "description": "Table: GameString | Field: STRING@77"
+  },
+  "B00466": {
+    "message": "Damage Reflect",
+    "description": "Table: GameString | Field: STRING@78"
+  },
+  "B00467": {
+    "message": "Water Reflect",
+    "description": "Table: GameString | Field: STRING@79"
+  },
+  "B00468": {
+    "message": "Fire Reflect",
+    "description": "Table: GameString | Field: STRING@80"
+  },
+  "B00469": {
+    "message": "Thunder Reflect",
+    "description": "Table: GameString | Field: STRING@81"
+  },
+  "B00470": {
+    "message": "Wind Reflect",
+    "description": "Table: GameString | Field: STRING@82"
+  },
+  "B00471": {
+    "message": "Earth Reflect",
+    "description": "Table: GameString | Field: STRING@83"
+  },
+  "B00472": {
+    "message": "Critical Hit",
+    "description": "Table: GameString | Field: STRING@84"
+  },
+  "B00473": {
+    "message": "Block",
+    "description": "Table: GameString | Field: STRING@85"
+  },
+  "B00474": {
+    "message": "Hit",
+    "description": "Table: GameString | Field: STRING@86"
+  },
+  "B00475": {
+    "message": "Cause Money",
+    "description": "Table: GameString | Field: STRING@87"
+  },
+  "B00476": {
+    "message": "Potential",
+    "description": "Table: GameString | Field: STRING@88"
+  },
+  "B00477": {
+    "message": "Spirit-Essence",
+    "description": "Table: GameString | Field: STRING@89"
+  },
+  "B00478": {
+    "message": "Spirit Attribute Description",
+    "description": "Table: GameString | Field: STRING@90"
+  },
+  "B00479": {
+    "message": "Do you want to spend <colour red=255 green=187 blue=0 alpha=255>80 Wen</colour><dc0> \n\nto perform Smelting?</dc0>",
+    "description": "Table: GameString | Field: STRING@91 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00480": {
+    "message": "Do you want to spend <colour red=255 green=187 blue=0 alpha=255>80 Wen</colour><dc0> \n\nto perform Forging?</dc0>",
+    "description": "Table: GameString | Field: STRING@92 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00481": {
+    "message": "Forging requires 80 wen, %s Potential insufficient; forging may damage Equipment.",
+    "description": "Table: GameString | Field: STRING@93"
+  },
+  "B00482": {
+    "message": "Do you want to spend <colour red=255 green=187 blue=0 alpha=255>80 Wen</colour><dc0> \n\nto perform Infusion?</dc0>",
+    "description": "Table: GameString | Field: STRING@94 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00483": {
+    "message": "Infusing requires 80 Wen,  %s's %s will be replaced",
+    "description": "Table: GameString | Field: STRING@95"
+  },
+  "B00484": {
+    "message": "EXP",
+    "description": "Table: GameString | Field: STRING@96"
+  },
+  "B00485": {
+    "message": "EXP for Next Lv.",
+    "description": "Table: GameString | Field: STRING@97"
+  },
+  "B00486": {
+    "message": "Money:",
+    "description": "Table: GameString | Field: STRING@98"
+  },
+  "B00487": {
+    "message": "Total game time",
+    "description": "Table: GameString | Field: STRING@99"
+  },
+  "B00488": {
+    "message": "Current game time",
+    "description": "Table: GameString | Field: STRING@100"
+  },
+  "B00489": {
+    "message": "Lv.",
+    "description": "Table: GameString | Field: STRING@101"
+  },
+  "B00490": {
+    "message": "Spirit-Essence",
+    "description": "Table: GameString | Field: STRING@102"
+  },
+  "B00491": {
+    "message": "Potential",
+    "description": "Table: GameString | Field: STRING@103"
+  },
+  "B00492": {
+    "message": "Do you want to <colour red=255 green=187 blue=0 alpha=255>delete all %s</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@104 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00493": {
+    "message": "<colour red=0 green=255 blue=255 alpha=255>%s</colour><dc0>Used up</dc0>",
+    "description": "Table: GameString | Field: STRING@105 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00494": {
+    "message": "Do you Confirm to Discard \n\n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@106 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00495": {
+    "message": "MP Insufficient",
+    "description": "Table: GameString | Field: STRING@107"
+  },
+  "B00496": {
+    "message": "TP Insufficient",
+    "description": "Table: GameString | Field: STRING@108"
+  },
+  "B00497": {
+    "message": "Do you Confirm to \n\n<colour red=255 green=187 blue=0 alpha=255>overwrite this save file</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@109 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00498": {
+    "message": "Auto Battle?",
+    "description": "Table: GameString | Field: STRING@110"
+  },
+  "B00499": {
+    "message": "Currently cannot Use",
+    "description": "Table: GameString | Field: STRING@111"
+  },
+  "B00500": {
+    "message": "Does Confirm want Return to Title Interface?",
+    "description": "Table: GameString | Field: STRING@112"
+  },
+  "B00501": {
+    "message": "Sir, would you like to buy this blueprint?",
+    "description": "Table: GameString | Field: STRING@113"
+  },
+  "B00502": {
+    "message": "Sir, would you like to buy this Equipment?",
+    "description": "Table: GameString | Field: STRING@114"
+  },
+  "B00503": {
+    "message": "Your inventory already contains too many different items.",
+    "description": "Table: GameString | Field: STRING@115"
+  },
+  "B00504": {
+    "message": "Sir, would you like to sell this Equipment?",
+    "description": "Table: GameString | Field: STRING@116"
+  },
+  "B00505": {
+    "message": "You already have too many </colour><colour red=255 green=187 blue=0 alpha=255>%s</colour>.</colour>",
+    "description": "Table: GameString | Field: STRING@117 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00506": {
+    "message": "You didn't buy anything",
+    "description": "Table: GameString | Field: STRING@118"
+  },
+  "B00507": {
+    "message": "You didn't sell anything",
+    "description": "Table: GameString | Field: STRING@119"
+  },
+  "B00508": {
+    "message": "Sir, do you Confirm to buy these items?",
+    "description": "Table: GameString | Field: STRING@120"
+  },
+  "B00509": {
+    "message": "Sir, would you like to sell these items?",
+    "description": "Table: GameString | Field: STRING@121"
+  },
+  "B00510": {
+    "message": "Obtained <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@122 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00511": {
+    "message": "Obtained <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0>",
+    "description": "Table: GameString | Field: STRING@123 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00512": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>Left the party</dc0>",
+    "description": "Table: GameString | Field: STRING@124 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00513": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>joined the party</dc0>",
+    "description": "Table: GameString | Field: STRING@125 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00514": {
+    "message": "Lost <colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@126 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00515": {
+    "message": "Lost <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0>",
+    "description": "Table: GameString | Field: STRING@127 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00516": {
+    "message": "Buy Items",
+    "description": "Table: GameString | Field: STRING@145"
+  },
+  "B00517": {
+    "message": "Sell Items",
+    "description": "Table: GameString | Field: STRING@146"
+  },
+  "B00518": {
+    "message": "Buy Equipment",
+    "description": "Table: GameString | Field: STRING@147"
+  },
+  "B00519": {
+    "message": "Sell Equipment",
+    "description": "Table: GameString | Field: STRING@148"
+  },
+  "B00520": {
+    "message": "Buy Blueprints",
+    "description": "Table: GameString | Field: STRING@149"
+  },
+  "B00521": {
+    "message": "Battle",
+    "description": "Table: GameString | Field: STRING@150"
+  },
+  "B00522": {
+    "message": "Map",
+    "description": "Table: GameString | Field: STRING@151"
+  },
+  "B00523": {
+    "message": "Chapter 1",
+    "description": "Table: GameString | Field: STRING@152"
+  },
+  "B00524": {
+    "message": "Chapter 2",
+    "description": "Table: GameString | Field: STRING@153"
+  },
+  "B00525": {
+    "message": "Chapter 3",
+    "description": "Table: GameString | Field: STRING@154"
+  },
+  "B00526": {
+    "message": "Chapter 4",
+    "description": "Table: GameString | Field: STRING@155"
+  },
+  "B00527": {
+    "message": "Plot completion    %.2f%%",
+    "description": "Table: GameString | Field: STRING@156"
+  },
+  "B00528": {
+    "message": "Kill Monster type    %.2f%%",
+    "description": "Table: GameString | Field: STRING@157"
+  },
+  "B00529": {
+    "message": "Gears Collect. Ratio    %.2f%%",
+    "description": "Table: GameString | Field: STRING@158"
+  },
+  "B00530": {
+    "message": "Items Clct. Ratio    %.2f%%",
+    "description": "Table: GameString | Field: STRING@159"
+  },
+  "B00531": {
+    "message": "Sp. chest  rate    %.2f%%",
+    "description": "Table: GameString | Field: STRING@160"
+  },
+  "B00532": {
+    "message": "Battle victory rate    %.2f%%",
+    "description": "Table: GameString | Field: STRING@161"
+  },
+  "B00533": {
+    "message": "Battle Flee rate    %.2f%%",
+    "description": "Table: GameString | Field: STRING@162"
+  },
+  "B00534": {
+    "message": "S-rank Battle %d times",
+    "description": "Table: GameString | Field: STRING@163"
+  },
+  "B00535": {
+    "message": "A-rank Battle %d times",
+    "description": "Table: GameString | Field: STRING@164"
+  },
+  "B00536": {
+    "message": "B-rank Battle %d times",
+    "description": "Table: GameString | Field: STRING@165"
+  },
+  "B00537": {
+    "message": "C-rank Battle %d times",
+    "description": "Table: GameString | Field: STRING@166"
+  },
+  "B00538": {
+    "message": "D-rank Battle %d times",
+    "description": "Table: GameString | Field: STRING@167"
+  },
+  "B00539": {
+    "message": "%d times",
+    "description": "Table: GameString | Field: STRING@168"
+  },
+  "B00540": {
+    "message": "Yun Tianhe",
+    "description": "Table: GameString | Field: STRING@169"
+  },
+  "B00541": {
+    "message": "Han Lingsha",
+    "description": "Table: GameString | Field: STRING@170"
+  },
+  "B00542": {
+    "message": "Liu Mengli",
+    "description": "Table: GameString | Field: STRING@171"
+  },
+  "B00543": {
+    "message": "Murong Ziying",
+    "description": "Table: GameString | Field: STRING@172"
+  },
+  "B00544": {
+    "message": "All",
+    "description": "Table: GameString | Field: STRING@173"
+  },
+  "B00545": {
+    "message": "Smelting Blueprint",
+    "description": "Table: GameString | Field: STRING@174"
+  },
+  "B00546": {
+    "message": "Forging Blueprint",
+    "description": "Table: GameString | Field: STRING@175"
+  },
+  "B00547": {
+    "message": "Infusion Blueprint",
+    "description": "Table: GameString | Field: STRING@176"
+  },
+  "B00548": {
+    "message": "Medicine",
+    "description": "Table: GameString | Field: STRING@177"
+  },
+  "B00549": {
+    "message": "Food",
+    "description": "Table: GameString | Field: STRING@178"
+  },
+  "B00550": {
+    "message": "Material",
+    "description": "Table: GameString | Field: STRING@179"
+  },
+  "B00551": {
+    "message": "Ore",
+    "description": "Table: GameString | Field: STRING@180"
+  },
+  "B00552": {
+    "message": "Utility Item",
+    "description": "Table: GameString | Field: STRING@181"
+  },
+  "B00553": {
+    "message": "Attack Item",
+    "description": "Table: GameString | Field: STRING@182"
+  },
+  "B00554": {
+    "message": "Plot Chapter",
+    "description": "Table: GameString | Field: STRING@183"
+  },
+  "B00555": {
+    "message": "<dc0>Learned</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@184 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00556": {
+    "message": "Spirits Invested: %d",
+    "description": "Table: GameString | Field: STRING@185"
+  },
+  "B00557": {
+    "message": "Total Due:",
+    "description": "Table: GameString | Field: STRING@186"
+  },
+  "B00558": {
+    "message": "Possesses Money:",
+    "description": "Table: GameString | Field: STRING@187"
+  },
+  "B00559": {
+    "message": "Learn (%d)",
+    "description": "Table: GameString | Field: STRING@188"
+  },
+  "B00560": {
+    "message": "Commission",
+    "description": "Table: GameString | Field: STRING@189"
+  },
+  "B00561": {
+    "message": "Potential less than 1 , cannot forge further",
+    "description": "Table: GameString | Field: STRING@190"
+  },
+  "B00562": {
+    "message": "Requires Potential",
+    "description": "Table: GameString | Field: STRING@191"
+  },
+  "B00563": {
+    "message": "Requires Spirit Essence",
+    "description": "Table: GameString | Field: STRING@192"
+  },
+  "B00564": {
+    "message": "Story Overview",
+    "description": "Table: GameString | Field: STRING@193"
+  },
+  "B00565": {
+    "message": "Gain money*%d",
+    "description": "Table: GameString | Field: STRING@194"
+  },
+  "B00566": {
+    "message": "Obtain 6 Items , EXP and money increase by 90%",
+    "description": "Table: GameString | Field: STRING@195"
+  },
+  "B00567": {
+    "message": "Obtain 4 Items, EXP and money increase by 60%",
+    "description": "Table: GameString | Field: STRING@196"
+  },
+  "B00568": {
+    "message": "Obtain 3 Items, EXP and money increase by 30%",
+    "description": "Table: GameString | Field: STRING@197"
+  },
+  "B00569": {
+    "message": "Obtain 1 Item",
+    "description": "Table: GameString | Field: STRING@198"
+  },
+  "B00570": {
+    "message": "No reward",
+    "description": "Table: GameString | Field: STRING@199"
+  },
+  "B00571": {
+    "message": "Gain EXP %d",
+    "description": "Table: GameString | Field: STRING@200"
+  },
+  "B00572": {
+    "message": "Lv. %d",
+    "description": "Table: GameString | Field: STRING@201"
+  },
+  "B00573": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> has reached Lv. %d</dc0>",
+    "description": "Table: GameString | Field: STRING@202 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00574": {
+    "message": "You already have this BP",
+    "description": "Table: GameString | Field: STRING@203"
+  },
+  "B00575": {
+    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> already has infusion effect.</dc0>",
+    "description": "Table: GameString | Field: STRING@204 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00576": {
+    "message": "Amazing! All answered all correctly!",
+    "description": "Table: GameString | Field: STRING@215"
+  },
+  "B00577": {
+    "message": "Unfortunately... none of All were answered correctly",
+    "description": "Table: GameString | Field: STRING@216"
+  },
+  "B00578": {
+    "message": "Do you want to return to the <colour red=255 green=187 blue=0 alpha=255>title screen</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@217 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00579": {
+    "message": "New",
+    "description": "Table: GameString | Field: STRING@218"
+  },
+  "B00580": {
+    "message": "Supreme Heavenly Secret Text I",
+    "description": "Table: GameString | Field: STRING@219"
+  },
+  "B00581": {
+    "message": "Supreme Heavenly Secret Text II",
+    "description": "Table: GameString | Field: STRING@220"
+  },
+  "B00582": {
+    "message": "Supreme Heavenly Secret Text III",
+    "description": "Table: GameString | Field: STRING@221"
+  },
+  "B00583": {
+    "message": "Supreme Heavenly Secret Text IV",
+    "description": "Table: GameString | Field: STRING@222"
+  },
+  "B00584": {
+    "message": "Supreme Heavenly Secret Text V",
+    "description": "Table: GameString | Field: STRING@223"
+  },
+  "B00585": {
+    "message": "Supreme Heavenly Secret Text VI",
+    "description": "Table: GameString | Field: STRING@224"
+  },
+  "B00586": {
+    "message": "Supreme Heavenly Secret Text VII",
+    "description": "Table: GameString | Field: STRING@225"
+  },
+  "B00587": {
+    "message": "Supreme Heavenly Secret Text VIII",
+    "description": "Table: GameString | Field: STRING@226"
+  },
+  "B00588": {
+    "message": "Supreme Mystery Interface description",
+    "description": "Table: GameString | Field: STRING@227"
+  },
+  "B00589": {
+    "message": "Cannot Swap Character",
+    "description": "Table: GameString | Field: STRING@228"
+  },
+  "B00590": {
+    "message": "Do you want to <colour red=255 green=187 blue=0 alpha=255>load this save</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@229 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00591": {
+    "message": "Do you want Confirm to <colour red=255 green=187 blue=0 alpha=255>Save Progress</colour><dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@231 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00592": {
+    "message": "Timing: %d s",
+    "description": "Table: GameString | Field: STRING@233"
+  },
+  "B00593": {
+    "message": "A stitch in time saves _____  ",
+    "description": "Table: GameString | Field: STRING@234"
+  },
+  "B00594": {
+    "message": "Time and tide wait for _____",
+    "description": "Table: GameString | Field: STRING@235"
+  },
+  "B00595": {
+    "message": "Every cloud has a silver _____ ",
+    "description": "Table: GameString | Field: STRING@236"
+  },
+  "B00596": {
+    "message": "March to the beat of your own _____ ",
+    "description": "Table: GameString | Field: STRING@237"
+  },
+  "B00597": {
+    "message": "When life gives you lemons, make _____  ",
+    "description": "Table: GameString | Field: STRING@238"
+  },
+  "B00598": {
+    "message": "Steps: %d",
+    "description": "Table: GameString | Field: STRING@245"
+  },
+  "B00599": {
+    "message": "Cannot enter this Scene now",
+    "description": "Table: GameString | Field: STRING@246"
+  },
+  "B00600": {
+    "message": "Requires <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@247 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00601": {
+    "message": "<dc0>Requires Unknown Item*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@248 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00602": {
+    "message": "Obtained <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@249 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00603": {
+    "message": "<dc0>Use Unknown Item*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@250 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00604": {
+    "message": "Acquired <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@251 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00605": {
+    "message": "Lost <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@252 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00606": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> has joined the party</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@253 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00607": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> has left the party</dc0><br/>",
+    "description": "Table: GameString | Field: STRING@254 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00608": {
+    "message": "Combined: %d Teams",
+    "description": "Table: GameString | Field: STRING@256"
+  },
+  "B00609": {
+    "message": "Score Obtained",
+    "description": "Table: GameString | Field: STRING@257"
+  },
+  "B00610": {
+    "message": "Forging",
+    "description": "Table: GameString | Field: STRING@258"
+  },
+  "B00611": {
+    "message": "Enemy Flee",
+    "description": "Table: GameString | Field: STRING@259"
+  },
+  "B00612": {
+    "message": "Cannot Be Sold",
+    "description": "Table: GameString | Field: STRING@260"
+  },
+  "B00613": {
+    "message": "Mini-game Victory",
+    "description": "Table: GameString | Field: STRING@261"
+  },
+  "B00614": {
+    "message": "Mini-game Failed",
+    "description": "Table: GameString | Field: STRING@262"
+  },
+  "B00615": {
+    "message": "Learned",
+    "description": "Table: GameString | Field: STRING@263"
+  },
+  "B00616": {
+    "message": "Transaction Successful",
+    "description": "Table: GameString | Field: STRING@264"
+  },
+  "B00617": {
+    "message": "Treasure Chest Locked",
+    "description": "Table: GameString | Field: STRING@265"
+  },
+  "B00618": {
+    "message": "Ore cannot be mined",
+    "description": "Table: GameString | Field: STRING@266"
+  },
+  "B00619": {
+    "message": "Cost money*%d",
+    "description": "Table: GameString | Field: STRING@267"
+  },
+  "B00620": {
+    "message": "Steal Failure",
+    "description": "Table: GameString | Field: STRING@268"
+  },
+  "B00621": {
+    "message": "Enemy Flee Failed",
+    "description": "Table: GameString | Field: STRING@269"
+  },
+  "B00622": {
+    "message": "Flee Success",
+    "description": "Table: GameString | Field: STRING@270"
+  },
+  "B00623": {
+    "message": "Flee Failed",
+    "description": "Table: GameString | Field: STRING@271"
+  },
+  "B00624": {
+    "message": "General Store",
+    "description": "Table: GameString | Field: STRING@272"
+  },
+  "B00625": {
+    "message": "Herbalist",
+    "description": "Table: GameString | Field: STRING@273"
+  },
+  "B00626": {
+    "message": "Blacksmith Shop",
+    "description": "Table: GameString | Field: STRING@274"
+  },
+  "B00627": {
+    "message": "Inn",
+    "description": "Table: GameString | Field: STRING@275"
+  },
+  "B00628": {
+    "message": "Food Stall",
+    "description": "Table: GameString | Field: STRING@276"
+  },
+  "B00629": {
+    "message": "Save Point",
+    "description": "Table: GameString | Field: STRING@277"
+  },
+  "B00630": {
+    "message": "Stay at Inn",
+    "description": "Table: GameString | Field: STRING@278"
+  },
+  "B00631": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>%s</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@279 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00632": {
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>Learned</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "description": "Table: GameString | Field: STRING@280 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00633": {
+    "message": "Liu Mansion",
+    "description": "Table: GameString | Field: STRING@281"
+  },
+  "B00634": {
+    "message": "Melody Terrace",
+    "description": "Table: GameString | Field: STRING@282"
+  },
+  "B00635": {
+    "message": "Thousand Buddha Pagoda",
+    "description": "Table: GameString | Field: STRING@283"
+  },
+  "B00636": {
+    "message": "Qionghua Palace",
+    "description": "Table: GameString | Field: STRING@284"
+  },
+  "B00637": {
+    "message": "Twilight Palace Outer",
+    "description": "Table: GameString | Field: STRING@285"
+  },
+  "B00638": {
+    "message": "Twilight Palace Inner",
+    "description": "Table: GameString | Field: STRING@286"
+  },
+  "B00639": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Bagong Mountain</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@287 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00640": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Buxian Town</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@288 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00641": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Mount Buzhou</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@289 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00642": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Chao Lake</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@290 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00643": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Fengdu</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@291 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00644": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Fengshen Mausoleum</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@292 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00645": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Fox Immortal's Abode</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@293 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00646": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Jimo</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@294 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00647": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Breezy Brook</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@295 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00648": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Qingluan Peak</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@296 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00649": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Kunlun Qionghua Sect</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@297 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00650": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Emperor Yan Shennong Cave</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@298 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00651": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Shouyang City</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@299 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00652": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Taiping Village</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@300 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00653": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Taiyi Immortal Path</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@301 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00654": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Crescent Village</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@302 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00655": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Crescent Valley</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@303 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00656": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Violet Ledge</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@304 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00657": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Chenzhou</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@305 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00658": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Kunlun Qionghua Sect</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@306 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00659": {
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Juchao Kingdom</colour> <dc0>?</dc0>",
+    "description": "Table: GameString | Field: STRING@307 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B00660": {
+    "message": "MP",
+    "description": "Table: GameString | Field: STRING@308"
+  },
+  "B00661": {
+    "message": "Xia Yuanchen's ",
+    "description": "Table: GameString | Field: STRING@312"
+  },
+  "B00662": {
+    "message": "Assist",
+    "description": "Table: GameString | Field: STRING@313"
+  },
+  "B00663": {
+    "message": "Elders'",
+    "description": "Table: GameString | Field: STRING@314"
+  },
+  "B01387": {
+    "message": "Interface ID",
+    "description": "Table: HelpTips | Field: [列名]WINDOW"
+  },
+  "B01388": {
+    "message": "Secondary Title",
+    "description": "Table: HelpTips | Field: [列名]CLASS"
+  },
+  "B01389": {
+    "message": "Help Text",
+    "description": "Table: HelpTips | Field: [列名]TIPS"
+  },
+  "B01390": {
+    "message": "Plot Variable",
+    "description": "Table: HelpTips | Field: [列名]QUEST_ID"
+  },
+  "B01391": {
+    "message": "Save Game Progress  ",
+    "description": "Table: HelpTips | Field: CLASS@1"
+  },
+  "B01392": {
+    "message": "If you want to take a break\n\nmid-game, remember to save your\n\nprogress first~ In the in-game\n\nsystem Interface, click <image set=maimai0 name=sy_xitong/><dc0> to\n\nsee the 'Save Game' option on\n\nthe right. Click it, then\n\nselect a corresponding save\n\nslot, left-click to save the\n\ncurrent progress there!\n\nAdditionally, you cannot Save\n\nGame Progress anytime in\n\ndungeons; only by seeing special\n\nglowing magic circles,\n\napproaching and investigating\n\nthem, can you enter the\n\nInterface for saving games.\n\nHowever, if your inventory\n\ncontains a magical snow cake\n\ncalled 'Prime Starry Sky', you\n\ncan Use it to Save anytime in\n\ndungeons. Of course, 'Prime\n\nStarry Sky' will be consumed,\n\nso please use it\n\ncarefully~</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@1 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01393": {
+    "message": "Continue game",
+    "description": "Table: HelpTips | Field: CLASS@2"
+  },
+  "B01394": {
+    "message": "In the title Interface, click\n<image set=maimai0 name=bt_huiyi/><dc0>, select the corresponding\nsave slot, and left-click to\nload your last saved progress and\nContinue game! You can also load\nsaves from within the game via\nthe system Interface.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@2 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01395": {
+    "message": "Leave Game",
+    "description": "Table: HelpTips | Field: CLASS@3"
+  },
+  "B01396": {
+    "message": "On the title Interface, clicking\n<image set=maimai0 name=bt_likai/><dc0> will exit the Chinese Paladin\n4 program. Within the in-game\nsystem Interface, clicking </dc0><image set=maimai0 name=sy_xitong/><dc0>\nand then selecting the 'Leave\nGame' option on the right will\nreturn you to the title\nInterface. Please be sure to\nbalance work and rest, and\nmanage your gaming time\nwisely~</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@3 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01397": {
+    "message": "System Settings",
+    "description": "Table: HelpTips | Field: CLASS@4"
+  },
+  "B01398": {
+    "message": "In the system Interface, click\nthe System Settings option to\ncustomize various aspects of the\ngame, including volume\nadjustment, whether to enable\nAuto Battle, whether to enable\nthe novice tutorial, and more.\nAdditionally, players can view\nrelevant statistical data of\ntheir hard-earned achievements\nin the game here! For example,\nthe completion rate of Plot, the\ntypes of Knock Down Monster,\nitem collection completion, and\nso on. If All reaches 100%,\nwouldn't that be a great sense\nof accomplishment?",
+    "description": "Table: HelpTips | Field: TIPS@4 | Newlines: preserve 1 line break(s)"
+  },
+  "B01399": {
+    "message": "PAL Series Intro.",
+    "description": "Table: HelpTips | Field: CLASS@5"
+  },
+  "B01400": {
+    "message": "For players new to the 'Sword &\nFairy' series, various\nintroductory materials about the\ngame can be found in the <image set=maimai0 name=bt_tanmi/><dc0> on\nthe title screen. These may help\nyou quickly understand the game\nand immerse yourself in the\nadventure of becoming a great\nhero!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@5 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01401": {
+    "message": "Information Feedback",
+    "description": "Table: HelpTips | Field: CLASS@6"
+  },
+  "B01402": {
+    "message": "In the <image set=maimai0 name=bt_xunxi/><dc0> of the title\nInterface, you can find websites\nand forums related to Chinese\nPaladin 4. Players are welcome\nto leave comments with any\nquestions, suggestions, or\nfeedback~</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@6 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01403": {
+    "message": "Xianjian Quiz",
+    "description": "Table: HelpTips | Field: CLASS@7"
+  },
+  "B01404": {
+    "message": "Click the <image set=maimai0 name=bt_wenda/><dc0> on the title screen\nto see three sets of Sword &\nFairy trivia questions, which\ncover extensive knowledge about\nthe series! Answering a full set\ncorrectly grants corresponding\nrewards when starting a new\ngame!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@7 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01405": {
+    "message": "Move within Scene",
+    "description": "Table: HelpTips | Field: CLASS@8"
+  },
+  "B01406": {
+    "message": "Hold left mouse to move forward.\nHold right mouse + move to turn.\nArrow or WASD keys do the same.\nDefault movement is run. Press\n<image set=maimai0 name=ma_zou2/><dc0> or 'R' to toggle\nwalk/run/sprint. Press 'F'\nonce for auto-sprint. In\nauto-sprint, hold right mouse +\nmove or press A/D/arrow keys to\nsteer. Click left mouse or press\nW/forward arrow to cancel.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@8 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01407": {
+    "message": "Enter system Interface",
+    "description": "Table: HelpTips | Field: CLASS@9"
+  },
+  "B01408": {
+    "message": "In the upper right corner of the\ngame screen, the portrait of the\ncurrent party leader is\ndisplayed. Left-clicking the\nportrait enters the game's\nsystem interface. In the system\ninterface, you can view the\ncurrent party members, various\ncharacter statuses and\nattributes, equipped items,\nquest-related hints, as well as\nset various system options,\nsave/load games, exit the game,\netc. This is arguably the most\nfrequently used interface for\nplayers, so be sure to\nfamiliarize yourself with it!\nYou can directly access various\ntabs of the system interface\nusing the F1 to F7 keys on your\nkeyboard.",
+    "description": "Table: HelpTips | Field: TIPS@9 | Newlines: preserve 2 line break(s)"
+  },
+  "B01409": {
+    "message": "Change Perspective",
+    "description": "Table: HelpTips | Field: CLASS@10"
+  },
+  "B01410": {
+    "message": "In town outdoors or in mazes,\npress the ＜ or ＞ keys to rotate\nthe view left/right; hold the\nCTRL key and move the mouse to\nadjust the view up/down,\nallowing you to easily enjoy\nscenery from different angles~",
+    "description": "Table: HelpTips | Field: TIPS@10"
+  },
+  "B01411": {
+    "message": "Minimap  ",
+    "description": "Table: HelpTips | Field: CLASS@11"
+  },
+  "B01412": {
+    "message": "The minimap is an essential tool\nfor players exploring towns and\ntraversing wilderness. It\ndisplays the character's current\nlocation, shop distributions in\ntowns, and most importantly,\nhelps players navigate through\nmazes! Additionally, hovering\nthe mouse over marked special\nlocations on the minimap will\nshow more detailed information at\nthe cursor position. If you are\nconfident in your sense of\ndirection and prefer not to use\nthe minimap, you can toggle it\non or off by clicking the <image set=maimai0 name=ma_ditu/><dc0>\nicon in the bottom-left corner\nor pressing the 'M' key on your\nkeyboard.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@11 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01413": {
+    "message": "Jump  ",
+    "description": "Table: HelpTips | Field: CLASS@12"
+  },
+  "B01414": {
+    "message": "When exploring mazes, some areas\nrequire heroes to leap across to\nproceed. When <image set=maimai0 name=ma_tiaoyue/><dc0> appears,\nit's time for heroes to showcase\ntheir skills. Press the\n'SPACE' key to jump at this\nmoment. When encountering\nchasms, streams, or similar\nobstacles, heroes must not\nfalter!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@12 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01415": {
+    "message": "Climb  ",
+    "description": "Table: HelpTips | Field: CLASS@13"
+  },
+  "B01416": {
+    "message": "Being a hero inevitably involves\nclimbing hills and ladders. When\na bright yellow up/down arrow\nprompt appears in Scene, it\nmeans it's time for heroes to\nuse their agile limbs-remember\nto press the left mouse button or\nthe SPACE key. In areas with\nintricate terrain, sometimes\nonly Climb vines or ladders can\nreach the upper or lower level.",
+    "description": "Table: HelpTips | Field: TIPS@13"
+  },
+  "B01417": {
+    "message": "Talk to NPC",
+    "description": "Table: HelpTips | Field: CLASS@14"
+  },
+  "B01418": {
+    "message": "If you move the mouse over an NPC\nin the scene, a cute smiling\nface icon will appear. At this\nmoment, don't hesitate-click\nthe left mouse button to strike\nup a conversation.\nAlternatively, if you face an\nNPC and press the 'SPACE' key\non the keyboard, they will also\nengage in dialogue with you.",
+    "description": "Table: HelpTips | Field: TIPS@14 | Newlines: preserve 2 line break(s)"
+  },
+  "B01419": {
+    "message": "Save Point in Scene",
+    "description": "Table: HelpTips | Field: CLASS@15"
+  },
+  "B01420": {
+    "message": "In the maze, you may encounter\nspecial glowing magic circles.\nApproach and investigate them to\nenter the save game interface,\nwhich also restores characters'\n'Vitality' and 'Spirit'. If\nyou have a magical snow cake\ncalled 'Prime Starry Sky' in\nyour inventory, you can use it\nto save anywhere in the maze.\nHowever, 'Prime Starry Sky' is\nconsumed upon use, so please use\nit wisely.",
+    "description": "Table: HelpTips | Field: TIPS@15 | Newlines: preserve 1 line break(s)"
+  },
+  "B01421": {
+    "message": "Treasure Chest in Scene",
+    "description": "Table: HelpTips | Field: CLASS@16"
+  },
+  "B01422": {
+    "message": "Mazes contain various treasure\nchests waiting for heroes to\nclaim-after all, why leave them\nuntouched? These chests usually\ncontain quite good items and\nequipment, so don't miss them!\nBesides small and large treasure\nchests, there are special locked\nchests and hidden chests. Only\nwhen the player's party includes\nspecific members and uses that\nmember to lead the way through\nthe maze can locked chests be\nopened and hidden chests\ndiscovered. The items inside\nare, of course, more valuable\nand precious than those in\nordinary chests, so even if it\ntakes a bit of effort, it's\nworth it, right?",
+    "description": "Table: HelpTips | Field: TIPS@16 | Newlines: preserve 1 line break(s)"
+  },
+  "B01423": {
+    "message": "Mechanism in Scene",
+    "description": "Table: HelpTips | Field: CLASS@17"
+  },
+  "B01424": {
+    "message": "While exploring mazes, you may\noccasionally need to disable\ntraps to proceed. There will\nalso be mechanisms in mazes that\nrequire activation. This\nnaturally won't stump\nbattle-hardened adventurers like\nyou-simply move the mouse over\nand click the left button, or\napproach and press the 'SPACE'\nkey to breeze through easily!",
+    "description": "Table: HelpTips | Field: TIPS@17 | Newlines: preserve 1 line break(s)"
+  },
+  "B01425": {
+    "message": "Maze Scene special skill",
+    "description": "Table: HelpTips | Field: CLASS@18"
+  },
+  "B01426": {
+    "message": "In mazes, set a character as\nleader to use their unique field\nskill. Change leader in System >\nFormation or press Tab. Click\n<image set=maimai0 name=ma_ji1/><dc0> near the minimap or press C\nto activate skill, consuming Qi\n(insufficient Qi blocks use).\nEach skill offers different\nbenefits-try them out!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@18 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01427": {
+    "message": "Sword Flight",
+    "description": "Table: HelpTips | Field: CLASS@19"
+  },
+  "B01428": {
+    "message": "After heroes learn Sword Flight,\nleaving from town or maze exits\nwill bring you to the world map.\nSelect your desired destination,\nand no matter how far away,\nyou'll arrive swiftly. New\nlocations appearing on the world\nmap are usually key to advancing\nthe next part of the story, so\nbe sure to keep an eye out for\nthem.",
+    "description": "Table: HelpTips | Field: TIPS@19 | Newlines: preserve 1 line break(s)"
+  },
+  "B01429": {
+    "message": "Take screenshot",
+    "description": "Table: HelpTips | Field: CLASS@20"
+  },
+  "B01430": {
+    "message": "Many players likely want to\ncapture those beautiful in-game\nmoments, right? The game\nnaturally includes this feature:\njust press F8 on your keyboard,\nand the current screen will be\nsaved automatically to\nthesnapshoot folder in the\ngame's installation directory.\nThis way, you can admire these\nexquisite images anytime~",
+    "description": "Table: HelpTips | Field: TIPS@20 | Newlines: preserve 2 line break(s)"
+  },
+  "B01431": {
+    "message": "Animation Review",
+    "description": "Table: HelpTips | Field: CLASS@21"
+  },
+  "B01432": {
+    "message": "To revisit the game's various\nspectacular cutscenes, simply\nclick <image set=maimai0 name=bt_qianchen/><dc0> in the title\nInterface. However, only\nanimations you've already seen\nduring gameplay will appear in\n'Memories of the Past'.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@21 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01433": {
+    "message": "View Char. Attributes",
+    "description": "Table: HelpTips | Field: CLASS@22"
+  },
+  "B01434": {
+    "message": "In the System menu, click <image set=maimai0 name=sy_duilie/><dc0> to\nview your party members' basic\nstatus, including level, Five\nElements attributes,\nexperience, Vitality, Qi, and\nSpirit. From this interface,\nyou can also adjust the party\nformation and set a character as\nthe leader in mazes! Simply\nclick one character portrait and\nthen another to swap their\npositions. In-game, you can\nalso switch the leader by\npressing the 'Tab' key on your\nkeyboard. The character on the\nfar left is the current leader,\nwho can use their unique maze\nscene skill while\nexploring.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@22 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01435": {
+    "message": "HP  ",
+    "description": "Table: HelpTips | Field: CLASS@23"
+  },
+  "B01436": {
+    "message": "'Vitality' represents a\ncharacter's physical stamina.\nIn battle, when a character's\n'Vitality' reaches 0, they\nwill 'die'. So, while\nunleashing your skills, don't\nforget to keep an eye on your\n'Vitality' value! Using\ncertain foods, medicines, or\nspells can restore 'Vitality'.\nStaying at an inn in town or\nsaving at a checkpoint in a maze\ncan also restore 'Vitality'.",
+    "description": "Table: HelpTips | Field: TIPS@23 | Newlines: preserve 2 line break(s)"
+  },
+  "B01437": {
+    "message": "TP  ",
+    "description": "Table: HelpTips | Field: CLASS@24"
+  },
+  "B01438": {
+    "message": "Qi is a character's vital\nenergy.In the game, using\nspecial skills and maze scene\nskills consumes Qi.Qi can only\nbe restored by attacking enemies\nor being attacked during\nbattles.",
+    "description": "Table: HelpTips | Field: TIPS@24 | Newlines: preserve 2 line break(s)"
+  },
+  "B01439": {
+    "message": "MP  ",
+    "description": "Table: HelpTips | Field: CLASS@25"
+  },
+  "B01440": {
+    "message": "Spirit is a character's\nspiritual power. In the game,\nusing magic consumes Spirit.\nHowever, players can obtain\nvarious elixirs through many\nmethods. Simply taking these\nelixirs will naturally restore\nSpirit. Staying at inns in towns\nor saving at save points in mazes\ncan also recover Spirit.",
+    "description": "Table: HelpTips | Field: TIPS@25 | Newlines: preserve 2 line break(s)"
+  },
+  "B01441": {
+    "message": "EXP and Level",
+    "description": "Table: HelpTips | Field: CLASS@26"
+  },
+  "B01442": {
+    "message": "Experience points represent a\ncharacter's combat experience,\ngained through continuous\nbattles. When enough experience\nis accumulated, the character's\nlevel will increase. Many spells\nand special skills require\nreaching certain levels to\nlearn, and numerous equipment\npieces have level restrictions.\nSo after starting the game,\nleveling up is very important~",
+    "description": "Table: HelpTips | Field: TIPS@26 | Newlines: preserve 2 line break(s)"
+  },
+  "B01443": {
+    "message": "Item System",
+    "description": "Table: HelpTips | Field: CLASS@27"
+  },
+  "B01444": {
+    "message": "In the system interface, click\n<image set=maimai0 name=sy_daoju/><dc0> to view the quantity,\ntypes, and attribute\ndescriptions of items you\ncurrently possess, and to use or\ndiscard items. Items in the game\nare divided into six categories:\nNew, Recovery, Attack,\nSupport, Materials, and Plot.\nOn the right side of the Items\npage in the system interface,\nyou can click different category\nicons to view them. Among\nthese, the New category item\nlist only displays recently\nacquired items.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@27 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01445": {
+    "message": "Item's Use and Discard",
+    "description": "Table: HelpTips | Field: CLASS@28"
+  },
+  "B01446": {
+    "message": "To use or discard an item,\nsimply click its name in the item\nlist, and options for Use or\nDiscard will appear. After\nselecting Use, portraits of your\nparty members will pop up. Click\na portrait to use the item on\nthat character. After selecting\nDiscard, the item will, of\ncourse, be gone for good...\nSo before discarding anything,\nplayers should think twice! Some\nitems can only be used in\nbattle, while others can only be\nused outside of battle. Plot\nitems are special and cannot be\nused or discarded.",
+    "description": "Table: HelpTips | Field: TIPS@28 | Newlines: preserve 3 line break(s)"
+  },
+  "B01447": {
+    "message": "Max item Quantity",
+    "description": "Table: HelpTips | Field: CLASS@29"
+  },
+  "B01448": {
+    "message": "For each item, players can carry\nup to 99; if exceeded, only by\nclearing the inventory can new\nitems be added~",
+    "description": "Table: HelpTips | Field: TIPS@29"
+  },
+  "B01449": {
+    "message": "Equipment System",
+    "description": "Table: HelpTips | Field: CLASS@30"
+  },
+  "B01450": {
+    "message": "In the system interface, click\n<image set=maimai0 name=sy_zhuangbei/><dc0> to manage party equipment.\nEquipment is categorized as:\nNew, Weapon, Head, Body,\nFeet, and Accessory. Click\ncategory icons on the right to\nview. Use </dc0><image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0> above the list\nto switch characters; unusable\ngear appears gray. New shows\nrecently acquired items. The\ninterface also displays Attack,\nDefense, and Speed stats, which\nimprove with equipped\ngear.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@30 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01451": {
+    "message": "Physical  ",
+    "description": "Table: HelpTips | Field: CLASS@31"
+  },
+  "B01452": {
+    "message": "Physical is a character's basic\noffensive power. It is\nrepresented in the equipment\ninterface by <image set=maimai0 name=eq_wu/><dc0>. Characters\nwith high attack power deal\ngreater damage when using weapons\nor special skills against\nenemies.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@31 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01453": {
+    "message": "Defense  ",
+    "description": "Table: HelpTips | Field: CLASS@32"
+  },
+  "B01454": {
+    "message": "Defense is a character's\ndefensive power. It is\nrepresented in the equipment\ninterface by <image set=maimai0 name=eq_fang/><dc0>. Characters\nwith high defense naturally take\nreduced damage when attacked by\nenemies!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@32 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01455": {
+    "message": "Speed  ",
+    "description": "Table: HelpTips | Field: CLASS@33"
+  },
+  "B01456": {
+    "message": "Speed represents a character's\nagility. In the equipment\ninterface, it is shown as <image set=maimai0 name=eq_su/><dc0>.\nThe faster a character is, the\nshorter the interval between\nactions in battle, making it\neasier to hit enemies and dodge\ntheir attacks.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@33 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01457": {
+    "message": "Luck  ",
+    "description": "Table: HelpTips | Field: CLASS@34"
+  },
+  "B01458": {
+    "message": "Luck represents a character's\nfortune. In the equipment\ninterface, it is shown as <image set=maimai0 name=eq_yun/><dc0>.\nLucky characters often land\ncritical hits in battle, dealing\nfatal blows to enemies!\nMoreover, higher luck increases\nthe success rate of fleeing from\ncombat.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@34 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01459": {
+    "message": "Will  ",
+    "description": "Table: HelpTips | Field: CLASS@35"
+  },
+  "B01460": {
+    "message": "Will is a character's spiritual\npower, shown as <image set=maimai0 name=eq_ling/><dc0> in the\nequipment interface. Higher\nspirit boosts the power of\nimmortal arts!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@35 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01461": {
+    "message": "Five Elements",
+    "description": "Table: HelpTips | Field: CLASS@36"
+  },
+  "B01462": {
+    "message": "Five Elements are primordial\nenergies: Water, Fire,\nThunder, Wind, and Earth,\ncountering each other in that\norder. A character's mastery is\nshown in the equipment interface\nvia <image set=maimai0 name=eq_shui/><dc0> </dc0><image set=maimai0 name=eq_huo/><dc0> </dc0><image set=maimai0 name=eq_lei/><dc0> </dc0><image set=maimai0 name=eq_feng/><dc0> </dc0><image set=maimai0 name=eq_tu/><dc0>. High\nWater mastery increases Water\nspell damage but also increases\nvulnerability to Earth\nspells.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@36 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01463": {
+    "message": "Equip Special Stats",
+    "description": "Table: HelpTips | Field: CLASS@37"
+  },
+  "B01464": {
+    "message": "Damage: Increases the power of\nattacks. Physical Damage boosts\nthe potency of normal attacks and\nspecial skills, while Five\nElements Attribute Damage adds\nelemental damage to normal\nattacks. Absorption: Includes\nabsorbing physical damage and\nFive Elements attribute damage.\nWhen the absorption rate exceeds\n100%, your party's Spirit will\nactually increase when hit by\nenemy attacks. Reflection:\nIncludes reflecting physical\ndamage and Five Elements\nattribute damage. The Reflection\nattribute does not reduce the\ndamage your party takes, but\nafter the damage is reflected,\nthe enemy will also suffer some\ndamage.",
+    "description": "Table: HelpTips | Field: TIPS@37 | Newlines: preserve 2 line break(s)"
+  },
+  "B01465": {
+    "message": "Equip Equipment",
+    "description": "Table: HelpTips | Field: CLASS@38"
+  },
+  "B01466": {
+    "message": "In the equipment interface,\nsimply click on an item in the\nlist to equip it to a character\nor discard it. Once an item is\nequipped, its name will appear\nin the character's equipment\nslots below the list. Clicking\non the equipped item's name in\nthe slot allows you to remove\nit, though weapons cannot be\nunequipped. Switching between\ndifferent party members in the\nequipment interface is also\nstraightforward: try clicking\nthe <image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0> buttons at the top of\nthe list! If there are no arrows\nto click, it's likely because\nthere's only one person in the\ncurrent party...</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@38 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01467": {
+    "message": "Spell & Skill",
+    "description": "Table: HelpTips | Field: CLASS@39"
+  },
+  "B01468": {
+    "message": "In the system Interface, click\n\n<image set=maimai0 name=sy_xianshu/><dc0> to view the spells, special\n\nskills currently mastered by our\n\nCharacters, and to learn new\n\nspells. On the right side of the\n\npage, click different category\n\nIcon to enter separate Interface\n\nfor special skills or for a\n\ncertain category of spells within\n\nFive Elements. Players will find\n\nit very simple once they actually\n\ntry it~</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@39 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01469": {
+    "message": "Five Elements Restraint",
+    "description": "Table: HelpTips | Field: CLASS@40"
+  },
+  "B01470": {
+    "message": "'Five Elements' refers to the\n\nprimordial spirits of heaven and\n\nearth, encompassing the five\n\nelements: Water, Fire,\n\nThunder, Wind, and Earth,\n\nwhich overcome each other in that\n\norder. In Battle, Use's spells\n\nare also divided into these five\n\nattributes. For example, if an\n\nenemy's Five Elements Attribute\n\nis Fire, then our Use\n\nWater-attribute spell Attack can\n\nachieve twice the result with\n\nhalf the effort~ Skillfully Use\n\nFive Elements spells can often\n\ngreatly determine the outcome of\n\na Battle.",
+    "description": "Table: HelpTips | Field: TIPS@40 | Newlines: preserve 3 line break(s)"
+  },
+  "B01471": {
+    "message": "Learn & Use Magic",
+    "description": "Table: HelpTips | Field: CLASS@41"
+  },
+  "B01472": {
+    "message": "As heroes battle and level up,\nthey earn Immortal Spirit\nPoints. With enough points,\nclick the <image set=maimai0 name=mg_xuexi/><dc0> by a spell name\nhere to learn it, consuming the\nrequired points. Note: at max\nlevel 99, points stop\naccumulating, so use them\nwisely-focus on one attribute or\nexplore multiple. To use a spell\noutside combat, click the </dc0><image set=maimai0 name=mg_shiyong/><dc0>\nnext to it; spells without this\nbutton cannot be used\nexternally.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@41 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01473": {
+    "message": "Battle Special Skill",
+    "description": "Table: HelpTips | Field: CLASS@42"
+  },
+  "B01474": {
+    "message": "As our characters level up or the\nplot progresses, they can learn\nvarious combat skills. In the\n'Skills' page, you can clearly\nview the currently mastered\nskills and their effects.\nFamiliarizing yourself with these\nis definitely beneficial for\nregular battles! To use skills\noutside of combat, simply click\nthe skill name and then click the\n'Use' button that pops up.\nSkills that cannot be used will\nhave a grayed-out 'Use'\nbutton.",
+    "description": "Table: HelpTips | Field: TIPS@42 | Newlines: preserve 1 line break(s)"
+  },
+  "B01475": {
+    "message": "Battle Skill & Materials",
+    "description": "Table: HelpTips | Field: CLASS@43"
+  },
+  "B01476": {
+    "message": "Note: Liu Mengli's Battle\nSpecial Skill requires special\n'incense' to perform. This\nincense can be bought at Pharmacy\nin towns. Don't forget to buy\nsome~",
+    "description": "Table: HelpTips | Field: TIPS@43"
+  },
+  "B01477": {
+    "message": "Quest Hint",
+    "description": "Table: HelpTips | Field: CLASS@44"
+  },
+  "B01478": {
+    "message": "In the system interface, click\n<image set=maimai0 name=sy_renwu/><dc0> to view the current events to\ncomplete and those already\ncompleted. Clear descriptions\nand screenshots of the scenarios\nprovide highly explicit\nguidance, allowing players to\nquickly get back into the game\neven after a break,\nright?</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@44 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01479": {
+    "message": "Story Summary",
+    "description": "Table: HelpTips | Field: CLASS@45"
+  },
+  "B01480": {
+    "message": "In the system interface's Quest\nHints page, click the <image set=maimai0 name=ma_juqing/><dc0> on the\nright to view summaries of the\nstory you've experienced so\nfar. If you want to revisit\nprevious plot points, this is\nthe place to go~</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@45 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01481": {
+    "message": "Battle Location",
+    "description": "Table: HelpTips | Field: CLASS@46"
+  },
+  "B01482": {
+    "message": "In towns, unless there is a\nspecific Plot, Battle will never\noccur, so players can shop and\nrestock safely. In wilds,\ncaves, and other mazes, various\nMonster dwell; if encountered,\nit's a fight to the death...",
+    "description": "Table: HelpTips | Field: TIPS@46"
+  },
+  "B01483": {
+    "message": "Monster  ",
+    "description": "Table: HelpTips | Field: CLASS@47"
+  },
+  "B01484": {
+    "message": "Monster refers to characters in\nthe maze who will Attack our\nparty. After encountering them,\nplayers must not hold back-give\nit your all to Battle! The\nBattle between Monster is a\nmatter of life and death~",
+    "description": "Table: HelpTips | Field: TIPS@47"
+  },
+  "B01485": {
+    "message": "Monster's Tracking",
+    "description": "Table: HelpTips | Field: CLASS@48"
+  },
+  "B01486": {
+    "message": "Monsters will patrol in dungeons\nor guard treasures. Each monster\nhas its own detection range, and\nif your party enters this range,\nthe monster will notice you and\nfollow behind, trying to\nattack. If you don't want to be\nharassed, either fight it or run\naway as fast as you can! Note\nthat sometimes, if multiple\nmonsters are chasing you at the\nsame time, when one monster\nengages your party in battle,\nother monsters within a certain\nrange will also join the fight!\nThat could be very\ntroublesome... But if you\nmanage to defeat them all, it's\nalso an efficient way to clear\nmonsters.",
+    "description": "Table: HelpTips | Field: TIPS@48 | Newlines: preserve 1 line break(s)"
+  },
+  "B01487": {
+    "message": "Monster's Trait",
+    "description": "Table: HelpTips | Field: CLASS@49"
+  },
+  "B01488": {
+    "message": "Some monsters move in groups;\nafter entering battle, several\nmay appear, but these monsters\nare relatively weak. Some\nmonsters prefer to act alone,\nappearing only one at a time in\neach battle. In such cases,\nplayers should not let their\nguard down, as monsters bold\nenough to fight alone are bound\nto be stronger.",
+    "description": "Table: HelpTips | Field: TIPS@49 | Newlines: preserve 1 line break(s)"
+  },
+  "B01489": {
+    "message": "Action Bar",
+    "description": "Table: HelpTips | Field: CLASS@50"
+  },
+  "B01490": {
+    "message": "Battles in the game are\nsemi-real-time. After entering\nbattle, the action order for\nboth allies and enemies is\ndisplayed in the action bar at\nthe top right of the interface.\nCharacters can only act when\ntheir portrait on the action bar\nreaches the far right. Based on\na character's 'Speed'\nattribute, their portrait moves\nfrom left to right at varying\nspeeds. Higher 'Speed' means\nfaster movement, allowing more\nactions in the same amount of\ntime!",
+    "description": "Table: HelpTips | Field: TIPS@50 | Newlines: preserve 2 line break(s)"
+  },
+  "B01491": {
+    "message": "Select AttackTarget",
+    "description": "Table: HelpTips | Field: CLASS@51"
+  },
+  "B01492": {
+    "message": "After entering battle, once our\nside selects an attack method and\nchooses the enemy to target, the\nattack begins!When characters\nlearn specific skills or immortal\narts, they can also attack all\nenemies at once.",
+    "description": "Table: HelpTips | Field: TIPS@51 | Newlines: preserve 1 line break(s)"
+  },
+  "B01493": {
+    "message": "Use of normal Attack",
+    "description": "Table: HelpTips | Field: CLASS@52"
+  },
+  "B01494": {
+    "message": "After entering Battle, click <image set=maimai0 name=co_ji/><dc0>\nto Use your weapon and deal\ndamage to enemies; this is the\nmost common Attack Method.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@52 | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01495": {
+    "message": "Spell's Use",
+    "description": "Table: HelpTips | Field: CLASS@53"
+  },
+  "B01496": {
+    "message": "After entering battle, click <image set=maimai0 name=co_shu/><dc0>\nto use the magic spells you have\nlearned to attack enemies. Magic\nspells are divided into five\nattributes, with Water, Fire,\nThunder, Wind, Earth following\na cycle of mutual restraint. If\nthe spell you use happens to\ncounter the enemy's attribute,\nyou can deal significant damage!\nCasting spells consumes your\ncharacter's Divine Power. At\nsuch times, remember to take\nelixirs that restore Divine Power\nto replenish what was consumed,\nor you might struggle in the next\nbattle.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@53 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01497": {
+    "message": "Special Skill's Use",
+    "description": "Table: HelpTips | Field: CLASS@54"
+  },
+  "B01498": {
+    "message": "After entering battle, click <image set=maimai0 name=co_teji/><dc0>\nto use the special skills you\nhave mastered to attack enemies.\nEach character has their own\nunique combat skills, which vary\nin effects and are powerful. If\nused properly, they can even\nturn the tide of battle! Using\nspecial skills consumes a\ncharacter's Qi. Once Qi is used\nup, the only way to replenish it\nis by attacking enemies or being\nattacked by enemies during\nbattle, gradually increasing it\nover time. Since it's so hard\nto come by, save your special\nskills for critical\nmoments!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@54 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01499": {
+    "message": "Item's Use",
+    "description": "Table: HelpTips | Field: CLASS@55"
+  },
+  "B01500": {
+    "message": "In battle, click <image set=maimai0 name=co_wu/><dc0> to retrieve\nand use various items from your\ninventory. Items are categorized\nby purpose into recovery,\nattack, and support types.\nUsing them wisely can make combat\nmuch easier.</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@55 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01501": {
+    "message": "Defend's Use",
+    "description": "Table: HelpTips | Field: CLASS@56"
+  },
+  "B01502": {
+    "message": "In battle, click <image set=maimai0 name=co_fang/><dc0> to reduce\nthe damage taken from the next\nenemy attack. When a\ncharacter's Spirit is low,\ndefending can buy time to use\nrecovery elixirs!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@56 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01503": {
+    "message": "Escape",
+    "description": "Table: HelpTips | Field: CLASS@57"
+  },
+  "B01504": {
+    "message": "If you can't win, you can\nalways flee. When encountering\npowerful enemies you can't\ndefeat, immediately click <image set=maimai0 name=co_tao/><dc0> to\nstrategically escape. However,\nescaping may fail. If\nunsuccessful, you might find\nyourself in an even more\ndangerous situation...\nAdditionally, escaping is\nimpossible during boss battles.\nEveryone must brace themselves\nand fight the enemy!</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@57 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01505": {
+    "message": "Combo  ",
+    "description": "Table: HelpTips | Field: CLASS@58"
+  },
+  "B01506": {
+    "message": "Combo refers to several\ncharacters teaming up to attack\nthe same enemy. During battle,\nwhen our party's actions meet\ncertain conditions, it will be\njudged as eligible for a combo.\nAt that moment, with quick\nreflexes, press the left mouse\nbutton or the 'SPACE' key to\nexecute the combo. If the combo\nsucceeds, that attack is\nguaranteed to hit the enemy!",
+    "description": "Table: HelpTips | Field: TIPS@58 | Newlines: preserve 1 line break(s)"
+  },
+  "B01507": {
+    "message": "Ambush  ",
+    "description": "Table: HelpTips | Field: CLASS@59"
+  },
+  "B01508": {
+    "message": "In mazes, if our party attacks a\nmonster from behind, it triggers\nan ambush situation. The\nambusher gains priority to attack\nfirst upon entering battle! This\nis a significant advantage!\nHowever, monsters can also\nambush our party, so when\nadvancing through mazes, keep\nyour eyes and ears open-stay\nvigilant in all directions.",
+    "description": "Table: HelpTips | Field: TIPS@59 | Newlines: preserve 2 line break(s)"
+  },
+  "B01509": {
+    "message": "Battle outcome",
+    "description": "Table: HelpTips | Field: CLASS@60"
+  },
+  "B01510": {
+    "message": "To win a battle, there's\nusually only one way: defeat all\nenemies! Then just wait to gain\nexperience and loot~ If,\ninstead, all your party members\nare defeated, you'll see the\ngame over screen... but don't\nworry-quickly load a save,\nregroup, and challenge again.\nVictory will surely be yours in\nthe end!",
+    "description": "Table: HelpTips | Field: TIPS@60 | Newlines: preserve 1 line break(s)"
+  },
+  "B01511": {
+    "message": "Battle in Death",
+    "description": "Table: HelpTips | Field: CLASS@61"
+  },
+  "B01512": {
+    "message": "Whether friend or foe, if a\ncharacter's 'Vitality' is\nreduced to 0 due to attacks in\nbattle, they are considered\ndead. At this point, your\nteammates can use items,\nspells, or special skills to\n'revive' the character. If the\ncharacter remains 'dead' until\nthe end of the battle, they will\nstill be automatically\n'revived', but they will not\ngain experience from that\nbattle, and their 'Vitality'\nand 'Spirit' will be reduced to\n1.",
+    "description": "Table: HelpTips | Field: TIPS@61 | Newlines: preserve 2 line break(s)"
+  },
+  "B01513": {
+    "message": "Change Battle Members",
+    "description": "Table: HelpTips | Field: CLASS@62"
+  },
+  "B01514": {
+    "message": "In battle, up to three party\nmembers can be active on the\nfield. If there is a fourth\nmember in the party, they will\nserve as a reserve. With a\nreserve member available,\nplayers can select <image set=maimai0 name=co_huanren/><dc0> during\ncombat to swap active members. A\ncommon strategy is to replace\ninjured characters with those in\ngood condition. Additionally,\nif the 'Vitality' of all three\nactive members drops to 0, the\nreserve member will automatically\ntake the field. Whether for\nsaving allies or attacking\nenemies, this may be the last\nchance-if not used wisely, it\ncould lead to defeat in the\nbattle...</dc0>",
+    "description": "Table: HelpTips | Field: TIPS@62 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01515": {
+    "message": "Special Battle Conditions",
+    "description": "Table: HelpTips | Field: CLASS@63"
+  },
+  "B01516": {
+    "message": "During battles, there are some\nspecial conditions. All normal\nattacks have a certain chance to\nhit the enemy's vital points,\ndealing a critical strike known\nas a 'critical hit'. Our party\nmembers have a certain chance to\n'dodge' or 'block' enemy\nattacks. Additionally, as the\nplot develops, the bond between\nour party members deepens. If\none is in danger, another may\nactively block an enemy attack\nfor them, which is called\n'assist'.",
+    "description": "Table: HelpTips | Field: TIPS@63 | Newlines: preserve 3 line break(s)"
+  },
+  "B01517": {
+    "message": "Harmful Statuses",
+    "description": "Table: HelpTips | Field: CLASS@64"
+  },
+  "B01518": {
+    "message": "In battle, monsters can inflict\nharmful statuses like Silence or\nSleep on your party. Use items\nor skills to remove them, or\napply similar effects to enemies\nfor intertesting strategies.\nStatus effects include: Bondage\n(uncontrollable), Seal\n(can't use items/spells),\nForbid (can't use\nitems/skills), Sleep\n(uncontrollable until\ndamaged), Chaotics (attacks\nall with doubled power), Mad\n(uncontrollable actions except\nitems).",
+    "description": "Table: HelpTips | Field: TIPS@64 | Newlines: preserve 9 line break(s)"
+  },
+  "B01519": {
+    "message": "Beneficial Statuses",
+    "description": "Table: HelpTips | Field: CLASS@65"
+  },
+  "B01520": {
+    "message": "In battle, use items or spells\nto apply buffs like Mirror\n(reflects physical attacks),\nWall (nullifies physical),\nBarrier (nullifies spells),\nInvisible (immune to all),\nAbsorb (converts spell damage to\nVitality), or Auto-Revive.\nThese boost your party's power.\nBeware if enemies buff\nthemselves-one mistake can be\ncostly.",
+    "description": "Table: HelpTips | Field: TIPS@65 | Newlines: preserve 9 line break(s)"
+  },
+  "B01521": {
+    "message": "Five Poisons",
+    "description": "Table: HelpTips | Field: CLASS@66"
+  },
+  "B01522": {
+    "message": "Five Poisons are five\nattribute-based toxins. While\nless flashy than spells, their\ntoxicity is potent. Poisoned\nallies lose Spirit each turn\nunless cured, hampering combat.\nYou can poison enemies, but many\nbosses are immune. Each poison\nreduces Spirit and has a unique\neffect: Water blocks Spirit\nrecovery; Fire reduces Spirit by\na percentage; Thunder drains\nSpirit on attack; Wind reduces\nDivinity by a percentage; Earth\nblocks Divinity recovery.",
+    "description": "Table: HelpTips | Field: TIPS@66 | Newlines: preserve 8 line break(s)"
+  },
+  "B01523": {
+    "message": "Battle Rating",
+    "description": "Table: HelpTips | Field: CLASS@67"
+  },
+  "B01524": {
+    "message": "Each battle is rated from D to\nS. Higher grades mean better\nrewards and skill recognition.\nScore points by attacking\nenemies, using items, wiping\nout foes in one turn, or keeping\nyour party alive. Lose points\nfor fallen allies or failed\nescapes. Level differences with\nmonsters also affect your score.",
+    "description": "Table: HelpTips | Field: TIPS@67 | Newlines: preserve 4 line break(s)"
+  },
+  "B01525": {
+    "message": "Auto Battle",
+    "description": "Table: HelpTips | Field: CLASS@68"
+  },
+  "B01526": {
+    "message": "If you dislike combat or find\nbattles tiring, try using\n'Auto-Battle' to take it\neasy~ Auto-Battle lets the\nsystem control characters and\ndirectly calculate battle\noutcomes. If no winner is\ndetermined within a certain\ntime, the party will\nautomatically flee. Using\nAuto-Battle can significantly\nspeed up gameplay! By default,\nAuto-Battle is disabled at the\nstart of the game. Players can\nadjust settings in the System\nmenu, including enabling\nAuto-Battle or being prompted\nbefore each battle. Of course,\nAuto-Battle cannot be used in\nboss fights, and there is still\na risk of defeat. If there is a\nsignificant gap between your\nstrength and the monsters', use\nthis feature with caution.",
+    "description": "Table: HelpTips | Field: TIPS@68 | Newlines: preserve 2 line break(s)"
+  },
+  "B01527": {
+    "message": "Transaction Location",
+    "description": "Table: HelpTips | Field: CLASS@69"
+  },
+  "B01528": {
+    "message": "In the game, all towns have\nshops, which are places to buy\nand sell equipment and items.\nAfter traveling over mountains\nand rivers to a new place,\nplayers should reward\nthemselves. Stock up on food and\nsupplies in the shops to prepare\nfor stronger challenges ahead.\nIn a special location in the\ngame, a secret merchant will\nappear, selling some extremely\nrare items. If players are\nkeen, search carefully\nthroughout the game!",
+    "description": "Table: HelpTips | Field: TIPS@69 | Newlines: preserve 2 line break(s)"
+  },
+  "B01529": {
+    "message": "Pharmacy  ",
+    "description": "Table: HelpTips | Field: CLASS@70"
+  },
+  "B01530": {
+    "message": "Pharmacy sells various Recover\nitems and secret incense. If\nyou're running low on Golden\nWound Medicine,\nSpirit-Returning Pill, or\nBorneol Incense, Clove, come\nshop here.",
+    "description": "Table: HelpTips | Field: TIPS@70"
+  },
+  "B01531": {
+    "message": "Food Stall",
+    "description": "Table: HelpTips | Field: CLASS@71"
+  },
+  "B01532": {
+    "message": "Food stalls in various regions\nsell local delicacies. Players\neager to sample the world's\nculinary delights can take this\nopportunity to indulge their\nappetites! Food can restore our\nparty's Health and Spirit.\nUnfortunately, there's no time\nto savor meals leisurely during\nbattle, so food cannot be used\nin combat.",
+    "description": "Table: HelpTips | Field: TIPS@71 | Newlines: preserve 1 line break(s)"
+  },
+  "B01533": {
+    "message": "General Store",
+    "description": "Table: HelpTips | Field: CLASS@72"
+  },
+  "B01534": {
+    "message": "General Store naturally sells all\nsorts of items~ including Attack\nItem, Support Item, armor,\nEquip, and armor Smelting\nBlueprint. It's a must-visit\nplace for players after entering\na town!",
+    "description": "Table: HelpTips | Field: TIPS@72"
+  },
+  "B01535": {
+    "message": "Blacksmith Shop",
+    "description": "Table: HelpTips | Field: CLASS@73"
+  },
+  "B01536": {
+    "message": "Blacksmith Shop sells various\nWeapon, Ore, and Smelting\nBlueprint for Weapon. When Plot\nreaches a certain point, you can\neven ask the owner to forge\nEquipment, highlighting its\nimportance.",
+    "description": "Table: HelpTips | Field: TIPS@73"
+  },
+  "B01537": {
+    "message": "Inn  ",
+    "description": "Table: HelpTips | Field: CLASS@74"
+  },
+  "B01538": {
+    "message": "At Inn Stay at Inn, you can\nrestore party HP and MP. Always\ntraveling outside, roughing\nit-when back in town, you\ndeserve a good rest, right?",
+    "description": "Table: HelpTips | Field: TIPS@74"
+  },
+  "B01539": {
+    "message": "Commission Quest",
+    "description": "Table: HelpTips | Field: CLASS@75"
+  },
+  "B01540": {
+    "message": "Shopkeepers are often busy with\ntheir businesses and may have\nurgent or troublesome matters\nthey cannot handle personally.\nThis is where you, the heroes,\ncome in! When talking to some\nshopkeepers, a 'Commission'\noption will appear. Click\n'Commission' to accept tasks\nfrom the shop. Successfully\ncompleting commissions not only\nallows you to purchase rare items\nbut may also yield unexpected\nrewards!",
+    "description": "Table: HelpTips | Field: TIPS@75 | Newlines: preserve 1 line break(s)"
+  },
+  "B01541": {
+    "message": "Forging System",
+    "description": "Table: HelpTips | Field: CLASS@76"
+  },
+  "B01542": {
+    "message": "As the name suggests, this\nsystem allows heroes to craft\nbetter weapons and equipment\nthemselves. The forging system\nis divided into three\nsubsystems: smelting, forging,\nand enchanting. At first\nglance, it may sound a bit\ncomplex, but it's actually not\nat all. Each subsystem has its\nown function, with clear\ndivision of labor and no\nconfusion. You'll get the hang\nof it as soon as you learn it!\nTo craft anything, you first\nneed blueprints. Save up enough\nmoney and buy them from shops!",
+    "description": "Table: HelpTips | Field: TIPS@76 | Newlines: preserve 2 line break(s)"
+  },
+  "B01543": {
+    "message": "Effect of Smelting",
+    "description": "Table: HelpTips | Field: CLASS@77"
+  },
+  "B01544": {
+    "message": "Forging involves using existing\nforging blueprints to create a\nbrand-new weapon or piece of\narmor from raw materials!\nEquipment obtained through\nforging is superior to gear sold\nin shops during the same period.\nAs long as players diligently\ncollect various ores as forging\nmaterials, they're sure to\ncraft excellent equipment!",
+    "description": "Table: HelpTips | Field: TIPS@77 | Newlines: preserve 1 line break(s)"
+  },
+  "B01545": {
+    "message": "Smelting Method",
+    "description": "Table: HelpTips | Field: CLASS@78"
+  },
+  "B01546": {
+    "message": "In blacksmith shops across\nvarious towns, players can\ncommission the owner to forge\nequipment for a modest fee of\njust 80 wen. As the game\nprogresses into the mid-to-late\nstages, after specific plot\nevents occur, you'll be able to\nforge equipment anytime from the\nsystem interface, allowing\nplayers to more conveniently\ncraft their own divine weapons\nand gear!",
+    "description": "Table: HelpTips | Field: TIPS@78 | Newlines: preserve 1 line break(s)"
+  },
+  "B01547": {
+    "message": "Effect of Forging",
+    "description": "Table: HelpTips | Field: CLASS@79"
+  },
+  "B01548": {
+    "message": "Tempering involves using existing\ntempering blueprints and\nmaterials to enhance equipment,\nimproving its basic attributes.\nFor example, a sword with Attack\n+ 20 might become Attack + 40\nthrough tempering. Various ores\nare essential materials for\ntempering, so players should\nremember to collect plenty of\nthem.",
+    "description": "Table: HelpTips | Field: TIPS@79 | Newlines: preserve 2 line break(s)"
+  },
+  "B01549": {
+    "message": "Forging Method",
+    "description": "Table: HelpTips | Field: CLASS@80"
+  },
+  "B01550": {
+    "message": "In blacksmith shops across\nvarious towns, players can\ncommission the owner to temper\nequipment for a modest fee of\njust 80 wen. As the game\nprogresses into the mid-to-late\nstages, after specific plot\nevents occur, you'll be able to\ntemper equipment anytime from the\nsystem interface, allowing\nplayers to more conveniently\ncraft their own divine weapons\nand gear!",
+    "description": "Table: HelpTips | Field: TIPS@80 | Newlines: preserve 1 line break(s)"
+  },
+  "B01551": {
+    "message": "Equipment and Potential",
+    "description": "Table: HelpTips | Field: CLASS@81"
+  },
+  "B01552": {
+    "message": "Each piece of equipment has its\nown 'Potential'. Forging\nvarious effects onto it consumes\nthe equipment's potential\nvalue. When the potential\nrequired for forging exceeds the\nequipment's current potential,\nthe forging may fail, and the\nmaterials used will be consumed.\nPlayers must be cautious! When\nan equipment's potential value\nis equal to or less than 0, it\ncan no longer be forged.",
+    "description": "Table: HelpTips | Field: TIPS@81 | Newlines: preserve 1 line break(s)"
+  },
+  "B01553": {
+    "message": "Forging Scope",
+    "description": "Table: HelpTips | Field: CLASS@82"
+  },
+  "B01554": {
+    "message": "Different Forging effects apply\nto different Equipment. For\nexample, effects that add Attack\ncannot be used on clothing, and\neffects that add Defense cannot\nbe used on Weapon. The specific\napplicable range is clearly\nwritten on each Forging\nBlueprint, so just read\ncarefully~",
+    "description": "Table: HelpTips | Field: TIPS@82"
+  },
+  "B01555": {
+    "message": "Effect of Spirit Infusion",
+    "description": "Table: HelpTips | Field: CLASS@83"
+  },
+  "B01556": {
+    "message": "Enchanting involves infusing\nexisting equipment with spiritual\npower from special items based on\navailable enchanting blueprints,\nthereby granting the equipment\nspecial attributes. For\nexample, an ordinary sword can\nbe enchanted to have a certain\nchance of immobilizing enemies\nwhen it hits them. Isn't that\ncool? Various items imbued with\nspiritual energy are materials\nneeded for enchanting. These can\nbe magical artifacts, gems, or\neven monster hides and claws.\nThese items drop from monsters\nduring battles, so players\nshould not discard them\ncarelessly!",
+    "description": "Table: HelpTips | Field: TIPS@83 | Newlines: preserve 2 line break(s)"
+  },
+  "B01557": {
+    "message": "Equipment and Spirit Essence",
+    "description": "Table: HelpTips | Field: CLASS@84"
+  },
+  "B01558": {
+    "message": "Each piece of equipment has its\nown Spiritual Essence.\nEnchanting can only be performed\nwhen the equipment's spiritual\nessence value is greater than or\nequal to the required amount for\nthe enchantment. Only one\nenchantment effect can exist on a\npiece of equipment at a time,\nbut it can be re-enchanted\nrepeatedly, with new effects\nreplacing previous ones. Players\nare encouraged to experiment with\ndifferent approaches!",
+    "description": "Table: HelpTips | Field: TIPS@84 | Newlines: preserve 1 line break(s)"
+  },
+  "B01559": {
+    "message": "Enchant Scope",
+    "description": "Table: HelpTips | Field: CLASS@85"
+  },
+  "B01560": {
+    "message": "Different enchantment effects\napply to different equipment.\nFor example, effects that boost\nelemental defense can only be\nused on armor, not weapons.The\nspecific applicable range is\nclearly stated in each\nenchantment diagram-just read\ncarefully!",
+    "description": "Table: HelpTips | Field: TIPS@85 | Newlines: preserve 1 line break(s)"
+  },
+  "B01561": {
+    "message": "Preview Image",
+    "description": "Table: PreviewInfo | Field: [列名]PREVIEW"
+  },
+  "B01562": {
+    "message": "Description",
+    "description": "Table: PreviewInfo | Field: [列名]DESC"
+  },
+  "B01563": {
+    "message": "File Name",
+    "description": "Table: PreviewInfo | Field: [列名]FILE"
+  },
+  "B01564": {
+    "message": "Opening Animation 1",
+    "description": "Table: PreviewInfo | Field: DESC@0"
+  },
+  "B01565": {
+    "message": "The ancestral sword transformed strangely. Tianhe swung it in shock. Its energy burst out, destroying the tomb chamber at once!\n",
+    "description": "Table: PreviewInfo | Field: DESC@1"
+  },
+  "B01566": {
+    "message": "Opening Animation 2",
+    "description": "Table: PreviewInfo | Field: DESC@2"
+  },
+  "B01567": {
+    "message": "Ling Sha was injured. As Tianhe prepared to fight the Wind Evil Beast, a hero flew in on a sword and killed the beast instantly!\n",
+    "description": "Table: PreviewInfo | Field: DESC@3"
+  },
+  "B01568": {
+    "message": "Tianhe and his friends follow Huaishuo, flying on swords and roaming the sky freely.\n",
+    "description": "Table: PreviewInfo | Field: DESC@4"
+  },
+  "B01569": {
+    "message": "Tianhe and friends drove off the evil fox. Jimo County hangs lanterns and celebrates joyfully together.\n",
+    "description": "Table: PreviewInfo | Field: DESC@5"
+  },
+  "B01570": {
+    "message": "Chu Bihen channeled her power to merge with the Fire Stone, determined to attain immortality. But a shocking change occurred, scattering her soul, leaving only the chillingly cold Suoluo Fruit...",
+    "description": "Table: PreviewInfo | Field: DESC@6"
+  },
+  "B01571": {
+    "message": "Tianhe forced into the demon realm, suffered backlash and severe injury. Luckily Ziying arrived in time to avert disaster.\n",
+    "description": "Table: PreviewInfo | Field: DESC@7"
+  },
+  "B01572": {
+    "message": "In the battle, Qionghua disciples betrayed Ziying. Huaishuo protected him and was mortally wounded.\n",
+    "description": "Table: PreviewInfo | Field: DESC@8"
+  },
+  "B01573": {
+    "message": "Tianhe unexpectedly leaps to snatch Wangshu Sword, but Xuanxiao casually blocks him with a mere gesture!",
+    "description": "Table: PreviewInfo | Field: DESC@9"
+  },
+  "B01574": {
+    "message": "Tianhe defied heaven, drew his bow and fired the sword.With the power of Houyi's Bow, the Tianhe Sword destroyed Qionghua and ended the disaster!",
+    "description": "Table: PreviewInfo | Field: DESC@10"
+  },
+  "B01575": {
+    "message": "Ending Animation",
+    "description": "Table: PreviewInfo | Field: DESC@11"
+  },
+  "B01576": {
+    "message": "Credits",
+    "description": "Table: PreviewInfo | Field: DESC@12"
+  },
+  "B01577": {
+    "message": "Original Art 1",
+    "description": "Table: PreviewInfo | Field: DESC@100"
+  },
+  "B01578": {
+    "message": "Original Art 2",
+    "description": "Table: PreviewInfo | Field: DESC@101"
+  },
+  "B01579": {
+    "message": "Original Art 3",
+    "description": "Table: PreviewInfo | Field: DESC@102"
+  },
+  "B01580": {
+    "message": "Original Art 4",
+    "description": "Table: PreviewInfo | Field: DESC@103"
+  },
+  "B01581": {
+    "message": "Original Art 5",
+    "description": "Table: PreviewInfo | Field: DESC@104"
+  },
+  "B01582": {
+    "message": "Original Art 6",
+    "description": "Table: PreviewInfo | Field: DESC@105"
+  },
+  "B01583": {
+    "message": "Original Art 7",
+    "description": "Table: PreviewInfo | Field: DESC@106"
+  },
+  "B01584": {
+    "message": "Original Art 8",
+    "description": "Table: PreviewInfo | Field: DESC@107"
+  },
+  "B01585": {
+    "message": "Original Art 9",
+    "description": "Table: PreviewInfo | Field: DESC@108"
+  },
+  "B01586": {
+    "message": "Original Art 10",
+    "description": "Table: PreviewInfo | Field: DESC@109"
+  },
+  "B01587": {
+    "message": "Interface",
+    "description": "Table: Introduction | Field: [列名]NAME"
+  },
+  "B01588": {
+    "message": "Introduction",
+    "description": "Table: Introduction | Field: [列名]INTRODUCTION"
+  },
+  "B01589": {
+    "message": "Footprints",
+    "description": "Table: Introduction | Field: NAME@1"
+  },
+  "B01590": {
+    "message": "<font name=systemBold>1988</font><dc0>Softstar Entertainment was founded in Taipei, becoming the first Chinese PC game developer with just two employees and NT 1 million capital.\n\n</dc0><font name= systemBold>1993</font><dc0>Softstar began developing Chinese Paladin, a wuxia RPG. Despite market decline, they saw potential. The team grew from 1 to 16 members over 2 years and 4 months.\n\n</dc0><font name= systemBold>1995</font><dc0>Chinese Paladin DOS version launched, topping charts and winning critical acclaim. It held #1 on New Game Era's PC rankings for 14 consecutive months.\n\n</dc0><font name= systemBold>2001</font><dc0>New Chinese Paladin and Chinese Paladin: The Inn released, winning player favor and multiple gold awards.\n\n</dc0><font name= systemBold>2003</font><dc0>Chinese Paladin 2 and 3 released. Paladin 3 won over 10 major industry awards, becoming another series milestone.\n\n</dc0><font name= systemBold>2004</font><dc0>Chinese Paladin 3: Quest for sentiments released, setting sales records and winning numerous awards.\n\n</dc0><font name= systemBold>2005</font><dc0>Shanghai Softstar began planning Chinese Paladin 4. After player feedback, development officially started, aiming for new visuals and an emotional Five Elements and Six Realms story.\n\n</dc0><font name= systemBold>Summer 2007</font><dc0>Join beloved characters in Chinese Paladin's world for a mystical Quest for Immortality, experiencing its timeless emotion and adventure!</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@1 | Newlines: preserve 24 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01591": {
+    "message": "Family",
+    "description": "Table: Introduction | Field: NAME@2"
+  },
+  "B01592": {
+    "message": "<font name= systemBold>July 1995 Chinese Paladin: Sword and Fairy DOS Version Awards:</font>\n\n<dc0>\n\n1996 3rd Multimedia KING TITLE Golden Bag Award – Golden Bag Award for Games\n\n1996 CEM STAR Computer Entertainment Multimedia Expo – Best Domestic Role-Playing Game\n\n</dc0>\n\n<font name= systemBold>1996 Chinese Paladin: Sword and Fairy WIN95 Version Awards:</font>\n\n<dc0>\n\n1997 Computer Player 1st Game Golden Statue Awards – Voted Best Domestic Game, Best Music, Best After-Sales Service\n\n1998 CEM STAR Computer Entertainment Multimedia Expo – Best Role-Playing Game Award\n\n</dc0>\n\n<font name= systemBold> 1999 Chinese Paladin: Sword and Fairy Sega Saturn Version</font>\n\n<font name= systemBold> July 2001  New Chinese Paladin: Sword and Fairy (Lunar Moon, Spirit Maiden Version) Awards:</font>\n\n<dc0>\n\n2002 GAME STAR Game of the Year – Domestic Role-Playing Game Award\n\n</dc0>\n\n<font name= systemBold> August 2001  Chinese Paladin Inn</font>\n\n<font name= systemBold> January 2002 Chinese Paladin: Sword and Fairy Eternal Memoir</font>\n\n<font name= systemBold> January 2003 Chinese Paladin: Sword and Fairy II (First Edition Anniversary Edition)</font>\n\n<font name= systemBold> July 2003 Chinese Paladin: Sword and Fairy III (Pre-order Edition First Batch Edition Deluxe Edition) Awards:</font>\n\n<dc0>\n\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular National Games\n\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular Single-Player Games\n\n2003 6th Computer Player Game Golden Statue Awards Best Domestic Game Award\n\n2003 6th Computer Player Game Golden Statue Awards Best Game Graphics Award\n\n2003 6th Computer Player Game Golden Statue Awards Readers' Choice Best Domestic Game Award\n\n2003 Annual Media Editors Joint Selection 2003 Best Local Original Work\n\n2003 Taiwan Digital Content Competition Expert Jury Digital Content Product Award\n\n2004 GAMESTAR Game of the Year Players Choice Best Single-Player Game Award\n\n2004 GAMESTAR Game of the Year Expert Jury Best Producer Award\n\nE-Sports World Program & GAMESPOT Joint Selection 2003 Best Domestic Game Award\n\nChina Publishers Association 2nd China Cup Multimedia Works Competition Technical Award\n\nComputer Business Information Game World World Storm Player Vote 2003 Best Domestic Game Award\n\n</dc0>\n\n<font name= systemBold>November 2003 Chinese Paladin: Sword and Fairy Mobile</font>\n\n<font name= systemBold> July 2004 Chinese Paladin: Sword and Fairy III Side Story—The Inquiring Heart (Traditional Chinese Standard Edition Deluxe Edition)</font>\n\n<font name= systemBold> November 2004 Chinese Paladin: Sword and Fairy III Side Story—The Inquiring Heart (Simplified Chinese Standard Edition Premium Edition) Awards:</font>\n\n<dc0>\n\n2005 GAMESTAR Game of the Year Expert Jury Best Producer Award\n\n2005 GAMESTAR Game of the Year Expert Jury Best Role-Playing Game Award\n\n2005 GAMESTAR Game of the Year Expert Jury Best Music and Sound Effects Award\n\n1st China Game Industry Annual Conference 2004 China's Top Ten Most Popular Single-Player Games Award\n\n</dc0>\n\n<font name= systemBold>2007 Chinese Paladin: Sword and Fairy IV</font>",
+    "description": "Table: Introduction | Field: INTRODUCTION@2 | Newlines: preserve 60 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01593": {
+    "message": "World Origin",
+    "description": "Table: Introduction | Field: NAME@3"
+  },
+  "B01594": {
+    "message": "The universe began as Chaos, from which Pangu emerged. As Pangu grew, Chaos split: clear qi formed Heaven, turbid qi formed Earth. Upon death, Pangu's essence became the Three Sovereigns-Fuxi, Shennong, Nüwa-and his dispersed power formed the Five Elements (water, fire, thunder, wind, earth). His heart remained between realms, linking Heaven and Earth. From this link and the mingling of qi, the Divine Tree grew, becoming Heaven's life source.    The Three Sovereigns created life. Fuxi used Divine Tree fruits and his energy to create gods-powerful but few, dwelling in Heaven's Divine Realm. Gods were forbidden to reproduce, as mating caused loss of power and death.    Shennong used earthly materials to create beasts (animals, insects)-numerous and varied, but mostly unenlightened.    Nüwa shaped humans from earth, water, her blood, and spirit, granting them intelligence and form but physical weakness.    Gods lived in Heaven; humans and beasts on Earth. The Ghost Realm handled reincarnation. Peace lasted millennia until conflicts arose from overpopulation of humans and beasts.",
+    "description": "Table: Introduction | Field: INTRODUCTION@3 | Newlines: preserve 7 line break(s)"
+  },
+  "B01595": {
+    "message": "6 Realms",
+    "description": "Table: Introduction | Field: NAME@4"
+  },
+  "B01596": {
+    "message": "Shennong, one of the Three Sovereigns, died in the mortal realm-some say from tasting poisonous herbs, others from mating with beasts. Soon after, the highly intelligent beast ruler Chiyou emerged.           \n\nChiyou led beasts to war against humanity. With divine aid, General Xuanyuan defeated him. With his last strength, Chiyou opened a portal to another realm, sending his remnants there.           \n\nThese remnants cultivated into demons, forming the Demon Realm. The portal became the Divine-Demon Well, the only passage between realms, now heavily guarded and barred.           \n\nAfter the conflict, Fuxi established a divine hierarchy, proclaiming himself Celestial Emperor. He decreed gods superior to humans, who must serve them.           \n\nTens of thousands of years later, corrupt gods sparked human rebellion. The Celestial Emperor ordered suppression, then commanded Nüwa to destroy humanity. She refused, descending to protect them. Stripped of divinity, she led human resistance against divine attacks, mending heaven and earth, saving humanity.           \n\nThe Celestial Emperor acknowledged fault, ordered gods back to heaven, sealed its gates, and isolated the realms. Nüwa died exhausted, but her descendants remained guarding humanity.           \n\nBeasts cultivating can awaken Shennong's inherited power, becoming yao (demons). Humans cultivating can awaken Nüwa's spiritual power, becoming xian (immortals).           \n\nTheir formation depends on talent, cultivation, and earth's energy. Thus, heavens have the Immortal Realm, and the mortal realm has grotto-heavens and blessed lands. Most famous are Mount Shu (with Pangu's Heart) and Mount Kunlun (below the celestial Immortal Realm).           \n\nDemons gather in the Yao Realm, closer to Pangu's Heart than Mount Shu, called Inner Shu. Smaller demon settlements exist but none rival its scale.",
+    "description": "Table: Introduction | Field: INTRODUCTION@4 | Newlines: preserve 8 line break(s)"
+  },
+  "B01597": {
+    "message": "Tales",
+    "description": "Table: Introduction | Field: NAME@5"
+  },
+  "B01598": {
+    "message": "<font name=systemBold>Nuwa Clan</font><dc0> A race descended from Nuwa after she came to the mortal world and intermarried with human men. They pass down through generations as single heirs, and each generation consists solely of women. After marrying and giving birth, Nuwa clan members gradually die, with their spiritual power fully inherited by the next generation. The reason for this fate of the Nuwa clan is due to the intermarriage between gods and humans, though no one can fully explain it.\n\n\n\n</dc0>  <font name=systemBold>Divine Beasts</font><dc0> Certain beasts, through spells cast by immortals or by adopting cultivation methods to attain immortality, may become \"Divine Beasts\"—beings that exist between demons and immortals, leaning more toward the latter. Most Divine Beasts serve as mounts or servants for immortals, while a few are formed through self-cultivation and reproduction, such as the Five Poison Beasts clan.\n\n\n\n</dc0>  <font name=systemBold>Monstrous Beasts</font><dc0> Some beasts are born with powerful spiritual energy and intelligence akin to humans. Their abilities resemble those of demons but are not entirely demonic, hence they are called \"Monstrous Beasts.\" Legend has it that Monstrous Beasts are the descendants left behind by Chi You and his brothers in the mortal world. Most Monstrous Beasts mingle among demon hordes, often serving as leaders of certain demon groups. Others, however, avoid contact with demons and beasts, living alone in their own worlds.\n\n\n\n</dc0><font name=systemBold>Spirits</font><dc0> In the Six Realms, entities manipulated by various spells and lacking physical form are called \"Spirits.\" Examples include the \"Ghost Spirits\" of the Ghost Realm, the \"Immortal Spirits\" of the Immortal Realm, and the \"Talisman Spirits\" controlled by Taoist spells and charms in the mortal world. Once the caster's spells are broken, these \"Spirits\" dissipate into the void.\n\n\n\n</dc0><font name=systemBold>Secrets of the Six Realms</font><dc0> \n\n1. The Origin of Chi You: Chi You possessed the instincts of beasts, the intelligence of humans, and the power of gods, leading to speculation that he is the descendant of Shennong and a beast.  \n\n2. The Reason Gods Lose Spiritual Power After Mating: The Heavenly Emperor Fuxi has always been secretive about this, only issuing a decree forbidding gods from mating with one another.  \n\n3. The Reason Fuxi Ceased Military Campaigns Against Humans: Is it truly as rumors say—that Fuxi believed the actions of the Divine Realm were improper?  \n\n4. The Fate of the Nuwa Clan: The Nuwa Clan passes down through generations as single heirs, and each generation consists of deeply emotional women. What kind of fate do they truly bear?  \n\n5. The Path to Immortality on Mount Kunlun: On the peaks of Mount Kunlun, where celestial light shines down, lies the legendary path to immortality. Mortals who enter can ascend to immortality in their physical bodies. However, how to enter this path remains a topic of debate with no definitive answer.  \n\n6. The Secrets of the Demon Realm: Compared to the Divine Tree of the Divine Realm and the powerful Divine Realm ruled by Fuxi, how did the remnants of Chi You cultivate and become demons in another realm? Why did the Divine Realm not actively attack the newly formed Demon Realm, instead stationing heavy defenses at the Divine-Demon Well? And by what means can the Demon Realm continuously provoke the Divine Realm?  \n\n7. The Death and Descendants of Shennong: With Shennong's abilities, could he have died from tasting poisonous herbs? Or, like Nuwa and the Divine Realm's prohibition, did he die from reproducing descendants? The Nuwa Clan has guarded humanity for generations, burdened with a fate tied to love, but what about Shennong's descendants?  \n\n8. The Title of Demon Lord: In the mortal world, many demons and Monstrous Beasts falsely claim to be \"demons,\" and some arrogant ones even call themselves \"Demon Lord,\" highlighting the chaotic hierarchy among demons. But what about the Demon Realm? Fuxi established a hierarchy in the Divine Realm and proclaimed himself \"Heavenly Emperor.\" In contrast, the hierarchy and ruler of the Demon Realm have long remained a mystery. Legend has it that Demon Lord Chonglou and Divine General Feipeng engaged in private battles multiple times, ultimately leading to the Divine Realm's pursuit of Feipeng. The title \"Demon Lord\" is currently known as the highest rank in the Demon Realm.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@5 | Newlines: preserve 19 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01599": {
+    "message": "Immortal",
+    "description": "Table: Introduction | Field: NAME@6"
+  },
+  "B01600": {
+    "message": "<font name= systemBold>Shu Mountain</font><dc0>\nMillennia ago, a surge in divine realm energy caused the Divine Tree to erupt, its roots piercing Pangu's heart. This heart gathered earth, forming the floating Shu Mountain.\nCenturies later, alchemists sensed its unique aura, making it a legendary immortal peak. Solitary cultivators practiced here, with rare ascensions.\nInternal conflicts over methods raged for ages. Eventually, a philosophy of inner energy, swordsmanship, and virtue—not just ascension—prevailed, founding the Shu Mountain Sword Immortal Sect.\n\n</dc0><font name= systemBold>Demon Lock Tower</font><dc0>\nEmperor Wu of Liang, a Buddhist, denounced Shu Mountain as heretical. He sent monks to build a pagoda, but was defeated by the mountain's cultivators. The Sword Immortal Sect repurposed it as the Demon Lock Tower, a prison for demons.\nThe divine realm later granted Demon-Dissolving Water and a barrier, making escape nearly impossible. The tower became a symbol of Shu Mountain's divine mandate.\n\n</dc0><font name= systemBold>Earth Veins</font><dc0>\nThe earth, formed from Pangu's body, has energy channels called \"earth veins.\" Shu Mountain is a nexus connecting multiple realms and the convergence point of all twelve primary earth veins.\nThese veins are paired as yin and yang, balancing the mortal realm's energies and keeping Shu Mountain afloat. They align with the Five Elements, fluctuating with worldly energy to sustain the cycle of yin and yang.\n\n</dc0><font name= systemBold>Kunlun</font><dc0>\nThe celestial realm lies directly above Kunlun, stratified into nine layers over vast distances, each with celestial beings of different ranks.\nIt features majestic, cloud-wreathed peaks and eight grand palaces where celestials reside and work.\nThe Kunlun mountain range below is revered as a sacred path to immortality. Cultivators live there in seclusion, with little interaction.\nMany cultivation methods originate here, including \"unity of man and sword.\" Practitioners must forge their own sword; only when their cultivation harmonizes with the blade's spirit can they achieve this state.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@6 | Newlines: preserve 17 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01601": {
+    "message": "Yao",
+    "description": "Table: Introduction | Field: NAME@7"
+  },
+  "B01602": {
+    "message": "<font name= systemBold>Inner Shu Mountain</font><dc0>　　Demons imprisoned in Shu Mountain's Demon Locking Pagoda found its base barrier weakest. At a specific cosmic alignment, powerful demons could breach it, escape the pagoda, and enter Shu Mountain's interior. There, they fed on Pangu's Heart's spiritual energy, accelerating their cultivation. Their numbers within Shu Mountain grew steadily.　　Inside, they established a vast domain called Inner Shu Mountain, the largest demon realm in the Six Realms. While breaching the pagoda's base is the primary entry, other methods exist, accessible only to mighty demons.\n\n\n\n</dc0><font name= systemBold>Mortal Realm Demon Worlds</font><dc0>　　Beyond Inner Shu Mountain, other demon-inhabited sites exist in the mortal realm, though none match its scale.　　Most demons are solitary, lacking racial or kinship bonds. Even in gathering places, they rarely form factions, relying on strength to survive in chosen habitats. However, some demons in the Six Realms are deeply attached to their own kind, living exclusively among them and seldom venturing into the mortal realm.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@7 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01603": {
+    "message": "PAL 1",
+    "description": "Table: Introduction | Field: NAME@8"
+  },
+  "B01604": {
+    "message": "Li Xiaoyao, an inn assistant, meets Zhao Ling'er, a Nüwa descendant. When her home is attacked, he escorts her to Miaojiang to find her mother. Along the way, they befriend Lin Yueru, a skilled martial artist, and A'nu, a clever Miao girl. Li Xiaoyao stays true to protecting Zhao Ling'er, facing hardships to reach Miaojiang. As Zhao Ling'er helps the Miao people, her origins and mother's fate are uncovered. The Moon Worship Cult's schemes emerge, but their battle against its leader leads to an eternal tragedy.",
+    "description": "Table: Introduction | Field: INTRODUCTION@8 | Newlines: preserve 2 line break(s)"
+  },
+  "B01605": {
+    "message": "PAL 2",
+    "description": "Table: Introduction | Field: NAME@9"
+  },
+  "B01606": {
+    "message": "Eight years after the first story, Shenzhou descends into chaos as the Demon Lock Tower collapses, releasing countless demons. Master Qianye emerges, preaching and aiding people, becoming a righteous leader like Li Xiaoyao of Shu Mountain. Meanwhile, demon forces exploit the turmoil to invade the mortal world. Wang Xiaohu, a village neighbor of Li Xiaoyao, ventures into the martial world, meets heroines, and gets drawn into plots, confronting a fearsome demon lord with Master Qianye's help.",
+    "description": "Table: Introduction | Field: INTRODUCTION@9 | Newlines: preserve 1 line break(s)"
+  },
+  "B01607": {
+    "message": "PAL 3",
+    "description": "Table: Introduction | Field: NAME@10"
+  },
+  "B01608": {
+    "message": "The divine general Feipeng and demon lord Chonglou, locked in eternal conflict, developed mutual respect. Chonglou proposed a duel in a celestial realm. Feipeng reluctantly agreed. Their epic battle alarmed heaven. The Celestial Emperor sent troops. Distracted, Feipeng was disarmed by Chonglou and defeated.Feipeng was demoted to mortal life, reincarnating as Jing Tian, a pawnshop clerk. Chonglou, observing from the demon realm, pitied his humble existence. He accidentally destroyed the Demon-Sealing Pagoda, obtaining the Demon Sword forged by Long Yang-Feipeng's first mortal incarnation. Chonglou delivered the sword to Jing Tian.With the Demon Sword, Jing Tian met Tang Xuejian, altering his fate forever. He became entangled in clan conflicts, then joined exiled Mount Shu disciple Xu Changqing and his fiancée Zi Xuan. Their quest: find the Five Spirit Orbs to reseal the Demon-Sealing Pagoda. The sword's ghost emerged-Long Kui, sister to Jing Tian's past life.Amidst the sealing struggle, layered truths unfolded: tangled loves, Xuejian's origins, Zi Xuan's secrets, and Long Kui's long-held desires.",
+    "description": "Table: Introduction | Field: INTRODUCTION@10 | Newlines: preserve 5 line break(s)"
+  },
+  "B01609": {
+    "message": "PAL 3 EX",
+    "description": "Table: Introduction | Field: NAME@11"
+  },
+  "B01610": {
+    "message": "The story is set a decade after the third game. Nan Gonghuang, a spirited youth raised on Shu Mountain by disciple Chang Ji but never formally accepted into the sect, faces ridicule. When the Fire Spirit Earth Vein opens, releasing miasma that counters Shu Mountain's arts, all who enter perish. Sect Leader Xu Changqing tasks the outsider Nan Gonghuang with clearing the earth veins to save the sect. His journey through the veins and between realms leads him to befriend bold Wen Hui, charming Wang Pengxu, reserved Lei Yuange, and the cold yet warm-hearted demon prince Xing Xuan, who is severely poisoned. Their intertwined youth brings complex entanglements of love, family, and friendship. As the veins are cleared, the hidden truths of creation and the tragic fate behind the crisis are unveiled.",
+    "description": "Table: Introduction | Field: INTRODUCTION@11 | Newlines: preserve 3 line break(s)"
+  },
+  "B01611": {
+    "message": "Sword Origin",
+    "description": "Table: Introduction | Field: NAME@12"
+  },
+  "B01612": {
+    "message": "Throughout the Sword and Fairy series, protagonists are deeply connected to their swords-like Li Xiaoyao's Dustless Sword-which carry profound legacies. In this world, immortal sects like Shu Mountain and Penglai revere the sword. The Emei Sect's Five Wonders also wield legendary blades.Swords are indispensable divine weapons, representing the core of xianxia culture. Hailed as the Gentleman of All Weapons, the sword's creation is attributed to Emperor Xuanyuan.Swordsmanship flourished in the Tang Dynasty, where literati like Li Bai used swords to express ambition. Poetry by Du Fu and Wang Wei reflects this martial culture.The sword is also integral to Taoism, seen as a sacred ritual instrument. In Sword and Fairy, it is more than a weapon-it embodies the righteous, unwavering spirit that defines the series and traverses the Six Realms.",
+    "description": "Table: Introduction | Field: INTRODUCTION@12 | Newlines: preserve 4 line break(s)"
+  },
+  "B01613": {
+    "message": "Forging",
+    "description": "Table: Introduction | Field: NAME@13"
+  },
+  "B01614": {
+    "message": "The sword is the sovereign of all weapons, historically symbolizing power, justice, and strength. Forging a sword demanded immense effort, often seen as a divine art, with master smiths earning imperial respect and lasting fame. Optimal forging occurs in spring and autumn; summer's heat and winter's cold harm materials, while the toxic fifth lunar month and evil seventh lunar month prohibit work. The Spring and Autumn Period's famed smith Ouyezi created legendary blades like Longyuan and Tai'a. In Chinese Paladin 4, the Kunlun Sect practices man-sword unity, featuring grand Sword Forging Platform and Sword Washing Pool sites that reflect ancient sword-making culture.",
+    "description": "Table: Introduction | Field: INTRODUCTION@13 | Newlines: preserve 3 line break(s)"
+  },
+  "B01615": {
+    "message": "Sword Master",
+    "description": "Table: Introduction | Field: NAME@14"
+  },
+  "B01616": {
+    "message": "Swordsmanship encompasses sword techniques and methods. Ancient texts like 'Zhuangzi: On the Sword' and 'Book of Han' recorded sword arts. Among famous historical swordsmen, three stand out:\n\n<font name=systemBold>Yue Nü</font><dc0> A Spring and Autumn period master. When King Goujian of Yue prepared to attack Wu, Minister Fan Li recruited her to train soldiers. Her 'Discourse on Swordsmanship' outlined key principles. Legend says an old man challenged her en route to the capital; using branches as swords, she parried three strikes then countered once, forcing him to flee transformed as an ape.\n\n</dc0><font name=systemBold>Gongsun Daniang</font><dc0> Premier Tang dynasty court dancer during Kaiyuan era, famous for artistic sword dances that captivated the nation. Her performances embodied Tang grandeur. Poet Du Fu wrote about her artistry. Calligrapher Zhang Xu improved his brushwork by drawing inspiration from her dances.\n\n</dc0><font name=systemBold>Pei Min</font><dc0> Renowned Tang sword dance master. His swordsmanship, Li Bai's poetry, and Zhang Xu's calligraphy were called the 'Three Tang Wonders.' Records describe him riding at full gallop, throwing his sword sky-high then catching it in its scabbard as it fell like lightning, amazing thousands. Painter Wu Daozi created his proudest work after watching Pei Min perform.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@14 | Newlines: preserve 9 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01617": {
+    "message": "Famous Sword",
+    "description": "Table: Introduction | Field: NAME@15"
+  },
+  "B01618": {
+    "message": "Legendary Swords: Five Famous Blades\n\nSwords, symbols of power and justice, have inspired many legends. Here are five of the most celebrated.\n\n<font name= systemBold>Seven Star Sword</font><dc0>\n\nForged by masters Ou Yezi and Gan Jiang, who channeled streams into seven Dipper-shaped pools for its creation.\n\n</dc0><font name= systemBold>Chengying Sword</font><dc0>\n\nAn elegant, near-invisible blade owned by Kong Zhou, described as making sound without leaving a trace.\n\n</dc0><font name= systemBold>Chunjun Sword</font><dc0>\n\nCelebrated for its lotus-like brilliance, it was crafted by Ou Yezi with divine aid over ten years.\n\n</dc0><font name= systemBold>Tai’e Sword</font><dc0>\n\nAttributed to Ou Yezi and Gan Jiang, its legendary might helped the King of Chu defeat an invading army.\n\n</dc0><font name= systemBold>Zhanlu Sword</font><dc0>\n\nForged for the King of Yue, it later fled a tyrant to seek a virtuous ruler, becoming a symbol of righteousness.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@15 | Newlines: preserve 15 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01619": {
+    "message": "Precious",
+    "description": "Table: Introduction | Field: NAME@16"
+  },
+  "B01620": {
+    "message": "In Chinese Paladin, legendary swords abound: Lin Tiannan's Dragon Spring Sword, Qi Nongxia's Ancient Jue Sword, Xu Changqing's Star Sword, and Xing Xuan's Five Thunder Suppression Sword. But the most legendary are:\n\n<font name= systemBold>Twin Dragon Sword</font><dc0> The sword's dragon patterns gained sentience, turned demonic, and were sealed in the Demon Lock Tower. Purified by Demon-Dissolving Water, it became a divine weapon. Li Xiaoyao retrieved it for Zhao Linger, who wields it.\n\n</dc0>\n\n<font name= systemBold>Ice Azure Sword</font><dc0> One of five swords gifted by Master Qingrou to her disciples. Wielded by Shen Qishuang, it's forged from ancient ice. Destroyed by Kong Lin, it was reforged in the Ice-Fire Cave.\n\n</dc0>\n\n<font name= systemBold>Demon-Suppressing Sword</font><dc0> Once wielded by divine general Feipeng, it fell to the mortal realm. A Shu Mountain disciple used it to suppress the Heavenly Demon Emperor in the Demon Lock Tower. Later retrieved by Jing Tian.\n\n</dc0>\n\n<font name= systemBold>Fellblade</font><dc0> Forged by Prince Long Yang to convert resentment into power. Unfinished when his kingdom fell, mass sacrifices in its furnace created it. It devastated the Yang Kingdom before vanishing. Resurfaced later, subdued and sealed by Shu Mountain's leader.</dc0>",
+    "description": "Table: Introduction | Field: INTRODUCTION@16 | Newlines: preserve 13 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01621": {
+    "message": "Production Staff",
+    "description": "Table: Introduction | Field: NAME@17"
+  },
+  "B01622": {
+    "message": "Producer: Li Yongjin, Yao Zhuangxian\nSupervisor: Zhang Yijun\nProducer: Zhang Xiaoquan\nPlanning Director: Zhang Yijun\nLead Planner: Shao Yun\nPlanning Executive Producer: Shao Yun\nExecutive Planner: Li Ning\nScript Production Planner: Lin Ling, Shi Yi\nBattle System Planner: Chen Yucong, Wei Qing, Hu Yihui\nPlanner: Zhang Yuntian\nTechnical Director: Dong Guanghao\nLead Programmer: Dong Guanghao\nBattle & Support System Programmer: Zhang Jinsong\nSpecial Effects System Programmer: Chen Zhiguo\nArt Director: Zhang Xiaoquan\nLead Artist: Jiang Junji\nArt Executive Producer: Jiang Junji\n2D Art Director: Zheng Wen\nOriginal Concept Art: Cheng Jie, Xie Yudan, Sancao Information\nExecutive Production Art: Zheng Wen, Li Shunde, Zhu Shijie, Liu Chenkai, Ma Lifang, Pu Minjuan, Cheng Ping, Zheng Jing\nCinematics & Animation Art: Xin Yun, Huang Yi, Liu Tiantian, Shangcai Digital\nPost-Production Director: Li Xiang\nPromotion Support: Li Xiang, Fu Sijian, Zeng Xingyu, Cai Jie, Xu Ming, Jia Zhuolun\nMusic: Luo Jiyi (Musit), Zhou Zhihua (Musit), Wu Xinrui, Zeng Zhihao, Lian Fangchen (Huqin)\nWang Ruoxin (Flute)\nOpening Animation Coordinator: Shen Yuxian\nAnimation & Post-Production Editing: Yama Image Technology, Shen Yuxian, Li Weicheng\nOpening Animation Music: Luo Jiyi\nOpening Animation Sound Effects: Yama Image Technology\nTesting: Zhang Lu, Ge Huiying, Li Yishuo, Cai Zhilong, Chen Liang, Ju Hui, Guo Xiaojing, Jin Shuncheng, Zhang Li, Chen Qianbin, Li Xuzhi\nChen Jing, Ge Lingyan, Yang Jiawei, Lin Dongrun, Shen Jingshun, Liu Xuanjun, Liu Wanqian, Guo Yanting, Yan Guozhong, Xu Huiying\nSpecial Thanks: Tangren Film International Co., Ltd. and Mr. Mai Zhenhong for providing background music from the Chinese Paladin TV series\nSpecial Thanks: Desiree, Wu Dongxing, silent_kid, Yu Ying Fen Piao, ZM, Xuan Yi, Pseudo. Senior\nThanks: Yihuan Space, Xiaoyao Zizai, Fenglingcao, Xiao Yao, Xiaoyao2001, Qing Yuan·Zui Yan, yeller, hehw250\nMei Nu'er·Cang Qiong, Jiang Xiaoyu, Xiao Li Zi, Shao Shuai, Dian Guo, Shushan Jianke, Bing Yao, wxh Tiger, Shiwei Baozi, Haibin Xiaozhu\nmasson, Kilua, Xue Luo Wu Sheng, Sake·Kira, (Just~*) Yu, Yu Ben De Mogu, Ju Shu, Chen Maosheng, Wu Yunyun\nShan Ling, Wu Xin, Yu Yao, Huang Yijuan, Zhang Zheng, Xie Hui, Tang Liang, Xiao Jie, He Xu, Rong Rong, Zhu Wei, Gu Zhenhua, Wang Feng\nQian Chen Yi Meng, Damo Wizard, Hong Fei Xiu",
+    "description": "Table: Introduction | Field: INTRODUCTION@17 | Newlines: preserve 50 line break(s)"
+  },
+  "B01623": {
+    "message": "Related Websites",
+    "description": "Table: Introduction | Field: NAME@18"
+  },
+  "B01624": {
+    "message": "Softstar Technology (Shanghai) Co., Ltd. is a subsidiary of Taiwan's Da Yu Information, established in 2001. \n\nIt develops game and entertainment software. Shanghai Softstar has its own R&D management, focusing on cost/quality control. By 2007, it became Da Yu's most profitable subsidiary with strong 3D and online game tech. It uses the RenderWare and its own GameBox engine. Games developed include Han Dynasty and Rome, Chinese Paladin 3, Chinese Paladin 3: The Love of the Fairy, Cat and Dog 2, and the online game Cat and Dog Battle Online. Chinese Paladin 3 and its expansion sold over 1 million copies and won many awards.\n\nAfter Chinese Paladin 4 in 2007, the studio is focusing on Chinese Paladin Online 2, Chinese Paladin 5, and refining older titles. \n\nWebsites: \n\nSoftstar: http://www.softstar.sh.cn/; D\n\na Yu: http://www.joypark.com.tw/. \n\nRecruitment: job@softstar.sh.cn; softstarjob@yahoo.com.cn; softstarjob@hotmail.com. \n\nChinese Paladin 4 site: http://www.softstar.sh.cn/pal4; blog: http://blog.sina.com.cn/pal4.",
+    "description": "Table: Introduction | Field: INTRODUCTION@18 | Newlines: preserve 14 line break(s)"
+  },
+  "B01625": {
+    "message": "Question",
+    "description": "Table: GameQuestion | Field: [列名]QUESTION"
+  },
+  "B01626": {
+    "message": "Answer 1",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_1"
+  },
+  "B01627": {
+    "message": "Answer 2",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_2"
+  },
+  "B01628": {
+    "message": "Answer 3",
+    "description": "Table: GameQuestion | Field: [列名]ANSWER_3"
+  },
+  "B01629": {
+    "message": "Correct Answer",
+    "description": "Table: GameQuestion | Field: [列名]RIGHT_ANSWER"
+  },
+  "B01630": {
+    "message": "Question Bank Belongs To",
+    "description": "Table: GameQuestion | Field: [列名]WINDOW"
+  },
+  "B01631": {
+    "message": "1. What was the first wuxia-themed RPG \n\ndeveloped by Softstar?",
+    "description": "Table: GameQuestion | Field: QUESTION@1"
+  },
+  "B01632": {
+    "message": "Sword and Fairy DOS Version",
+    "description": "Table: GameQuestion | Field: ANSWER_1@1"
+  },
+  "B01633": {
+    "message": "\"Richman\"",
+    "description": "Table: GameQuestion | Field: ANSWER_2@1"
+  },
+  "B01634": {
+    "message": "The Cat and Dog",
+    "description": "Table: GameQuestion | Field: ANSWER_3@1"
+  },
+  "B01635": {
+    "message": "2. How long did Sword and Fairy DOS Version's \n\ndevelopment take?",
+    "description": "Table: GameQuestion | Field: QUESTION@2"
+  },
+  "B01636": {
+    "message": "Ten years",
+    "description": "Table: GameQuestion | Field: ANSWER_1@2"
+  },
+  "B01637": {
+    "message": "Six months",
+    "description": "Table: GameQuestion | Field: ANSWER_2@2"
+  },
+  "B01638": {
+    "message": "Two Years and Four Months",
+    "description": "Table: GameQuestion | Field: ANSWER_3@2"
+  },
+  "B01639": {
+    "message": "3. When was Sword and Fairy DOS Version, which \n\ncaused a sensation in the industry, released?",
+    "description": "Table: GameQuestion | Field: QUESTION@3"
+  },
+  "B01640": {
+    "message": "1995",
+    "description": "Table: GameQuestion | Field: ANSWER_1@3"
+  },
+  "B01641": {
+    "message": "500 BC",
+    "description": "Table: GameQuestion | Field: ANSWER_2@3"
+  },
+  "B01642": {
+    "message": "2001",
+    "description": "Table: GameQuestion | Field: ANSWER_3@3"
+  },
+  "B01643": {
+    "message": "4. Up to now, which are the side-story works \n\nin the Pal series?",
+    "description": "Table: GameQuestion | Field: QUESTION@4"
+  },
+  "B01644": {
+    "message": "The Legend of Sword and Fairy 3",
+    "description": "Table: GameQuestion | Field: ANSWER_1@4"
+  },
+  "B01645": {
+    "message": "Sword and Fairy 3 Gaiden: Quest for Sentiments",
+    "description": "Table: GameQuestion | Field: ANSWER_2@4"
+  },
+  "B01646": {
+    "message": "The Legend of Sword and Fairy 4",
+    "description": "Table: GameQuestion | Field: ANSWER_3@4"
+  },
+  "B01647": {
+    "message": "5. What are the two versions of 'The New \n\nSword and Fairy'?",
+    "description": "Table: GameQuestion | Field: QUESTION@5"
+  },
+  "B01648": {
+    "message": "Rice Edition/Barley Edition",
+    "description": "Table: GameQuestion | Field: ANSWER_1@5"
+  },
+  "B01649": {
+    "message": "Chinese edition/English edition",
+    "description": "Table: GameQuestion | Field: ANSWER_2@5"
+  },
+  "B01650": {
+    "message": "Yueru Edition/Ling'er Edition",
+    "description": "Table: GameQuestion | Field: ANSWER_3@5"
+  },
+  "B01651": {
+    "message": "6. Who were the original developers of Sword \n\nand Fairy DOS Version?",
+    "description": "Table: GameQuestion | Field: QUESTION@6"
+  },
+  "B01652": {
+    "message": "1 person",
+    "description": "Table: GameQuestion | Field: ANSWER_1@6"
+  },
+  "B01653": {
+    "message": "100 People",
+    "description": "Table: GameQuestion | Field: ANSWER_2@6"
+  },
+  "B01654": {
+    "message": "50 people",
+    "description": "Table: GameQuestion | Field: ANSWER_3@6"
+  },
+  "B01655": {
+    "message": "7. Which PAL series title was released \n\nin 1999?",
+    "description": "Table: GameQuestion | Field: QUESTION@7"
+  },
+  "B01656": {
+    "message": "The Legend of Sword and Fairy 3",
+    "description": "Table: GameQuestion | Field: ANSWER_1@7"
+  },
+  "B01657": {
+    "message": "'The Legend of Sword and Fairy Sega Saturn'",
+    "description": "Table: GameQuestion | Field: ANSWER_2@7"
+  },
+  "B01658": {
+    "message": "The Legend of Sword and Fairy WIN95 Edition",
+    "description": "Table: GameQuestion | Field: ANSWER_3@7"
+  },
+  "B01659": {
+    "message": "8. What is the latest work in The Legend of \n\nSword and Fairy series?",
+    "description": "Table: GameQuestion | Field: QUESTION@8"
+  },
+  "B01660": {
+    "message": "Martial Arts Chronicle - Chonglou's Tale",
+    "description": "Table: GameQuestion | Field: ANSWER_1@8"
+  },
+  "B01661": {
+    "message": "Paladin Monopoly",
+    "description": "Table: GameQuestion | Field: ANSWER_2@8"
+  },
+  "B01662": {
+    "message": "The Legend of Sword and Fairy 4",
+    "description": "Table: GameQuestion | Field: ANSWER_3@8"
+  },
+  "B01663": {
+    "message": "9. The developer of PAL 4 is?",
+    "description": "Table: GameQuestion | Field: QUESTION@9"
+  },
+  "B01664": {
+    "message": "A Star",
+    "description": "Table: GameQuestion | Field: ANSWER_1@9"
+  },
+  "B01665": {
+    "message": "Shanghai Softstar",
+    "description": "Table: GameQuestion | Field: ANSWER_2@9"
+  },
+  "B01666": {
+    "message": "Grinding Trout Heavy Tower",
+    "description": "Table: GameQuestion | Field: ANSWER_3@9"
+  },
+  "B01667": {
+    "message": "10. One of the biggest features of the PAL \n\nseries is?",
+    "description": "Table: GameQuestion | Field: QUESTION@10"
+  },
+  "B01668": {
+    "message": "Deeply moving story",
+    "description": "Table: GameQuestion | Field: ANSWER_1@10"
+  },
+  "B01669": {
+    "message": "Eccentric and varied style",
+    "description": "Table: GameQuestion | Field: ANSWER_2@10"
+  },
+  "B01670": {
+    "message": "Characters Funny Antics",
+    "description": "Table: GameQuestion | Field: ANSWER_3@10"
+  },
+  "B01671": {
+    "message": "1. What is the most heart-wrenching moment \n\nin Pal 1?",
+    "description": "Table: GameQuestion | Field: QUESTION@11"
+  },
+  "B01672": {
+    "message": "Xiaoyao, Ling'er, and Yueru's love triangle.",
+    "description": "Table: GameQuestion | Field: ANSWER_1@11"
+  },
+  "B01673": {
+    "message": "Ambition of the Moon Worship Cult Leader",
+    "description": "Table: GameQuestion | Field: ANSWER_2@11"
+  },
+  "B01674": {
+    "message": "The Water Demon was finally slain",
+    "description": "Table: GameQuestion | Field: ANSWER_3@11"
+  },
+  "B01675": {
+    "message": "2. In PAL1, why did Li Xiaoyao escort \n\nZhao Ling'er on her journey?",
+    "description": "Table: GameQuestion | Field: QUESTION@12"
+  },
+  "B01676": {
+    "message": "Post-wedding honeymoon trip",
+    "description": "Table: GameQuestion | Field: ANSWER_1@12"
+  },
+  "B01677": {
+    "message": "Famine in hometown, fleeing as refugees",
+    "description": "Table: GameQuestion | Field: ANSWER_2@12"
+  },
+  "B01678": {
+    "message": "Find Zhao Ling'er's mother",
+    "description": "Table: GameQuestion | Field: ANSWER_3@12"
+  },
+  "B01679": {
+    "message": "3. In PAL1, how did the Lin family find a \n\nhusband for Lin Yueru?",
+    "description": "Table: GameQuestion | Field: QUESTION@13"
+  },
+  "B01680": {
+    "message": "Toss the Embroidered Ball",
+    "description": "Table: GameQuestion | Field: ANSWER_1@13"
+  },
+  "B01681": {
+    "message": "Select from Lin family servants",
+    "description": "Table: GameQuestion | Field: ANSWER_2@13"
+  },
+  "B01682": {
+    "message": "Marriage by Contest",
+    "description": "Table: GameQuestion | Field: ANSWER_3@13"
+  },
+  "B01683": {
+    "message": "4. In Pal2, Li Xiaoyao has already...?",
+    "description": "Table: GameQuestion | Field: QUESTION@14"
+  },
+  "B01684": {
+    "message": "Become the sect leader of the Shu Mountain Sect",
+    "description": "Table: GameQuestion | Field: ANSWER_1@14"
+  },
+  "B01685": {
+    "message": "Retire to Xianling Island with Zhao Ling'er",
+    "description": "Table: GameQuestion | Field: ANSWER_2@14"
+  },
+  "B01686": {
+    "message": "Raise daughter Yiru to be a renowned heroine.",
+    "description": "Table: GameQuestion | Field: ANSWER_3@14"
+  },
+  "B01687": {
+    "message": "5. In PAL2's ending, one heroine, Su Mei, __?",
+    "description": "Table: GameQuestion | Field: QUESTION@15"
+  },
+  "B01688": {
+    "message": "Marry Wang Xiaohu",
+    "description": "Table: GameQuestion | Field: ANSWER_1@15"
+  },
+  "B01689": {
+    "message": "Revert to fox form",
+    "description": "Table: GameQuestion | Field: ANSWER_2@15"
+  },
+  "B01690": {
+    "message": "Fragrance Fades, Jade Falls",
+    "description": "Table: GameQuestion | Field: ANSWER_3@15"
+  },
+  "B01691": {
+    "message": "6. What is the theme of The Legend of Sword \n\nand Fairy 3 story?",
+    "description": "Table: GameQuestion | Field: QUESTION@16"
+  },
+  "B01692": {
+    "message": "Merchant",
+    "description": "Table: GameQuestion | Field: ANSWER_1@16"
+  },
+  "B01693": {
+    "message": "Samsara",
+    "description": "Table: GameQuestion | Field: ANSWER_2@16"
+  },
+  "B01694": {
+    "message": "God-Demon War",
+    "description": "Table: GameQuestion | Field: ANSWER_3@16"
+  },
+  "B01695": {
+    "message": "7. In the opening animation of Pal3, what was \n\ndestroyed by Demon Lord Chonglou?",
+    "description": "Table: GameQuestion | Field: QUESTION@17"
+  },
+  "B01696": {
+    "message": "Yuzhou Bathhouse",
+    "description": "Table: GameQuestion | Field: ANSWER_1@17"
+  },
+  "B01697": {
+    "message": "Tang Family Fort Gate",
+    "description": "Table: GameQuestion | Field: ANSWER_2@17"
+  },
+  "B01698": {
+    "message": "Shu Mountain Demon Tower",
+    "description": "Table: GameQuestion | Field: ANSWER_3@17"
+  },
+  "B01699": {
+    "message": "8. In PAL3, which two swords are intertwined \n\nwith the protagonist Jing Tian across past \n\nand present lives?",
+    "description": "Table: GameQuestion | Field: QUESTION@18"
+  },
+  "B01700": {
+    "message": "Wooden Sword, Star Sword",
+    "description": "Table: GameQuestion | Field: ANSWER_1@18"
+  },
+  "B01701": {
+    "message": "Demon-Subduing Sword, Fellblade",
+    "description": "Table: GameQuestion | Field: ANSWER_2@18"
+  },
+  "B01702": {
+    "message": "It is a Sword, Tianhe Sword",
+    "description": "Table: GameQuestion | Field: ANSWER_3@18"
+  },
+  "B01703": {
+    "message": "9. In PAL3: Side Story, the demon realm \n\n'Inner Shu Mountain' is located where?",
+    "description": "Table: GameQuestion | Field: QUESTION@19"
+  },
+  "B01704": {
+    "message": "Center of Shu Mountain",
+    "description": "Table: GameQuestion | Field: ANSWER_1@19"
+  },
+  "B01705": {
+    "message": "Shanghai Pudong",
+    "description": "Table: GameQuestion | Field: ANSWER_2@19"
+  },
+  "B01706": {
+    "message": "Ninth Heaven",
+    "description": "Table: GameQuestion | Field: ANSWER_3@19"
+  },
+  "B01707": {
+    "message": "10. In PAL3: Side Story, where did Chiyan's \n\ntragedy begin?",
+    "description": "Table: GameQuestion | Field: QUESTION@20"
+  },
+  "B01708": {
+    "message": "Accidentally ate poisonous Food",
+    "description": "Table: GameQuestion | Field: ANSWER_1@20"
+  },
+  "B01709": {
+    "message": "Too many loans from the pawnshop",
+    "description": "Table: GameQuestion | Field: ANSWER_2@20"
+  },
+  "B01710": {
+    "message": "Minister's daughter faked wedding to trap Chiyan.",
+    "description": "Table: GameQuestion | Field: ANSWER_3@20"
+  },
+  "B01711": {
+    "message": "1. What is the initial impression of Li \n\nXiaoyao, the protagonist of PAL1, at the \n\nstory's beginning?",
+    "description": "Table: GameQuestion | Field: QUESTION@21"
+  },
+  "B01712": {
+    "message": "A wealthy, money-grubbing landlord",
+    "description": "Table: GameQuestion | Field: ANSWER_1@21"
+  },
+  "B01713": {
+    "message": "A bookworm who believes beauty lies within books.",
+    "description": "Table: GameQuestion | Field: ANSWER_2@21"
+  },
+  "B01714": {
+    "message": "A youth woken by his aunt's cooking pot.",
+    "description": "Table: GameQuestion | Field: ANSWER_3@21"
+  },
+  "B01715": {
+    "message": "2. In PAL1, what is the Miao girl Anu most \n\nskilled at?",
+    "description": "Table: GameQuestion | Field: QUESTION@22"
+  },
+  "B01716": {
+    "message": "Roasted fragrant pig leg",
+    "description": "Table: GameQuestion | Field: ANSWER_1@22"
+  },
+  "B01717": {
+    "message": "Cast Poison Gu",
+    "description": "Table: GameQuestion | Field: ANSWER_2@22"
+  },
+  "B01718": {
+    "message": "Clean the Room",
+    "description": "Table: GameQuestion | Field: ANSWER_3@22"
+  },
+  "B01719": {
+    "message": "3. In PAL1, Zhao Ling'er's identity is \n\nunusual, she is?",
+    "description": "Table: GameQuestion | Field: QUESTION@23"
+  },
+  "B01720": {
+    "message": "Nuwa Clan Descendant",
+    "description": "Table: GameQuestion | Field: ANSWER_1@23"
+  },
+  "B01721": {
+    "message": "The emperor's daughter lost among the people",
+    "description": "Table: GameQuestion | Field: ANSWER_2@23"
+  },
+  "B01722": {
+    "message": "A cold-hearted martial arts master",
+    "description": "Table: GameQuestion | Field: ANSWER_3@23"
+  },
+  "B01723": {
+    "message": "4. In Pal2, Shen Qishuang and four other \n\nwomen are called what?",
+    "description": "Table: GameQuestion | Field: QUESTION@24"
+  },
+  "B01724": {
+    "message": "Guangdong Five Tigers",
+    "description": "Table: GameQuestion | Field: ANSWER_1@24"
+  },
+  "B01725": {
+    "message": "Five Wonders of Xianxia",
+    "description": "Table: GameQuestion | Field: ANSWER_2@24"
+  },
+  "B01726": {
+    "message": "Five-Element Pig",
+    "description": "Table: GameQuestion | Field: ANSWER_3@24"
+  },
+  "B01727": {
+    "message": "5. In PAL2, what is Monk Qianye actually?",
+    "description": "Table: GameQuestion | Field: QUESTION@25"
+  },
+  "B01728": {
+    "message": "Righteous Path Leader",
+    "description": "Table: GameQuestion | Field: ANSWER_1@25"
+  },
+  "B01729": {
+    "message": "Beggar Gang Leader",
+    "description": "Table: GameQuestion | Field: ANSWER_2@25"
+  },
+  "B01730": {
+    "message": "The Great Villain",
+    "description": "Table: GameQuestion | Field: ANSWER_3@25"
+  },
+  "B01731": {
+    "message": "6. The protagonist of PAL3, Jing Tian, what \n\nis his strongest skill?",
+    "description": "Table: GameQuestion | Field: QUESTION@26"
+  },
+  "B01732": {
+    "message": "Martial Arts",
+    "description": "Table: GameQuestion | Field: ANSWER_1@26"
+  },
+  "B01733": {
+    "message": "Money Grab",
+    "description": "Table: GameQuestion | Field: ANSWER_2@26"
+  },
+  "B01734": {
+    "message": "Acting Cute",
+    "description": "Table: GameQuestion | Field: ANSWER_3@26"
+  },
+  "B01735": {
+    "message": "7. In PAL3, Tang Xuejian's appearance \n\nresembles the goddess Xiyao because ___",
+    "description": "Table: GameQuestion | Field: QUESTION@27"
+  },
+  "B01736": {
+    "message": "Xiyao made Xuejian from Divine fruit as her image.",
+    "description": "Table: GameQuestion | Field: ANSWER_1@27"
+  },
+  "B01737": {
+    "message": "Other People's Hallucinations",
+    "description": "Table: GameQuestion | Field: ANSWER_2@27"
+  },
+  "B01738": {
+    "message": "The two are twin sisters",
+    "description": "Table: GameQuestion | Field: ANSWER_3@27"
+  },
+  "B01739": {
+    "message": "8. In PAL3: Side Story, an extremely tragic \n\nBoss appears. Who is he?",
+    "description": "Table: GameQuestion | Field: QUESTION@28"
+  },
+  "B01740": {
+    "message": "Tiger Skin Spirit King Boluo",
+    "description": "Table: GameQuestion | Field: ANSWER_1@28"
+  },
+  "B01741": {
+    "message": "Fire Beast",
+    "description": "Table: GameQuestion | Field: ANSWER_2@28"
+  },
+  "B01742": {
+    "message": "Lishu Mountain Lord Liaori",
+    "description": "Table: GameQuestion | Field: ANSWER_3@28"
+  },
+  "B01743": {
+    "message": "9. In PAL3: Side Story, the protagonist \n\nNangong Huang transforms into what in Battle?",
+    "description": "Table: GameQuestion | Field: QUESTION@29"
+  },
+  "B01744": {
+    "message": "Frog",
+    "description": "Table: GameQuestion | Field: ANSWER_1@29"
+  },
+  "B01745": {
+    "message": "Wolf",
+    "description": "Table: GameQuestion | Field: ANSWER_2@29"
+  },
+  "B01746": {
+    "message": "Pink Pig",
+    "description": "Table: GameQuestion | Field: ANSWER_3@29"
+  },
+  "B01747": {
+    "message": "10. Through cultivation, Five Poison Beast \n\ncan produce?",
+    "description": "Table: GameQuestion | Field: QUESTION@30"
+  },
+  "B01748": {
+    "message": "Five Demonic Beasts",
+    "description": "Table: GameQuestion | Field: ANSWER_1@30"
+  },
+  "B01749": {
+    "message": "Five Poison Pearl",
+    "description": "Table: GameQuestion | Field: ANSWER_2@30"
+  },
+  "B01750": {
+    "message": "Five Spirit Orbs",
+    "description": "Table: GameQuestion | Field: ANSWER_3@30"
+  },
+  "B01751": {
+    "message": "Content",
+    "description": "Table: Tutorial | Field: [列名]STRING"
+  },
+  "B01752": {
+    "message": "Queue Interface: In this Interface, you can view the basic status of our Characters,\n\nincluding CharactersLevel, Five Elements Attribute, Experience Value, HP, TP, and MP.\n\nAt the same time, players can also adjust the team queue in this Interface, setting a\n\nmember as the leader in the maze Characters! Just click the Characters portrait in\n\nInterface, then click another Characters portrait, and the two will swap positions in\n\nthe team. The person on the far left of Interface is the current leader; in the maze,\n\nyou can Use exclusive maze Scene skills for him or her.",
+    "description": "Table: Tutorial | Field: STRING@1 | Newlines: preserve 3 line break(s)"
+  },
+  "B01753": {
+    "message": "Item Interface: View quantity, types, and attributes of owned items, and Use or\n\nDiscard them. Items are in six categories: New, Recover, Attack, Support, Material,\n\nand Plot. Click category icons on the right to view. New shows recently acquired\n\nitems. To Use or Discard, click an item's name for options. After Use, select a party\n\ncharacter's portrait to apply it. Discard removes the item permanently-be careful!\n\nSome items are for battle only, others for regular use. Plot items are special and\n\ncannot be used or discarded.",
+    "description": "Table: Tutorial | Field: STRING@2 | Newlines: preserve 6 line break(s)"
+  },
+  "B01754": {
+    "message": "Equipment Interface: Manage your gear. Categories including New items, Weapon, Head,\n\nBody, Foot, and Equip. Click icons to switch. View character stats improved by\n\nequipment. Click an item to equip or discard. Equipped items appear in slots below;\n\nclick to unequip. Switch characters with the arrows above the list.",
+    "description": "Table: Tutorial | Field: STRING@3 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01755": {
+    "message": "Special Skills Interface: In this Interface, you can view the special skills\n\ncurrently mastered by your Characters, and Use the currently mastered skills. As your\n\nCharacters's Level increases or the plot progresses, Characters can learn various\n\nBattle Special Skill. On the 'Special Skills' page, you can clearly view currently\n\nmastered skills and their effects. Knowing these is definitely beneficial for usual\n\nBattle! To Use a skill outside of Battle status, just click Special Skill Name, then\n\nclick the popped-up 'Use' button! For skills that cannot be Use, their 'Use' button\n\nis grayed out.",
+    "description": "Table: Tutorial | Field: STRING@4 | Newlines: preserve 2 line break(s)"
+  },
+  "B01756": {
+    "message": "Forging uses existing Smelting Blueprint to craft original Material into a brand new\n\nWeapon or piece of armor! Equipment obtained through forging are better than\n\nEquipment sold in shops during the same period~ However, forging requires diagrams,\n\nwhich can be purchased from various stores. In the Blacksmith Shop of various towns,\n\nplayers can Commission the shopkeeper to help forge Equipment for a small fee of 80\n\nwen. Once the game reaches the mid-to-late stages and specific Plot have occurred,\n\nyou can forge anytime in the system Interface, making it more convenient to craft\n\nyour own divine weapons!",
+    "description": "Table: Tutorial | Field: STRING@5 | Newlines: preserve 3 line break(s)"
+  },
+  "B01757": {
+    "message": "Missions and PlotInterface In this Interface, you can view events currently to be\n\ncompleted, as well as events already completed. Clear Description Text, along with\n\nscreenshots of the situation at the time, provide quite explicit guidance. Even if\n\nyou return to the game after a while, players can quickly get back into the\n\nsituation, right? In this Interface, click the <image set=maimai0 name=ma_juqing/><dc0> on the right to view the Story\n\nOverview you have already experienced. If you want to reminisce about previous Plot,\n\nwhy not take a look here~</dc0>",
+    "description": "Table: Tutorial | Field: STRING@6 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01758": {
+    "message": "System Interface: Here you can load games, save games, and customize various game\n\nsettings, including volume adjustment, Auto Battle toggle, and beginner tutorial\n\noptions. Click the buttons on the right side of the page to access the save, load,\n\nand System Settings interfaces. If you need a break, click the Leave Game option on\n\nthe right to return to the title screen. Remember to balance gaming with rest and\n\nmanage your playtime wisely~ Additionally, your in-game achievements are displayed\n\nhere through relevant statistics! For example, plot completion rate, monster types\n\ndefeated, item collection progress, and more. Reaching 100% in all categories is\n\nincredibly rewarding, isn't it?",
+    "description": "Table: Tutorial | Field: STRING@7 | Newlines: preserve 3 line break(s)"
+  },
+  "B01759": {
+    "message": "All towns have shops to buy equipment and items. After a journey, stock up for\n\ntougher challenges ahead. Pharmacies sell recovery items and incense. General Stores\n\nsell attack/support items, armor, accessories, and blueprints. Blacksmiths sell\n\nweapons, ore, blueprints, and can forge equipment. A mysterious merchant in a special\n\nlocation sells rare items-search carefully! In the shop, click <image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0> to switch item\n\nsubcategories (e. g., swords/twin swords). Browse carefully. Shop owners also offer\n\ncommission quests. Complete them to unlock special items and earn rewards!</dc0>",
+    "description": "Table: Tutorial | Field: STRING@8 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01760": {
+    "message": "Battle Interface: Encounter monsters to enter semi-real-time combat. The upper-right\n\nAction Bar shows turn order. Act when a portrait reaches the bar's end, then use the\n\ncommand wheel. Use Auto Battle to let the system control fights and flee if\n\ntime-limited, speeding gameplay. Enable Auto Battle in System Settings; it's off by\n\ndefault. Note: Not usable in boss fights and may fail if severely outmatched.",
+    "description": "Table: Tutorial | Field: STRING@9 | Newlines: preserve 6 line break(s)"
+  },
+  "B01761": {
+    "message": "Main Interface: Hold left mouse to move forward; hold right mouse drag to turn. Arrow\n\nor WASD keys work similarly. Default movement is running. Press <image set=maimai0 name=ma_zou2/><dc0> or R key to toggle\n\nwalk or run or sprint. Top-right shows leader portrait-click to open system\n\ninterface. For help, click </dc0><image set=maimai0 name=ma_bangzhu/><dc0> top-right for tips and manual. System interface\n\nincludes party, status, equipment, quests, settings, save/load, and exit. Use F1–F7\n\nto directly switch tabs. Outdoors/mazes: press ＜ or ＞ to rotate view; hold CTRL +\n\nmouse drag to adjust vertical angle for different perspectives; press V key to toggle\n\nvoice-over.</dc0>",
+    "description": "Table: Tutorial | Field: STRING@10 | Newlines: preserve 7 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01762": {
+    "message": "Quiz Game: Here, you'll find three sets of quiz questions related to the Pal series.\n\nTheir content covers a wide range of knowledge about the Pal series. For each full\n\nset of questions answered correctly, you will receive a corresponding reward when\n\nstarting a new game!",
+    "description": "Table: Tutorial | Field: STRING@11 | Newlines: preserve 1 line break(s)"
+  },
+  "B01763": {
+    "message": "This mechanism seems to test the player's Proverb knowledge. Look at the bottom of\n\nthe Mini-game screen; a character is missing from the verse. Check the scattered\n\ncharacter blocks above-you need to find the missing character and move it to the gap\n\nbelow to open the mechanism~",
+    "description": "Table: Tutorial | Field: STRING@12 | Newlines: preserve 1 line break(s)"
+  },
+  "B01764": {
+    "message": "Ahead are scattered stone slabs with strong spiritual power. Only by arranging them\n\ncorrectly can a new path open.",
+    "description": "Table: Tutorial | Field: STRING@13"
+  },
+  "B01765": {
+    "message": "Ahead are scattered stone slabs with strong spiritual power. Only by arranging them\n\ncorrectly can a new path open.",
+    "description": "Table: Tutorial | Field: STRING@14"
+  },
+  "B01766": {
+    "message": "Forging uses Blueprints and Materials to boost Equipment's base stats. At town\n\nBlacksmiths, pay 80 wen to forge. Later, after certain Plot events, forge anytime via\n\nthe system Interface for convenience. Each Equipment has Potential. Forging consumes\n\nPotential. If required Potential exceeds current, forging may fail, losing Materials.\n\nWhen Potential ≤ 0, forging is disabled.",
+    "description": "Table: Tutorial | Field: STRING@15 | Newlines: preserve 3 line break(s)"
+  },
+  "B01767": {
+    "message": "Enchanting is based on existing Enchantment Blueprint, infusing spiritual power from\n\nspecial items into existing Equipment, thereby granting Equipment special attributes.\n\nEach Equipment has its own Spirit Essence. You can only perform spirit infusion when\n\nthe Spirit Essence value of Equipment is greater than or equal to the required Spirit\n\nEssence value. Only one infusion effect can exist on a Equipment, but you can\n\nre-infuse it, with new effects replacing old ones. Try different approaches!",
+    "description": "Table: Tutorial | Field: STRING@16 | Newlines: preserve 2 line break(s)"
+  },
+  "B01768": {
+    "message": "You've entered a dangerous maze! Monsters can appear anytime-this is life or death.\n\nIf lost, click <image set=maimai0 name=ma_lubiao/><dc0> in the lower left to place a waymark (max 10 per maze). See a\n\nglowing magic circle? Approach to save. With a Prime Starry Sky, you can save\n\nanywhere in dungeons, but it's consumed. Monsters have guard ranges; entering\n\ntriggers pursuit. Fight or flee! Engaging one chased monster may pull others. Yun\n\nTianhe can set traps! Click </dc0><image set=maimai0 name=ma_ji1/><dc0> in the lower left to use his maze skill (consumes TP;\n\ninsufficient TP prevents use). Traps immobilize monsters, letting you flee, fight, or\n\nambush. Traps disappear after a while.</dc0>",
+    "description": "Table: Tutorial | Field: STRING@17 | Newlines: preserve 4 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01769": {
+    "message": "Different Characters possess their own unique specialties. Compared to Yun Tianhe who\n\ncan set animal traps, Han Lingsha can explore treasure chests in dungeons, displaying\n\ntheir locations on the Minimap for a certain duration. If you encounter a locked\n\ntreasure chest, only Han Lingsha can open it! Even more impressive, some places hide\n\ninvisible secret treasure chests that only Han Lingsha can find! If you want use Han\n\nLingsha's dungeon skills, let her lead the party through the maze! You can designate\n\nthe current party leader in the queue page of the system Interface, or directly press\n\nthe TAB key on the keyboard to switch the current leader.",
+    "description": "Table: Tutorial | Field: STRING@18 | Newlines: preserve 1 line break(s)"
+  },
+  "B01770": {
+    "message": "Liu Mengli's dungeon skill involves releasing secret incense in Scene. Enemies\n\naffected by the incense, when falling into battles, will enter a confused state,\n\nwhich greatly benefits our party! However, note that whether releasing incense in\n\ndungeons or BattleBattle special skills, both require special Incenses to perform.\n\nThese can be bought in towns-don't forget to purchase them~",
+    "description": "Table: Tutorial | Field: STRING@19 | Newlines: preserve 1 line break(s)"
+  },
+  "B01771": {
+    "message": "Murong Ziying excels in sword forging and maintenance. With him in the party, you'll\n\nnever need to pay others for sword crafting again! Simply open the system Interface,\n\nclick <image set=maimai0 name=sy_zhuzao/><dc0>, and you can Use various items using existing Material and blueprints\n\nanytime, anywhere! Additionally, Ziying, being skilled in sword forging, is also\n\nadept at identifying Ore. In mazes, using Ziying's special maze ability can display\n\nthe locations of Ore in the current Scene on the Minimap for a certain duration.\n\nMoreover, some precious Ore that others cannot excavate can only be obtained by\n\nZiying! </dc0>",
+    "description": "Table: Tutorial | Field: STRING@20 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01772": {
+    "message": "Now, collect 99 jars of 'Millennium Dream Wine' and bring them back to pour into the\n\nwine jar behind Immortal Elder Grandpa. Look around-there are wine gourds everywhere,\n\nso finding ninety-nine jars of wine shouldn't be too hard, right? Just press the\n\nspacebar on the keyboard, and a Jump power-gathering bar will appear; the more power\n\ngathered, the farther you jump. Even wine gourds floating in the air can be easily\n\nobtained! However, be careful not to linger here too long. If you don't bring enough\n\nwine to Immortal Elder for a long time, he might get angry...",
+    "description": "Table: Tutorial | Field: STRING@21 | Newlines: preserve 2 line break(s)"
+  },
+  "B01773": {
+    "message": "Now, there are four companions in the party! On the Enter system Interface queue\n\npage, you can view the status of all four All companions. The first three companions\n\nfrom left to right in the Interface will appear in Battle for battle. Of course,\n\nheroes can adjust the three participating partners in the queue Interface according\n\nto their preferences. Additionally, after entering Battle, each participating\n\npartner's portrait will have <image set=maimai0 name=co_huanren/><dc0> below it. When it's our turn to act, simply click the\n\n</dc0><image set=maimai0 name=co_huanren/><dc0> under the corresponding Characters portrait to swap in a reserve partner!</dc0>",
+    "description": "Table: Tutorial | Field: STRING@22 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
+  },
+  "B01774": {
+    "message": "In this dungeon, there is a special lightning trap. If you accidentally bump into it,\nyou must be quick! When the cursor at the bottom of the screen reaches the center of\nthe indicator bar, quickly press the SPACE key on your keyboard. Otherwise, you'll be\nstruck by lightning!",
+    "description": "Table: Tutorial | Field: STRING@23"
+  },
+  "B01775": {
+    "message": "In this dungeon, there is a whirlwind-like Monster. If you accidentally hit it, be\nquick: when the indicator at the bottom of the screen reaches the center of the bar,\nrapidly press the SPACE key. Otherwise, you'll be caught in the whirlwind and unable\nto move!",
+    "description": "Table: Tutorial | Field: STRING@24"
+  },
+  "B01776": {
+    "message": "In this dungeon, there are monster that resemble small Ice Spike. If you accidentally\nbump into one, you'll be frozen solid! Follow the on-screen prompt and repeatedly\npress the SPACE key to melt the ice quickly. Otherwise, the leader's Characters HP\nwill continuously decrease, and you won't be able to act!",
+    "description": "Table: Tutorial | Field: STRING@25"
+  },
+  "B01777": {
+    "message": "Spells Interface: View, learn, and use spells. Browse categories on the right. Earn\n\nSpirit Points through battle; click <image set=maimai0 name=mg_xuexi/><dc0> to learn spells (costs points). At level 99,\n\nno more points are earned. Use spells outside battle via </dc0><image set=maimai0 name=mg_shiyong/><dc0> if available.</dc0>",
+    "description": "Table: Tutorial | Field: STRING@26 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
+  }
+}

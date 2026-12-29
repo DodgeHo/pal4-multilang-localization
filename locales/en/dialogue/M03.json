@@ -1,0 +1,1330 @@
+{
+  "D00376": {
+    "message": "1. Go to Taiping Village",
+    "description": "Script: M03.csb (#1/332) | Next: 2.御剑飞行"
+  },
+  "D00377": {
+    "message": "2. Sword Flight",
+    "description": "Script: M03.csb (#2/332) | Prev: 1.去太平村 | Next: 3.什么都不做"
+  },
+  "D00378": {
+    "message": "3. Do Nothing",
+    "description": "Script: M03.csb (#3/332) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去太平村</colo"
+  },
+  "D00379": {
+    "message": "Proceed to?",
+    "description": "Script: M03.csb (#4/332) | Prev: 3.什么都不做 | Next: 云天河：菱纱说我们要离开这地方了，那些人好像也不想我们留下来…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00380": {
+    "message": "Yun Tianhe: Lingsha said we're leaving this place. Those people don't seem to want us to stay either...",
+    "description": "Script: M03.csb (#5/332) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去太平村</colo | Next: 1.去寿阳城"
+  },
+  "D00381": {
+    "message": "1. Go to Shouyang City",
+    "description": "Script: M03.csb (#6/332) | Prev: 云天河：菱纱说我们要离开这地方了，那些人好像也不想我们留下来…… | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去寿阳城</colo"
+  },
+  "D00382": {
+    "message": "Proceed to?",
+    "description": "Script: M03.csb (#7/332) | Prev: 1.去寿阳城 | Next: 韩菱纱：讨厌～昨天明明翻过黄历，怎么大吉也会变大凶？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00383": {
+    "message": "Han Lingsha: Annoying~ I checked the almanac yesterday, how did great luck turn into great misfortune?",
+    "description": "Script: M03.csb (#8/332) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去寿阳城</colo | Next: 韩菱纱：唔……瞧你五官端正、眉清目秀，看不出晦气这么重，真是人不可貌相。"
+  },
+  "D00384": {
+    "message": "Han Lingsha: Hmm... Look at you-proper features, clear-eyed and handsome-can't tell you carry such heavy misfortune. Truly, appearances deceive.",
+    "description": "Script: M03.csb (#9/332) | Prev: 韩菱纱：讨厌～昨天明明翻过黄历，怎么大吉也会变大凶？ | Next: 云天河：菱纱，他们干嘛要赶我们走？是因为我射死了那只胖鸟？那胖鸟的名字叫“鸡”？"
+  },
+  "D00385": {
+    "message": "Yun Tianhe: Lingsha, why are they trying to chase us away? Is it because I shot that fat bird? Is that fat bird's name 'chicken'?",
+    "description": "Script: M03.csb (#10/332) | Prev: 韩菱纱：唔……瞧你五官端正、眉清目秀，看不出晦气这么重，真是人不可貌相。 | Next: 韩菱纱：怎么可能～那只笨鸟和你爹一比根本不够看嘛，也不知他老人家什么来头，搞得天怒人怨……"
+  },
+  "D00386": {
+    "message": "Han Lingsha: How could that be~ That stupid bird is nothing compared to your dad. Who knows what his background is, stirring up such wrath from heaven and resentment from people...",
+    "description": "Script: M03.csb (#11/332) | Prev: 云天河：菱纱，他们干嘛要赶我们走？是因为我射死了那只胖鸟？那胖鸟的名字叫“鸡”？ | Next: 韩菱纱：尤其那个凶巴巴村长，都过了好多年，气还没消的样子……"
+  },
+  "D00387": {
+    "message": "Han Lingsha: Especially that fierce village chief-after so many years, he still seems angry...",
+    "description": "Script: M03.csb (#12/332) | Prev: 韩菱纱：怎么可能～那只笨鸟和你爹一比根本不够看嘛，也不知他老人家什么来头，搞得天怒人怨…… | Next: 云天河：他说的那些我爹的事情，到底什么意思？"
+  },
+  "D00388": {
+    "message": "Yun Tianhe: What did he mean by all that stuff about my Father?",
+    "description": "Script: M03.csb (#13/332) | Prev: 韩菱纱：尤其那个凶巴巴村长，都过了好多年，气还没消的样子…… | Next: 韩菱纱：…………"
+  },
+  "D00389": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: M03.csb (#14/332) | Prev: 云天河：他说的那些我爹的事情，到底什么意思？ | Next: 韩菱纱：哎呀～也没怎么样啦！听他唠唠叨叨说一堆，其实就是你爹个性和别人不太一样，后来四处闯荡去了。"
+  },
+  "D00390": {
+    "message": "Han Lingsha: Ah~ It's nothing much! After listening to his long-winded talk, it just boils down to your father having a different personality and later wandering off to explore the world.",
+    "description": "Script: M03.csb (#15/332) | Prev: 韩菱纱：………… | Next: 云天河：哦……"
+  },
+  "D00391": {
+    "message": "Yun Tianhe: Oh...",
+    "description": "Script: M03.csb (#16/332) | Prev: 韩菱纱：哎呀～也没怎么样啦！听他唠唠叨叨说一堆，其实就是你爹个性和别人不太一样，后来四处闯荡去了。 | Next: 云天河：呵呵～"
+  },
+  "D00392": {
+    "message": "Yun Tianhe: Hehe~",
+    "description": "Script: M03.csb (#17/332) | Prev: 云天河：哦…… | Next: 韩菱纱：傻笑什么？怪人……"
+  },
+  "D00393": {
+    "message": "Han Lingsha: What are you grinning about? Weirdo...",
+    "description": "Script: M03.csb (#18/332) | Prev: 云天河：呵呵～ | Next: 云天河：菱纱，你不觉得很棒吗？"
+  },
+  "D00394": {
+    "message": "Yun Tianhe: Lingsha, don't you think it's amazing?",
+    "description": "Script: M03.csb (#19/332) | Prev: 韩菱纱：傻笑什么？怪人…… | Next: 云天河：原来我爹以前待过这里，离青鸾峰还这么近！"
+  },
+  "D00395": {
+    "message": "Yun Tianhe: So my father used to stay here before, and it's so close to Qingluan Peak!",
+    "description": "Script: M03.csb (#20/332) | Prev: 云天河：菱纱，你不觉得很棒吗？ | Next: 韩菱纱：……"
+  },
+  "D00396": {
+    "message": "Han Lingsha: ...",
+    "description": "Script: M03.csb (#21/332) | Prev: 云天河：原来我爹以前待过这里，离青鸾峰还这么近！ | Next: 韩菱纱：喂，如果…………"
+  },
+  "D00397": {
+    "message": "Han Lingsha: Hey, what if...",
+    "description": "Script: M03.csb (#22/332) | Prev: 韩菱纱：…… | Next: 云天河：什么？"
+  },
+  "D00398": {
+    "message": "Yun Tianhe: What?",
+    "description": "Script: M03.csb (#23/332) | Prev: 韩菱纱：喂，如果………… | Next: 韩菱纱：我是说假如……你爹他是个大恶人，你还会像现在这样喜欢他吗？"
+  },
+  "D00399": {
+    "message": "Han Lingsha: I mean hypothetically... if your father were a great villain, would you still like him as you do now?",
+    "description": "Script: M03.csb (#24/332) | Prev: 云天河：什么？ | Next: 云天河：大恶人？"
+  },
+  "D00400": {
+    "message": "Yun Tianhe: Big villain?",
+    "description": "Script: M03.csb (#25/332) | Prev: 韩菱纱：我是说假如……你爹他是个大恶人，你还会像现在这样喜欢他吗？ | Next: 韩菱纱：就是做了很多不好的事，大家都很讨厌他的那种人。"
+  },
+  "D00401": {
+    "message": "Han Lingsha: He's the kind of person who did many bad things, and everyone hates him.",
+    "description": "Script: M03.csb (#26/332) | Prev: 云天河：大恶人？ | Next: 云天河：别人干嘛讨厌我爹？我就很喜欢他啊！"
+  },
+  "D00402": {
+    "message": "Yun Tianhe: Why would others dislike my Father? I really like him!",
+    "description": "Script: M03.csb (#27/332) | Prev: 韩菱纱：就是做了很多不好的事，大家都很讨厌他的那种人。 | Next: 韩菱纱：……好啦好啦，不说你爹，就说假如有个人是这样——"
+  },
+  "D00403": {
+    "message": "Han Lingsha: ... Alright, alright, let's not talk about your father. Suppose there was a person like this-",
+    "description": "Script: M03.csb (#28/332) | Prev: 云天河：别人干嘛讨厌我爹？我就很喜欢他啊！ | Next: 云天河：不会吧？有人这么可怜？"
+  },
+  "D00404": {
+    "message": "Yun Tianhe: No way? Someone is that pitiful?",
+    "description": "Script: M03.csb (#29/332) | Prev: 韩菱纱：……好啦好啦，不说你爹，就说假如有个人是这样—— | Next: 云天河：那我更要帮他了！"
+  },
+  "D00405": {
+    "message": "Yun Tianhe: Then I'll help him even more!",
+    "description": "Script: M03.csb (#30/332) | Prev: 云天河：不会吧？有人这么可怜？ | Next: 韩菱纱：傻瓜，你干嘛突然热血起来？！那人说不定是自作自受，做了坏事才会受罚——"
+  },
+  "D00406": {
+    "message": "Han Lingsha: Fool, why are you getting all fired up all of a sudden?! That person might have brought it on himself, being punished for doing bad things-",
+    "description": "Script: M03.csb (#31/332) | Prev: 云天河：那我更要帮他了！ | Next: 云天河：呵呵，这个我懂，以前我做错事，也会被爹罚，但他对我还是很好。"
+  },
+  "D00407": {
+    "message": "Yun Tianhe: Hehe, I understand that. When I did something wrong before, Father would punish me too, but he was still good to me.",
+    "description": "Script: M03.csb (#32/332) | Prev: 韩菱纱：傻瓜，你干嘛突然热血起来？！那人说不定是自作自受，做了坏事才会受罚—— | Next: 云天河：如果有个人，别人都对他不好，那他一个怎么可能打赢那么多个，我当然要帮忙，爹说过要保护弱小嘛！"
+  },
+  "D00408": {
+    "message": "Yun Tianhe: If someone is treated badly by everyone else, how can they possibly win against so many alone? Of course I should help. Dad said we should protect the weak!",
+    "description": "Script: M03.csb (#33/332) | Prev: 云天河：呵呵，这个我懂，以前我做错事，也会被爹罚，但他对我还是很好。 | Next: 韩菱纱：你……哈哈哈，不错不错，锄强扶弱，有当大侠的潜质！"
+  },
+  "D00409": {
+    "message": "Han Lingsha: Haha, not bad, not bad, fighting the strong and helping the weak-you have the makings of a great hero!",
+    "description": "Script: M03.csb (#34/332) | Prev: 云天河：如果有个人，别人都对他不好，那他一个怎么可能打赢那么多个，我当然要帮忙，爹说过要保护弱小嘛！ | Next: 韩菱纱：（才怪……）"
+  },
+  "D00410": {
+    "message": "Han Lingsha: (Yeah right...)",
+    "description": "Script: M03.csb (#35/332) | Prev: 韩菱纱：你……哈哈哈，不错不错，锄强扶弱，有当大侠的潜质！ | Next: 云天河：大侠？是什么？"
+  },
+  "D00411": {
+    "message": "Yun Tianhe: Hero? What's that?",
+    "description": "Script: M03.csb (#36/332) | Prev: 韩菱纱：（才怪……） | Next: 韩菱纱：哎？这个说来话长，先不说了，<colour red=255 green=187 blue=0 alph"
+  },
+  "D00412": {
+    "message": "Han Lingsha: Huh? That's a long story, let's not talk about it now.<colour red=255 green=187 blue=0 alpha=255> We need to reach Chao Lake before dark,</colour><dc0> I don't want to sleep in the woods!</dc0>",
+    "description": "Script: M03.csb (#37/332) | Prev: 云天河：大侠？是什么？ | Next: 云天河：呵呵，树林也没什么不好，打猎多方便～ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00413": {
+    "message": "Yun Tianhe: Hehe, the forest isn't bad either, makes hunting so convenient~",
+    "description": "Script: M03.csb (#38/332) | Prev: 韩菱纱：哎？这个说来话长，先不说了，<colour red=255 green=187 blue=0 alph | Next: 韩菱纱：哼，以为别人都和你一样是野人啊……"
+  },
+  "D00414": {
+    "message": "Han Lingsha: Hmph, thinking everyone's a barbarian like you...",
+    "description": "Script: M03.csb (#39/332) | Prev: 云天河：呵呵，树林也没什么不好，打猎多方便～ | Next: 韩菱纱：喂，山顶野人！"
+  },
+  "D00415": {
+    "message": "Han Lingsha: Hey, mountain barbarian!",
+    "description": "Script: M03.csb (#40/332) | Prev: 韩菱纱：哼，以为别人都和你一样是野人啊…… | Next: 云天河：啊？"
+  },
+  "D00416": {
+    "message": "Yun Tianhe: Huh?",
+    "description": "Script: M03.csb (#41/332) | Prev: 韩菱纱：喂，山顶野人！ | Next: 韩菱纱：你不是说树林好吗？这里野兽多，你在前面开路吧！"
+  },
+  "D00417": {
+    "message": "Han Lingsha: Didn't you say the forest was good? There are many beasts here, you lead the way!",
+    "description": "Script: M03.csb (#42/332) | Prev: 云天河：啊？ | Next: 云天河：行呀，我开路，哈哈～～～"
+  },
+  "D00418": {
+    "message": "Yun Tianhe: Sure, I'll lead the way, haha~~~",
+    "description": "Script: M03.csb (#43/332) | Prev: 韩菱纱：你不是说树林好吗？这里野兽多，你在前面开路吧！ | Next: 韩菱纱：（唉，真受不了他……一副傻样……）"
+  },
+  "D00419": {
+    "message": "Han Lingsha: (Sigh, can't stand him... such a fool...)",
+    "description": "Script: M03.csb (#44/332) | Prev: 云天河：行呀，我开路，哈哈～～～ | Next: 云天河：哟嚯～～好大的水潭！！这就是“海”吗？！"
+  },
+  "D00420": {
+    "message": "Yun Tianhe: Whoa~~ Such a big pond!! Is this the 'sea'?!",
+    "description": "Script: M03.csb (#45/332) | Prev: 韩菱纱：（唉，真受不了他……一副傻样……） | Next: 韩菱纱：（没听见，没听见，没听见，懒得理你……）"
+  },
+  "D00421": {
+    "message": "Han Lingsha: (Didn't hear, didn't hear, didn't hear, can't be bothered with you...)",
+    "description": "Script: M03.csb (#46/332) | Prev: 云天河：哟嚯～～好大的水潭！！这就是“海”吗？！ | Next: 云天河：咦？菱纱你做什么？"
+  },
+  "D00422": {
+    "message": "Yun Tianhe: Huh? Lingsha, what are you doing?",
+    "description": "Script: M03.csb (#47/332) | Prev: 韩菱纱：（没听见，没听见，没听见，懒得理你……） | Next: 韩菱纱：生火啊……不知怎么了，今天特别累，早点歇息吧。天色都暗下来了，赶夜路不安全。"
+  },
+  "D00423": {
+    "message": "Han Lingsha: Making a fire... I don't know why, I'm especially tired today. Let's rest early. It's already getting dark; traveling at night isn't safe.",
+    "description": "Script: M03.csb (#48/332) | Prev: 云天河：咦？菱纱你做什么？ | Next: 云天河：这样，能生火吗？"
+  },
+  "D00424": {
+    "message": "Yun Tianhe: Like this, can it start a fire?",
+    "description": "Script: M03.csb (#49/332) | Prev: 韩菱纱：生火啊……不知怎么了，今天特别累，早点歇息吧。天色都暗下来了，赶夜路不安全。 | Next: 韩菱纱：啰嗦，不然怎么办，打火石被我弄丢了……应该也不会很难吧？没听说那些大侠在野外还有生不起火的。"
+  },
+  "D00425": {
+    "message": "Han Lingsha: Stop nagging, what else can I do? I lost my flint... Shouldn't be too hard? Never heard of great heroes failing to make fire outdoors.",
+    "description": "Script: M03.csb (#50/332) | Prev: 云天河：这样，能生火吗？ | Next: 云天河：菱纱，你搞错了！"
+  },
+  "D00426": {
+    "message": "Yun Tianhe: Lingsha, you've got it wrong!",
+    "description": "Script: M03.csb (#51/332) | Prev: 韩菱纱：啰嗦，不然怎么办，打火石被我弄丢了……应该也不会很难吧？没听说那些大侠在野外还有生不起火的。 | Next: 韩菱纱：什么搞错了？"
+  },
+  "D00427": {
+    "message": "Han Lingsha: What's mistaken?",
+    "description": "Script: M03.csb (#52/332) | Prev: 云天河：菱纱，你搞错了！ | Next: 云天河：你在这里等一下！"
+  },
+  "D00428": {
+    "message": "Yun Tianhe: Wait here for a moment!",
+    "description": "Script: M03.csb (#53/332) | Prev: 韩菱纱：什么搞错了？ | Next: 云天河：菱纱，来这边！"
+  },
+  "D00429": {
+    "message": "Yun Tianhe: Lingsha, over here!",
+    "description": "Script: M03.csb (#54/332) | Prev: 云天河：你在这里等一下！ | Next: 云天河：这里、这里～～"
+  },
+  "D00430": {
+    "message": "Yun Tianhe: Here, here~~",
+    "description": "Script: M03.csb (#55/332) | Prev: 云天河：菱纱，来这边！ | Next: 韩菱纱：这是……？"
+  },
+  "D00431": {
+    "message": "Han Lingsha: This is...?",
+    "description": "Script: M03.csb (#56/332) | Prev: 云天河：这里、这里～～ | Next: 云天河：想睡觉的话，一定不要在上风处，不然野兽的鼻子那么灵，等你一觉醒来说不定已经在它肚子里了～"
+  },
+  "D00432": {
+    "message": "Yun Tianhe: If you want to sleep, never stay upwind. Wild beasts have such sharp noses-you might wake up inside one's belly!",
+    "description": "Script: M03.csb (#57/332) | Prev: 韩菱纱：这是……？ | Next: 云天河：太靠近水边的木头也不好，不容易点着，就算点起来，烟都熏得够呛了。"
+  },
+  "D00433": {
+    "message": "Yun Tianhe: Wood too close to the water isn't good either, hard to light, even if it lights, the smoke is enough to choke you.",
+    "description": "Script: M03.csb (#58/332) | Prev: 云天河：想睡觉的话，一定不要在上风处，不然野兽的鼻子那么灵，等你一觉醒来说不定已经在它肚子里了～ | Next: 云天河：好了，你看！"
+  },
+  "D00434": {
+    "message": "Yun Tianhe: Here, look!",
+    "description": "Script: M03.csb (#59/332) | Prev: 云天河：太靠近水边的木头也不好，不容易点着，就算点起来，烟都熏得够呛了。 | Next: 韩菱纱：这些，都是你爹教的吗？！"
+  },
+  "D00435": {
+    "message": "Han Lingsha: All these... were taught by your father?!",
+    "description": "Script: M03.csb (#60/332) | Prev: 云天河：好了，你看！ | Next: 云天河：啊？爹教过一些吧，还有我自己发现的。"
+  },
+  "D00436": {
+    "message": "Yun Tianhe: Huh? Dad taught me some, and I figured some out myself.",
+    "description": "Script: M03.csb (#61/332) | Prev: 韩菱纱：这些，都是你爹教的吗？！ | Next: 韩菱纱：好厉害，难怪你能做山顶野人这么多年！"
+  },
+  "D00437": {
+    "message": "Han Lingsha: So amazing, no wonder you could be a mountain barbarian for so many years!",
+    "description": "Script: M03.csb (#62/332) | Prev: 云天河：啊？爹教过一些吧，还有我自己发现的。 | Next: 云天河：……？"
+  },
+  "D00438": {
+    "message": "Yun Tianhe: ...?",
+    "description": "Script: M03.csb (#63/332) | Prev: 韩菱纱：好厉害，难怪你能做山顶野人这么多年！ | Next: 韩菱纱：啊，不，我这绝对是夸你！"
+  },
+  "D00439": {
+    "message": "Han Lingsha: Ah, no, I'm definitely praising you!",
+    "description": "Script: M03.csb (#64/332) | Prev: 云天河：……？ | Next: 云天河：会吗？这些都很平常啊，没什么、没什么，哈哈哈～"
+  },
+  "D00440": {
+    "message": "Yun Tianhe: Really? These are all normal things, nothing, nothing, hahaha~",
+    "description": "Script: M03.csb (#65/332) | Prev: 韩菱纱：啊，不，我这绝对是夸你！ | Next: 韩菱纱：听到没？好怪的声音，像很大只的虫子。"
+  },
+  "D00441": {
+    "message": "Han Lingsha: Hear that? A strange sound, like a really big insect.",
+    "description": "Script: M03.csb (#66/332) | Prev: 云天河：会吗？这些都很平常啊，没什么、没什么，哈哈哈～ | Next: 云天河：不是虫子……是我肚子叫，我饿了。"
+  },
+  "D00442": {
+    "message": "Yun Tianhe: It's not a bug... it's my stomach growling, I'm hungry.",
+    "description": "Script: M03.csb (#67/332) | Prev: 韩菱纱：听到没？好怪的声音，像很大只的虫子。 | Next: 韩菱纱：嘻嘻，不早说，那我们吃干粮吧。"
+  },
+  "D00443": {
+    "message": "Han Lingsha: Hehe, you should've said so earlier, then let's eat dry rations.",
+    "description": "Script: M03.csb (#68/332) | Prev: 云天河：不是虫子……是我肚子叫，我饿了。 | Next: 云天河：干粮？是什么？"
+  },
+  "D00444": {
+    "message": "Yun Tianhe: Dry rations? What's that?",
+    "description": "Script: M03.csb (#69/332) | Prev: 韩菱纱：嘻嘻，不早说，那我们吃干粮吧。 | Next: 韩菱纱：（可恶……刚才还觉得他懂很多东西，很了不起……结果该懂的还是不懂……）"
+  },
+  "D00445": {
+    "message": "Han Lingsha: (Darn it... I just thought he knew a lot and was impressive... Turns out he still doesn't get the important stuff...)",
+    "description": "Script: M03.csb (#70/332) | Prev: 云天河：干粮？是什么？ | Next: 云天河：菱纱，“干粮”到底是什么？"
+  },
+  "D00446": {
+    "message": "Yun Tianhe: Lingsha, what exactly is \"dry rations\"?",
+    "description": "Script: M03.csb (#71/332) | Prev: 韩菱纱：（可恶……刚才还觉得他懂很多东西，很了不起……结果该懂的还是不懂……） | Next: 韩菱纱：那，这个给你。"
+  },
+  "D00447": {
+    "message": "Han Lingsha: Here, this is for you.",
+    "description": "Script: M03.csb (#72/332) | Prev: 云天河：菱纱，“干粮”到底是什么？ | Next: 韩菱纱：我带的干粮，可以吃，我们分着吃。"
+  },
+  "D00448": {
+    "message": "Han Lingsha: The dry rations I brought, we can eat them, let's share.",
+    "description": "Script: M03.csb (#73/332) | Prev: 韩菱纱：那，这个给你。 | Next: 云天河：原来这就叫作干粮呀！"
+  },
+  "D00449": {
+    "message": "Yun Tianhe: So this is what they call dry rations!",
+    "description": "Script: M03.csb (#74/332) | Prev: 韩菱纱：我带的干粮，可以吃，我们分着吃。 | Next: 云天河：耶～不用饿肚子，太好了！"
+  },
+  "D00450": {
+    "message": "Yun Tianhe: Yay~ No more going hungry, great!",
+    "description": "Script: M03.csb (#75/332) | Prev: 云天河：原来这就叫作干粮呀！ | Next: 云天河：……唔，这个“干粮”怎么比那个粽子还难吃，又干又硬，吃得好噎……"
+  },
+  "D00451": {
+    "message": "Yun Tianhe: ... Ugh, how is this 'ration' even worse than that zongzi, so dry and hard, it's choking me...",
+    "description": "Script: M03.csb (#76/332) | Prev: 云天河：耶～不用饿肚子，太好了！ | Next: 韩菱纱：出门在外能填饱肚子就行了，哪来这么多挑剔。"
+  },
+  "D00452": {
+    "message": "Han Lingsha: When you're out and about, as long as you can fill your stomach, that's enough-no need to be so picky.",
+    "description": "Script: M03.csb (#77/332) | Prev: 云天河：……唔，这个“干粮”怎么比那个粽子还难吃，又干又硬，吃得好噎…… | Next: 云天河：……唔，我还没饱。"
+  },
+  "D00453": {
+    "message": "Yun Tianhe: ... Hmm, I'm not full yet.",
+    "description": "Script: M03.csb (#78/332) | Prev: 韩菱纱：出门在外能填饱肚子就行了，哪来这么多挑剔。 | Next: 韩菱纱：还说呢，要不是你爹把太平村的人都得罪了，你又这么活宝，我们哪会沦落至此啊！"
+  },
+  "D00454": {
+    "message": "Han Lingsha: You're one to talk! If your dad hadn't offended everyone in Taiping Village, and you weren't such a clown, would we be in this mess!",
+    "description": "Script: M03.csb (#79/332) | Prev: 云天河：……唔，我还没饱。 | Next: 云天河：是山下的人太古怪，一下要那个什么“钱”，一下又乱说话，杀不杀鸟自己都没想清楚，爹肯定也是受不了他们，才"
+  },
+  "D00455": {
+    "message": "Yun Tianhe: It's the people down the mountain who are too strange. One moment they want that thing called 'money', the next they talk nonsense, not even having thought clearly about whether to kill the bird or not. Father must have been unable to stand them either, which is why he moved to live in the mountains.",
+    "description": "Script: M03.csb (#80/332) | Prev: 韩菱纱：还说呢，要不是你爹把太平村的人都得罪了，你又这么活宝，我们哪会沦落至此啊！ | Next: 韩菱纱：笨笨笨！人家凭什么白给你东西，吃的用的，都要拿钱去换。"
+  },
+  "D00456": {
+    "message": "Han Lingsha: Stupid, stupid, stupid! Why would anyone give you things for free? Food and supplies all have to be exchanged with money.",
+    "description": "Script: M03.csb (#81/332) | Prev: 云天河：是山下的人太古怪，一下要那个什么“钱”，一下又乱说话，杀不杀鸟自己都没想清楚，爹肯定也是受不了他们，才 | Next: 韩菱纱：哼，这回算是运气好，万一在城里遇上官差，把你抓到衙门关起来，看你怎么办！"
+  },
+  "D00457": {
+    "message": "Han Lingsha: Hmph, we were lucky this time. What if we encounter constables in the city and they arrest you and lock you up in the yamen? What would you do then!",
+    "description": "Script: M03.csb (#82/332) | Prev: 韩菱纱：笨笨笨！人家凭什么白给你东西，吃的用的，都要拿钱去换。 | Next: 云天河：关豺是啥？牙门又是什么东西？"
+  },
+  "D00458": {
+    "message": "Yun Tianhe: What's a 'constable'? What's a 'yamen'?",
+    "description": "Script: M03.csb (#83/332) | Prev: 韩菱纱：哼，这回算是运气好，万一在城里遇上官差，把你抓到衙门关起来，看你怎么办！ | Next: 韩菱纱：你还真是什么都不懂啊……如果有人不守法令，就会被抓去关起来，严重一点说不定还要被杀头，负责抓人的就是官"
+  },
+  "D00459": {
+    "message": "Han Lingsha: You really don't understand anything... If someone disobeys the law, they'll be arrested and imprisoned. In more serious cases, they might even be executed. The ones responsible for making arrests are the constables, and the place where people are locked up is the yamen.",
+    "description": "Script: M03.csb (#84/332) | Prev: 云天河：关豺是啥？牙门又是什么东西？ | Next: 韩菱纱：至于法令嘛，是皇帝定的，他说什么大家都得听。"
+  },
+  "D00460": {
+    "message": "Han Lingsha: As for laws, they're set by the emperor; whatever he says, everyone must obey.",
+    "description": "Script: M03.csb (#85/332) | Prev: 韩菱纱：你还真是什么都不懂啊……如果有人不守法令，就会被抓去关起来，严重一点说不定还要被杀头，负责抓人的就是官 | Next: 云天河：呵呵，那个关豺又不一定打得赢我，遇上他我也不怕～"
+  },
+  "D00461": {
+    "message": "Yun Tianhe: Hehe, that constable might not beat me, I'm not afraid if I meet him~",
+    "description": "Script: M03.csb (#86/332) | Prev: 韩菱纱：至于法令嘛，是皇帝定的，他说什么大家都得听。 | Next: 韩菱纱：我不是说过吗？别总比谁的拳头硬。要跟官府对上，就凭你一个人，有几条命都不够。"
+  },
+  "D00462": {
+    "message": "Han Lingsha: Didn't I say before? Don't always compare whose fist is harder. If you go against the authorities, with just you alone, you wouldn't have enough lives to waste.",
+    "description": "Script: M03.csb (#87/332) | Prev: 云天河：呵呵，那个关豺又不一定打得赢我，遇上他我也不怕～ | Next: 云天河：一个人？不是还有你吗？加一起两条命。"
+  },
+  "D00463": {
+    "message": "Yun Tianhe: Alone? I've got you with me. That's two lives together, not alone.",
+    "description": "Script: M03.csb (#88/332) | Prev: 韩菱纱：我不是说过吗？别总比谁的拳头硬。要跟官府对上，就凭你一个人，有几条命都不够。 | Next: 韩菱纱：你！……"
+  },
+  "D00464": {
+    "message": "Han Lingsha: You!...",
+    "description": "Script: M03.csb (#89/332) | Prev: 云天河：一个人？不是还有你吗？加一起两条命。 | Next: 韩菱纱：你少乱说！我、我又和你没什么关系，干嘛帮你……"
+  },
+  "D00465": {
+    "message": "Han Lingsha: Stop talking nonsense! I, I have nothing to do with you, why would I help you...",
+    "description": "Script: M03.csb (#90/332) | Prev: 韩菱纱：你！…… | Next: 云天河：菱纱，你怎么脸红了？"
+  },
+  "D00466": {
+    "message": "Yun Tianhe: Lingsha, why is your face flushed?",
+    "description": "Script: M03.csb (#91/332) | Prev: 韩菱纱：你少乱说！我、我又和你没什么关系，干嘛帮你…… | Next: 韩菱纱：多话！是火光，才不是我脸红！"
+  },
+  "D00467": {
+    "message": "Han Lingsha: Shush! It's the firelight, I'm not flushed!",
+    "description": "Script: M03.csb (#92/332) | Prev: 云天河：菱纱，你怎么脸红了？ | Next: 韩菱纱：……总之如果有人告诉你那东西是拿来卖的，你想要就得拿钱去换！没钱问我要好了，太多我可不帮你出。"
+  },
+  "D00468": {
+    "message": "Han Lingsha: ... In short, if someone tells you that thing is for sale, you want it, you have to pay money for it! If you're short on money, you can ask me, but I won't cover too much for you.",
+    "description": "Script: M03.csb (#93/332) | Prev: 韩菱纱：多话！是火光，才不是我脸红！ | Next: 云天河：哦。"
+  },
+  "D00469": {
+    "message": "Yun Tianhe: Oh.",
+    "description": "Script: M03.csb (#94/332) | Prev: 韩菱纱：……总之如果有人告诉你那东西是拿来卖的，你想要就得拿钱去换！没钱问我要好了，太多我可不帮你出。 | Next: 云天河：呵呵，菱纱你对我真好，除了爹以外，你是对我最好的人。"
+  },
+  "D00470": {
+    "message": "Yun Tianhe: Hehe, Lingsha, you're so good to me. Besides Dad, you're the best person to me.",
+    "description": "Script: M03.csb (#95/332) | Prev: 云天河：哦。 | Next: 韩菱纱：胡说什么，你这辈子才认识几个人，又哪里知道谁是真正对你好。"
+  },
+  "D00471": {
+    "message": "Han Lingsha: Nonsense! How many people have you met in your life? How could you possibly know who truly cares for you?",
+    "description": "Script: M03.csb (#96/332) | Prev: 云天河：呵呵，菱纱你对我真好，除了爹以外，你是对我最好的人。 | Next: 云天河：我当然知道。"
+  },
+  "D00472": {
+    "message": "Yun Tianhe: Of course I know.",
+    "description": "Script: M03.csb (#97/332) | Prev: 韩菱纱：胡说什么，你这辈子才认识几个人，又哪里知道谁是真正对你好。 | Next: 云天河：爹说过，对你好的人，不一定看得出来，要用心去体会，这和学剑术是一个道理，不能只看外表。"
+  },
+  "D00473": {
+    "message": "Yun Tianhe: Dad said, those who are truly good to you aren't always obvious; you have to feel it with your heart. It's the same principle as learning swordsmanship-you can't judge by appearance alone.",
+    "description": "Script: M03.csb (#98/332) | Prev: 云天河：我当然知道。 | Next: 韩菱纱：……你爹虽然过世得早，可教了你很多东西，不像我，连话都没和爹说上几句……"
+  },
+  "D00474": {
+    "message": "Han Lingsha: ... Your father passed away early, but he taught you many things. Not like me, I didn't even get to speak with my father more than a few times...",
+    "description": "Script: M03.csb (#99/332) | Prev: 云天河：爹说过，对你好的人，不一定看得出来，要用心去体会，这和学剑术是一个道理，不能只看外表。 | Next: 云天河：天天在一起，怎么可能不说话？"
+  },
+  "D00475": {
+    "message": "Yun Tianhe: Being together every day, how could we not talk?",
+    "description": "Script: M03.csb (#100/332) | Prev: 韩菱纱：……你爹虽然过世得早，可教了你很多东西，不像我，连话都没和爹说上几句…… | Next: 韩菱纱：就算爹娘在世的时候，我们也不住一起……只有伯父对我好……"
+  },
+  "D00476": {
+    "message": "Han Lingsha: Even when my parents were alive, we didn't live together... Only my uncle was good to me...",
+    "description": "Script: M03.csb (#101/332) | Prev: 云天河：天天在一起，怎么可能不说话？ | Next: 云天河：……"
+  },
+  "D00477": {
+    "message": "Yun Tianhe: ...",
+    "description": "Script: M03.csb (#102/332) | Prev: 韩菱纱：就算爹娘在世的时候，我们也不住一起……只有伯父对我好…… | Next: 韩菱纱：哎，瞧你那副呆呆的样子，天底下什么事都有，只是你没见过罢了。"
+  },
+  "D00478": {
+    "message": "Han Lingsha: Ah, look at your dumbfounded expression. Everything exists under heaven; you just haven't seen it before.",
+    "description": "Script: M03.csb (#103/332) | Prev: 云天河：…… | Next: 韩菱纱：不说了，今天不知为什么，就是觉得比平时累，早点睡吧。"
+  },
+  "D00479": {
+    "message": "Han Lingsha: Enough talk. I don't know why, but I feel more tired than usual today. Let's sleep early.",
+    "description": "Script: M03.csb (#104/332) | Prev: 韩菱纱：哎，瞧你那副呆呆的样子，天底下什么事都有，只是你没见过罢了。 | Next: 云天河：这就睡了吗？"
+  },
+  "D00480": {
+    "message": "Yun Tianhe: Going to sleep already?",
+    "description": "Script: M03.csb (#105/332) | Prev: 韩菱纱：不说了，今天不知为什么，就是觉得比平时累，早点睡吧。 | Next: 韩菱纱：对啊，养足精神，<colour red=255 green=187 blue=0 alpha=255>"
+  },
+  "D00481": {
+    "message": "Han Lingsha: Right, let's rest up,<colour red=255 green=187 blue=0 alpha=255> head to nearby Shouyang City first thing tomorrow,</colour><dc0> whatever we need to do, it's always easier in a big city.</dc0>",
+    "description": "Script: M03.csb (#106/332) | Prev: 云天河：这就睡了吗？ | Next: 云天河：可是……我还没怎么吃饱…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00482": {
+    "message": "Yun Tianhe: But...I haven't really eaten my fill yet...",
+    "description": "Script: M03.csb (#107/332) | Prev: 韩菱纱：对啊，养足精神，<colour red=255 green=187 blue=0 alpha=255> | Next: 韩菱纱：没吃饱就再吃啊，这种事还要问我？"
+  },
+  "D00483": {
+    "message": "Han Lingsha: If you're not full, then eat more, why ask me about such a thing?",
+    "description": "Script: M03.csb (#108/332) | Prev: 云天河：可是……我还没怎么吃饱…… | Next: 云天河：但是干粮没了。"
+  },
+  "D00484": {
+    "message": "Yun Tianhe: But we're out of rations.",
+    "description": "Script: M03.csb (#109/332) | Prev: 韩菱纱：没吃饱就再吃啊，这种事还要问我？ | Next: 韩菱纱：你烦不烦呐？我要睡觉，安静点好吗？"
+  },
+  "D00485": {
+    "message": "Han Lingsha: Aren't you annoying? I want to sleep-quiet, okay?",
+    "description": "Script: M03.csb (#110/332) | Prev: 云天河：但是干粮没了。 | Next: 韩菱纱：等等！你说什么？！干粮没了？"
+  },
+  "D00486": {
+    "message": "Han Lingsha: Wait! What did you say?! The rations are gone?",
+    "description": "Script: M03.csb (#111/332) | Prev: 韩菱纱：你烦不烦呐？我要睡觉，安静点好吗？ | Next: 韩菱纱：你！简直是饭桶！饭桶猪！三天的干粮被你一顿就吃完了，还～没～吃～饱？"
+  },
+  "D00487": {
+    "message": "Han Lingsha: You! You're such a glutton! Glutton pig! You finished three days' worth of rations in one meal and still~ not~ full?",
+    "description": "Script: M03.csb (#112/332) | Prev: 韩菱纱：等等！你说什么？！干粮没了？ | Next: 云天河：也不是一点没饱，就是怕夜里会饿……"
+  },
+  "D00488": {
+    "message": "Yun Tianhe: Well, I'm a little full, just afraid I'll get hungry at night...",
+    "description": "Script: M03.csb (#113/332) | Prev: 韩菱纱：你！简直是饭桶！饭桶猪！三天的干粮被你一顿就吃完了，还～没～吃～饱？ | Next: 韩菱纱：哼，干粮我都没吃几口，全被你吃光，要喊饿也该我先喊。"
+  },
+  "D00489": {
+    "message": "Han Lingsha: Hmph, I barely ate any of the rations-you finished them all. If anyone should complain of hunger, it's me.",
+    "description": "Script: M03.csb (#114/332) | Prev: 云天河：也不是一点没饱，就是怕夜里会饿…… | Next: 韩菱纱：真是懒得理你了，我要睡觉……"
+  },
+  "D00490": {
+    "message": "Han Lingsha: Really can't be bothered with you, I'm going to sleep...",
+    "description": "Script: M03.csb (#115/332) | Prev: 韩菱纱：哼，干粮我都没吃几口，全被你吃光，要喊饿也该我先喊。 | Next: 云天河：（饿醒了，睡不着……）"
+  },
+  "D00491": {
+    "message": "Yun Tianhe: (Woke up hungry, can't sleep...)",
+    "description": "Script: M03.csb (#116/332) | Prev: 韩菱纱：真是懒得理你了，我要睡觉…… | Next: 云天河：（……干脆去树林里猎熊，呵呵，烤熊掌～）"
+  },
+  "D00492": {
+    "message": "Yun Tianhe: (...Might as well go hunt bears in the forest, hehe, roasted bear paws~)",
+    "description": "Script: M03.csb (#117/332) | Prev: 云天河：（饿醒了，睡不着……） | Next: 韩菱纱：……咦？你要去哪？"
+  },
+  "D00493": {
+    "message": "Han Lingsha: ... Huh? Where are you going?",
+    "description": "Script: M03.csb (#118/332) | Prev: 云天河：（……干脆去树林里猎熊，呵呵，烤熊掌～） | Next: 云天河：我、我去猎熊，那个干粮吃得不过瘾，又饿了。"
+  },
+  "D00494": {
+    "message": "Yun Tianhe: I... I am going to hunt bears. Those dry rations weren't satisfying, and I'm hungry again.",
+    "description": "Script: M03.csb (#119/332) | Prev: 韩菱纱：……咦？你要去哪？ | Next: 韩菱纱：荒郊野外，又是大半夜的，太危险了吧？！"
+  },
+  "D00495": {
+    "message": "Han Lingsha: In the wilds, in the middle of the night, isn't that too dangerous?!",
+    "description": "Script: M03.csb (#120/332) | Prev: 云天河：我、我去猎熊，那个干粮吃得不过瘾，又饿了。 | Next: 云天河：不会不会～熊就是夜里才出来比较多。你在这等我。"
+  },
+  "D00496": {
+    "message": "Yun Tianhe: No, no~ Bears come out more at night. Wait for me here.",
+    "description": "Script: M03.csb (#121/332) | Prev: 韩菱纱：荒郊野外，又是大半夜的，太危险了吧？！ | Next: 韩菱纱：可是，这又不是青鸾峰，你对附近不熟……你别去了，我——"
+  },
+  "D00497": {
+    "message": "Han Lingsha: But, this isn't Qingluan Peak. You're not familiar with the area... Don't go. I-",
+    "description": "Script: M03.csb (#122/332) | Prev: 云天河：不会不会～熊就是夜里才出来比较多。你在这等我。 | Next: 云天河：什么……？"
+  },
+  "D00498": {
+    "message": "Yun Tianhe: What...?",
+    "description": "Script: M03.csb (#123/332) | Prev: 韩菱纱：可是，这又不是青鸾峰，你对附近不熟……你别去了，我—— | Next: 韩菱纱：我——"
+  },
+  "D00499": {
+    "message": "Han Lingsha: I-",
+    "description": "Script: M03.csb (#124/332) | Prev: 云天河：什么……？ | Next: 云天河：呵呵，我懂了～爹说女孩子胆子都很小，你一个人待在这会害怕吧？"
+  },
+  "D00500": {
+    "message": "Yun Tianhe: Hehe, I get it~ Father said girls are easily scared. You're alone here, so you must be afraid, right?",
+    "description": "Script: M03.csb (#125/332) | Prev: 韩菱纱：我—— | Next: 云天河：放心，我不去了，肚子饿最多再想别的办法，我先保护好你。"
+  },
+  "D00501": {
+    "message": "Yun Tianhe: Don't worry, I won't go. If I get hungry, I'll just think of another way. I'll protect you first.",
+    "description": "Script: M03.csb (#126/332) | Prev: 云天河：呵呵，我懂了～爹说女孩子胆子都很小，你一个人待在这会害怕吧？ | Next: 韩菱纱：你懂什么懂，自作聪明的傻瓜！我……我自己……才没那么娇气呢～"
+  },
+  "D00502": {
+    "message": "Han Lingsha: What do you know, you self-righteous fool! I... I myself... am not that delicate~",
+    "description": "Script: M03.csb (#127/332) | Prev: 云天河：放心，我不去了，肚子饿最多再想别的办法，我先保护好你。 | Next: 云天河：娇气？……不懂……"
+  },
+  "D00503": {
+    "message": "Yun Tianhe: Delicate? ...Don't get it...",
+    "description": "Script: M03.csb (#128/332) | Prev: 韩菱纱：你懂什么懂，自作聪明的傻瓜！我……我自己……才没那么娇气呢～ | Next: 韩菱纱：……懒得跟你解释，老是问东问西的……"
+  },
+  "D00504": {
+    "message": "Han Lingsha: ... Can't be bothered to explain to you, always asking this and that...",
+    "description": "Script: M03.csb (#129/332) | Prev: 云天河：娇气？……不懂…… | Next: 云天河：我……"
+  },
+  "D00505": {
+    "message": "Yun Tianhe: I...",
+    "description": "Script: M03.csb (#130/332) | Prev: 韩菱纱：……懒得跟你解释，老是问东问西的…… | Next: 韩菱纱：唉……算了，不说这个了……"
+  },
+  "D00506": {
+    "message": "Han Lingsha: Sigh... Forget it, let's not talk about this...",
+    "description": "Script: M03.csb (#131/332) | Prev: 云天河：我…… | Next: 韩菱纱：嘻，你看！"
+  },
+  "D00507": {
+    "message": "Han Lingsha: Hehe, look!",
+    "description": "Script: M03.csb (#132/332) | Prev: 韩菱纱：唉……算了，不说这个了…… | Next: 云天河：……粽子？！"
+  },
+  "D00508": {
+    "message": "Yun Tianhe: ...Zongzi?!",
+    "description": "Script: M03.csb (#133/332) | Prev: 韩菱纱：嘻，你看！ | Next: 韩菱纱：哼哼～吓一跳吧？姑娘我顺手牵羊，不不不，是神机妙算，早就准备好了。"
+  },
+  "D00509": {
+    "message": "Han Lingsha: Hmph~ Surprised? This lady picked it up, no no, planned ahead and was already prepared.",
+    "description": "Script: M03.csb (#134/332) | Prev: 云天河：……粽子？！ | Next: 韩菱纱：那个摊主好讨厌，明明说了要给钱，他还纠缠不休，摆明欺负人！"
+  },
+  "D00510": {
+    "message": "Han Lingsha: That vendor is so annoying! I clearly said I'd pay, yet he kept pestering us-obviously bullying us!",
+    "description": "Script: M03.csb (#135/332) | Prev: 韩菱纱：哼哼～吓一跳吧？姑娘我顺手牵羊，不不不，是神机妙算，早就准备好了。 | Next: 云天河：可是……你拿了粽子，我没见你给他“钱”。"
+  },
+  "D00511": {
+    "message": "Yun Tianhe: But... You took the zongzi, but I didn't see you give him 'money'.",
+    "description": "Script: M03.csb (#136/332) | Prev: 韩菱纱：那个摊主好讨厌，明明说了要给钱，他还纠缠不休，摆明欺负人！ | Next: 韩菱纱：都说顺手拿的了，还给什么钱？"
+  },
+  "D00512": {
+    "message": "Han Lingsha: I said I just picked it up, why pay?",
+    "description": "Script: M03.csb (#137/332) | Prev: 云天河：可是……你拿了粽子，我没见你给他“钱”。 | Next: 韩菱纱：对了！先说好，你可不能学我，这次是那些村民错在先，他们不仁，我们也就不义！"
+  },
+  "D00513": {
+    "message": "Han Lingsha: Right! Let's agree first, you can't copy me. This time, the villagers were wrong first; they were heartless, so we can be ruthless.",
+    "description": "Script: M03.csb (#138/332) | Prev: 韩菱纱：都说顺手拿的了，还给什么钱？ | Next: 云天河：哦……蛮公平的嘛，先不仁后不义，我知道了。但是这个粽子不好吃，里面还好，外面的壳嚼不烂！"
+  },
+  "D00514": {
+    "message": "Yun Tianhe: Oh...That's pretty fair, I guess. Heartless first, ruthless second, I get it. But this zongzi isn't tasty; the inside is okay, but the outer shell is too tough to chew!",
+    "description": "Script: M03.csb (#139/332) | Prev: 韩菱纱：对了！先说好，你可不能学我，这次是那些村民错在先，他们不仁，我们也就不义！ | Next: 韩菱纱：原来……哈哈，怎么会有人连粽叶也吃下去！"
+  },
+  "D00515": {
+    "message": "Han Lingsha: So that's it... Haha, how could someone even eat the bamboo leaves!",
+    "description": "Script: M03.csb (#140/332) | Prev: 云天河：哦……蛮公平的嘛，先不仁后不义，我知道了。但是这个粽子不好吃，里面还好，外面的壳嚼不烂！ | Next: 韩菱纱：来来来，你过来，看我大发善心，帮你把粽叶剥了，你再尝尝！"
+  },
+  "D00516": {
+    "message": "Han Lingsha: Come here, come here. Watch me be kind-hearted, I'll peel the bamboo leaves for you, then you try it!",
+    "description": "Script: M03.csb (#141/332) | Prev: 韩菱纱：原来……哈哈，怎么会有人连粽叶也吃下去！ | Next: 韩菱纱：……这样……再这样……好，大功告成～"
+  },
+  "D00517": {
+    "message": "Han Lingsha: ... Like this... then like this... Okay, all done~",
+    "description": "Script: M03.csb (#142/332) | Prev: 韩菱纱：来来来，你过来，看我大发善心，帮你把粽叶剥了，你再尝尝！ | Next: 云天河：……唔……好香！"
+  },
+  "D00518": {
+    "message": "Yun Tianhe: ..., hmm... smells good!",
+    "description": "Script: M03.csb (#143/332) | Prev: 韩菱纱：……这样……再这样……好，大功告成～ | Next: 云天河：不错！和烤的肉不太一样。"
+  },
+  "D00519": {
+    "message": "Yun Tianhe: Right! It's not quite like roasted meat.",
+    "description": "Script: M03.csb (#144/332) | Prev: 云天河：……唔……好香！ | Next: 韩菱纱：嘻～饥时百味香，有三只粽子也是好的——"
+  },
+  "D00520": {
+    "message": "Han Lingsha: Hehe~ When hungry, all food is fragrant, even three zongzi are good-",
+    "description": "Script: M03.csb (#145/332) | Prev: 云天河：不错！和烤的肉不太一样。 | Next: 韩菱纱：咦？你、你又全部吃完了？！"
+  },
+  "D00521": {
+    "message": "Han Lingsha: Huh? Y-you, you finished it all again?!",
+    "description": "Script: M03.csb (#146/332) | Prev: 韩菱纱：嘻～饥时百味香，有三只粽子也是好的—— | Next: 云天河：是、是吗？实在很好吃，我一不小心就……呵呵。"
+  },
+  "D00522": {
+    "message": "Yun Tianhe: R-really? It was really delicious, I couldn't help myself... hehe.",
+    "description": "Script: M03.csb (#147/332) | Prev: 韩菱纱：咦？你、你又全部吃完了？！ | Next: 韩菱纱：傻笑什么？！想蒙混过去？"
+  },
+  "D00523": {
+    "message": "Han Lingsha: What are you grinning about?! Trying to weasel out?",
+    "description": "Script: M03.csb (#148/332) | Prev: 云天河：是、是吗？实在很好吃，我一不小心就……呵呵。 | Next: 韩菱纱：我可是一口还没吃，肚子咕咕叫呢！"
+  },
+  "D00524": {
+    "message": "Han Lingsha: I haven't taken a single bite yet, my stomach's growling!",
+    "description": "Script: M03.csb (#149/332) | Prev: 韩菱纱：傻笑什么？！想蒙混过去？ | Next: 云天河：没、没有啦！"
+  },
+  "D00525": {
+    "message": "Yun Tianhe: N-no, not at all!",
+    "description": "Script: M03.csb (#150/332) | Prev: 韩菱纱：我可是一口还没吃，肚子咕咕叫呢！ | Next: 云天河：啊！这样吧，菱纱你别气，我让好吃的自己送上门来！"
+  },
+  "D00526": {
+    "message": "Yun Tianhe: Ah! How about this, Lingsha don't be angry, I'll make delicious food deliver itself!",
+    "description": "Script: M03.csb (#151/332) | Prev: 云天河：没、没有啦！ | Next: 韩菱纱：你？你那木鱼脑袋，除了气我，还能想出什么妙计？"
+  },
+  "D00527": {
+    "message": "Han Lingsha: You? With your wooden head, besides annoying me, what clever plan could you think of?",
+    "description": "Script: M03.csb (#152/332) | Prev: 云天河：啊！这样吧，菱纱你别气，我让好吃的自己送上门来！ | Next: 云天河：看我的！"
+  },
+  "D00528": {
+    "message": "Yun Tianhe: Watch me!",
+    "description": "Script: M03.csb (#153/332) | Prev: 韩菱纱：你？你那木鱼脑袋，除了气我，还能想出什么妙计？ | Next: 云天河：哎哟，痛！"
+  },
+  "D00529": {
+    "message": "Yun Tianhe: Ouch, that hurts!",
+    "description": "Script: M03.csb (#154/332) | Prev: 云天河：看我的！ | Next: 韩菱纱：三更半夜的，杀猪啊！"
+  },
+  "D00530": {
+    "message": "Han Lingsha: In the dead of night, what's all the racket!",
+    "description": "Script: M03.csb (#155/332) | Prev: 云天河：哎哟，痛！ | Next: 云天河：不是，刚才我学母山猪叫，公山猪听到这个声音就会被引过来，呵呵～"
+  },
+  "D00531": {
+    "message": "Yun Tianhe: No, just now I imitated a female boar's call. Male boars hear that sound and get lured over, hehe~",
+    "description": "Script: M03.csb (#156/332) | Prev: 韩菱纱：三更半夜的，杀猪啊！ | Next: 云天河：春天这招特别管用，就不知道夏天灵不灵了。"
+  },
+  "D00532": {
+    "message": "Yun Tianhe: This move works especially well in spring, just don't know if it'll work in summer.",
+    "description": "Script: M03.csb (#157/332) | Prev: 云天河：不是，刚才我学母山猪叫，公山猪听到这个声音就会被引过来，呵呵～ | Next: 韩菱纱：什么？母……公……引过来……春天……"
+  },
+  "D00533": {
+    "message": "Han Lingsha: What? Female... male... lure over... spring...",
+    "description": "Script: M03.csb (#158/332) | Prev: 云天河：春天这招特别管用，就不知道夏天灵不灵了。 | Next: 韩菱纱：你！……好粗俗！！"
+  },
+  "D00534": {
+    "message": "Han Lingsha: You!... So vulgar!!",
+    "description": "Script: M03.csb (#159/332) | Prev: 韩菱纱：什么？母……公……引过来……春天…… | Next: 云天河：慢——你听，有动静了！"
+  },
+  "D00535": {
+    "message": "Yun Tianhe: Wait-listen, there's movement!",
+    "description": "Script: M03.csb (#160/332) | Prev: 韩菱纱：你！……好粗俗！！ | Next: 云天河：来了来了，烤山猪！"
+  },
+  "D00536": {
+    "message": "Yun Tianhe: Coming coming, roasted wild boar!",
+    "description": "Script: M03.csb (#161/332) | Prev: 云天河：慢——你听，有动静了！ | Next: 韩菱纱：……真、真的吗？"
+  },
+  "D00537": {
+    "message": "Han Lingsha: ... Re-really?",
+    "description": "Script: M03.csb (#162/332) | Prev: 云天河：来了来了，烤山猪！ | Next: 韩菱纱：呀！是妖怪！！"
+  },
+  "D00538": {
+    "message": "Han Lingsha: Yikes! It's a yaoguai!!",
+    "description": "Script: M03.csb (#163/332) | Prev: 韩菱纱：……真、真的吗？ | Next: 云天河：啊？怎么会这样？春天夏天真的不一样啊！"
+  },
+  "D00539": {
+    "message": "Yun Tianhe: Huh? How did this happen? Spring and summer really are different!",
+    "description": "Script: M03.csb (#164/332) | Prev: 韩菱纱：呀！是妖怪！！ | Next: 韩菱纱：早说你笨了！再这样下去，迟早被你害死！"
+  },
+  "D00540": {
+    "message": "Han Lingsha: Told you you're dumb! Keep this up, you'll get us killed sooner or later!",
+    "description": "Script: M03.csb (#165/332) | Prev: 云天河：啊？怎么会这样？春天夏天真的不一样啊！ | Next: 韩菱纱：可恶！从山上一路下来，我受了多少气，你可不可以别再气我了呀？！"
+  },
+  "D00541": {
+    "message": "Han Lingsha: Damn it! All the way down the mountain, I've put up with so much, can you please stop annoying me?!",
+    "description": "Script: M03.csb (#166/332) | Prev: 韩菱纱：早说你笨了！再这样下去，迟早被你害死！ | Next: 云天河：……话是这么说没错，但我真的不是故意的………"
+  },
+  "D00542": {
+    "message": "Yun Tianhe: ... That's true, but I really didn't mean it...",
+    "description": "Script: M03.csb (#167/332) | Prev: 韩菱纱：可恶！从山上一路下来，我受了多少气，你可不可以别再气我了呀？！ | Next: 云天河：呼～～这两只挺厉害的嘛，差一点就打不过。"
+  },
+  "D00543": {
+    "message": "Yun Tianhe: Whew~~ These two are pretty tough, almost couldn't beat them.",
+    "description": "Script: M03.csb (#168/332) | Prev: 云天河：……话是这么说没错，但我真的不是故意的……… | Next: 云天河：菱纱，你受伤了？！这么多血，有没有伤到骨头？"
+  },
+  "D00544": {
+    "message": "Yun Tianhe: Lingsha, you're injured?! So much blood, are your bones hurt?",
+    "description": "Script: M03.csb (#169/332) | Prev: 云天河：呼～～这两只挺厉害的嘛，差一点就打不过。 | Next: 韩菱纱：好晕……别大呼小叫，扶我到火堆边上……"
+  },
+  "D00545": {
+    "message": "Han Lingsha: So dizzy... Stop shouting, help me to the fire...",
+    "description": "Script: M03.csb (#170/332) | Prev: 云天河：菱纱，你受伤了？！这么多血，有没有伤到骨头？ | Next: 云天河：糟了！！"
+  },
+  "D00546": {
+    "message": "Yun Tianhe: Oh no!!",
+    "description": "Script: M03.csb (#171/332) | Prev: 韩菱纱：好晕……别大呼小叫，扶我到火堆边上…… | Next: 韩菱纱：……天河，你快跑吧！"
+  },
+  "D00547": {
+    "message": "Han Lingsha: ...Tianhe, run!",
+    "description": "Script: M03.csb (#172/332) | Prev: 云天河：糟了！！ | Next: 韩菱纱：往东边跑，快！！"
+  },
+  "D00548": {
+    "message": "Han Lingsha: Run east, hurry!!",
+    "description": "Script: M03.csb (#173/332) | Prev: 韩菱纱：……天河，你快跑吧！ | Next: 云天河：我不走！你没有不仁，我不可以对你不义！"
+  },
+  "D00549": {
+    "message": "Yun Tianhe: I won't leave! You haven't been heartless, I can't be ruthless to you!",
+    "description": "Script: M03.csb (#174/332) | Prev: 韩菱纱：往东边跑，快！！ | Next: 韩菱纱：你……你这笨蛋倒学得快……真要你我两条命搁这儿了吗……"
+  },
+  "D00550": {
+    "message": "Han Lingsha: You... You idiot learn fast... Are we really going to waste our two lives here...",
+    "description": "Script: M03.csb (#175/332) | Prev: 云天河：我不走！你没有不仁，我不可以对你不义！ | Next: ？？：紫英师叔，等一下，等等我嘛！"
+  },
+  "D00551": {
+    "message": "??: Martial Uncle Ziying, wait, wait for me!",
+    "description": "Script: M03.csb (#176/332) | Prev: 韩菱纱：你……你这笨蛋倒学得快……真要你我两条命搁这儿了吗…… | Next: ？？：真是的，又没追上！"
+  },
+  "D00552": {
+    "message": "???: Really, didn't catch up again!",
+    "description": "Script: M03.csb (#177/332) | Prev: ？？：紫英师叔，等一下，等等我嘛！ | Next: ？？：璇玑，你慢点……"
+  },
+  "D00553": {
+    "message": "??: Xuanji, slow down...",
+    "description": "Script: M03.csb (#178/332) | Prev: ？？：真是的，又没追上！ | Next: 璇玑：怀～朔～师～兄，要不是你慢慢吞吞，我们怎么可能把紫英师叔追丢了！"
+  },
+  "D00554": {
+    "message": "Xuanji: Martial ~ Brother ~ Huai~ Shuo! If you weren't so slow and dawdling, how could we have lost track of Martial Uncle Ziying!",
+    "description": "Script: M03.csb (#179/332) | Prev: ？？：璇玑，你慢点…… | Next: 怀朔：璇玑，别忘了，你我之前收妖时不慎中了禁咒，四十八个时辰内无法施展御剑之术，光凭两条腿，如何追得上紫英师叔"
+  },
+  "D00555": {
+    "message": "Huaishuo: Xuanji, don't forget, we accidentally got hit by a forbidden curse while capturing fiends earlier. We can't use Sword Flight for 96 hours. How can we catch up with Martial Uncle Ziying just on foot?",
+    "description": "Script: M03.csb (#180/332) | Prev: 璇玑：怀～朔～师～兄，要不是你慢慢吞吞，我们怎么可能把紫英师叔追丢了！ | Next: 怀朔：何况师叔他本次下山，也是有正事要办，你这样一味跟着，又算什么？"
+  },
+  "D00556": {
+    "message": "Huaishuo: Besides, Martial Uncle has official business to attend to on this trip down the mountain. What do you think you're doing by following him like this?",
+    "description": "Script: M03.csb (#181/332) | Prev: 怀朔：璇玑，别忘了，你我之前收妖时不慎中了禁咒，四十八个时辰内无法施展御剑之术，光凭两条腿，如何追得上紫英师叔 | Next: 璇玑：我不管～我就喜欢跟着他！你陪我去陈州，现在就去！"
+  },
+  "D00557": {
+    "message": "Xuanji: I don't care~ I just like following him! You take me to Chenzhou, right now!",
+    "description": "Script: M03.csb (#182/332) | Prev: 怀朔：何况师叔他本次下山，也是有正事要办，你这样一味跟着，又算什么？ | Next: 璇玑：师叔说过要去陈州察看那里的先天八卦阵有无乱象，我们去了就能遇到他！"
+  },
+  "D00558": {
+    "message": "Xuanji: Martial Uncle said he was going to Chenzhou to check if the Primordial Eight Trigrams array there had any disturbances. If we go, we'll surely meet him!",
+    "description": "Script: M03.csb (#183/332) | Prev: 璇玑：我不管～我就喜欢跟着他！你陪我去陈州，现在就去！ | Next: 怀朔：好好好，都依你。"
+  },
+  "D00559": {
+    "message": "Huaishuo: Alright, alright, as you wish.",
+    "description": "Script: M03.csb (#184/332) | Prev: 璇玑：师叔说过要去陈州察看那里的先天八卦阵有无乱象，我们去了就能遇到他！ | Next: 怀朔：先找个地方歇脚，待御剑术恢复之后，关山万里也不过瞬息而至，又何必急在一时呢？"
+  },
+  "D00560": {
+    "message": "Huaishuo: Let's find a place to rest first. Once our can cast Sword Flight, traversing mountains and rivers is but an instant. Why rush now?",
+    "description": "Script: M03.csb (#185/332) | Prev: 怀朔：好好好，都依你。 | Next: 璇玑：嗯～你说话要算数！"
+  },
+  "D00561": {
+    "message": "Xuanji: Mm~ You have to keep your word!",
+    "description": "Script: M03.csb (#186/332) | Prev: 怀朔：先找个地方歇脚，待御剑术恢复之后，关山万里也不过瞬息而至，又何必急在一时呢？ | Next: 怀朔：这小师妹，真是……唉……"
+  },
+  "D00562": {
+    "message": "Huaishuo: This little Martial sister, really... sigh...",
+    "description": "Script: M03.csb (#187/332) | Prev: 璇玑：嗯～你说话要算数！ | Next: 怀朔：抱歉，惊扰二位。"
+  },
+  "D00563": {
+    "message": "Huaishuo: Sorry to disturb you both.",
+    "description": "Script: M03.csb (#188/332) | Prev: 怀朔：这小师妹，真是……唉…… | Next: 韩菱纱：哪、哪里，是我们该道谢才对。"
+  },
+  "D00564": {
+    "message": "Han Lingsha: N-not at all, we should be thanking you.",
+    "description": "Script: M03.csb (#189/332) | Prev: 怀朔：抱歉，惊扰二位。 | Next: 韩菱纱：要不是刚才那位剑……剑仙前辈出手相助，我们怕是已经进了妖怪的肚子。"
+  },
+  "D00565": {
+    "message": "Han Lingsha: If not for that sword... Sword Immortal senior helping us earlier, we'd probably be in a monster's belly by now.",
+    "description": "Script: M03.csb (#190/332) | Prev: 韩菱纱：哪、哪里，是我们该道谢才对。 | Next: 怀朔：哈哈，师叔的年纪其实与你们相仿，我还虚长他几岁，不过剑术进境却是望尘莫及的。"
+  },
+  "D00566": {
+    "message": "Huaishuo: Haha, Martial Uncle is actually about your age. I'm even a few years older, but his sword progress is beyond my reach.",
+    "description": "Script: M03.csb (#191/332) | Prev: 韩菱纱：要不是刚才那位剑……剑仙前辈出手相助，我们怕是已经进了妖怪的肚子。 | Next: 怀朔：师叔最是嫉恶如仇，适才想必也是举手之劳，两位不必放在心上。"
+  },
+  "D00567": {
+    "message": "Huaishuo: Martial Uncle is most intolerant of evil. He likely just lent a hand earlier. No need for you two to take it to heart.",
+    "description": "Script: M03.csb (#192/332) | Prev: 怀朔：哈哈，师叔的年纪其实与你们相仿，我还虚长他几岁，不过剑术进境却是望尘莫及的。 | Next: 云天河：他那一招……用几把剑同时砍中妖怪，真是厉害！"
+  },
+  "D00568": {
+    "message": "Yun Tianhe: That move of his... hitting the monster with several swords at once, it's really amazing!",
+    "description": "Script: M03.csb (#193/332) | Prev: 怀朔：师叔最是嫉恶如仇，适才想必也是举手之劳，两位不必放在心上。 | Next: 怀朔：紫英师叔已臻“以气成剑”之境，剑气收发，有形而无质，区区几只小妖，自然应付自如。"
+  },
+  "D00569": {
+    "message": "Huaishuo: Martial Uncle Ziying has already reached the realm of \"forming swords from qi.\" His sword energy can be manifested and withdrawn-it has form but no physical substance. A few little yaoguais are naturally no trouble for him..",
+    "description": "Script: M03.csb (#194/332) | Prev: 云天河：他那一招……用几把剑同时砍中妖怪，真是厉害！ | Next: 怀朔：如今这附近妖气已除，二位安心即可。"
+  },
+  "D00570": {
+    "message": "Huaishuo: Now that the yao aura around here is gone, you two can rest easy.",
+    "description": "Script: M03.csb (#195/332) | Prev: 怀朔：紫英师叔已臻“以气成剑”之境，剑气收发，有形而无质，区区几只小妖，自然应付自如。 | Next: 韩菱纱：还没请教尊姓大名？"
+  },
+  "D00571": {
+    "message": "Han Lingsha: I haven't asked for your honorable name yet?",
+    "description": "Script: M03.csb (#196/332) | Prev: 怀朔：如今这附近妖气已除，二位安心即可。 | Next: 怀朔：在下怀朔，相逢自是有缘，二位气质不凡，不知不觉与你们多说了几句。"
+  },
+  "D00572": {
+    "message": "Huaishuo: I am Huaishuo. Meeting is fate; your auras are extraordinary, and I unconsciously spoke more with you.",
+    "description": "Script: M03.csb (#197/332) | Prev: 韩菱纱：还没请教尊姓大名？ | Next: 怀朔：我也该去追我那小师妹了，告辞！"
+  },
+  "D00573": {
+    "message": "Huaishuo: I should go catch up with my little Martial Sister, farewell!",
+    "description": "Script: M03.csb (#198/332) | Prev: 怀朔：在下怀朔，相逢自是有缘，二位气质不凡，不知不觉与你们多说了几句。 | Next: 韩菱纱：哎，害我紧张得要命～真不敢相信，我刚才是在和剑仙说话耶！"
+  },
+  "D00574": {
+    "message": "Han Lingsha: Ah, you had me so nervous~ I can't believe I was just talking to a Sword Immortal!",
+    "description": "Script: M03.csb (#199/332) | Prev: 怀朔：我也该去追我那小师妹了，告辞！ | Next: 云天河：剑仙？"
+  },
+  "D00575": {
+    "message": "Yun Tianhe: Sword Immortal?",
+    "description": "Script: M03.csb (#200/332) | Prev: 韩菱纱：哎，害我紧张得要命～真不敢相信，我刚才是在和剑仙说话耶！ | Next: 韩菱纱：你也看清楚了吧？尤其那个“师叔”，不但一下就打倒难缠的妖怪，还治好了我的腿伤，修仙的时日肯定不短。"
+  },
+  "D00576": {
+    "message": "Han Lingsha: You saw it clearly too, right? Especially that 'Martial Uncle'-not only did he instantly defeat troublesome monsters, but he also healed my leg injury. He must have cultivated immortality for a long time.",
+    "description": "Script: M03.csb (#201/332) | Prev: 云天河：剑仙？ | Next: 韩菱纱：我想想～他们说要去陈州，不如我们也赶去那里碰碰运气，那个怀朔看起来很好讲话，要是肯收你我入剑仙门下，就"
+  },
+  "D00577": {
+    "message": "Han Lingsha: Let me think~ They said they were going to Chenzhou. Why don't we also hurry there to try our luck? That Huaishuo seems very easy to talk to. If he's willing to accept us into the Sword Immortal sect, that would be perfect!",
+    "description": "Script: M03.csb (#202/332) | Prev: 韩菱纱：你也看清楚了吧？尤其那个“师叔”，不但一下就打倒难缠的妖怪，还治好了我的腿伤，修仙的时日肯定不短。 | Next: 韩菱纱：喂，你有没有在听我说话？倒是回一句啊！"
+  },
+  "D00578": {
+    "message": "Han Lingsha: Hey, are you listening to me? Say something!",
+    "description": "Script: M03.csb (#203/332) | Prev: 韩菱纱：我想想～他们说要去陈州，不如我们也赶去那里碰碰运气，那个怀朔看起来很好讲话，要是肯收你我入剑仙门下，就 | Next: 云天河：……菱纱，为什么只有一开始那人是用飞的，其他两个都用走的？还有，要怎么样才能站在剑上飞？"
+  },
+  "D00579": {
+    "message": "Yun Tianhe: ...Lingsha, why was only that first person flying, while the other two were walking? Also, how do you stand on a sword to fly?",
+    "description": "Script: M03.csb (#204/332) | Prev: 韩菱纱：喂，你有没有在听我说话？倒是回一句啊！ | Next: 韩菱纱：嘻嘻，那个就是我和你提过的御剑术，修仙之人几乎都会。"
+  },
+  "D00580": {
+    "message": "Han Lingsha: Hehe, that's the Sword Flight technique I mentioned. Almost all cultivators know it.",
+    "description": "Script: M03.csb (#205/332) | Prev: 云天河：……菱纱，为什么只有一开始那人是用飞的，其他两个都用走的？还有，要怎么样才能站在剑上飞？ | Next: 云天河：真的吗？"
+  },
+  "D00581": {
+    "message": "Yun Tianhe: Really?",
+    "description": "Script: M03.csb (#206/332) | Prev: 韩菱纱：嘻嘻，那个就是我和你提过的御剑术，修仙之人几乎都会。 | Next: 云天河：那我也要修仙！！学会御剑术之后，如果想去山里打猎吃烤肉，“嗖”的一下就到了，多快！而且还可以像老鹰一样"
+  },
+  "D00582": {
+    "message": "Yun Tianhe: Then I want to cultivate immortality too!! After learning sword flight, if I want to go to the mountains to hunt and eat roast meat, I can get there 'whoosh'-so fast! And I can look down from the sky like an eagle, making it easy to spot wild boars, haha!",
+    "description": "Script: M03.csb (#207/332) | Prev: 云天河：真的吗？ | Next: 韩菱纱：（……三句不离山猪……这人真是……嗜猪成性……）"
+  },
+  "D00583": {
+    "message": "Han Lingsha: (...Can't go three sentences without mentioning wild boars... This guy really... is obsessed with pigs...)",
+    "description": "Script: M03.csb (#208/332) | Prev: 云天河：那我也要修仙！！学会御剑术之后，如果想去山里打猎吃烤肉，“嗖”的一下就到了，多快！而且还可以像老鹰一样 | Next: 云天河：这么好玩的事，爹以前怎么都不告诉我！"
+  },
+  "D00584": {
+    "message": "Yun Tianhe: Such a fun thing, why didn't dad ever tell me about it before!",
+    "description": "Script: M03.csb (#209/332) | Prev: 韩菱纱：（……三句不离山猪……这人真是……嗜猪成性……） | Next: 韩菱纱：（大傻瓜一个……）"
+  },
+  "D00585": {
+    "message": "Han Lingsha: (What a big fool...)",
+    "description": "Script: M03.csb (#210/332) | Prev: 云天河：这么好玩的事，爹以前怎么都不告诉我！ | Next: 云天河：爹……咦？不对呀……"
+  },
+  "D00586": {
+    "message": "Yun Tianhe: Dad... Huh? That's not right...",
+    "description": "Script: M03.csb (#211/332) | Prev: 韩菱纱：（大傻瓜一个……） | Next: 云天河：菱纱，那几个人衣服上的花纹我觉得很眼熟……"
+  },
+  "D00587": {
+    "message": "Yun Tianhe: Lingsha, the patterns on those people's clothes look very familiar to me...",
+    "description": "Script: M03.csb (#212/332) | Prev: 云天河：爹……咦？不对呀…… | Next: 韩菱纱：嘻，别说笑了，你又没什么见识，虽说那个图案是挺特别的——"
+  },
+  "D00588": {
+    "message": "Han Lingsha: Heh, don't joke. You're not very knowledgeable, although that pattern is quite special-",
+    "description": "Script: M03.csb (#213/332) | Prev: 云天河：菱纱，那几个人衣服上的花纹我觉得很眼熟…… | Next: 韩菱纱：咦？——等等！快把那块古玉拿出来，墓室里的那个！"
+  },
+  "D00589": {
+    "message": "Han Lingsha: Huh? -Wait! Quickly take out that ancient jade, the one from the tomb chamber!",
+    "description": "Script: M03.csb (#214/332) | Prev: 韩菱纱：嘻，别说笑了，你又没什么见识，虽说那个图案是挺特别的—— | Next: 云天河：怎么了？"
+  },
+  "D00590": {
+    "message": "Yun Tianhe: What's wrong?",
+    "description": "Script: M03.csb (#215/332) | Prev: 韩菱纱：咦？——等等！快把那块古玉拿出来，墓室里的那个！ | Next: 韩菱纱：笨，看上面的图案，一模一样！！"
+  },
+  "D00591": {
+    "message": "Han Lingsha: Dummy, look at the pattern above, exactly the same!!",
+    "description": "Script: M03.csb (#216/332) | Prev: 云天河：怎么了？ | Next: 云天河：真的……这……是不是说明他们认识我爹和我娘？"
+  },
+  "D00592": {
+    "message": "Yun Tianhe: Really... this... does it mean they knew my father and mother?",
+    "description": "Script: M03.csb (#217/332) | Prev: 韩菱纱：笨，看上面的图案，一模一样！！ | Next: 韩菱纱：也不一定吧，要是你爹娘在山上隐居好多年，以年纪来算，不太可能是相识的，不过说不定他们和这个修仙门派有什"
+  },
+  "D00593": {
+    "message": "Han Lingsha: Not necessarily. If your parents have been living in seclusion on the mountain for many years, considering their age, it's unlikely they knew your parents. But perhaps they have some connection with this immortal cultivation sect.",
+    "description": "Script: M03.csb (#218/332) | Prev: 云天河：真的……这……是不是说明他们认识我爹和我娘？ | Next: 韩菱纱：（看来我估计的没错，这野人的爹应该是剑仙，真是太好了！）"
+  },
+  "D00594": {
+    "message": "Han Lingsha: (Looks like my guess was right. This barbarian's father must have been a Sword Immortal. That's great!)",
+    "description": "Script: M03.csb (#219/332) | Prev: 韩菱纱：也不一定吧，要是你爹娘在山上隐居好多年，以年纪来算，不太可能是相识的，不过说不定他们和这个修仙门派有什 | Next: 云天河：门牌？啥东西？"
+  },
+  "D00595": {
+    "message": "Yun Tianhe: Sack? What's that?",
+    "description": "Script: M03.csb (#220/332) | Prev: 韩菱纱：（看来我估计的没错，这野人的爹应该是剑仙，真是太好了！） | Next: 韩菱纱：受不了你……是门“派”，简单说就是很多人聚在一起练功，那他们都算这一派的人，你爹也许就是哦。"
+  },
+  "D00596": {
+    "message": "Han Lingsha: Can't stand you... It's a 'sect' not 'sack', simply where many people gather to train. And they're all sect members-your father might have been one.",
+    "description": "Script: M03.csb (#221/332) | Prev: 云天河：门牌？啥东西？ | Next: 云天河：好，我们马上去那个门派，问清楚！"
+  },
+  "D00597": {
+    "message": "Yun Tianhe: Good, let's go to that sect right away and ask clearly!",
+    "description": "Script: M03.csb (#222/332) | Prev: 韩菱纱：受不了你……是门“派”，简单说就是很多人聚在一起练功，那他们都算这一派的人，你爹也许就是哦。 | Next: 韩菱纱：唉，你刚才果然没听我讲话，都已经说了要去陈州找怀朔，运气好点说不定就拜入他们的门派修仙，这下可好了，还"
+  },
+  "D00598": {
+    "message": "Han Lingsha: Sigh, you really weren't listening to me earlier. I already said we're going to Chenzhou to find Huaishuo. With a bit of luck, we might even join their sect to cultivate immortality. Now it's even better-we can also investigate your parents' affairs along the way.",
+    "description": "Script: M03.csb (#223/332) | Prev: 云天河：好，我们马上去那个门派，问清楚！ | Next: 韩菱纱：时间嘛，我知道寿阳城有条近路可以去陈州，只好拼一拼啰！"
+  },
+  "D00599": {
+    "message": "Han Lingsha: As for time, I know there's a shortcut from Shouyang City to Chenzhou. We'll just have to give it a try!",
+    "description": "Script: M03.csb (#224/332) | Prev: 韩菱纱：唉，你刚才果然没听我讲话，都已经说了要去陈州找怀朔，运气好点说不定就拜入他们的门派修仙，这下可好了，还 | Next: 云天河：菱纱，你好像什么都懂，真厉害！"
+  },
+  "D00600": {
+    "message": "Yun Tianhe: Lingsha, you seem to know everything, you're amazing!",
+    "description": "Script: M03.csb (#225/332) | Prev: 韩菱纱：时间嘛，我知道寿阳城有条近路可以去陈州，只好拼一拼啰！ | Next: 韩菱纱：哼哼～山里你是山大王，下山后还是多听我的为好——"
+  },
+  "D00601": {
+    "message": "Han Lingsha: Hmph~ In the mountains, you're the king, but after coming down, you'd better listen to me more-",
+    "description": "Script: M03.csb (#226/332) | Prev: 云天河：菱纱，你好像什么都懂，真厉害！ | Next: 云天河：什么声音？"
+  },
+  "D00602": {
+    "message": "Yun Tianhe: What's that sound?",
+    "description": "Script: M03.csb (#227/332) | Prev: 韩菱纱：哼哼～山里你是山大王，下山后还是多听我的为好—— | Next: 韩菱纱：没、没有啊，你听错了吧？"
+  },
+  "D00603": {
+    "message": "Han Lingsha: N-no, you must have misheard?",
+    "description": "Script: M03.csb (#228/332) | Prev: 云天河：什么声音？ | Next: 云天河：明明是肚子叫的声音，我肚子没叫，那——"
+  },
+  "D00604": {
+    "message": "Yun Tianhe: Clearly a stomach growling sound, my stomach didn't growl, so-",
+    "description": "Script: M03.csb (#229/332) | Prev: 韩菱纱：没、没有啊，你听错了吧？ | Next: 韩菱纱：……干粮粽子都被吃光了，我肚子饿也不行吗？"
+  },
+  "D00605": {
+    "message": "Han Lingsha: ...All the dry rations and zongzi are gone. Is it wrong for me to be hungry?",
+    "description": "Script: M03.csb (#230/332) | Prev: 云天河：明明是肚子叫的声音，我肚子没叫，那—— | Next: 云天河：呵呵，差点忘了，你等一下！我马上把这两只死妖怪烤了，保证香喷喷！"
+  },
+  "D00606": {
+    "message": "Yun Tianhe: Hehe, almost forgot, wait a sec! I'll roast these two dead monsters right away, guaranteed delicious!",
+    "description": "Script: M03.csb (#231/332) | Prev: 韩菱纱：……干粮粽子都被吃光了，我肚子饿也不行吗？ | Next: 韩菱纱：你你你！你到底有没有常识啊？！妖怪怎么能吃？！"
+  },
+  "D00607": {
+    "message": "Han Lingsha: You you you! Do you have any common sense at all?! How can you eat a monster?!",
+    "description": "Script: M03.csb (#232/332) | Prev: 云天河：呵呵，差点忘了，你等一下！我马上把这两只死妖怪烤了，保证香喷喷！ | Next: 云天河：怎么不能吃？和山猪一样，有皮有肉，没差多少。"
+  },
+  "D00608": {
+    "message": "Yun Tianhe: Why can't it be eaten? It's like a boar, has skin and meat, not much difference.",
+    "description": "Script: M03.csb (#233/332) | Prev: 韩菱纱：你你你！你到底有没有常识啊？！妖怪怎么能吃？！ | Next: 韩菱纱：差很多好不好？你这山顶野人……"
+  },
+  "D00609": {
+    "message": "Han Lingsha: Very different, okay? You mountain barbarian...",
+    "description": "Script: M03.csb (#234/332) | Prev: 云天河：怎么不能吃？和山猪一样，有皮有肉，没差多少。 | Next: 韩菱纱：算了，我睡了。"
+  },
+  "D00610": {
+    "message": "Han Lingsha: Forget it, I'm going to sleep.",
+    "description": "Script: M03.csb (#235/332) | Prev: 韩菱纱：差很多好不好？你这山顶野人…… | Next: 云天河：可是饿着肚子很难受吧？"
+  },
+  "D00611": {
+    "message": "Yun Tianhe: But isn't it awful to be hungry?",
+    "description": "Script: M03.csb (#236/332) | Prev: 韩菱纱：算了，我睡了。 | Next: 韩菱纱：要我吃那些东西，我宁可饿死算了！"
+  },
+  "D00612": {
+    "message": "Han Lingsha: If I have to eat that stuff, I'd rather starve to death!",
+    "description": "Script: M03.csb (#237/332) | Prev: 云天河：可是饿着肚子很难受吧？ | Next: 韩菱纱：……喂，如果下次再遇到危险，我让你先逃，你动作要快点哦，少婆婆妈妈的。"
+  },
+  "D00613": {
+    "message": "Han Lingsha: ... Hey, if we run into danger again next time and I tell you to run, you better move fast, okay? Don't dawdle.",
+    "description": "Script: M03.csb (#238/332) | Prev: 韩菱纱：要我吃那些东西，我宁可饿死算了！ | Next: 云天河：不行，我不能丢下女孩子！"
+  },
+  "D00614": {
+    "message": "Yun Tianhe: No, I can't abandon a girl!",
+    "description": "Script: M03.csb (#239/332) | Prev: 韩菱纱：……喂，如果下次再遇到危险，我让你先逃，你动作要快点哦，少婆婆妈妈的。 | Next: 韩菱纱：可笑！打不过你留下来一样打不过，又没什么江湖经验，乖乖听我的才对。"
+  },
+  "D00615": {
+    "message": "Han Lingsha: Ridiculous! Staying behind won't help if we can't beat them, and with no experience, you should just listen to me.",
+    "description": "Script: M03.csb (#240/332) | Prev: 云天河：不行，我不能丢下女孩子！ | Next: 韩菱纱：这样，至少以后还有报仇的机会。"
+  },
+  "D00616": {
+    "message": "Han Lingsha: This way, at least there's still a chance for revenge later.",
+    "description": "Script: M03.csb (#241/332) | Prev: 韩菱纱：可笑！打不过你留下来一样打不过，又没什么江湖经验，乖乖听我的才对。 | Next: 云天河：但是……就算报了仇，已经死的人也不会再活过来了吧？"
+  },
+  "D00617": {
+    "message": "Yun Tianhe: But...Even if you take revenge, those who have died won't come back to life, right?",
+    "description": "Script: M03.csb (#242/332) | Prev: 韩菱纱：这样，至少以后还有报仇的机会。 | Next: 韩菱纱：当然呐，又不是僵尸。所以才说人命宝贵，何必多拖累一个人呢？"
+  },
+  "D00618": {
+    "message": "Han Lingsha: Of course not, they're not zombies. That's why human life is precious. Why drag another person into it?",
+    "description": "Script: M03.csb (#243/332) | Prev: 云天河：但是……就算报了仇，已经死的人也不会再活过来了吧？ | Next: 云天河：话是这么说没错，但是丢下你，我做不到就是做不到！"
+  },
+  "D00619": {
+    "message": "Yun Tianhe: That's true, but leaving you behind-I just can't do it, no matter what!",
+    "description": "Script: M03.csb (#244/332) | Prev: 韩菱纱：当然呐，又不是僵尸。所以才说人命宝贵，何必多拖累一个人呢？ | Next: 韩菱纱：你？……"
+  },
+  "D00620": {
+    "message": "Han Lingsha: You?...",
+    "description": "Script: M03.csb (#245/332) | Prev: 云天河：话是这么说没错，但是丢下你，我做不到就是做不到！ | Next: 韩菱纱：简直太傻了，世上怎么会有你这样的傻瓜……"
+  },
+  "D00621": {
+    "message": "Han Lingsha: That's just too foolish. How can there be a fool like you in this world...",
+    "description": "Script: M03.csb (#246/332) | Prev: 韩菱纱：你？…… | Next: 云天河：菱纱？"
+  },
+  "D00622": {
+    "message": "Yun Tianhe: Lingsha?",
+    "description": "Script: M03.csb (#247/332) | Prev: 韩菱纱：简直太傻了，世上怎么会有你这样的傻瓜…… | Next: 云天河：你睡了吗？"
+  },
+  "D00623": {
+    "message": "Yun Tianhe: Are you asleep?",
+    "description": "Script: M03.csb (#248/332) | Prev: 云天河：菱纱？ | Next: 韩菱纱：……唔……天亮了吗？……奇怪……又累又饿，以前不会这样的，我是不是生病了……"
+  },
+  "D00624": {
+    "message": "Han Lingsha: ... Hmm... is it dawn already?... Strange... so tired and hungry, it wasn't like this before. Am I sick...",
+    "description": "Script: M03.csb (#249/332) | Prev: 云天河：你睡了吗？ | Next: 韩菱纱：……什么味道？烟？……"
+  },
+  "D00625": {
+    "message": "Han Lingsha: ... What's that smell? Smoke? ...",
+    "description": "Script: M03.csb (#250/332) | Prev: 韩菱纱：……唔……天亮了吗？……奇怪……又累又饿，以前不会这样的，我是不是生病了…… | Next: 韩菱纱：我说，大清早的，你在干嘛？！"
+  },
+  "D00626": {
+    "message": "Han Lingsha: I say, what are you doing so early in the morning?!",
+    "description": "Script: M03.csb (#251/332) | Prev: 韩菱纱：……什么味道？烟？…… | Next: 云天河：爹说过，早晚三柱香，我可不能忘了。"
+  },
+  "D00627": {
+    "message": "Yun Tianhe: Dad said, three incense sticks morning and night, I can't forget.",
+    "description": "Script: M03.csb (#252/332) | Prev: 韩菱纱：我说，大清早的，你在干嘛？！ | Next: 云天河：呵呵，老爹看到我这么听他的话，说不定就晚几天来找我算帐了，你瞧他昨晚就没来～"
+  },
+  "D00628": {
+    "message": "Yun Tianhe: Hehe, if Dad sees me obeying him so well, maybe he'll wait a few more days to settle accounts. See, he didn't come last night~",
+    "description": "Script: M03.csb (#253/332) | Prev: 云天河：爹说过，早晚三柱香，我可不能忘了。 | Next: 韩菱纱：……是啊，他老人家大概有别的事在忙，哈、哈哈。"
+  },
+  "D00629": {
+    "message": "Han Lingsha: ... Yeah, he's probably busy with other matters. Ha, haha.",
+    "description": "Script: M03.csb (#254/332) | Prev: 云天河：呵呵，老爹看到我这么听他的话，说不定就晚几天来找我算帐了，你瞧他昨晚就没来～ | Next: 云天河：菱纱，我有好东西给你，你看——"
+  },
+  "D00630": {
+    "message": "Yun Tianhe: Lingsha, I have something good for you, look-",
+    "description": "Script: M03.csb (#255/332) | Prev: 韩菱纱：……是啊，他老人家大概有别的事在忙，哈、哈哈。 | Next: 韩菱纱：呀——！！！！！这……黑黑的，这不是蜻蜓吗？！"
+  },
+  "D00631": {
+    "message": "Han Lingsha: Yaa-!!!!! This... black thing, isn't this a dragonfly?!",
+    "description": "Script: M03.csb (#256/332) | Prev: 云天河：菱纱，我有好东西给你，你看—— | Next: 云天河：原来这东西叫“青亭”，我以前都不知道名字。烤过以后味道还不错，你尝尝！"
+  },
+  "D00632": {
+    "message": "Yun Tianhe: So this thing is called 'dragon fly'. I never knew its name before. Tastes pretty good roasted, try some!",
+    "description": "Script: M03.csb (#257/332) | Prev: 韩菱纱：呀——！！！！！这……黑黑的，这不是蜻蜓吗？！ | Next: 韩菱纱：不要不要不要～拿开啦！"
+  },
+  "D00633": {
+    "message": "Han Lingsha: No no no~ take it away!",
+    "description": "Script: M03.csb (#258/332) | Prev: 云天河：原来这东西叫“青亭”，我以前都不知道名字。烤过以后味道还不错，你尝尝！ | Next: 韩菱纱：你还问？看起来好恶心，怎么能吃？！"
+  },
+  "D00634": {
+    "message": "Han Lingsha: You still ask? It looks disgusting-how could you eat it?!",
+    "description": "Script: M03.csb (#259/332) | Prev: 韩菱纱：不要不要不要～拿开啦！ | Next: 云天河：烤熟了，怎么不能吃？"
+  },
+  "D00635": {
+    "message": "Yun Tianhe: Once it's roasted, why can't it be eaten?",
+    "description": "Script: M03.csb (#260/332) | Prev: 韩菱纱：你还问？看起来好恶心，怎么能吃？！ | Next: 韩菱纱：跟你这野人说不清，反正一般人不可能吃那种东西的！"
+  },
+  "D00636": {
+    "message": "Han Lingsha: I can't get through to you, you barbarian! Normal people just don't eat that sort of thing!",
+    "description": "Script: M03.csb (#261/332) | Prev: 云天河：烤熟了，怎么不能吃？ | Next: 云天河：……明明你自己说过的，出门在外，能填饱肚子就行了，别挑三捡四……你不吃，我自己吃啰？不能浪费。"
+  },
+  "D00637": {
+    "message": "Yun Tianhe: ... Didn't you say yourself that when traveling, as long as the food fills your stomach, it's fine, don't be picky... If you won't eat it, I'll eat it myself? Can't let it go to waste.",
+    "description": "Script: M03.csb (#262/332) | Prev: 韩菱纱：跟你这野人说不清，反正一般人不可能吃那种东西的！ | Next: 韩菱纱：少废话，被你气都气饱了！"
+  },
+  "D00638": {
+    "message": "Han Lingsha: Enough talk, I'm already full from anger!",
+    "description": "Script: M03.csb (#263/332) | Prev: 云天河：……明明你自己说过的，出门在外，能填饱肚子就行了，别挑三捡四……你不吃，我自己吃啰？不能浪费。 | Next: 韩菱纱：快点收拾东西，<colour red=255 green=187 blue=0 alpha=255>我"
+  },
+  "D00639": {
+    "message": "Han Lingsha: Hurry up and pack your things.<colour red=255 green=187 blue=0 alpha=255> We're going to Shouyang City,</colour><dc0> immediately! Right now!</dc0>",
+    "description": "Script: M03.csb (#264/332) | Prev: 韩菱纱：少废话，被你气都气饱了！ | Next: 云天河：哎，你等一等！我不能把我爹丢在——不，是不能把爹的牌位丢在这里啊！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00640": {
+    "message": "Yun Tianhe: Hey, wait! I can't leave my Father here-no, I can't leave Father's memorial tablet here!",
+    "description": "Script: M03.csb (#265/332) | Prev: 韩菱纱：快点收拾东西，<colour red=255 green=187 blue=0 alpha=255>我 | Next: 韩菱纱：哼，谁管你啊～～"
+  },
+  "D00641": {
+    "message": "Han Lingsha: Hmph, who cares about you~~",
+    "description": "Script: M03.csb (#266/332) | Prev: 云天河：哎，你等一等！我不能把我爹丢在——不，是不能把爹的牌位丢在这里啊！ | Next: 渔民甲：醒醒！你醒醒啊！"
+  },
+  "D00642": {
+    "message": "Fisherman A: Wake up! Wake up!",
+    "description": "Script: M03.csb (#267/332) | Prev: 韩菱纱：哼，谁管你啊～～ | Next: 韩菱纱：这是……怎么一回事？"
+  },
+  "D00643": {
+    "message": "Han Lingsha: What's going on here?",
+    "description": "Script: M03.csb (#268/332) | Prev: 渔民甲：醒醒！你醒醒啊！ | Next: 渔民甲：哇！仙女？！"
+  },
+  "D00644": {
+    "message": "Fisherman A: Wow! A fairy?!",
+    "description": "Script: M03.csb (#269/332) | Prev: 韩菱纱：这是……怎么一回事？ | Next: 韩菱纱：什么仙女，你快告诉我们，这个人是不是溺水了？"
+  },
+  "D00645": {
+    "message": "Han Lingsha: What fairy? Tell us quickly, is this person drowning?",
+    "description": "Script: M03.csb (#270/332) | Prev: 渔民甲：哇！仙女？！ | Next: 渔民甲：他、他这不是溺水，是被湖里的水妖害了！"
+  },
+  "D00646": {
+    "message": "Fisherman A: He, he's not drowning, he was harmed by the water demon in the lake!",
+    "description": "Script: M03.csb (#271/332) | Prev: 韩菱纱：什么仙女，你快告诉我们，这个人是不是溺水了？ | Next: 慕容紫英：水妖？现在何处？！"
+  },
+  "D00647": {
+    "message": "Murong Ziying: Water demon? Where is it now?!",
+    "description": "Script: M03.csb (#272/332) | Prev: 渔民甲：他、他这不是溺水，是被湖里的水妖害了！ | Next: 渔民甲：这、我也不知道啊……"
+  },
+  "D00648": {
+    "message": "Fisherman A: This, this, I don't know either...",
+    "description": "Script: M03.csb (#273/332) | Prev: 慕容紫英：水妖？现在何处？！ | Next: 渔民甲：以前我们在湖里打渔，从来都是太太平平，这段日子却总有人失踪，没过几日就被发现昏倒在岸边……肯定是被水妖"
+  },
+  "D00649": {
+    "message": "Fisherman A: Before, when we fished in the lake, it was always peaceful. Lately, people keep disappearing, only to be found unconscious on the shore days later... It must be the water demon's doing...",
+    "description": "Script: M03.csb (#274/332) | Prev: 渔民甲：这、我也不知道啊…… | Next: 渔民乙：唔……妖怪……"
+  },
+  "D00650": {
+    "message": "Fisherman B: Ugh... yaoguais...",
+    "description": "Script: M03.csb (#275/332) | Prev: 渔民甲：以前我们在湖里打渔，从来都是太太平平，这段日子却总有人失踪，没过几日就被发现昏倒在岸边……肯定是被水妖 | Next: 渔民甲：他醒了！"
+  },
+  "D00651": {
+    "message": "Fisherman A: He's awake!",
+    "description": "Script: M03.csb (#276/332) | Prev: 渔民乙：唔……妖怪…… | Next: 渔民甲：……你们、你们真的是仙人？！"
+  },
+  "D00652": {
+    "message": "Fisherman A: ...Are you really immortals?!",
+    "description": "Script: M03.csb (#277/332) | Prev: 渔民甲：他醒了！ | Next: 慕容紫英：请问，你可记得是如何遇见妖怪的？"
+  },
+  "D00653": {
+    "message": "Murong Ziying: May I ask, do you remember how you encountered yaoguais?",
+    "description": "Script: M03.csb (#278/332) | Prev: 渔民甲：……你们、你们真的是仙人？！ | Next: 渔民乙：我……我记不太清了……"
+  },
+  "D00654": {
+    "message": "Fisherman B: I... I don't remember clearly...",
+    "description": "Script: M03.csb (#279/332) | Prev: 慕容紫英：请问，你可记得是如何遇见妖怪的？ | Next: 渔民乙：我把船划到百翎洲边上，就被大漩涡卷了进去……船没了……水下好像有很多长相吓人的妖怪……"
+  },
+  "D00655": {
+    "message": "Fisherman B: I rowed the boat near Bailing Island and got swept into a huge whirlpool... the boat was lost... Underwater, there seemed to be many scary-looking yaoguais...",
+    "description": "Script: M03.csb (#280/332) | Prev: 渔民乙：我……我记不太清了…… | Next: 渔民乙：后来……后来我就醒了……"
+  },
+  "D00656": {
+    "message": "Fisherman B: Later... later I woke up...",
+    "description": "Script: M03.csb (#281/332) | Prev: 渔民乙：我把船划到百翎洲边上，就被大漩涡卷了进去……船没了……水下好像有很多长相吓人的妖怪…… | Next: 韩菱纱：我只听过巢湖的百翎洲上住着奇怪的大鸟，倒不知这里的水下有妖怪……"
+  },
+  "D00657": {
+    "message": "Han Lingsha: I've only heard that strange big birds live on Bailing Isle in Chao Lake, but I didn't know there were yaoguais underwater here...",
+    "description": "Script: M03.csb (#282/332) | Prev: 渔民乙：后来……后来我就醒了…… | Next: 韩菱纱：难道……和那个遗迹有关？"
+  },
+  "D00658": {
+    "message": "Han Lingsha: Could it be... related to that ruin?",
+    "description": "Script: M03.csb (#283/332) | Prev: 韩菱纱：我只听过巢湖的百翎洲上住着奇怪的大鸟，倒不知这里的水下有妖怪…… | Next: 慕容紫英：什么遗迹？"
+  },
+  "D00659": {
+    "message": "Murong Ziying: What ruins?",
+    "description": "Script: M03.csb (#284/332) | Prev: 韩菱纱：难道……和那个遗迹有关？ | Next: 韩菱纱：……据说巢湖边曾有一个小国，因为触怒了神明，被罚整个国家都沉入湖底，不过那是很久以前、殷商时候的事，也"
+  },
+  "D00660": {
+    "message": "Han Lingsha: ... It is said that there was once a small kingdom by the side of Chao Lake. Because it angered the deities, the entire country was punished and sank to the bottom of the lake. However, that was a long time ago, during the Yin-Shang era, and it's unclear whether it's true or false...",
+    "description": "Script: M03.csb (#285/332) | Prev: 慕容紫英：什么遗迹？ | Next: 韩菱纱：这一类的古迹，要是年月久了，风水生变，最容易成为精怪盘踞的地方……"
+  },
+  "D00661": {
+    "message": "Han Lingsha: Ancient sites like this, if the Feng Shui changes over time, easily become places where spirits and yaoguais gather...",
+    "description": "Script: M03.csb (#286/332) | Prev: 韩菱纱：……据说巢湖边曾有一个小国，因为触怒了神明，被罚整个国家都沉入湖底，不过那是很久以前、殷商时候的事，也 | Next: 慕容紫英：不管真假，我们都要过去一探！若真有妖物盘踞在此，实为一大祸害！"
+  },
+  "D00662": {
+    "message": "Murong Ziying: Regardless of truth, we must go investigate! If yaos truly reside here, it's a great calamity!",
+    "description": "Script: M03.csb (#287/332) | Prev: 韩菱纱：这一类的古迹，要是年月久了，风水生变，最容易成为精怪盘踞的地方…… | Next: 渔民甲：仙、仙人……你们是、是、是要去除妖？"
+  },
+  "D00663": {
+    "message": "Fisherman A: Immortals... Are you... are you here to subdue yaoguais?",
+    "description": "Script: M03.csb (#288/332) | Prev: 慕容紫英：不管真假，我们都要过去一探！若真有妖物盘踞在此，实为一大祸害！ | Next: 慕容紫英：二位快些离开吧，此地不宜久留。"
+  },
+  "D00664": {
+    "message": "Murong Ziying: You two should leave quickly, this is no place to linger.",
+    "description": "Script: M03.csb (#289/332) | Prev: 渔民甲：仙、仙人……你们是、是、是要去除妖？ | Next: 渔民乙：是、是，多谢仙人救命之恩～"
+  },
+  "D00665": {
+    "message": "Fisherman B: Yes, yes, thank you, Immortal, for saving my life~",
+    "description": "Script: M03.csb (#290/332) | Prev: 慕容紫英：二位快些离开吧，此地不宜久留。 | Next: 韩菱纱：哎，等一下！"
+  },
+  "D00666": {
+    "message": "Han Lingsha: Hey, wait a moment!",
+    "description": "Script: M03.csb (#291/332) | Prev: 渔民乙：是、是，多谢仙人救命之恩～ | Next: 渔民甲：仙女还有什么吩咐？"
+  },
+  "D00667": {
+    "message": "Fisherman A: Fairy, do you have any other instructions?",
+    "description": "Script: M03.csb (#292/332) | Prev: 韩菱纱：哎，等一下！ | Next: 韩菱纱：你有没有船借来用用？<colour red=255 green=187 blue=0 alpha=25"
+  },
+  "D00668": {
+    "message": "Han Lingsha: Do you have a boat we could borrow?<colour red=255 green=187 blue=0 alpha=255> We want to go near Bailing Island on Chao Lake,</colour><dc0> since they say water demons often harm fishermen, I'd like to see what those monsters, demons, or yaoguais can do to us. Hehe~</dc0>",
+    "description": "Script: M03.csb (#293/332) | Prev: 渔民甲：仙女还有什么吩咐？ | Next: 渔民甲：有，当然有！一条破船，我只怕配不上仙女！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00669": {
+    "message": "Fisherman A: Yes, of course! A broken boat-I'm afraid it's unworthy of a fairy!",
+    "description": "Script: M03.csb (#294/332) | Prev: 韩菱纱：你有没有船借来用用？<colour red=255 green=187 blue=0 alpha=25 | Next: 渔民甲：船就停在这岸边！"
+  },
+  "D00670": {
+    "message": "Fisherman A: The boat is docked right at the shore!",
+    "description": "Script: M03.csb (#295/332) | Prev: 渔民甲：有，当然有！一条破船，我只怕配不上仙女！ | Next: 云天河：……要给你们多少钱？"
+  },
+  "D00671": {
+    "message": "Yun Tianhe: ... How much money should we give you?",
+    "description": "Script: M03.csb (#296/332) | Prev: 渔民甲：船就停在这岸边！ | Next: 渔民甲：不用不用，仙人要去除妖，我们老百姓感激都来不及了，怎么还能要钱？"
+  },
+  "D00672": {
+    "message": "Fisherman A: No need, no need! Immortals going to vanquish yaoguais-we common folk are endlessly grateful. How could we possibly accept money?",
+    "description": "Script: M03.csb (#297/332) | Prev: 云天河：……要给你们多少钱？ | Next: 渔民乙：是啊！我们赶紧去告诉其他人这个好消息。"
+  },
+  "D00673": {
+    "message": "Fisherman B: Yes! Let's hurry and tell the others this good news.",
+    "description": "Script: M03.csb (#298/332) | Prev: 渔民甲：不用不用，仙人要去除妖，我们老百姓感激都来不及了，怎么还能要钱？ | Next: 云天河：不要钱？……真不错～那等一下办完事，把船搬回去，说不定以后还有用。"
+  },
+  "D00674": {
+    "message": "Yun Tianhe: No need for money? ...That's great~ Then after we finish our business, let's take the boat home. Might be useful later.",
+    "description": "Script: M03.csb (#299/332) | Prev: 渔民乙：是啊！我们赶紧去告诉其他人这个好消息。 | Next: 柳梦璃：嘻～云公子不会想御船而飞吧。"
+  },
+  "D00675": {
+    "message": "Liu Mengli: Hehe~ Yun wouldn't be thinking of flying the boat, would you?",
+    "description": "Script: M03.csb (#300/332) | Prev: 云天河：不要钱？……真不错～那等一下办完事，把船搬回去，说不定以后还有用。 | Next: 云天河：对啊！我怎没想到，还是梦璃厉害，嗯……好像很好玩的样子！"
+  },
+  "D00676": {
+    "message": "Yun Tianhe: Right! Why didn't I think of that? Mengli is so clever, hmm... seems like it'd be fun!",
+    "description": "Script: M03.csb (#301/332) | Prev: 柳梦璃：嘻～云公子不会想御船而飞吧。 | Next: 韩菱纱：（……忍住，不要跟他说话，省得自己被气死……）"
+  },
+  "D00677": {
+    "message": "Han Lingsha: (...Hold back, don't talk to him, to avoid dying of anger...)",
+    "description": "Script: M03.csb (#302/332) | Prev: 云天河：对啊！我怎没想到，还是梦璃厉害，嗯……好像很好玩的样子！ | Next: 慕容紫英：……上船吧。"
+  },
+  "D00678": {
+    "message": "Murong Ziying: ..., let's board the boat.",
+    "description": "Script: M03.csb (#303/332) | Prev: 韩菱纱：（……忍住，不要跟他说话，省得自己被气死……） | Next: 柳梦璃：嗯。"
+  },
+  "D00679": {
+    "message": "Liu Mengli: Mm.",
+    "description": "Script: M03.csb (#304/332) | Prev: 慕容紫英：……上船吧。 | Next: 韩菱纱：那个人说的大漩涡，就是这里吧？"
+  },
+  "D00680": {
+    "message": "Han Lingsha: The big whirlpool that person mentioned, is it here?",
+    "description": "Script: M03.csb (#305/332) | Prev: 柳梦璃：嗯。 | Next: 云天河：……我们就这样等着，妖怪会不会自己上来？"
+  },
+  "D00681": {
+    "message": "Yun Tianhe: ... Are we just going to wait like this? Will the yaoguais come up on their own?",
+    "description": "Script: M03.csb (#306/332) | Prev: 韩菱纱：那个人说的大漩涡，就是这里吧？ | Next: 韩菱纱：谁知道，总不能直接跳下去吧……"
+  },
+  "D00682": {
+    "message": "Han Lingsha: Who knows, but we can't just jump down...",
+    "description": "Script: M03.csb (#307/332) | Prev: 云天河：……我们就这样等着，妖怪会不会自己上来？ | Next: 慕容紫英：<colour red=255 green=187 blue=0 alpha=255>我们正是要潜入"
+  },
+  "D00683": {
+    "message": "Murong Ziying:<colour red=255 green=187 blue=0 alpha=255> We are precisely planning to dive into the water-</colour>",
+    "description": "Script: M03.csb (#308/332) | Prev: 韩菱纱：谁知道，总不能直接跳下去吧…… | Next: 韩菱纱：咦咦咦？！不是吧？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00684": {
+    "message": "Han Lingsha: Huh huh huh?! No way?",
+    "description": "Script: M03.csb (#309/332) | Prev: 慕容紫英：<colour red=255 green=187 blue=0 alpha=255>我们正是要潜入 | Next: 慕容紫英：勿要慌张。我会传你们琼华派水息之术，在水中可保口鼻呼气如常。"
+  },
+  "D00685": {
+    "message": "Murong Ziying: Do not panic. I will teach you the Qionghua Sect's Sub-aqua-hale Technique, allowing normal breathing through nose and mouth underwater.",
+    "description": "Script: M03.csb (#310/332) | Prev: 韩菱纱：咦咦咦？！不是吧？ | Next: 云天河：哈哈，有这么好玩的东西？紫英你干嘛不早说！"
+  },
+  "D00686": {
+    "message": "Yun Tianhe: Haha, there's such a fun thing? Ziying, why didn't you say so earlier!",
+    "description": "Script: M03.csb (#311/332) | Prev: 慕容紫英：勿要慌张。我会传你们琼华派水息之术，在水中可保口鼻呼气如常。 | Next: 慕容紫英：事不宜迟，你们且听好——"
+  },
+  "D00687": {
+    "message": "Murong Ziying: There's no time to lose; listen carefully-",
+    "description": "Script: M03.csb (#312/332) | Prev: 云天河：哈哈，有这么好玩的东西？紫英你干嘛不早说！ | Next: 云天河：水息之术～听起来蛮简单的，我来试试！"
+  },
+  "D00688": {
+    "message": "Yun Tianhe: Sub-aqua-hale~ Sounds pretty simple, let me try!",
+    "description": "Script: M03.csb (#313/332) | Prev: 慕容紫英：事不宜迟，你们且听好—— | Next: 柳梦璃：那，我先回寿阳一趟了。"
+  },
+  "D00689": {
+    "message": "Liu Mengli: Then, I'll return to Shouyang first.",
+    "description": "Script: M03.csb (#314/332) | Prev: 云天河：水息之术～听起来蛮简单的，我来试试！ | Next: 韩菱纱：好，你多保重，替我和天河向柳府的人问好哦。"
+  },
+  "D00690": {
+    "message": "Han Lingsha: Okay, take care, and say hello to the Liu family from me and Tianhe.",
+    "description": "Script: M03.csb (#315/332) | Prev: 柳梦璃：那，我先回寿阳一趟了。 | Next: 柳梦璃：嗯，一定。"
+  },
+  "D00691": {
+    "message": "Liu Mengli: Mm, definitely.",
+    "description": "Script: M03.csb (#316/332) | Prev: 韩菱纱：好，你多保重，替我和天河向柳府的人问好哦。 | Next: 柳梦璃：云公子……"
+  },
+  "D00692": {
+    "message": "Liu Mengli: Yun...",
+    "description": "Script: M03.csb (#317/332) | Prev: 柳梦璃：嗯，一定。 | Next: 云天河：啊？什么？"
+  },
+  "D00693": {
+    "message": "Yun Tianhe: Huh? What?",
+    "description": "Script: M03.csb (#318/332) | Prev: 柳梦璃：云公子…… | Next: 柳梦璃：（云公子心神不定，一定是在担心紫英的事……）"
+  },
+  "D00694": {
+    "message": "Liu Mengli: (Yun is unsettled, surely worried about Ziying...)",
+    "description": "Script: M03.csb (#319/332) | Prev: 云天河：啊？什么？ | Next: 柳梦璃：……云公子请多保重，梦璃先回寿阳了。"
+  },
+  "D00695": {
+    "message": "Liu Mengli: ... Yun, please take care. Mengli will return to Shouyang first.",
+    "description": "Script: M03.csb (#320/332) | Prev: 柳梦璃：（云公子心神不定，一定是在担心紫英的事……） | Next: 云天河：保重……你、你也要保重，我很好，没事的。"
+  },
+  "D00696": {
+    "message": "Yun Tianhe: Take care... You, you take care too. I'm fine, I'm okay.",
+    "description": "Script: M03.csb (#321/332) | Prev: 柳梦璃：……云公子请多保重，梦璃先回寿阳了。 | Next: 韩菱纱：天河，我们也走吧！"
+  },
+  "D00697": {
+    "message": "Han Lingsha: Tianhe, let's go too!",
+    "description": "Script: M03.csb (#322/332) | Prev: 云天河：保重……你、你也要保重，我很好，没事的。 | Next: 韩菱纱：……你怎么了？从刚才开始就闷闷不乐的，是不是……是不是还在想紫英的事？"
+  },
+  "D00698": {
+    "message": "Han Lingsha: ... What's wrong? You've been down since earlier. Is it... is it still about Ziying?",
+    "description": "Script: M03.csb (#323/332) | Prev: 韩菱纱：天河，我们也走吧！ | Next: 云天河：……菱纱，你告诉我，刚才那样，就叫作“吵架”吗？"
+  },
+  "D00699": {
+    "message": "Yun Tianhe: ... Lingsha, tell me, was that just now called 'arguing'?",
+    "description": "Script: M03.csb (#324/332) | Prev: 韩菱纱：……你怎么了？从刚才开始就闷闷不乐的，是不是……是不是还在想紫英的事？ | Next: 韩菱纱：……！"
+  },
+  "D00700": {
+    "message": "Han Lingsha: ...!",
+    "description": "Script: M03.csb (#325/332) | Prev: 云天河：……菱纱，你告诉我，刚才那样，就叫作“吵架”吗？ | Next: 云天河：我听说……吵过架的人……可能一辈子都不会再说话了……"
+  },
+  "D00701": {
+    "message": "Yun Tianhe: I heard... people who have argued... might never speak again for a lifetime...",
+    "description": "Script: M03.csb (#326/332) | Prev: 韩菱纱：……！ | Next: 云天河：可是，在我心里……还是把紫英当成朋友……虽然他想杀槐米它们，我很生气……"
+  },
+  "D00702": {
+    "message": "Yun Tianhe: But, in my heart... I still consider Ziying a friend... even though I was really angry that he wanted to kill Huaimi and the others...",
+    "description": "Script: M03.csb (#327/332) | Prev: 云天河：我听说……吵过架的人……可能一辈子都不会再说话了…… | Next: 韩菱纱：傻瓜……其实，我心里也很慌啊，等一下回了琼华派，万一见到紫英，我都不知该说什么话才好……"
+  },
+  "D00703": {
+    "message": "Han Lingsha: Fool... Actually, I'm really nervous too. When we go back to Qionghua Sect later, if we see Ziying, I don't even know what to say...",
+    "description": "Script: M03.csb (#328/332) | Prev: 云天河：可是，在我心里……还是把紫英当成朋友……虽然他想杀槐米它们，我很生气…… | Next: 韩菱纱：我想……梦璃也不好受吧，可是她还挂心着附近百姓的安危，说不定回到柳府，她为了不让别人担心，又要强颜欢笑"
+  },
+  "D00704": {
+    "message": "Han Lingsha: I think... Mengli must be suffering too, but she's still concerned about the safety of the nearby villagers. Probably when she returns to the Liu Mansion, she'll put on a brave face to keep others from worrying...",
+    "description": "Script: M03.csb (#329/332) | Prev: 韩菱纱：傻瓜……其实，我心里也很慌啊，等一下回了琼华派，万一见到紫英，我都不知该说什么话才好…… | Next: 云天河：话是这么说没错，但是……"
+  },
+  "D00705": {
+    "message": "Yun Tianhe: That's true, but...",
+    "description": "Script: M03.csb (#330/332) | Prev: 韩菱纱：我想……梦璃也不好受吧，可是她还挂心着附近百姓的安危，说不定回到柳府，她为了不让别人担心，又要强颜欢笑 | Next: 韩菱纱：至少，<colour red=255 green=187 blue=0 alpha=255>我们先回琼"
+  },
+  "D00706": {
+    "message": "Han Lingsha: At least,<colour red=255 green=187 blue=0 alpha=255> let's go back to Qionghua Sect first,</colour><dc0> moping here won't help us make up with Ziying...</dc0>",
+    "description": "Script: M03.csb (#331/332) | Prev: 云天河：话是这么说没错，但是…… | Next: 云天河：……你说的对，我们走吧。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00707": {
+    "message": "Yun Tianhe: ... You're right, let's go.",
+    "description": "Script: M03.csb (#332/332) | Prev: 韩菱纱：至少，<colour red=255 green=187 blue=0 alpha=255>我们先回琼"
+  }
+}

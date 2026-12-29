@@ -1,0 +1,610 @@
+{
+  "D01446": {
+    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> We need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
+    "description": "Script: M09.csb (#1/152) | Next: 1.去琼华派 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01447": {
+    "message": "1. Go to Qionghua Sect",
+    "description": "Script: M09.csb (#2/152) | Prev: 云天河：菱纱说<colour red=255 green=187 blue=0 alpha=255>要在封神陵 | Next: 2.御剑飞行"
+  },
+  "D01448": {
+    "message": "2. Sword Flight",
+    "description": "Script: M09.csb (#3/152) | Prev: 1.去琼华派 | Next: 3.什么都不做"
+  },
+  "D01449": {
+    "message": "3. Do Nothing",
+    "description": "Script: M09.csb (#4/152) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去琼华派</colo"
+  },
+  "D01450": {
+    "message": "Proceed to?",
+    "description": "Script: M09.csb (#5/152) | Prev: 3.什么都不做 | Next: 1.去播仙镇 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01451": {
+    "message": "1. Go to Boxian Town",
+    "description": "Script: M09.csb (#6/152) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去琼华派</colo | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去播仙镇</colo"
+  },
+  "D01452": {
+    "message": "Proceed to?",
+    "description": "Script: M09.csb (#7/152) | Prev: 1.去播仙镇 | Next: 云天河：这味道……要下雨了？！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01453": {
+    "message": "Yun Tianhe: This smell... it's going to rain?!",
+    "description": "Script: M09.csb (#8/152) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去播仙镇</colo | Next: 云天河：（……不对，是杀气！）"
+  },
+  "D01454": {
+    "message": "Yun Tianhe: (...No, it's killing intent!)",
+    "description": "Script: M09.csb (#9/152) | Prev: 云天河：这味道……要下雨了？！ | Next: 柳梦璃：真想不到，在这儿竟还有这样绿树荫荫的地方！"
+  },
+  "D01455": {
+    "message": "Liu Mengli: I truly never imagined there would be such a lush, green place here!",
+    "description": "Script: M09.csb (#10/152) | Prev: 云天河：（……不对，是杀气！） | Next: 韩菱纱：嘻～不然怎么叫仙山呢。"
+  },
+  "D01456": {
+    "message": "Han Lingsha: Hehe~ why else would it be called an Immortal Mountain.",
+    "description": "Script: M09.csb (#11/152) | Prev: 柳梦璃：真想不到，在这儿竟还有这样绿树荫荫的地方！ | Next: 韩菱纱：你干嘛紧张兮兮的样子？"
+  },
+  "D01457": {
+    "message": "Han Lingsha: Why are you acting so nervous?",
+    "description": "Script: M09.csb (#12/152) | Prev: 韩菱纱：嘻～不然怎么叫仙山呢。 | Next: 云天河：杀气！"
+  },
+  "D01458": {
+    "message": "Yun Tianhe: Killing intent!",
+    "description": "Script: M09.csb (#13/152) | Prev: 韩菱纱：你干嘛紧张兮兮的样子？ | Next: 韩菱纱：又来了，哪来这么多杀气……"
+  },
+  "D01459": {
+    "message": "Han Lingsha: Here we go again, where's all this killing intent coming from...",
+    "description": "Script: M09.csb (#14/152) | Prev: 云天河：杀气！ | Next: 云天河：真的，相信我……"
+  },
+  "D01460": {
+    "message": "Yun Tianhe: Really, believe me...",
+    "description": "Script: M09.csb (#15/152) | Prev: 韩菱纱：又来了，哪来这么多杀气…… | Next: 韩菱纱：喂！有点礼貌好不好，我在跟你讲话呢，背对我干嘛？"
+  },
+  "D01461": {
+    "message": "Han Lingsha: Hey! Have some manners, will you? I'm talking to you, why are you turning your back?",
+    "description": "Script: M09.csb (#16/152) | Prev: 云天河：真的，相信我…… | Next: 云天河：真的有——"
+  },
+  "D01462": {
+    "message": "Yun Tianhe: There really is-",
+    "description": "Script: M09.csb (#17/152) | Prev: 韩菱纱：喂！有点礼貌好不好，我在跟你讲话呢，背对我干嘛？ | Next: 云天河：哇——！！"
+  },
+  "D01463": {
+    "message": "Yun Tianhe: Wow-!!",
+    "description": "Script: M09.csb (#18/152) | Prev: 云天河：真的有—— | Next: 韩菱纱：……！"
+  },
+  "D01464": {
+    "message": "Han Lingsha: ...!",
+    "description": "Script: M09.csb (#19/152) | Prev: 云天河：哇——！！ | Next: 柳梦璃：云公子，你受伤了？！"
+  },
+  "D01465": {
+    "message": "Liu Mengli: Yun, you're hurt?!",
+    "description": "Script: M09.csb (#20/152) | Prev: 韩菱纱：……！ | Next: 云天河：没、没有……只是全身麻了……不能动……你们小心……"
+  },
+  "D01466": {
+    "message": "Yun Tianhe: N-no... I'm just numb all over... can't move... be careful...",
+    "description": "Script: M09.csb (#21/152) | Prev: 柳梦璃：云公子，你受伤了？！ | Next: 韩菱纱：怪物偷袭！梦璃，你先看看天河的伤！我来对付这个怪物！"
+  },
+  "D01467": {
+    "message": "Han Lingsha: Monster ambush! Mengli, check Tianhe's injury first! I'll deal with this monster!",
+    "description": "Script: M09.csb (#22/152) | Prev: 云天河：没、没有……只是全身麻了……不能动……你们小心…… | Next: 韩菱纱：你是……？"
+  },
+  "D01468": {
+    "message": "Han Lingsha: You are...?",
+    "description": "Script: M09.csb (#23/152) | Prev: 韩菱纱：怪物偷袭！梦璃，你先看看天河的伤！我来对付这个怪物！ | Next: 韩菱纱：你……剑仙！谢谢，你又帮了我们一次！"
+  },
+  "D01469": {
+    "message": "Han Lingsha: You... Sword Immortal! Thank you, you've helped us once again!",
+    "description": "Script: M09.csb (#24/152) | Prev: 韩菱纱：你是……？ | Next: 柳梦璃：云公子，你好些了吗？"
+  },
+  "D01470": {
+    "message": "Liu Mengli: Yun, are you feeling better now?",
+    "description": "Script: M09.csb (#25/152) | Prev: 韩菱纱：你……剑仙！谢谢，你又帮了我们一次！ | Next: 云天河：呃……身上已经不麻了……"
+  },
+  "D01471": {
+    "message": "Yun Tianhe: Uh... My numbness is gone...",
+    "description": "Script: M09.csb (#26/152) | Prev: 柳梦璃：云公子，你好些了吗？ | Next: 柳梦璃：嗯，没事就好。"
+  },
+  "D01472": {
+    "message": "Liu Mengli: Mm, as long as you're okay.",
+    "description": "Script: M09.csb (#27/152) | Prev: 云天河：呃……身上已经不麻了…… | Next: 云天河：刚才怎么回事？突然打下那么厉害的雷？"
+  },
+  "D01473": {
+    "message": "Yun Tianhe: What happened just now? Such a powerful thunderbolt suddenly struck?",
+    "description": "Script: M09.csb (#28/152) | Prev: 柳梦璃：嗯，没事就好。 | Next: 韩菱纱：梦璃～这就是在巢湖岸边救过我和天河的剑仙，他的剑术很厉害呢！"
+  },
+  "D01474": {
+    "message": "Han Lingsha: Mengli~ This is the sword immortal who saved me and Tianhe by the Chao Lake shore. His sword skills are amazing!",
+    "description": "Script: M09.csb (#29/152) | Prev: 云天河：刚才怎么回事？突然打下那么厉害的雷？ | Next: 少年剑客：……"
+  },
+  "D01475": {
+    "message": "Young Swordsman: ...",
+    "description": "Script: M09.csb (#30/152) | Prev: 韩菱纱：梦璃～这就是在巢湖岸边救过我和天河的剑仙，他的剑术很厉害呢！ | Next: 少年剑客：你们为何在此？"
+  },
+  "D01476": {
+    "message": "Young Swordsman: Why are you here?",
+    "description": "Script: M09.csb (#31/152) | Prev: 少年剑客：…… | Next: 韩菱纱：我们正要上山寻仙访道。"
+  },
+  "D01477": {
+    "message": "Han Lingsha: We're just heading up the mountain to seek immortals and Taoism.",
+    "description": "Script: M09.csb (#32/152) | Prev: 少年剑客：你们为何在此？ | Next: 少年剑客：……原来如此，刚才不应该帮你们的。"
+  },
+  "D01478": {
+    "message": "Young Swordsman: ... I see. I shouldn't have helped you just now.",
+    "description": "Script: M09.csb (#33/152) | Prev: 韩菱纱：我们正要上山寻仙访道。 | Next: 韩菱纱：你……？！"
+  },
+  "D01479": {
+    "message": "Han Lingsha: You...?!",
+    "description": "Script: M09.csb (#34/152) | Prev: 少年剑客：……原来如此，刚才不应该帮你们的。 | Next: 少年剑客：姑娘莫要误会，若是来求仙，太一仙径只不过是小小试炼，须得凭自身之力通过。"
+  },
+  "D01480": {
+    "message": "Young Swordsman: Miss, don't misunderstand. If you seek immortality, the Taiyi Immortal Path is merely a small trial. You must pass through relying on your own strength.",
+    "description": "Script: M09.csb (#35/152) | Prev: 韩菱纱：你……？！ | Next: 韩菱纱：太一仙径？名字很好听，怎么这样凶险啊……"
+  },
+  "D01481": {
+    "message": "Han Lingsha: Taiyi Immortal Path? The name sounds nice, but why is it so dangerous...",
+    "description": "Script: M09.csb (#36/152) | Prev: 少年剑客：姑娘莫要误会，若是来求仙，太一仙径只不过是小小试炼，须得凭自身之力通过。 | Next: 韩菱纱：不如剑仙你好人做到底，就带我们上山吧～"
+  },
+  "D01482": {
+    "message": "Han Lingsha: How about Sword Immortal doing a good deed to the end, and taking us up the mountain~",
+    "description": "Script: M09.csb (#37/152) | Prev: 韩菱纱：太一仙径？名字很好听，怎么这样凶险啊…… | Next: 少年剑客：不可。"
+  },
+  "D01483": {
+    "message": "Young Swordsman: No.",
+    "description": "Script: M09.csb (#38/152) | Prev: 韩菱纱：不如剑仙你好人做到底，就带我们上山吧～ | Next: 韩菱纱：哎，等等！"
+  },
+  "D01484": {
+    "message": "Han Lingsha: Hey, wait!",
+    "description": "Script: M09.csb (#39/152) | Prev: 少年剑客：不可。 | Next: 韩菱纱：虽说要凭自身之力，可剑仙你刚才明明帮了我们，既然出手，就是打破规矩了，破例一次和破例两次又有什么分别呢"
+  },
+  "D01485": {
+    "message": "Han Lingsha: Although you said to rely on our own strength, Sword Immortal, you clearly helped us just now. Since you intervened, you've already broken the rules. What's the difference between making an exception once or twice? Am I right?",
+    "description": "Script: M09.csb (#40/152) | Prev: 韩菱纱：哎，等等！ | Next: 少年剑客：……不必多逞口舌之利。你们适才遇雷电也不知闪躲，毫无应变可言，若是没有修仙资质，就请回吧。"
+  },
+  "D01486": {
+    "message": "Young Swordsman: ... No need to argue with words. You just encountered lightning and didn't even try to dodge, showing no adaptability. If you lack the aptitude for cultivation, please leave.",
+    "description": "Script: M09.csb (#41/152) | Prev: 韩菱纱：虽说要凭自身之力，可剑仙你刚才明明帮了我们，既然出手，就是打破规矩了，破例一次和破例两次又有什么分别呢 | Next: 韩菱纱：什么？你！你少瞧不起人！"
+  },
+  "D01487": {
+    "message": "Han Lingsha: What? You! Don't look down on us!",
+    "description": "Script: M09.csb (#42/152) | Prev: 少年剑客：……不必多逞口舌之利。你们适才遇雷电也不知闪躲，毫无应变可言，若是没有修仙资质，就请回吧。 | Next: 少年剑客：我不过就事论事。"
+  },
+  "D01488": {
+    "message": "Young Swordsman: I'm merely stating the facts.",
+    "description": "Script: M09.csb (#43/152) | Prev: 韩菱纱：什么？你！你少瞧不起人！ | Next: 韩菱纱：不是吧？这家伙的性格这么讨人厌……"
+  },
+  "D01489": {
+    "message": "Han Lingsha: No way? This guy's personality is so annoying...",
+    "description": "Script: M09.csb (#44/152) | Prev: 少年剑客：我不过就事论事。 | Next: 云天河：他也没怎样，还帮了我们……"
+  },
+  "D01490": {
+    "message": "Yun Tianhe: He didn't do anything wrong, and even helped us...",
+    "description": "Script: M09.csb (#45/152) | Prev: 韩菱纱：不是吧？这家伙的性格这么讨人厌…… | Next: 韩菱纱：你啊，到底懂不懂人争一口气的道理！"
+  },
+  "D01491": {
+    "message": "Han Lingsha: You, do you even understand the importance of standing up for your own pride?",
+    "description": "Script: M09.csb (#46/152) | Prev: 云天河：他也没怎样，还帮了我们…… | Next: 韩菱纱：走！拼了命我们也要爬上山，让那个冰块脸刮目相看！"
+  },
+  "D01492": {
+    "message": "Han Lingsha: Let's go! We'll climb this mountain even if it tries to kill us, and make that ice-face look at us with new eyes!",
+    "description": "Script: M09.csb (#47/152) | Prev: 韩菱纱：你啊，到底懂不懂人争一口气的道理！ | Next: 柳梦璃：嗯……有些人就是面冷心热，他出手帮我们，应该也没有恶意，菱纱你就别气了。"
+  },
+  "D01493": {
+    "message": "Liu Mengli: Mm...Some people just have a cold face but a warm heart. He helped us, likely without ill intent, Lingsha, please don't be angry.",
+    "description": "Script: M09.csb (#48/152) | Prev: 韩菱纱：走！拼了命我们也要爬上山，让那个冰块脸刮目相看！ | Next: 韩菱纱：……其实，我也知道啊，他救了我们两次，是个好人，我只是不喜欢他那么说话……我们走吧。"
+  },
+  "D01494": {
+    "message": "Han Lingsha: ... Actually, I know too. He saved us twice; he's a good person. I just don't like the way he talks... Let's go.",
+    "description": "Script: M09.csb (#49/152) | Prev: 柳梦璃：嗯……有些人就是面冷心热，他出手帮我们，应该也没有恶意，菱纱你就别气了。 | Next: 韩菱纱：走了大半天，不要说什么修仙门派，连个人影都没看见……"
+  },
+  "D01495": {
+    "message": "Han Lingsha: We've walked for half a day-not a sign of any cultivation sect, not even a person in sight...",
+    "description": "Script: M09.csb (#50/152) | Prev: 韩菱纱：……其实，我也知道啊，他救了我们两次，是个好人，我只是不喜欢他那么说话……我们走吧。 | Next: 耿峰：此山是我开，此树是我栽！"
+  },
+  "D01496": {
+    "message": "Geng Feng: This mountain was opened by me, these trees were planted by me!",
+    "description": "Script: M09.csb (#51/152) | Prev: 韩菱纱：走了大半天，不要说什么修仙门派，连个人影都没看见…… | Next: 巴靖安：要从此路过，留下干粮来！"
+  },
+  "D01497": {
+    "message": "Ba Jing'an: To pass here, leave your rations behind!",
+    "description": "Script: M09.csb (#52/152) | Prev: 耿峰：此山是我开，此树是我栽！ | Next: 韩菱纱：哈，才说没人呢，马上就来了两个傻瓜。"
+  },
+  "D01498": {
+    "message": "Han Lingsha: Ha, just said no one was here, and two fools show up right away.",
+    "description": "Script: M09.csb (#53/152) | Prev: 巴靖安：要从此路过，留下干粮来！ | Next: 云天河：你们是谁？有事吗？"
+  },
+  "D01499": {
+    "message": "Yun Tianhe: Who are you? Need something?",
+    "description": "Script: M09.csb (#54/152) | Prev: 韩菱纱：哈，才说没人呢，马上就来了两个傻瓜。 | Next: 巴靖安：老大，怎么办？我们都已经讲这么白了……"
+  },
+  "D01500": {
+    "message": "Ba Jing'an: Boss, what do we do? We've already spoken so plainly...",
+    "description": "Script: M09.csb (#55/152) | Prev: 云天河：你们是谁？有事吗？ | Next: 耿峰：担心什么，他们只是在故作镇定罢了！"
+  },
+  "D01501": {
+    "message": "Geng Feng: What's there to worry about, they're just putting on a brave face!",
+    "description": "Script: M09.csb (#56/152) | Prev: 巴靖安：老大，怎么办？我们都已经讲这么白了…… | Next: 柳梦璃：仙山之中……怎会有匪徒？"
+  },
+  "D01502": {
+    "message": "Liu Mengli: In a mountain of immortals... how could there be bandits?",
+    "description": "Script: M09.csb (#57/152) | Prev: 耿峰：担心什么，他们只是在故作镇定罢了！ | Next: 耿峰：错！我们不是匪徒，而是江湖上人称“剑南双侠”的豪杰！"
+  },
+  "D01503": {
+    "message": "Geng Feng: Wrong! We are not bandits, but heroes known in the martial world as the 'Twin Heroes of Jiannan'!",
+    "description": "Script: M09.csb (#58/152) | Prev: 柳梦璃：仙山之中……怎会有匪徒？ | Next: 韩菱纱：贱男？双侠？……那，请问有何贵干？"
+  },
+  "D01504": {
+    "message": "Han Lingsha: Twin Heroes? ...Then, Twin Zeroes, what business do you have?",
+    "description": "Script: M09.csb (#59/152) | Prev: 耿峰：错！我们不是匪徒，而是江湖上人称“剑南双侠”的豪杰！ | Next: 巴靖安：刚才不是说过了吗？！哼，那我再说一次，听好！"
+  },
+  "D01505": {
+    "message": "Ba Jing'an: Didn't I just say it?! Hmph, then I'll say it again, listen well!",
+    "description": "Script: M09.csb (#60/152) | Prev: 韩菱纱：贱男？双侠？……那，请问有何贵干？ | Next: 云天河：为什么要把干粮给你们？"
+  },
+  "D01506": {
+    "message": "Yun Tianhe: Why should I give you the rations?",
+    "description": "Script: M09.csb (#61/152) | Prev: 巴靖安：刚才不是说过了吗？！哼，那我再说一次，听好！ | Next: 耿峰：蠢货！你没看我们手上拿着剑吗？！"
+  },
+  "D01507": {
+    "message": "Geng Feng: Fool! Can't you see we're holding swords?!",
+    "description": "Script: M09.csb (#62/152) | Prev: 云天河：为什么要把干粮给你们？ | Next: 巴靖安：对！拳头大的人有干粮吃，快拿来！"
+  },
+  "D01508": {
+    "message": "Ba Jing'an: Right! The one with the bigger fist gets the rations, hand them over!",
+    "description": "Script: M09.csb (#63/152) | Prev: 耿峰：蠢货！你没看我们手上拿着剑吗？！ | Next: 云天河：剑？可是我也有啊，还不止一把。"
+  },
+  "D01509": {
+    "message": "Yun Tianhe: Swords? But I have one too. More than one actually.",
+    "description": "Script: M09.csb (#64/152) | Prev: 巴靖安：对！拳头大的人有干粮吃，快拿来！ | Next: 云天河：还有拳头？我看你们拳头小得很，应该你们把干粮给我。"
+  },
+  "D01510": {
+    "message": "Yun Tianhe: And fists? I see your fists are tiny-you should give me your rations instead.",
+    "description": "Script: M09.csb (#65/152) | Prev: 云天河：剑？可是我也有啊，还不止一把。 | Next: 柳梦璃：噗～"
+  },
+  "D01511": {
+    "message": "Liu Mengli: Pfft~",
+    "description": "Script: M09.csb (#66/152) | Prev: 云天河：还有拳头？我看你们拳头小得很，应该你们把干粮给我。 | Next: 韩菱纱：哈哈，人说秀才遇到兵，有理说不清，今天是强盗遇到野人，一样有理说不清。"
+  },
+  "D01512": {
+    "message": "Han Lingsha: Haha, they say a scholar can't reason with a soldier. Today it's a robber meeting a barbarian-same story, no reasoning.",
+    "description": "Script: M09.csb (#67/152) | Prev: 柳梦璃：噗～ | Next: 巴靖安：老大，怎么办？打不？"
+  },
+  "D01513": {
+    "message": "Ba Jing'an: Boss, what do we do? Fight or not?",
+    "description": "Script: M09.csb (#68/152) | Prev: 韩菱纱：哈哈，人说秀才遇到兵，有理说不清，今天是强盗遇到野人，一样有理说不清。 | Next: 耿峰：咳咳……这个……"
+  },
+  "D01514": {
+    "message": "Geng Feng: Ahem... this...",
+    "description": "Script: M09.csb (#69/152) | Prev: 巴靖安：老大，怎么办？打不？ | Next: 巴靖安：老大，这小子身形剽悍呐，打不？"
+  },
+  "D01515": {
+    "message": "Ba Jing'an: Boss, this kid looks tough, should we fight?",
+    "description": "Script: M09.csb (#70/152) | Prev: 耿峰：咳咳……这个…… | Next: 耿峰：咳咳……那个……我看……"
+  },
+  "D01516": {
+    "message": "Geng Feng: Ahem... well... I think...",
+    "description": "Script: M09.csb (#71/152) | Prev: 巴靖安：老大，这小子身形剽悍呐，打不？ | Next: 巴靖安：莫非老大一眼就看出他是使双剑的好手？"
+  },
+  "D01517": {
+    "message": "Ba Jing'an: Could it be Boss saw at a glance he's skilled with twin swords?",
+    "description": "Script: M09.csb (#72/152) | Prev: 耿峰：咳咳……那个……我看…… | Next: 耿峰：啊？！对、对、对，是使双剑的好手，一流的剑客呀！"
+  },
+  "D01518": {
+    "message": "Geng Feng: Ah?! Right, right, right, a master of twin swords, a first-rate swordsman!",
+    "description": "Script: M09.csb (#73/152) | Prev: 巴靖安：莫非老大一眼就看出他是使双剑的好手？ | Next: 巴靖安：高！还是老大眼光高啊，那我们…………打不？"
+  },
+  "D01519": {
+    "message": "Ba Jing'an: High! Boss's judgment is as sharp as ever, so then we... do we fight or not?",
+    "description": "Script: M09.csb (#74/152) | Prev: 耿峰：啊？！对、对、对，是使双剑的好手，一流的剑客呀！ | Next: 耿峰：咳咳……这位少侠，既然都是使剑高手，我们英雄惜英雄，单剑惜双剑。这样吧，你继续吃你的干粮，我继续吃我的干"
+  },
+  "D01520": {
+    "message": "Geng Feng: Ahem... Young hero, since we're both sword masters, heroes admire heroes, a single-sword master admires a twin-sword master. How about this: you continue eating your rations, and I'll continue eating mine.",
+    "description": "Script: M09.csb (#75/152) | Prev: 巴靖安：高！还是老大眼光高啊，那我们…………打不？ | Next: 云天河：（听不懂……到底干粮要给谁？）"
+  },
+  "D01521": {
+    "message": "Yun Tianhe: (Don't understand... who exactly is getting dry rations?)",
+    "description": "Script: M09.csb (#76/152) | Prev: 耿峰：咳咳……这位少侠，既然都是使剑高手，我们英雄惜英雄，单剑惜双剑。这样吧，你继续吃你的干粮，我继续吃我的干 | Next: 耿峰：青山不改，绿水长流，就此别过！我们走！"
+  },
+  "D01522": {
+    "message": "Geng Feng: Green hills and blue waters remain; We shall part here! Let's go!",
+    "description": "Script: M09.csb (#77/152) | Prev: 云天河：（听不懂……到底干粮要给谁？） | Next: 巴靖安：是，老大！"
+  },
+  "D01523": {
+    "message": "Ba Jing'an: Yes, boss!",
+    "description": "Script: M09.csb (#78/152) | Prev: 耿峰：青山不改，绿水长流，就此别过！我们走！ | Next: 韩菱纱：慢～～着～～"
+  },
+  "D01524": {
+    "message": "Han Lingsha: Sloooow doooown~~",
+    "description": "Script: M09.csb (#79/152) | Prev: 巴靖安：是，老大！ | Next: 耿峰：你、你想怎样？"
+  },
+  "D01525": {
+    "message": "Geng Feng: You, what do you want?",
+    "description": "Script: M09.csb (#80/152) | Prev: 韩菱纱：慢～～着～～ | Next: 韩菱纱：不怎样，只是想问问这条路是不是能通到仙山顶上？"
+  },
+  "D01526": {
+    "message": "Han Lingsha: Nothing much. Just wanted to ask if this road leads to the top of the immortal mountain?",
+    "description": "Script: M09.csb (#81/152) | Prev: 耿峰：你、你想怎样？ | Next: 巴靖安：就算是，就凭你们几个也上不去！连我们“剑南双侠”都——"
+  },
+  "D01527": {
+    "message": "Ba Jing'an: Even if it is, you few won't be able to go up there! Even we, the 'Twin Heroes of Jiannan', couldn't-",
+    "description": "Script: M09.csb (#82/152) | Prev: 韩菱纱：不怎样，只是想问问这条路是不是能通到仙山顶上？ | Next: 耿峰：咳咳！！"
+  },
+  "D01528": {
+    "message": "Geng Feng: Cough cough!!",
+    "description": "Script: M09.csb (#83/152) | Prev: 巴靖安：就算是，就凭你们几个也上不去！连我们“剑南双侠”都—— | Next: 巴靖安：对啊，你问我就说，不是太没面子了！"
+  },
+  "D01529": {
+    "message": "Ba Jing'an: Right, if you ask, I'll tell, wouldn't that make me lose face?",
+    "description": "Script: M09.csb (#84/152) | Prev: 耿峰：咳咳！！ | Next: 少女：你们两个！又在欺负刚上山的人！"
+  },
+  "D01530": {
+    "message": "Young Girl: You two! Bullying newcomers to the mountain again!",
+    "description": "Script: M09.csb (#85/152) | Prev: 巴靖安：对啊，你问我就说，不是太没面子了！ | Next: 耿峰：石榴妹妹，你可别冤枉人，我和大巴也是好心，怕他们在山上迷了路，才来帮忙的。"
+  },
+  "D01531": {
+    "message": "Geng Feng: Sister Shiliu, don't wrong us. Daba and I meant well, afraid they'd get lost on the mountain, so we came to help.",
+    "description": "Script: M09.csb (#86/152) | Prev: 少女：你们两个！又在欺负刚上山的人！ | Next: 石榴：听你鬼扯！"
+  },
+  "D01532": {
+    "message": "Shiliu: Don't talk nonsense!",
+    "description": "Script: M09.csb (#87/152) | Prev: 耿峰：石榴妹妹，你可别冤枉人，我和大巴也是好心，怕他们在山上迷了路，才来帮忙的。 | Next: 耿峰：不信就算了，咱兄弟俩还要练剑，先走一步！"
+  },
+  "D01533": {
+    "message": "Geng Feng: Don't believe me then, my brother and I still need to practice swordsmanship, we're off!",
+    "description": "Script: M09.csb (#88/152) | Prev: 石榴：听你鬼扯！ | Next: 柳梦璃：这，究竟是……？"
+  },
+  "D01534": {
+    "message": "Liu Mengli: This, what exactly...?",
+    "description": "Script: M09.csb (#89/152) | Prev: 耿峰：不信就算了，咱兄弟俩还要练剑，先走一步！ | Next: 石榴：别理那两个混蛋！除了欺软怕硬，别的什么都不会！"
+  },
+  "D01535": {
+    "message": "Shiliu: Don't mind those two scoundrels! They only know how to bully the weak and fear the strong, nothing else!",
+    "description": "Script: M09.csb (#90/152) | Prev: 柳梦璃：这，究竟是……？ | Next: 云天河：他们干嘛要干粮？"
+  },
+  "D01536": {
+    "message": "Yun Tianhe: Why do they need rations?",
+    "description": "Script: M09.csb (#91/152) | Prev: 石榴：别理那两个混蛋！除了欺软怕硬，别的什么都不会！ | Next: 石榴：那个啊～当然拿来吃了！"
+  },
+  "D01537": {
+    "message": "Shiliu: That? Of course it's for eating!",
+    "description": "Script: M09.csb (#92/152) | Prev: 云天河：他们干嘛要干粮？ | Next: 石榴：其实我们都是来求仙问道的，可惜通不过试炼，又不甘心就此离开，所以在山腰结庐，苦修武功，想要再去闯关。"
+  },
+  "D01538": {
+    "message": "Shiliu: Actually, we all came here seeking immortality and enlightenment. Unfortunately, we failed the trials, but unwilling to just leave, we built huts on the mountainside to train hard, hoping to challenge again.",
+    "description": "Script: M09.csb (#93/152) | Prev: 石榴：那个啊～当然拿来吃了！ | Next: 石榴：虽然山上偶尔也会送些东西下来，但这儿毕竟很清苦，那两个没骨气的东西就想了个馊主意，专打劫你们这种刚上山的"
+  },
+  "D01539": {
+    "message": "Shiliu: Although things are occasionally sent down from the mountain, this place is still quite harsh. Those two spineless fellows came up with a stupid idea-specializing in robbing people like you who've just come up the mountain.",
+    "description": "Script: M09.csb (#94/152) | Prev: 石榴：其实我们都是来求仙问道的，可惜通不过试炼，又不甘心就此离开，所以在山腰结庐，苦修武功，想要再去闯关。 | Next: 韩菱纱：你说的山上，是指那个修仙门派吗？"
+  },
+  "D01540": {
+    "message": "Han Lingsha: The mountain you mentioned, is it that immortal cultivation sect?",
+    "description": "Script: M09.csb (#95/152) | Prev: 石榴：虽然山上偶尔也会送些东西下来，但这儿毕竟很清苦，那两个没骨气的东西就想了个馊主意，专打劫你们这种刚上山的 | Next: 石榴：是啊，据说昆仑山中一共有八个修仙门派，在播仙镇附近的这个最大最强，叫作“琼华派”，供奉着九天玄女。"
+  },
+  "D01541": {
+    "message": "Shiliu: Yes, it's said there are eight immortal cultivation sects in the Kunlun Mountains. The largest and strongest one near Boxian Town is called the 'Qionghua Sect', which venerates the Ninth Heaven Xuannv.",
+    "description": "Script: M09.csb (#96/152) | Prev: 韩菱纱：你说的山上，是指那个修仙门派吗？ | Next: 石榴：这一派讲究“人剑合一”的修行之法，收取门徒极是严格，可以说是百里，不，千里挑一！"
+  },
+  "D01542": {
+    "message": "Shiliu: This sect emphasizes the cultivation method of 'unity of man and sword', selecting disciples extremely strictly-one in a hundred, no, one in a thousand!",
+    "description": "Script: M09.csb (#97/152) | Prev: 石榴：是啊，据说昆仑山中一共有八个修仙门派，在播仙镇附近的这个最大最强，叫作“琼华派”，供奉着九天玄女。 | Next: 云天河：有这么难？那你和我们一起上山吧，人多不怕闯不过去！"
+  },
+  "D01543": {
+    "message": "Yun Tianhe: That hard? Then come up the mountain with us! With more people, we're bound to get through!",
+    "description": "Script: M09.csb (#98/152) | Prev: 石榴：这一派讲究“人剑合一”的修行之法，收取门徒极是严格，可以说是百里，不，千里挑一！ | Next: 石榴：多谢，但是我不能入门并非因为走不过太一仙径，这儿不少人都和我一样……"
+  },
+  "D01544": {
+    "message": "Shiliu: Thank you, but my inability to join isn't because I can't pass the Taiyi Immortal Path. Many people here are like me...",
+    "description": "Script: M09.csb (#99/152) | Prev: 云天河：有这么难？那你和我们一起上山吧，人多不怕闯不过去！ | Next: 柳梦璃：那你能不能告诉我们——"
+  },
+  "D01545": {
+    "message": "Liu Mengli: Then could you tell us-",
+    "description": "Script: M09.csb (#100/152) | Prev: 石榴：多谢，但是我不能入门并非因为走不过太一仙径，这儿不少人都和我一样…… | Next: 石榴：对不起……我知道你想问什么，可往后的试炼我连一点点都不能透露，要是让人知道了，我会立刻被送下山去。"
+  },
+  "D01546": {
+    "message": "Shiliu: I'm sorry... I know what you want to ask, but I can't reveal even a little about the trials ahead. If anyone found out, I'd be sent down the mountain immediately.",
+    "description": "Script: M09.csb (#101/152) | Prev: 柳梦璃：那你能不能告诉我们—— | Next: 柳梦璃：抱歉，让你为难了……"
+  },
+  "D01547": {
+    "message": "Liu Mengli: Sorry for putting you in a difficult position...",
+    "description": "Script: M09.csb (#102/152) | Prev: 石榴：对不起……我知道你想问什么，可往后的试炼我连一点点都不能透露，要是让人知道了，我会立刻被送下山去。 | Next: 石榴：没关系，但愿你们都能如愿以偿～"
+  },
+  "D01548": {
+    "message": "Shiliu: It's fine, I just hope you all get your wishes fulfilled~",
+    "description": "Script: M09.csb (#103/152) | Prev: 柳梦璃：抱歉，让你为难了…… | Next: 石榴：累了的话，可以在前面稍微歇息一下。"
+  },
+  "D01549": {
+    "message": "Shiliu: If you're tired, you can rest a bit up ahead.",
+    "description": "Script: M09.csb (#104/152) | Prev: 石榴：没关系，但愿你们都能如愿以偿～ | Next: 韩菱纱：谢谢！"
+  },
+  "D01550": {
+    "message": "Han Lingsha: Thanks!",
+    "description": "Script: M09.csb (#105/152) | Prev: 石榴：累了的话，可以在前面稍微歇息一下。 | Next: 韩菱纱：听她这么一说，我更是想快点上山看看！"
+  },
+  "D01551": {
+    "message": "Han Lingsha: Hearing her say that makes me want to go up the mountain even sooner!",
+    "description": "Script: M09.csb (#106/152) | Prev: 韩菱纱：谢谢！ | Next: 韩菱纱：天河！"
+  },
+  "D01552": {
+    "message": "Han Lingsha: Tianhe!",
+    "description": "Script: M09.csb (#107/152) | Prev: 韩菱纱：听她这么一说，我更是想快点上山看看！ | Next: 云天河：啊？"
+  },
+  "D01553": {
+    "message": "Yun Tianhe: Huh?",
+    "description": "Script: M09.csb (#108/152) | Prev: 韩菱纱：天河！ | Next: 韩菱纱：青山不改、绿水长流！我们走！嘻嘻～"
+  },
+  "D01554": {
+    "message": "Han Lingsha: Green hills and blue waters remain like ever! Let's go! Hehe~",
+    "description": "Script: M09.csb (#109/152) | Prev: 云天河：啊？ | Next: 云天河：是……"
+  },
+  "D01555": {
+    "message": "Yun Tianhe: Yes...",
+    "description": "Script: M09.csb (#110/152) | Prev: 韩菱纱：青山不改、绿水长流！我们走！嘻嘻～ | Next: 云天河：咦？那是什么？"
+  },
+  "D01556": {
+    "message": "Yun Tianhe: Huh? What's that?",
+    "description": "Script: M09.csb (#111/152) | Prev: 云天河：是…… | Next: 云天河：住手！"
+  },
+  "D01557": {
+    "message": "Yun Tianhe: Stop!",
+    "description": "Script: M09.csb (#112/152) | Prev: 云天河：咦？那是什么？ | Next: 路怪甲：……？！"
+  },
+  "D01558": {
+    "message": "Road Monster: ...?!",
+    "description": "Script: M09.csb (#113/152) | Prev: 云天河：住手！ | Next: 云天河：这猎物是我的！"
+  },
+  "D01559": {
+    "message": "Yun Tianhe: This prey is mine!",
+    "description": "Script: M09.csb (#114/152) | Prev: 路怪甲：……？！ | Next: 云天河：此山是我开，此树是我栽！要……嗯？"
+  },
+  "D01560": {
+    "message": "Yun Tianhe: This mountain I opened, these trees I planted! To... huh?",
+    "description": "Script: M09.csb (#115/152) | Prev: 云天河：这猎物是我的！ | Next: 云天河：后面忘了怎说了……反正这只看上去嫩嫩的会飞小猪我要了！"
+  },
+  "D01561": {
+    "message": "Yun Tianhe: Forgot what comes next... anyway, this tender-looking flying piglet is mine!",
+    "description": "Script: M09.csb (#116/152) | Prev: 云天河：此山是我开，此树是我栽！要……嗯？ | Next: 路怪甲：咕呱～！！"
+  },
+  "D01562": {
+    "message": "Road Monster: Gwaa~!!",
+    "description": "Script: M09.csb (#117/152) | Prev: 云天河：后面忘了怎说了……反正这只看上去嫩嫩的会飞小猪我要了！ | Next: 云天河：啊？！想打架？我不怕你！"
+  },
+  "D01563": {
+    "message": "Yun Tianhe: Huh?! Want to fight? I'm not afraid of you!",
+    "description": "Script: M09.csb (#118/152) | Prev: 路怪甲：咕呱～！！ | Next: 云天河：实在太弱了，连个肉渣都没剩下……"
+  },
+  "D01564": {
+    "message": "Yun Tianhe: They're really too weak, not even a scrap of meat left...",
+    "description": "Script: M09.csb (#119/152) | Prev: 云天河：啊？！想打架？我不怕你！ | Next: 云天河：（看样子皮也很薄，应该不用剥皮，直接烤了算了……）"
+  },
+  "D01565": {
+    "message": "Yun Tianhe: (Looks like the skin is thin too-probably don't need to peel it, just roast it...)",
+    "description": "Script: M09.csb (#120/152) | Prev: 云天河：实在太弱了，连个肉渣都没剩下…… | Next: 天河：（奇怪……这只猪不逃走？跟其他的不太一样……）"
+  },
+  "D01566": {
+    "message": "Tianhe: (Strange... This pig isn't running away? It's different from the others...)",
+    "description": "Script: M09.csb (#121/152) | Prev: 云天河：（看样子皮也很薄，应该不用剥皮，直接烤了算了……） | Next: 云天河：（怎么给我一种感觉……唔，长得很有勇气的样子……）"
+  },
+  "D01567": {
+    "message": "Yun Tianhe: (Why do I get the feeling... Hmm, he looks... so brave...)",
+    "description": "Script: M09.csb (#122/152) | Prev: 天河：（奇怪……这只猪不逃走？跟其他的不太一样……） | Next: 云天河：（………………难得见到这么勇敢的猪，居然不怕我，了不起！）"
+  },
+  "D01568": {
+    "message": "Yun Tianhe: (.................. Rare to see such a brave pig, not afraid of me at all. Impressive!)",
+    "description": "Script: M09.csb (#123/152) | Prev: 云天河：（怎么给我一种感觉……唔，长得很有勇气的样子……） | Next: 云天河：唔，算了，今天就先放过你吧，以后再来找你，哈哈，记得多吃点，把自己养肥一点～"
+  },
+  "D01569": {
+    "message": "Yun Tianhe: Hmm, forget it, I'll let you off today. I'll come back for you later, haha. Remember to eat more, get nice and plump~",
+    "description": "Script: M09.csb (#124/152) | Prev: 云天河：（………………难得见到这么勇敢的猪，居然不怕我，了不起！） | Next: 云天河：再见了，勇气猪～"
+  },
+  "D01570": {
+    "message": "Yun Tianhe: Farewell, brave pig~",
+    "description": "Script: M09.csb (#125/152) | Prev: 云天河：唔，算了，今天就先放过你吧，以后再来找你，哈哈，记得多吃点，把自己养肥一点～ | Next: 云天河：你干嘛一直跟着我？"
+  },
+  "D01571": {
+    "message": "Yun Tianhe: Why do you keep following me?",
+    "description": "Script: M09.csb (#126/152) | Prev: 云天河：再见了，勇气猪～ | Next: 云天河：……说什么？不懂……"
+  },
+  "D01572": {
+    "message": "Yun Tianhe: ... Saying what? Don't get it...",
+    "description": "Script: M09.csb (#127/152) | Prev: 云天河：你干嘛一直跟着我？ | Next: 云天河：难道你觉得自己够肥了？不会吧？好歹吃到身体比头大吧？"
+  },
+  "D01573": {
+    "message": "Yun Tianhe: Do you think you're fat enough already? No way? At least get your torso bigger than your head!",
+    "description": "Script: M09.csb (#128/152) | Prev: 云天河：……说什么？不懂…… | Next: 云天河：啥意思？……你要跟着我？"
+  },
+  "D01574": {
+    "message": "Yun Tianhe: What do you mean? ... you want to follow me?",
+    "description": "Script: M09.csb (#129/152) | Prev: 云天河：难道你觉得自己够肥了？不会吧？好歹吃到身体比头大吧？ | Next: 云天河：哈哈，真的吗？这可是你自己送上门来的！"
+  },
+  "D01575": {
+    "message": "Yun Tianhe: Haha, really? You brought this upon yourself!",
+    "description": "Script: M09.csb (#130/152) | Prev: 云天河：啥意思？……你要跟着我？ | Next: 云天河：（太好了～～～这样下次烤肉的时候就可以……哈哈、哈哈哈……）"
+  },
+  "D01576": {
+    "message": "Yun Tianhe: (Great! Next time I roast meat, I can... Haha, hahaha...)",
+    "description": "Script: M09.csb (#131/152) | Prev: 云天河：哈哈，真的吗？这可是你自己送上门来的！ | Next: 云天河：（要是紫英师叔问起来，也不关我的事，是这只勇气猪自己要跟来的～）"
+  },
+  "D01577": {
+    "message": "Yun Tianhe: (If Martial Uncle Ziying asks, it's not my fault, it's this brave pig that insisted on following~)",
+    "description": "Script: M09.csb (#132/152) | Prev: 云天河：（太好了～～～这样下次烤肉的时候就可以……哈哈、哈哈哈……） | Next: 云天河：走吧，勇气！"
+  },
+  "D01578": {
+    "message": "Yun Tianhe: Let's go, Brave!",
+    "description": "Script: M09.csb (#133/152) | Prev: 云天河：（要是紫英师叔问起来，也不关我的事，是这只勇气猪自己要跟来的～） | Next: 云天河：哈哈，第一次有食物跟着我跑，不是我追着食物跑，实在太高兴啦！"
+  },
+  "D01579": {
+    "message": "Yun Tianhe: Haha, it's the first time food has chased after me, not me chasing food! I'm so happy!",
+    "description": "Script: M09.csb (#134/152) | Prev: 云天河：走吧，勇气！ | Next: 阿吉达：太一仙径的路实在太难走！我走了十几天，包袱里的大饼都快吃完了，才刚走到这里！留在这里的大叔看起来都比我"
+  },
+  "D01580": {
+    "message": "Ajida: The Taiyi Immortal Path is just too hard! I've been walking for over ten days, and the flatbread in my pack is almost gone, and I've only just reached this point! The uncles staying here all seem more capable than me, but they say the road ahead is even tougher!",
+    "description": "Script: M09.csb (#135/152) | Prev: 云天河：哈哈，第一次有食物跟着我跑，不是我追着食物跑，实在太高兴啦！ | Next: 阿吉达：……看来我是无缘见到山上的天神了……可是下山的路我也不记得，只能先在这里住一阵再说……"
+  },
+  "D01581": {
+    "message": "Ajida: ...It seems I'm not fated to see the celestials on the mountain... But I don't remember the way down either, so I'll have to stay here for a while first...",
+    "description": "Script: M09.csb (#136/152) | Prev: 阿吉达：太一仙径的路实在太难走！我走了十几天，包袱里的大饼都快吃完了，才刚走到这里！留在这里的大叔看起来都比我 | Next: 阿吉达：天神的使者告诉我们，山上出了大事，这里不能继续住下去了，让我们尽快下山！"
+  },
+  "D01582": {
+    "message": "Ajida: The messenger of the celestials told us a major incident has occurred on the mountain, we can't continue living here, we must descend the mountain quickly!",
+    "description": "Script: M09.csb (#137/152) | Prev: 阿吉达：……看来我是无缘见到山上的天神了……可是下山的路我也不记得，只能先在这里住一阵再说…… | Next: 萧秋语：昆仑仙山果然不同凡响，山下播仙镇一派绿洲景象，山道上四时景观又各不相同，即使琼华派不收我入门，我这一趟"
+  },
+  "D01583": {
+    "message": "Xiao Qiuyu: The Kunlun Immortal Mountain truly lives up to its reputation. At its foot, Boxian Town presents an oasis scene, while the mountain paths showcase different seasonal landscapes. Even if Qionghua Sect doesn't accept me as a disciple, this journey to the Western Regions won't have been in vain.",
+    "description": "Script: M09.csb (#138/152) | Prev: 阿吉达：天神的使者告诉我们，山上出了大事，这里不能继续住下去了，让我们尽快下山！ | Next: 萧秋语：据说太一仙径分别有紫微道、白灏道、玄寂道，乃是含有通神之意。"
+  },
+  "D01584": {
+    "message": "Xiao Qiuyu: It's said that the Taiyi Immortal Path has three sections: Ziwei Path, Baihao Path, and Xuanji Path, each containing divine meaning.",
+    "description": "Script: M09.csb (#139/152) | Prev: 萧秋语：昆仑仙山果然不同凡响，山下播仙镇一派绿洲景象，山道上四时景观又各不相同，即使琼华派不收我入门，我这一趟 | Next: 萧秋语：仙家讲求缘分，看来你们几个才是和琼华派有缘的人，却不知道我的仙缘又在哪里呢？"
+  },
+  "D01585": {
+    "message": "Xiao Qiuyu: The immortals believe in fate. It seems you few are the ones destined for the Qionghua Sect. I wonder where my own immortal fate lies?",
+    "description": "Script: M09.csb (#140/152) | Prev: 萧秋语：据说太一仙径分别有紫微道、白灏道、玄寂道，乃是含有通神之意。 | Next: 邓一浩：谢大哥，你功夫高，能不能告诉我，再往上的山路到底好走不好走？"
+  },
+  "D01586": {
+    "message": "Deng Yihao: Brother Xie, you're highly skilled. Can you tell me if the mountain path ahead is easy to traverse?",
+    "description": "Script: M09.csb (#141/152) | Prev: 萧秋语：仙家讲求缘分，看来你们几个才是和琼华派有缘的人，却不知道我的仙缘又在哪里呢？ | Next: 谢见星：再往上啊，冷得要命，河水都结冰了……"
+  },
+  "D01587": {
+    "message": "Xie Jianxing: Further up, it's freezing cold, the rivers are all frozen...",
+    "description": "Script: M09.csb (#142/152) | Prev: 邓一浩：谢大哥，你功夫高，能不能告诉我，再往上的山路到底好走不好走？ | Next: 邓一浩：这么说来，我们两人多穿点，还是能上山求仙？"
+  },
+  "D01588": {
+    "message": "Deng Yihao: So you're saying if we bundle up, we can still go up the mountain to seek the immortals?",
+    "description": "Script: M09.csb (#143/152) | Prev: 谢见星：再往上啊，冷得要命，河水都结冰了…… | Next: 谢见星：其实我已经上过山了，只是琼华派不肯收我，我才刚入山门，就被站在门口的弟子请出来了。"
+  },
+  "D01589": {
+    "message": "Xie Jianxing: Actually, I've already been up the mountain, but the Qionghua Sect wouldn't accept me. I had just entered the Sect Gate when a disciple standing at the entrance asked me to leave.",
+    "description": "Script: M09.csb (#144/152) | Prev: 邓一浩：这么说来，我们两人多穿点，还是能上山求仙？ | Next: 邓一浩：我是千里迢迢从京城来昆仑求仙的，希望仙人一定要收我入门，不然我在家中立下重誓，回去岂不是脸都丢光了？…"
+  },
+  "D01590": {
+    "message": "Deng Yihao: I traveled all the way from the capital to Kunlun seeking immortality. I hope the immortals accept me; otherwise, I made a solemn vow at home-I'd lose all face returning...",
+    "description": "Script: M09.csb (#145/152) | Prev: 谢见星：其实我已经上过山了，只是琼华派不肯收我，我才刚入山门，就被站在门口的弟子请出来了。 | Next: 邓一浩：之前有琼华派的剑仙来过，我还以为他们要改变主意收我入门，没想到是来让我们速速下山的……"
+  },
+  "D01591": {
+    "message": "Deng Yihao: Before, sword immortals from Qionghua Sect came. I thought they had changed their minds and would accept me as a disciple, but they just told us to leave the mountain quickly...",
+    "description": "Script: M09.csb (#146/152) | Prev: 邓一浩：我是千里迢迢从京城来昆仑求仙的，希望仙人一定要收我入门，不然我在家中立下重誓，回去岂不是脸都丢光了？… | Next: 谢见星：除了昆仑之外，蜀山也是赫赫有名的修仙之地，不过我仰慕琼华派炼剑之法，所以宁可跑这么远来西域！"
+  },
+  "D01592": {
+    "message": "Xie Jianxing: Besides Kunlun, Mount Shu is also a famous cultivation site. But I admire Qionghua Sect's sword-forging methods, so I'd rather travel this far to the Western Regions!",
+    "description": "Script: M09.csb (#147/152) | Prev: 邓一浩：之前有琼华派的剑仙来过，我还以为他们要改变主意收我入门，没想到是来让我们速速下山的…… | Next: 谢见星：邓兄算不上习武之人，能来到半山腰已经很不容易，我看还是不要强求了……"
+  },
+  "D01593": {
+    "message": "Xie Jianxing: Brother Deng isn't really a martial artist; making it halfway up the mountain is already quite an effort. I think we shouldn't push it...",
+    "description": "Script: M09.csb (#148/152) | Prev: 谢见星：除了昆仑之外，蜀山也是赫赫有名的修仙之地，不过我仰慕琼华派炼剑之法，所以宁可跑这么远来西域！ | Next: 谢见星：什么？我上山时琼华派的人明明跟我说他们不收弟子的呀！你比我晚上山，他们凭什么收你不收我？"
+  },
+  "D01594": {
+    "message": "Xie Jianxing: What? When I went up the mountain, the Qionghua Sect people clearly told me they weren't accepting disciples! You went up later than me-why would they accept you and not me?",
+    "description": "Script: M09.csb (#149/152) | Prev: 谢见星：邓兄算不上习武之人，能来到半山腰已经很不容易，我看还是不要强求了…… | Next: 石榴：你们几个一路小心～我相信只要有决心，一定能入琼华派门下的！"
+  },
+  "D01595": {
+    "message": "Shiliu: Be careful on your journey~ I believe with determination, you can surely join the Qionghua Sect!",
+    "description": "Script: M09.csb (#150/152) | Prev: 谢见星：什么？我上山时琼华派的人明明跟我说他们不收弟子的呀！你比我晚上山，他们凭什么收你不收我？ | Next: 石榴：呀！恭喜你们，看来已经被收入剑仙门下了！……只可惜……我似乎是没有这里的仙缘，剑仙说近日将有大事发生，遣"
+  },
+  "D01596": {
+    "message": "Shiliu: Ah! Congratulations! It seems you've been accepted into the sword immortals' sect!... It's just a pity... I seem to lack the fate here. The sword immortals said a major event is imminent and sent us down the mountain quickly...",
+    "description": "Script: M09.csb (#151/152) | Prev: 石榴：你们几个一路小心～我相信只要有决心，一定能入琼华派门下的！ | Next: 沙依木：天神保佑！我终于来到了半山腰……可是为什么又马上就让我下山呢……好累……"
+  },
+  "D01597": {
+    "message": "Sayim: Celestials bless! I finally reached the mountainside... But why must I go back down immediately... So tired...",
+    "description": "Script: M09.csb (#152/152) | Prev: 石榴：呀！恭喜你们，看来已经被收入剑仙门下了！……只可惜……我似乎是没有这里的仙缘，剑仙说近日将有大事发生，遣"
+  }
+}

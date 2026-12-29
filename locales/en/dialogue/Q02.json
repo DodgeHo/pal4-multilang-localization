@@ -1,0 +1,1066 @@
+{
+  "D03589": {
+    "message": "Yun Tianhe: It's better not to go in.",
+    "description": "Script: Q02.csb (#1/266) | Next: 1.去紫云架"
+  },
+  "D03590": {
+    "message": "1. Go to Violet Ledge",
+    "description": "Script: Q02.csb (#2/266) | Prev: 云天河：还是不要进去为好。 | Next: 2.御剑飞行"
+  },
+  "D03591": {
+    "message": "2. Sword Flight",
+    "description": "Script: Q02.csb (#3/266) | Prev: 1.去紫云架 | Next: 3.什么都不做"
+  },
+  "D03592": {
+    "message": "3. Do Nothing",
+    "description": "Script: Q02.csb (#4/266) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去紫云架</colo"
+  },
+  "D03593": {
+    "message": "Proceed to?",
+    "description": "Script: Q02.csb (#5/266) | Prev: 3.什么都不做 | Next: 1.去巢湖 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D03594": {
+    "message": "1. Go to Chao Lake",
+    "description": "Script: Q02.csb (#6/266) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去紫云架</colo | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去巢湖</colou"
+  },
+  "D03595": {
+    "message": "Proceed to?",
+    "description": "Script: Q02.csb (#7/266) | Prev: 1.去巢湖 | Next: 云天河：这边是仓库，就不要进去了吧。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D03596": {
+    "message": "Yun Tianhe: This side is the warehouse, better not go in.",
+    "description": "Script: Q02.csb (#8/266) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去巢湖</colou | Next: 云天河：哇～～～～～～人好多！这么多人！"
+  },
+  "D03597": {
+    "message": "Yun Tianhe: Wow~~~~~~ so many people! So many!",
+    "description": "Script: Q02.csb (#9/266) | Prev: 云天河：这边是仓库，就不要进去了吧。 | Next: 男孩：王大哥跳舞跳得真好！"
+  },
+  "D03598": {
+    "message": "Boy: Brother Wang dances so well!",
+    "description": "Script: Q02.csb (#10/266) | Prev: 云天河：哇～～～～～～人好多！这么多人！ | Next: 青年：什么跳舞……小孩子不懂别乱讲，王大哥这是扮钟馗打鬼，等下还得去祠堂前的戏台上。"
+  },
+  "D03599": {
+    "message": "Youth: What dancing... children shouldn't speak nonsense if they don't understand. Brother Wang is playing Zhong Kui to beat the ghosts; later he still has to go to the stage in front of the ancestral hall.",
+    "description": "Script: Q02.csb (#11/266) | Prev: 男孩：王大哥跳舞跳得真好！ | Next: 韩菱纱：大惊小怪，没见过人多啊……"
+  },
+  "D03600": {
+    "message": "Han Lingsha: Making a fuss, never seen so many people before...",
+    "description": "Script: Q02.csb (#12/266) | Prev: 青年：什么跳舞……小孩子不懂别乱讲，王大哥这是扮钟馗打鬼，等下还得去祠堂前的戏台上。 | Next: 云天河：是、是没见过啊，人原来这么多啊……"
+  },
+  "D03601": {
+    "message": "Yun Tianhe: Y-yes, I've never seen so many people before...",
+    "description": "Script: Q02.csb (#13/266) | Prev: 韩菱纱：大惊小怪，没见过人多啊…… | Next: 韩菱纱：唉……"
+  },
+  "D03602": {
+    "message": "Han Lingsha: Sigh...",
+    "description": "Script: Q02.csb (#14/266) | Prev: 云天河：是、是没见过啊，人原来这么多啊…… | Next: 韩菱纱：土包子别东张西望，小心招来麻烦～"
+  },
+  "D03603": {
+    "message": "Han Lingsha: Country bumpkin, don't gawk around, you might attract trouble~",
+    "description": "Script: Q02.csb (#15/266) | Prev: 韩菱纱：唉…… | Next: 云天河：快看！中间那个！那个穿红衣的，是他们的大王？……啊，他们走了，往另一个方向去了……"
+  },
+  "D03604": {
+    "message": "Yun Tianhe: Look! The one in the middle! The one in red-is that their king? ...Ah, they're leaving, heading in another direction...",
+    "description": "Script: Q02.csb (#16/266) | Prev: 韩菱纱：土包子别东张西望，小心招来麻烦～ | Next: 韩菱纱：（……根本没在听我说话……）"
+  },
+  "D03605": {
+    "message": "Han Lingsha: (...He's not listening to me at all...)",
+    "description": "Script: Q02.csb (#17/266) | Prev: 云天河：快看！中间那个！那个穿红衣的，是他们的大王？……啊，他们走了，往另一个方向去了…… | Next: 韩菱纱：什么大王小鬼？又在说傻话？"
+  },
+  "D03606": {
+    "message": "Han Lingsha: What king or little ghost? Talking nonsense again?",
+    "description": "Script: Q02.csb (#18/266) | Prev: 韩菱纱：（……根本没在听我说话……） | Next: 云天河：呵呵，原来你不懂啊？猴群里的猴子都会跟着最厉害的猴王。那个红衣服的要不是老大，干嘛一堆人围着他？"
+  },
+  "D03607": {
+    "message": "Yun Tianhe: Hehe, so you don't understand? In a monkey troop, all the monkeys follow the strongest monkey king. If that guy in red isn't the boss, why would a bunch of people surround him?",
+    "description": "Script: Q02.csb (#19/266) | Prev: 韩菱纱：什么大王小鬼？又在说傻话？ | Next: 韩菱纱：傻瓜，我看你干脆去当猴子算了！"
+  },
+  "D03608": {
+    "message": "Han Lingsha: Fool, I think you might as well go be a monkey!",
+    "description": "Script: Q02.csb (#20/266) | Prev: 云天河：呵呵，原来你不懂啊？猴群里的猴子都会跟着最厉害的猴王。那个红衣服的要不是老大，干嘛一堆人围着他？ | Next: 韩菱纱：你记住了，山下和山上不一样，不是只比谁的拳头硬，凡事都要讲个规矩，就像老百姓要听当官的，当官的要听皇帝"
+  },
+  "D03609": {
+    "message": "Han Lingsha: Remember, it's different down the mountain than up. It's not just about who has the hardest fists. Everything has its rules, just like commoners obey officials, and officials obey the emperor.",
+    "description": "Script: Q02.csb (#21/266) | Prev: 韩菱纱：傻瓜，我看你干脆去当猴子算了！ | Next: 云天河：那个叫“黄弟”的，很厉害吗？剑法如何？"
+  },
+  "D03610": {
+    "message": "Yun Tianhe: Is that 'The Emperor' guy really powerful? How's his swordsmanship?",
+    "description": "Script: Q02.csb (#22/266) | Prev: 韩菱纱：你记住了，山下和山上不一样，不是只比谁的拳头硬，凡事都要讲个规矩，就像老百姓要听当官的，当官的要听皇帝 | Next: 韩菱纱：我又没见过皇帝，哪知道他会不会使剑啊。反正他权力很大，只要一声令下，成千上万的人都得掉脑袋。"
+  },
+  "D03611": {
+    "message": "Han Lingsha: I've never met the emperor, how would I know if he wields a sword? His power is immense-one order and thousands lose heads.",
+    "description": "Script: Q02.csb (#23/266) | Prev: 云天河：那个叫“黄弟”的，很厉害吗？剑法如何？ | Next: 云天河：这么厉害？那不是已经到了爹说的以气御剑的境界？"
+  },
+  "D03612": {
+    "message": "Yun Tianhe: That powerful? Has he reached the level controlling Sword with Qi that Father mentioned?",
+    "description": "Script: Q02.csb (#24/266) | Prev: 韩菱纱：我又没见过皇帝，哪知道他会不会使剑啊。反正他权力很大，只要一声令下，成千上万的人都得掉脑袋。 | Next: 韩菱纱：哎呀～根本不是一回事嘛。"
+  },
+  "D03613": {
+    "message": "Han Lingsha: Oh dear~ That's not the same thing at all.",
+    "description": "Script: Q02.csb (#25/266) | Prev: 云天河：这么厉害？那不是已经到了爹说的以气御剑的境界？ | Next: 韩菱纱：少问一些有的没的，天色不早了，我们先找个地方歇息，然后商量接下来要去哪里。"
+  },
+  "D03614": {
+    "message": "Han Lingsha: Stop asking pointless questions. It's getting late; let's find a place to rest first, then discuss where to go next.",
+    "description": "Script: Q02.csb (#26/266) | Prev: 韩菱纱：哎呀～根本不是一回事嘛。 | Next: 云天河：找地方？不用找啦，这儿这么多房子，我随便睡哪都行。"
+  },
+  "D03615": {
+    "message": "Yun Tianhe: Find a place? No need to look, there are so many houses here, I can sleep anywhere.",
+    "description": "Script: Q02.csb (#27/266) | Prev: 韩菱纱：少问一些有的没的，天色不早了，我们先找个地方歇息，然后商量接下来要去哪里。 | Next: 韩菱纱：天呐～～傻瓜傻瓜大傻瓜！"
+  },
+  "D03616": {
+    "message": "Han Lingsha: Heavens~~ Fool, fool, big fool!",
+    "description": "Script: Q02.csb (#28/266) | Prev: 云天河：找地方？不用找啦，这儿这么多房子，我随便睡哪都行。 | Next: 韩菱纱：房子再多也是别人的，主人不同意你就进去住，是想做强盗啊？"
+  },
+  "D03617": {
+    "message": "Han Lingsha: No matter how many houses there are, they belong to others. Moving in without the owner's permission, are you trying to be a robber?",
+    "description": "Script: Q02.csb (#29/266) | Prev: 韩菱纱：天呐～～傻瓜傻瓜大傻瓜！ | Next: 云天河：……？"
+  },
+  "D03618": {
+    "message": "Yun Tianhe: ...?",
+    "description": "Script: Q02.csb (#30/266) | Prev: 韩菱纱：房子再多也是别人的，主人不同意你就进去住，是想做强盗啊？ | Next: 韩菱纱：停——！接下来你别问我“强盗”是什么，反正在山下你都不懂，一个不懂和两个三个不懂也没差啦。"
+  },
+  "D03619": {
+    "message": "Han Lingsha: Stop-! Don't ask me what a 'robber' is next. Since you didn't understand it down the mountain, one thing you don't know versus two or three makes no difference.",
+    "description": "Script: Q02.csb (#31/266) | Prev: 云天河：……？ | Next: 云天河：哦……饿死了，我想吃东西。"
+  },
+  "D03620": {
+    "message": "Yun Tianhe: Oh...Starving, I want to eat something.",
+    "description": "Script: Q02.csb (#32/266) | Prev: 韩菱纱：停——！接下来你别问我“强盗”是什么，反正在山下你都不懂，一个不懂和两个三个不懂也没差啦。 | Next: 韩菱纱：哼，别满嘴死啊死的，你哪有这么虚弱！"
+  },
+  "D03621": {
+    "message": "Han Lingsha: Hmph, stop talking about death all the time, you're not that weak!",
+    "description": "Script: Q02.csb (#33/266) | Prev: 云天河：哦……饿死了，我想吃东西。 | Next: 韩菱纱：这太平村地方小，也没客栈，我们借住在村长家好了。"
+  },
+  "D03622": {
+    "message": "Han Lingsha: This Taiping Village is small, with no inns. Let's stay at the village chief's house.",
+    "description": "Script: Q02.csb (#34/266) | Prev: 韩菱纱：哼，别满嘴死啊死的，你哪有这么虚弱！ | Next: 云天河：村长家有好东西吃吗？"
+  },
+  "D03623": {
+    "message": "Yun Tianhe: Does the village chief's house have good food?",
+    "description": "Script: Q02.csb (#35/266) | Prev: 韩菱纱：这太平村地方小，也没客栈，我们借住在村长家好了。 | Next: 韩菱纱：……唉，我现在就去找村长，你别跟来了，免得添乱。"
+  },
+  "D03624": {
+    "message": "Han Lingsha: ... Sigh, I'm going to find the village chief now. Don't follow me, you'll just cause trouble.",
+    "description": "Script: Q02.csb (#36/266) | Prev: 云天河：村长家有好东西吃吗？ | Next: 云天河：那我去看那个穿红衣服的～"
+  },
+  "D03625": {
+    "message": "Yun Tianhe: Then I'll go look at the one in red clothes~",
+    "description": "Script: Q02.csb (#37/266) | Prev: 韩菱纱：……唉，我现在就去找村长，你别跟来了，免得添乱。 | Next: 韩菱纱：……"
+  },
+  "D03626": {
+    "message": "Han Lingsha: ...",
+    "description": "Script: Q02.csb (#38/266) | Prev: 云天河：那我去看那个穿红衣服的～ | Next: 韩菱纱：听好了！有什么事等我回来再说，不～许～惹～麻～烦！"
+  },
+  "D03627": {
+    "message": "Han Lingsha: Listen up! Whatever it is, wait until I get back to talk about it, do~not~cause~trouble!",
+    "description": "Script: Q02.csb (#39/266) | Prev: 韩菱纱：…… | Next: 云天河：哦，那些人我又不认识。"
+  },
+  "D03628": {
+    "message": "Yun Tianhe: Oh, I don't know those people anyway.",
+    "description": "Script: Q02.csb (#40/266) | Prev: 韩菱纱：听好了！有什么事等我回来再说，不～许～惹～麻～烦！ | Next: 韩菱纱：（哼，就是不认识，才更麻烦。）"
+  },
+  "D03629": {
+    "message": "Han Lingsha: (Hmph, it's precisely because we don't know them that it's more troublesome.)",
+    "description": "Script: Q02.csb (#41/266) | Prev: 云天河：哦，那些人我又不认识。 | Next: 韩菱纱：我走了，记得你答应的话！"
+  },
+  "D03630": {
+    "message": "Han Lingsha: I'm leaving, remember what you promised!",
+    "description": "Script: Q02.csb (#42/266) | Prev: 韩菱纱：（哼，就是不认识，才更麻烦。） | Next: 李慎：又香又好吃的粽子咧～"
+  },
+  "D03631": {
+    "message": "Li Shen: Fragrant and delicious zongzi~",
+    "description": "Script: Q02.csb (#43/266) | Prev: 韩菱纱：我走了，记得你答应的话！ | Next: 李慎：只有端午节才吃的到，过了这村可就没这店了！"
+  },
+  "D03632": {
+    "message": "Li Shen: You can only eat these during the Dragon Boat Festival. Miss this chance, and it's gone!",
+    "description": "Script: Q02.csb (#44/266) | Prev: 李慎：又香又好吃的粽子咧～ | Next: 李慎：嘿嘿，小哥尝尝看吧。"
+  },
+  "D03633": {
+    "message": "Li Shen: Hehe, young man, have a taste.",
+    "description": "Script: Q02.csb (#45/266) | Prev: 李慎：只有端午节才吃的到，过了这村可就没这店了！ | Next: 云天河：这个，真的好吃？"
+  },
+  "D03634": {
+    "message": "Yun Tianhe: This, is it really tasty?",
+    "description": "Script: Q02.csb (#46/266) | Prev: 李慎：嘿嘿，小哥尝尝看吧。 | Next: 李慎：哈哈，那当然！看你打扮是附近村子的猎户吧，居然不清楚我李家这块大好招牌～"
+  },
+  "D03635": {
+    "message": "Li Shen: Haha, of course! Judging by your attire, you're a hunter from a nearby village, yet you don't know about my Li family's renowned reputation~",
+    "description": "Script: Q02.csb (#47/266) | Prev: 云天河：这个，真的好吃？ | Next: 李慎：我们村里还有个习俗，每年端午就有扮钟馗、斩小鬼的戏目，谢他老人家保佑平安。一边吃粽子，一边看戏，真是再好"
+  },
+  "D03636": {
+    "message": "Li Shen: Our village also has a custom: every Dragon Boat Festival, there's a play where someone impersonates Zhong Kui to slay little ghosts, thanking him for protecting our peace. Eating zongzi while watching the play is simply wonderful~",
+    "description": "Script: Q02.csb (#48/266) | Prev: 李慎：哈哈，那当然！看你打扮是附近村子的猎户吧，居然不清楚我李家这块大好招牌～ | Next: 云天河：……原来山下的人不吃烤肉。"
+  },
+  "D03637": {
+    "message": "Yun Tianhe: ...So people below the mountain don't eat roasted meat.",
+    "description": "Script: Q02.csb (#49/266) | Prev: 李慎：我们村里还有个习俗，每年端午就有扮钟馗、斩小鬼的戏目，谢他老人家保佑平安。一边吃粽子，一边看戏，真是再好 | Next: 云天河：这玩意怪模怪样，外面壳好像很硬，还绑了绳子，古怪。"
+  },
+  "D03638": {
+    "message": "Yun Tianhe: This thing looks weird. The outer shell seems hard, and it's tied with rope-strange.",
+    "description": "Script: Q02.csb (#50/266) | Prev: 云天河：……原来山下的人不吃烤肉。 | Next: 李慎：小哥你……"
+  },
+  "D03639": {
+    "message": "Li Shen: Young man, you...",
+    "description": "Script: Q02.csb (#51/266) | Prev: 云天河：这玩意怪模怪样，外面壳好像很硬，还绑了绳子，古怪。 | Next: 云天河：唔、唔……"
+  },
+  "D03640": {
+    "message": "Yun Tianhe: Mm, mm...",
+    "description": "Script: Q02.csb (#52/266) | Prev: 李慎：小哥你…… | Next: 云天河：唔，不好吃、不好吃！"
+  },
+  "D03641": {
+    "message": "Yun Tianhe: Ugh, not tasty, not tasty!",
+    "description": "Script: Q02.csb (#53/266) | Prev: 云天河：唔、唔…… | Next: 云天河：三两口就吃完了，外面的壳还嚼不烂！"
+  },
+  "D03642": {
+    "message": "Yun Tianhe: Finished in two or three bites, and the outer shell is too tough to chew!",
+    "description": "Script: Q02.csb (#54/266) | Prev: 云天河：唔，不好吃、不好吃！ | Next: 李慎：我说小哥，你和我说笑呢？"
+  },
+  "D03643": {
+    "message": "Li Shen: I say, young man, are you joking with me?",
+    "description": "Script: Q02.csb (#55/266) | Prev: 云天河：三两口就吃完了，外面的壳还嚼不烂！ | Next: 云天河：这种东西哪比得上香喷喷的烤肉，你们吃这个，难怪长得不结实，看我下回猎几头山猪来送你！"
+  },
+  "D03644": {
+    "message": "Yun Tianhe: How can this stuff compare to delicious roasted meat? You eat this, no wonder you're not sturdy. Next time I'll hunt some boars for you!",
+    "description": "Script: Q02.csb (#56/266) | Prev: 李慎：我说小哥，你和我说笑呢？ | Next: 李慎：哎，等等！你还没付钱呢！"
+  },
+  "D03645": {
+    "message": "Li Shen: Hey, wait! You haven't paid yet!",
+    "description": "Script: Q02.csb (#57/266) | Prev: 云天河：这种东西哪比得上香喷喷的烤肉，你们吃这个，难怪长得不结实，看我下回猎几头山猪来送你！ | Next: 云天河：……钱？"
+  },
+  "D03646": {
+    "message": "Yun Tianhe: ... Paid?",
+    "description": "Script: Q02.csb (#58/266) | Prev: 李慎：哎，等等！你还没付钱呢！ | Next: 李慎：一个粽子一文钱，招牌上写得清清楚楚，我小本生意，你可别吃霸王饭坑人呐！"
+  },
+  "D03647": {
+    "message": "Li Shen: One zongzi costs one coin, clearly written on the sign. I run a small business; don't you dare eat without paying and cheat me!",
+    "description": "Script: Q02.csb (#59/266) | Prev: 云天河：……钱？ | Next: 云天河：是你要我尝尝，我才吃的。"
+  },
+  "D03648": {
+    "message": "Yun Tianhe: You told me to try it, so I ate it.",
+    "description": "Script: Q02.csb (#60/266) | Prev: 李慎：一个粽子一文钱，招牌上写得清清楚楚，我小本生意，你可别吃霸王饭坑人呐！ | Next: 李慎：好哇！你想赖帐？！"
+  },
+  "D03649": {
+    "message": "Li Shen: Wow! Trying to weasel out?!",
+    "description": "Script: Q02.csb (#61/266) | Prev: 云天河：是你要我尝尝，我才吃的。 | Next: 韩菱纱：怎么回事？"
+  },
+  "D03650": {
+    "message": "Han Lingsha: What's going on?",
+    "description": "Script: Q02.csb (#62/266) | Prev: 李慎：好哇！你想赖帐？！ | Next: 李慎：这位姑娘来的正好，你评评理，这小子吃东西不给钱，还一副理直气壮的样子。"
+  },
+  "D03651": {
+    "message": "Li Shen: This young lady came just in time. You judge: this kid eats without paying money and still acts all righteous.",
+    "description": "Script: Q02.csb (#63/266) | Prev: 韩菱纱：怎么回事？ | Next: 云天河：“钱”是什么？是他让我尝尝看，我才拿起来吃，又不好吃……"
+  },
+  "D03652": {
+    "message": "Yun Tianhe: What is 'money'? He told me to try it, so I picked it up and ate it, but it didn't taste good...",
+    "description": "Script: Q02.csb (#64/266) | Prev: 李慎：这位姑娘来的正好，你评评理，这小子吃东西不给钱，还一副理直气壮的样子。 | Next: 李慎：你敢瞧不起李家的手艺？！"
+  },
+  "D03653": {
+    "message": "Li Shen: You dare look down on the Li family's craftsmanship?!",
+    "description": "Script: Q02.csb (#65/266) | Prev: 云天河：“钱”是什么？是他让我尝尝看，我才拿起来吃，又不好吃…… | Next: 韩菱纱：对不住，我这个朋友不懂世事，也不会说话，他欠你多少钱，我赔就是！"
+  },
+  "D03654": {
+    "message": "Han Lingsha: Sorry, my friend here doesn't know much about the world and isn't good with words. How much does he owe you? I'll pay!",
+    "description": "Script: Q02.csb (#66/266) | Prev: 李慎：你敢瞧不起李家的手艺？！ | Next: 韩菱纱：（云天河，我竟然相信你不会惹麻烦，可恶～～！！）"
+  },
+  "D03655": {
+    "message": "Han Lingsha: (Yun Tianhe, I actually believed you wouldn't cause trouble, damn it~~!!)",
+    "description": "Script: Q02.csb (#67/266) | Prev: 韩菱纱：对不住，我这个朋友不懂世事，也不会说话，他欠你多少钱，我赔就是！ | Next: 李慎：敢情你们俩认识？"
+  },
+  "D03656": {
+    "message": "Li Shen: So you two know each other?",
+    "description": "Script: Q02.csb (#68/266) | Prev: 韩菱纱：（云天河，我竟然相信你不会惹麻烦，可恶～～！！） | Next: 李慎：别跟我谈钱，俗气！钱财事小，名声事大！让这小子乱说我李家的粽子难吃，我以后还要不要在村里混——"
+  },
+  "D03657": {
+    "message": "Li Shen: Don't talk to me about money-how vulgar! Money is trivial; reputation is what matters! If this kid keeps saying my Li family's zongzi taste bad, how can I keep my standing in the village-",
+    "description": "Script: Q02.csb (#69/266) | Prev: 李慎：敢情你们俩认识？ | Next: 宋大田：混蛋！给我站住——！"
+  },
+  "D03658": {
+    "message": "Song Datian: Bastard! Stop right there-!",
+    "description": "Script: Q02.csb (#70/266) | Prev: 李慎：别跟我谈钱，俗气！钱财事小，名声事大！让这小子乱说我李家的粽子难吃，我以后还要不要在村里混—— | Next: 宋大田：气死我了！还不给我乖乖滚回鸡窝！！"
+  },
+  "D03659": {
+    "message": "Song Datian: So mad! Get back to the chicken coop obediently!!",
+    "description": "Script: Q02.csb (#71/266) | Prev: 宋大田：混蛋！给我站住——！ | Next: 宋大田：……"
+  },
+  "D03660": {
+    "message": "Song Datian: ...",
+    "description": "Script: Q02.csb (#72/266) | Prev: 宋大田：气死我了！还不给我乖乖滚回鸡窝！！ | Next: 青年：哈哈哈，宋大叔你还是老样子，吼得最响，退得最快～"
+  },
+  "D03661": {
+    "message": "Youth: Hahaha, Uncle Song, you're still the same-shout the loudest, retreat the fastest~",
+    "description": "Script: Q02.csb (#73/266) | Prev: 宋大田：…… | Next: 宋大田：谁、谁说的！我今天非教训它不可！"
+  },
+  "D03662": {
+    "message": "Song Datian: Who, who said that! I'm going to teach it a lesson today!",
+    "description": "Script: Q02.csb (#74/266) | Prev: 青年：哈哈哈，宋大叔你还是老样子，吼得最响，退得最快～ | Next: 宋大田：别以为能生几个蛋我就治不了你！瞧我宰了你炖汤！"
+  },
+  "D03663": {
+    "message": "Song Datian: Don't think laying a few eggs means I can't deal with you! I'll slaughter you for soup!",
+    "description": "Script: Q02.csb (#75/266) | Prev: 宋大田：谁、谁说的！我今天非教训它不可！ | Next: 宋大田：呃……"
+  },
+  "D03664": {
+    "message": "Song Datian: Uh...",
+    "description": "Script: Q02.csb (#76/266) | Prev: 宋大田：别以为能生几个蛋我就治不了你！瞧我宰了你炖汤！ | Next: 云天河：别怕，我帮你！！"
+  },
+  "D03665": {
+    "message": "Yun Tianhe: Don't be afraid, I'll help you!!",
+    "description": "Script: Q02.csb (#77/266) | Prev: 宋大田：呃…… | Next: 女孩：哇！小花怎么不动了？！"
+  },
+  "D03666": {
+    "message": "Girl: Wow! Why isn't Xiaohua moving?!",
+    "description": "Script: Q02.csb (#78/266) | Prev: 云天河：别怕，我帮你！！ | Next: 青年：这、这是什么妖法……"
+  },
+  "D03667": {
+    "message": "Youth: Wh-what sorcery is this...",
+    "description": "Script: Q02.csb (#79/266) | Prev: 女孩：哇！小花怎么不动了？！ | Next: 猎户：就是就是！刚才眼前蓝光这么一闪，像是一把剑飞了出去，可是剑又怎么会自己飞回来，八成是妖法……"
+  },
+  "D03668": {
+    "message": "Hunter: Exactly! Just now, a blue light flashed-like a sword flying out. But how can a sword fly back on its own? Must be demonic magic...",
+    "description": "Script: Q02.csb (#80/266) | Prev: 青年：这、这是什么妖法…… | Next: 宋大田：你！你杀了我家小花！！"
+  },
+  "D03669": {
+    "message": "Song Datian: You! You killed my Xiaohua!!",
+    "description": "Script: Q02.csb (#81/266) | Prev: 猎户：就是就是！刚才眼前蓝光这么一闪，像是一把剑飞了出去，可是剑又怎么会自己飞回来，八成是妖法…… | Next: 云天河：呵呵，它凶得很，你又说要宰了它，我帮你一把嘛。"
+  },
+  "D03670": {
+    "message": "Yun Tianhe: Hehe, it's fierce, and you said you'd kill it, so I gave you a hand.",
+    "description": "Script: Q02.csb (#82/266) | Prev: 宋大田：你！你杀了我家小花！！ | Next: 宋大田：臭小子，我饶不了你！！"
+  },
+  "D03671": {
+    "message": "Song Datian: Brat, I won't let you off!!",
+    "description": "Script: Q02.csb (#83/266) | Prev: 云天河：呵呵，它凶得很，你又说要宰了它，我帮你一把嘛。 | Next: 韩菱纱：等一下！大叔你冷静点，有话好说。"
+  },
+  "D03672": {
+    "message": "Han Lingsha: Wait! Uncle, calm down, let's talk this out.",
+    "description": "Script: Q02.csb (#84/266) | Prev: 宋大田：臭小子，我饶不了你！！ | Next: 韩菱纱：这只鸡……我、我赔钱就是！"
+  },
+  "D03673": {
+    "message": "Han Lingsha: This chicken... I, I'll pay for it!",
+    "description": "Script: Q02.csb (#85/266) | Prev: 韩菱纱：等一下！大叔你冷静点，有话好说。 | Next: 宋大田：赔钱？！你赔得起吗？！我这可是一天能下四只蛋的宝贝母鸡，臭小子不知用什么古怪法子把它弄死了，以后我们全"
+  },
+  "D03674": {
+    "message": "Song Datian: Compensate?! Can you afford it?! This is my precious hen that lays four eggs a day! This brat killed it with some weird method. What will my family rely on for food from now on?!!",
+    "description": "Script: Q02.csb (#86/266) | Prev: 韩菱纱：这只鸡……我、我赔钱就是！ | Next: 云天河：吃饭？"
+  },
+  "D03675": {
+    "message": "Yun Tianhe: Eat?",
+    "description": "Script: Q02.csb (#87/266) | Prev: 宋大田：赔钱？！你赔得起吗？！我这可是一天能下四只蛋的宝贝母鸡，臭小子不知用什么古怪法子把它弄死了，以后我们全 | Next: 云天河：简单呐，不就是靠自己的一张嘴张口吃饭，有什么困难？"
+  },
+  "D03676": {
+    "message": "Yun Tianhe: Simple, isn't it? Just rely on your own mouth to eat-what's so hard about that?",
+    "description": "Script: Q02.csb (#88/266) | Prev: 云天河：吃饭？ | Next: 宋大田：气～气～气～气死我也！小子欠揍！"
+  },
+  "D03677": {
+    "message": "Song Datian: Angry~ angry~ angry~ I'm furious! You brat, asking for a beating!",
+    "description": "Script: Q02.csb (#89/266) | Prev: 云天河：简单呐，不就是靠自己的一张嘴张口吃饭，有什么困难？ | Next: 李慎：等等！揍人也要有个先来后到，他头一个得罪的是我，宋大叔你让让先！"
+  },
+  "D03678": {
+    "message": "Li Shen: Wait! Beating someone up should follow order. He offended me first, Uncle Song, please step aside!",
+    "description": "Script: Q02.csb (#90/266) | Prev: 宋大田：气～气～气～气死我也！小子欠揍！ | Next: 宋大田：凭什么？！看你身上没几两肉，打架行不行啊？"
+  },
+  "D03679": {
+    "message": "Song Datian: Why should I?! Looking at you, you don't have much meat on you, can you even fight?",
+    "description": "Script: Q02.csb (#91/266) | Prev: 李慎：等等！揍人也要有个先来后到，他头一个得罪的是我，宋大叔你让让先！ | Next: 李慎：嘿嘿，我有帮手！"
+  },
+  "D03680": {
+    "message": "Li Shen: Hehe, I have help!",
+    "description": "Script: Q02.csb (#92/266) | Prev: 宋大田：凭什么？！看你身上没几两肉，打架行不行啊？ | Next: ？？：王魁山在此！谁敢吃霸王饭！"
+  },
+  "D03681": {
+    "message": "??: Wang Kuishan is here! Who dares to eat without paying!",
+    "description": "Script: Q02.csb (#93/266) | Prev: 李慎：嘿嘿，我有帮手！ | Next: 李慎：王大哥，就是他！头像鸟窝的那个！"
+  },
+  "D03682": {
+    "message": "Li Shen: Brother Wang, it's him! The one with the bird's nest hair!",
+    "description": "Script: Q02.csb (#94/266) | Prev: ？？：王魁山在此！谁敢吃霸王饭！ | Next: 王魁山：吃霸王饭的，来来来！你跟俺较量较量，看你还敢不敢白吃东西！"
+  },
+  "D03683": {
+    "message": "Wang Kuishan: You freeloader! Come on! Let's see if you still dare to eat without paying after a match with me!",
+    "description": "Script: Q02.csb (#95/266) | Prev: 李慎：王大哥，就是他！头像鸟窝的那个！ | Next: 李慎：这位王魁山王大哥是我们村的大力士，年年都在端午节扮钟馗，他的力气可不比真钟馗小，专门对付那些捣乱的家伙！"
+  },
+  "D03684": {
+    "message": "Li Shen: This big brother Wang Kuishan is our village's strongman. He plays Zhong Kui every Dragon Boat Festival-his strength rivals the real Zhong Kui, dealing with troublemakers!",
+    "description": "Script: Q02.csb (#96/266) | Prev: 王魁山：吃霸王饭的，来来来！你跟俺较量较量，看你还敢不敢白吃东西！ | Next: 韩菱纱：你们别不讲理，我明明说了要给钱的。"
+  },
+  "D03685": {
+    "message": "Han Lingsha: Don't be unreasonable-I clearly said I'd pay.",
+    "description": "Script: Q02.csb (#97/266) | Prev: 李慎：这位王魁山王大哥是我们村的大力士，年年都在端午节扮钟馗，他的力气可不比真钟馗小，专门对付那些捣乱的家伙！ | Next: 云天河：菱纱，打就打！他们不讲理，我听他们的话，还要被揍！"
+  },
+  "D03686": {
+    "message": "Yun Tianhe: Lingsha, hit them then! They're being unreasonable-I listen to them and still get beaten up!",
+    "description": "Script: Q02.csb (#98/266) | Prev: 韩菱纱：你们别不讲理，我明明说了要给钱的。 | Next: 韩菱纱：（不好！野人牛脾气发了……）"
+  },
+  "D03687": {
+    "message": "Han Lingsha: (Oh no! This barbarian's stubborn temper is flaring...)",
+    "description": "Script: Q02.csb (#99/266) | Prev: 云天河：菱纱，打就打！他们不讲理，我听他们的话，还要被揍！ | Next: 云天河：就算他们的大王来了，我也不怕！"
+  },
+  "D03688": {
+    "message": "Yun Tianhe: Even if their king comes, I'm not afraid!",
+    "description": "Script: Q02.csb (#100/266) | Prev: 韩菱纱：（不好！野人牛脾气发了……） | Next: 青年：糟糕！那边……王大哥要和人打起来了……"
+  },
+  "D03689": {
+    "message": "Youth: Oh no! Over there... Brother Wang is about to get into a fight...",
+    "description": "Script: Q02.csb (#101/266) | Prev: 云天河：就算他们的大王来了，我也不怕！ | Next: 王魁山：……厉害，俺不是这小伙子的对手……"
+  },
+  "D03690": {
+    "message": "Wang Kuishan: ...Impressive. I'm no match for this young man...",
+    "description": "Script: Q02.csb (#102/266) | Prev: 青年：糟糕！那边……王大哥要和人打起来了…… | Next: 李慎：王大哥！你、唉！你怎么就输了呢？"
+  },
+  "D03691": {
+    "message": "Li Shen: Brother Wang! You, ah! How could you lose?",
+    "description": "Script: Q02.csb (#103/266) | Prev: 王魁山：……厉害，俺不是这小伙子的对手…… | Next: 女孩：呜哇～爹爹骗人，还说钟馗是最厉害的！"
+  },
+  "D03692": {
+    "message": "Girl: Waa~ Daddy lied, said Zhong Kui was the strongest!",
+    "description": "Script: Q02.csb (#104/266) | Prev: 李慎：王大哥！你、唉！你怎么就输了呢？ | Next: 宋大田：你们！以多欺少，不算英雄好汉！"
+  },
+  "D03693": {
+    "message": "Song Datian: You! Ganging up on one, that's not heroic!",
+    "description": "Script: Q02.csb (#105/266) | Prev: 女孩：呜哇～爹爹骗人，还说钟馗是最厉害的！ | Next: 韩菱纱：你说什么？！"
+  },
+  "D03694": {
+    "message": "Han Lingsha: What did you say?!",
+    "description": "Script: Q02.csb (#106/266) | Prev: 宋大田：你们！以多欺少，不算英雄好汉！ | Next: 李慎：说的好！宋大叔，换你好好教训这小子！"
+  },
+  "D03695": {
+    "message": "Li Shen: Well said! Uncle Song, teach this kid a good lesson!",
+    "description": "Script: Q02.csb (#107/266) | Prev: 韩菱纱：你说什么？！ | Next: 宋大田：啊？！这个嘛……我看魁山他也是一时不小心……歇息歇息肯定能把他们打趴下！"
+  },
+  "D03696": {
+    "message": "Song Datian: Ah?! Well... I think Kuishan was just careless for a moment... after resting, he'll definitely be able to beat them down!",
+    "description": "Script: Q02.csb (#108/266) | Prev: 李慎：说的好！宋大叔，换你好好教训这小子！ | Next: 王魁山：俺、俺不打了，刚才这姑娘好像说了要给钱，俺不能冤枉好人。"
+  },
+  "D03697": {
+    "message": "Wang Kuishan: I-I won't fight. Just now, this young lady mentioned giving money. I can't wrong good people.",
+    "description": "Script: Q02.csb (#109/266) | Prev: 宋大田：啊？！这个嘛……我看魁山他也是一时不小心……歇息歇息肯定能把他们打趴下！ | Next: 谷婆婆：瞧瞧，今天是端午节，大伙儿本该聚到戏台去看戏，怎么这儿比戏台还热闹？"
+  },
+  "D03698": {
+    "message": "Granny Gu: Look, today is the Dragon Boat Festival. Everyone should be gathering at the opera stage to watch a play. Why is it more lively here than the stage?",
+    "description": "Script: Q02.csb (#110/266) | Prev: 王魁山：俺、俺不打了，刚才这姑娘好像说了要给钱，俺不能冤枉好人。 | Next: 谷婆婆：咦？这孩子看起来眼熟得很呐……我年纪是大了，但眼睛可一点没昏花……"
+  },
+  "D03699": {
+    "message": "Granny Gu: Huh? This child looks very familiar... I may be old, but my eyesight hasn't dimmed at all...",
+    "description": "Script: Q02.csb (#111/266) | Prev: 谷婆婆：瞧瞧，今天是端午节，大伙儿本该聚到戏台去看戏，怎么这儿比戏台还热闹？ | Next: 云天河：是说我？我没见过你啊。"
+  },
+  "D03700": {
+    "message": "Yun Tianhe: Are you talking about me? I haven't met you.",
+    "description": "Script: Q02.csb (#112/266) | Prev: 谷婆婆：咦？这孩子看起来眼熟得很呐……我年纪是大了，但眼睛可一点没昏花…… | Next: 谷婆婆：……像，真是像，这眉毛、这眼睛，和云家那惹祸精十几岁时没两样……"
+  },
+  "D03701": {
+    "message": "Granny Gu: ...Alike, truly alike. These eyebrows, these eyes-just like that troublemaker Yun when he was in his teens...",
+    "description": "Script: Q02.csb (#113/266) | Prev: 云天河：是说我？我没见过你啊。 | Next: 村民甲：对啊，他不就是那个云天青？！不对不对……年纪差太多了，可是……"
+  },
+  "D03702": {
+    "message": "Villager A: Right, isn't he that Yun Tianqing?! No, no... the age difference is too big, but...",
+    "description": "Script: Q02.csb (#114/266) | Prev: 谷婆婆：……像，真是像，这眉毛、这眼睛，和云家那惹祸精十几岁时没两样…… | Next: 云天河：你认识我爹？"
+  },
+  "D03703": {
+    "message": "Yun Tianhe: You knew my father?",
+    "description": "Script: Q02.csb (#115/266) | Prev: 村民甲：对啊，他不就是那个云天青？！不对不对……年纪差太多了，可是…… | Next: 村民甲：好哇！原来你是那混帐的儿子！他回村了没？！我可要找他算帐！"
+  },
+  "D03704": {
+    "message": "Villager A: Great! So you're that bastard's son! Has he returned to the village? I need to settle accounts with him!",
+    "description": "Script: Q02.csb (#116/266) | Prev: 云天河：你认识我爹？ | Next: 村民乙：谁？！谁说云天青回来了？找他算我一个！"
+  },
+  "D03705": {
+    "message": "Villager B: Who?! Who said Yun Tianqing is back? Count me in if you're looking for him!",
+    "description": "Script: Q02.csb (#117/266) | Prev: 村民甲：好哇！原来你是那混帐的儿子！他回村了没？！我可要找他算帐！ | Next: 云天河：怎么你们都认识我爹？"
+  },
+  "D03706": {
+    "message": "Yun Tianhe: How come you all know my Father?",
+    "description": "Script: Q02.csb (#118/266) | Prev: 村民乙：谁？！谁说云天青回来了？找他算我一个！ | Next: 村民乙：岂止认识？那小子的事我记得最清楚了！从小就不学好，三天两头骗我糖吃！"
+  },
+  "D03707": {
+    "message": "Villager B: More than just know? I remember that kid's affairs most clearly! Never behaved since childhood, cheating me out of candy every other day!",
+    "description": "Script: Q02.csb (#119/266) | Prev: 云天河：怎么你们都认识我爹？ | Next: 村民乙：隔壁阿香喜欢我，他偏要和我抢！幸好阿香有眼光，最后还是做了我老婆！"
+  },
+  "D03708": {
+    "message": "Villager B: My neighbor A-Xiang liked me, but he insisted on competing with me! Fortunately, A-Xiang had good taste and ended up becoming my wife!",
+    "description": "Script: Q02.csb (#120/266) | Prev: 村民乙：岂止认识？那小子的事我记得最清楚了！从小就不学好，三天两头骗我糖吃！ | Next: 阿香：死鬼～多少年以前的事了，说出来也不害臊！"
+  },
+  "D03709": {
+    "message": "A-Xiang: You devil~ That was so many years ago, aren't you ashamed to say it!",
+    "description": "Script: Q02.csb (#121/266) | Prev: 村民乙：隔壁阿香喜欢我，他偏要和我抢！幸好阿香有眼光，最后还是做了我老婆！ | Next: 村民甲：你那些事算什么！有一回他趁我醉酒，把我扒光了衣服扔在路上，脸都丢光了！"
+  },
+  "D03710": {
+    "message": "Villager A: Your troubles are nothing! Once, when I was drunk, he stripped me naked and threw me on the road-utterly humiliating!",
+    "description": "Script: Q02.csb (#122/266) | Prev: 阿香：死鬼～多少年以前的事了，说出来也不害臊！ | Next: 少女：嘻，原来爹还有这样的糗事啊，瞧你平时都一本正经的～"
+  },
+  "D03711": {
+    "message": "Young Girl: Hehe, so Dad had such an embarrassing story. You always act so serious usually~",
+    "description": "Script: Q02.csb (#123/266) | Prev: 村民甲：你那些事算什么！有一回他趁我醉酒，把我扒光了衣服扔在路上，脸都丢光了！ | Next: 村民甲：笑什么笑！静儿你回去，村里大事，小孩子少管！"
+  },
+  "D03712": {
+    "message": "Villager A: What are you laughing at! Jing'er, go home. Village affairs are no business for children!",
+    "description": "Script: Q02.csb (#124/266) | Prev: 少女：嘻，原来爹还有这样的糗事啊，瞧你平时都一本正经的～ | Next: 村民丙：你们都没我惨！有一回云天青和我打赌，输了的人要大冬天浸冰水，结果那家伙耍赖，害我……害我在床上躺了半个"
+  },
+  "D03713": {
+    "message": "Villager C: None of you had it as bad as me! Once, Yun Tianqing bet with me-the loser had to soak in icy water in winter. That guy cheated, and I... I ended up bedridden for over half a month-",
+    "description": "Script: Q02.csb (#125/266) | Prev: 村民甲：笑什么笑！静儿你回去，村里大事，小孩子少管！ | Next: ？？：够了！吵些什么？！"
+  },
+  "D03714": {
+    "message": "???: Enough! What's all this noise?!",
+    "description": "Script: Q02.csb (#126/266) | Prev: 村民丙：你们都没我惨！有一回云天青和我打赌，输了的人要大冬天浸冰水，结果那家伙耍赖，害我……害我在床上躺了半个 | Next: 村民乙：啊？！村长来了！"
+  },
+  "D03715": {
+    "message": "Villager B: Huh?! The village chief is here!",
+    "description": "Script: Q02.csb (#127/266) | Prev: ？？：够了！吵些什么？！ | Next: 宋大田：村长来的正好！来替我们评评理！"
+  },
+  "D03716": {
+    "message": "Song Datian: The village chief came just in time! Judge this for us!",
+    "description": "Script: Q02.csb (#128/266) | Prev: 村民乙：啊？！村长来了！ | Next: 云靳：端午节这等日子，喧哗胡闹，还有没有祖宗礼法了？！"
+  },
+  "D03717": {
+    "message": "Yun Jin: On a day like Dragon Boat Festival, such noise and mischief, is there no respect for ancestral rites?!",
+    "description": "Script: Q02.csb (#129/266) | Prev: 宋大田：村长来的正好！来替我们评评理！ | Next: 村民：…………"
+  },
+  "D03718": {
+    "message": "Villager: ............",
+    "description": "Script: Q02.csb (#130/266) | Prev: 云靳：端午节这等日子，喧哗胡闹，还有没有祖宗礼法了？！ | Next: 云靳：韩姑娘，我念你一个女孩孤身在外不易，才答应让你留宿村中，可不是让你招出是非！"
+  },
+  "D03719": {
+    "message": "Yun Jin: Miss Han, I allowed you to stay in the village because I pitied a young girl alone and vulnerable outside, not so you could stir up trouble!",
+    "description": "Script: Q02.csb (#131/266) | Prev: 村民：………… | Next: 韩菱纱：村长，我们不是——"
+  },
+  "D03720": {
+    "message": "Han Lingsha: Village Chief, we're not-",
+    "description": "Script: Q02.csb (#132/266) | Prev: 云靳：韩姑娘，我念你一个女孩孤身在外不易，才答应让你留宿村中，可不是让你招出是非！ | Next: 云天河：你干嘛？！"
+  },
+  "D03721": {
+    "message": "Yun Tianhe: What are you doing?!",
+    "description": "Script: Q02.csb (#133/266) | Prev: 韩菱纱：村长，我们不是—— | Next: 云天河：爹说过女孩子是要好好对待的，不是拿来凶的！"
+  },
+  "D03722": {
+    "message": "Yun Tianhe: Dad said girls should be treated well, not yelled at!",
+    "description": "Script: Q02.csb (#134/266) | Prev: 云天河：你干嘛？！ | Next: 云靳：你是——？！"
+  },
+  "D03723": {
+    "message": "Yun Jin: You are-?!",
+    "description": "Script: Q02.csb (#135/266) | Prev: 云天河：爹说过女孩子是要好好对待的，不是拿来凶的！ | Next: 云靳：云……天青？！"
+  },
+  "D03724": {
+    "message": "Yun Jin: Yun... Tianqing?!",
+    "description": "Script: Q02.csb (#136/266) | Prev: 云靳：你是——？！ | Next: 云靳：……不对，你刚才说……云天青是你爹？！"
+  },
+  "D03725": {
+    "message": "Yun Jin: ...Wait, you just said... Yun Tianqing is your dad?!",
+    "description": "Script: Q02.csb (#137/266) | Prev: 云靳：云……天青？！ | Next: 云天河：对啊，原来你们都认识我爹。"
+  },
+  "D03726": {
+    "message": "Yun Tianhe: Right, so you all knew my father.",
+    "description": "Script: Q02.csb (#138/266) | Prev: 云靳：……不对，你刚才说……云天青是你爹？！ | Next: 云靳：是谁让他进村的？还不快把他赶出去！"
+  },
+  "D03727": {
+    "message": "Yun Jin: Who let him into the village? Hurry up and chase him out!",
+    "description": "Script: Q02.csb (#139/266) | Prev: 云天河：对啊，原来你们都认识我爹。 | Next: 韩菱纱：村长——？！"
+  },
+  "D03728": {
+    "message": "Han Lingsha: Village chief-?!",
+    "description": "Script: Q02.csb (#140/266) | Prev: 云靳：是谁让他进村的？还不快把他赶出去！ | Next: 云靳：云天青早已不是云家子孙，和他有亲缘之人也不得留在太平村中！"
+  },
+  "D03729": {
+    "message": "Yun Jin: Yun Tianqing is no longer a descendant of the Yun family, and anyone related to him cannot stay in Taiping Village!",
+    "description": "Script: Q02.csb (#141/266) | Prev: 韩菱纱：村长——？！ | Next: 云天河：菱纱，他说的什么意思？"
+  },
+  "D03730": {
+    "message": "Yun Tianhe: Lingsha, what does he mean?",
+    "description": "Script: Q02.csb (#142/266) | Prev: 云靳：云天青早已不是云家子孙，和他有亲缘之人也不得留在太平村中！ | Next: 韩菱纱：…………"
+  },
+  "D03731": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: Q02.csb (#143/266) | Prev: 云天河：菱纱，他说的什么意思？ | Next: 云靳：……看样子你爹也羞于向你提起旧事。也罢，不管你来此何意，今日我就当着大伙的面，再说一说这村里的大事和规矩"
+  },
+  "D03732": {
+    "message": "Yun Jin: ...It seems your father was too ashamed to tell you the old story. Fine, regardless of your purpose here, today I'll explain the village's major events and rules in front of everyone!",
+    "description": "Script: Q02.csb (#144/266) | Prev: 韩菱纱：………… | Next: 云靳：我云家先祖镇守边疆有功，得以被朝廷恩赐修建祠堂，并将原本的云家村赐名“太平”。"
+  },
+  "D03733": {
+    "message": "Yun Jin: Our Yun family ancestors rendered meritorious service guarding the border, earning imperial favor to build this ancestral hall. The original Yun Family Village was also renamed 'Taiping'.",
+    "description": "Script: Q02.csb (#145/266) | Prev: 云靳：……看样子你爹也羞于向你提起旧事。也罢，不管你来此何意，今日我就当着大伙的面，再说一说这村里的大事和规矩 | Next: 云靳：赫赫天威，皇恩浩荡！云家后代未再有人入仕已是惭愧，不想到了这代，本家竟出了一个浪荡子云天青，不遵礼法，行"
+  },
+  "D03734": {
+    "message": "Yun Jin: The majestic power of heaven, the boundless grace of the emperor! It is already shameful that no descendants of the Yun family have entered government service since then. Yet in this generation, the main branch has produced a prodigal son, Yun Tianqing, who disregards propriety and behaves improperly-truly a misfortune for the family!",
+    "description": "Script: Q02.csb (#146/266) | Prev: 云靳：我云家先祖镇守边疆有功，得以被朝廷恩赐修建祠堂，并将原本的云家村赐名“太平”。 | Next: 云靳：家中长辈痛心疾首，奈何此人屡教不改，已在多年前被逐出家门，永不得返！"
+  },
+  "D03735": {
+    "message": "Yun Jin: The elders of the family were deeply grieved, but this person repeatedly failed to mend their ways. They were expelled from the family years ago and may never return!",
+    "description": "Script: Q02.csb (#147/266) | Prev: 云靳：赫赫天威，皇恩浩荡！云家后代未再有人入仕已是惭愧，不想到了这代，本家竟出了一个浪荡子云天青，不遵礼法，行 | Next: 宋大田：竟……竟还有这事，我十年前才迁过来，都不知道。"
+  },
+  "D03736": {
+    "message": "Song Datian: Re... really such a thing? I moved here only ten years ago, didn't know.",
+    "description": "Script: Q02.csb (#148/266) | Prev: 云靳：家中长辈痛心疾首，奈何此人屡教不改，已在多年前被逐出家门，永不得返！ | Next: 谷婆婆：唉，云家人虽然读过圣贤书，对那孩子却一点也没办法。"
+  },
+  "D03737": {
+    "message": "Granny Gu: Sigh, although the Yun family has read the classics of sages, they have no way with that child at all.",
+    "description": "Script: Q02.csb (#149/266) | Prev: 宋大田：竟……竟还有这事，我十年前才迁过来，都不知道。 | Next: 韩菱纱：哼，<colour red=255 green=187 blue=0 alpha=255>天河，我们走"
+  },
+  "D03738": {
+    "message": "Han Lingsha: Hmph, <colour red=255 green=187 blue=0 alpha=255>Tianhe, let's go!</colour>",
+    "description": "Script: Q02.csb (#150/266) | Prev: 谷婆婆：唉，云家人虽然读过圣贤书，对那孩子却一点也没办法。 | Next: 云天河：等等！我爹的事还没问完呢。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D03739": {
+    "message": "Yun Tianhe: Wait! I haven't finished asking about my father yet.",
+    "description": "Script: Q02.csb (#151/266) | Prev: 韩菱纱：哼，<colour red=255 green=187 blue=0 alpha=255>天河，我们走 | Next: 韩菱纱：还问什么问，他们除了骂人什么都不会说的！"
+  },
+  "D03740": {
+    "message": "Han Lingsha: Why even ask? They won't say anything except curse at people!",
+    "description": "Script: Q02.csb (#152/266) | Prev: 云天河：等等！我爹的事还没问完呢。 | Next: 云靳：韩姑娘此言差矣，今日就事论事，绝无像市井谩骂一般有失体统。"
+  },
+  "D03741": {
+    "message": "Yun Jin: Miss Han, you are mistaken. Today we are discussing the matter at hand, not engaging in vulgar street arguments.",
+    "description": "Script: Q02.csb (#153/266) | Prev: 韩菱纱：还问什么问，他们除了骂人什么都不会说的！ | Next: 韩菱纱：村长不知有时候人言快过刀子吗？天河是天河，他爹是他爹，你们这么多人围着一个小辈，还真是客气啊！"
+  },
+  "D03742": {
+    "message": "Han Lingsha: Does the village chief not know that sometimes words are sharper than knives? Tianhe is Tianhe, his father is his father. All of you surrounding a junior like this, you're really being polite!",
+    "description": "Script: Q02.csb (#154/266) | Prev: 云靳：韩姑娘此言差矣，今日就事论事，绝无像市井谩骂一般有失体统。 | Next: 云靳：岂有此理！放肆了！！"
+  },
+  "D03743": {
+    "message": "Yun Jin: How outrageous! How insolent!!",
+    "description": "Script: Q02.csb (#155/266) | Prev: 韩菱纱：村长不知有时候人言快过刀子吗？天河是天河，他爹是他爹，你们这么多人围着一个小辈，还真是客气啊！ | Next: 村民乙：竟敢对村长无礼？"
+  },
+  "D03744": {
+    "message": "Villager B: How dare you disrespect the chief?",
+    "description": "Script: Q02.csb (#156/266) | Prev: 云靳：岂有此理！放肆了！！ | Next: 宋大田：就算不管他爹，这小子杀了我家的鸡又怎么算？！"
+  },
+  "D03745": {
+    "message": "Song Datian: Even if we ignore his father, how do we account for this kid killing my family's chickens?!",
+    "description": "Script: Q02.csb (#157/266) | Prev: 村民乙：竟敢对村长无礼？ | Next: 村民乙：你们走！不然别怪我们动粗！"
+  },
+  "D03746": {
+    "message": "Villager B: You leave! Or don't blame us for getting rough!",
+    "description": "Script: Q02.csb (#158/266) | Prev: 宋大田：就算不管他爹，这小子杀了我家的鸡又怎么算？！ | Next: 韩菱纱：走就走，姑娘我也不稀罕留下！"
+  },
+  "D03747": {
+    "message": "Han Lingsha: Fine, I'll go! I don't care to stay anyway!",
+    "description": "Script: Q02.csb (#159/266) | Prev: 村民乙：你们走！不然别怪我们动粗！ | Next: 云天河：可是——"
+  },
+  "D03748": {
+    "message": "Yun Tianhe: But-",
+    "description": "Script: Q02.csb (#160/266) | Prev: 韩菱纱：走就走，姑娘我也不稀罕留下！ | Next: 韩菱纱：还可是什么，走了！"
+  },
+  "D03749": {
+    "message": "Han Lingsha: What 'buts'? Let's go!",
+    "description": "Script: Q02.csb (#161/266) | Prev: 云天河：可是—— | Next: 小洛子：村长伯伯家来了客人，小洛子想要伯伯给我讲故事，伯伯都没空……"
+  },
+  "D03750": {
+    "message": "Little Luozi: Uncle Village Chief has guests over, and I wanted him to tell me a story, but he's too busy...",
+    "description": "Script: Q02.csb (#162/266) | Prev: 韩菱纱：还可是什么，走了！ | Next: 云天河：菱纱说我们<colour red=255 green=187 blue=0 alpha=255>要离开"
+  },
+  "D03751": {
+    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> We need to leave this place</colour><dc0>, it seems those people don't want us to stay either...</dc0>",
+    "description": "Script: Q02.csb (#163/266) | Prev: 小洛子：村长伯伯家来了客人，小洛子想要伯伯给我讲故事，伯伯都没空…… | Next: 林环凤：前几天，咱这太平村来了一个女娃，穿着一身红衣裳，又机灵又俊俏，那晚找不着地方住，还是在村长家借宿的呢。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D03752": {
+    "message": "Lin Huanfeng: A few days ago, a girl in red came to our Taiping Village-clever and pretty. She couldn't find a place to stay and ended up lodging at the village chief's house.",
+    "description": "Script: Q02.csb (#164/266) | Prev: 云天河：菱纱说我们<colour red=255 green=187 blue=0 alpha=255>要离开 | Next: 林环凤：原本想去找村西边的石匠打个石磨，但今天大伙儿都在祠堂外看“跳钟馗”，去了也不一定能找到人。"
+  },
+  "D03753": {
+    "message": "Lin Huanfeng: I originally wanted to find the stonemason west of the village to make a millstone, but everyone's watching the 'Zhong Kui Dance' outside the ancestral hall today. Might not find him if I go.",
+    "description": "Script: Q02.csb (#165/266) | Prev: 林环凤：前几天，咱这太平村来了一个女娃，穿着一身红衣裳，又机灵又俊俏，那晚找不着地方住，还是在村长家借宿的呢。 | Next: 林环凤：哎，我看什么剑仙的传说都是别人胡乱说的，不能当真～"
+  },
+  "D03754": {
+    "message": "Lin Huanfeng: Ah, I think all those tales about sword immortals are just nonsense people made up, can't take them seriously~",
+    "description": "Script: Q02.csb (#166/266) | Prev: 林环凤：原本想去找村西边的石匠打个石磨，但今天大伙儿都在祠堂外看“跳钟馗”，去了也不一定能找到人。 | Next: 林环凤：听说那些大城里的人把吃茶叫作“品茗”，不是泡了茶就喝，而是一滴一滴落在嘴唇上尝。"
+  },
+  "D03755": {
+    "message": "Lin Huanfeng: I heard people in big cities call drinking tea 'pinming'. They don't drink it right after brewing; instead, they taste it drop by drop on their lips.",
+    "description": "Script: Q02.csb (#167/266) | Prev: 林环凤：哎，我看什么剑仙的传说都是别人胡乱说的，不能当真～ | Next: 单广青：此地名为太平村，今日正是端午，村民大多去祠堂看扮钟馗的戏了，有趣倒也有趣，可惜那戏台太小，哪比得上城里"
+  },
+  "D03756": {
+    "message": "Shan Guangqing: This place is called Taiping Village. Today is Dragon Boat Festival, most villagers are at the ancestral hall watching the Zhong Kui play. It's fun, but the stage is too small, nothing like the grandeur in the city~",
+    "description": "Script: Q02.csb (#168/266) | Prev: 林环凤：听说那些大城里的人把吃茶叫作“品茗”，不是泡了茶就喝，而是一滴一滴落在嘴唇上尝。 | Next: 单广青：听说太平村附近的深山里住着仙人，可我远道而来，在此半年有余，上山不下十几次，却从未见过仙人的踪影……"
+  },
+  "D03757": {
+    "message": "Shan Guangqing: I heard that immortals live in the deep mountains near Taiping Village, but I've come from afar and have been here for over half a year, going up the mountain more than ten times, yet I've never seen any trace of immortals...",
+    "description": "Script: Q02.csb (#169/266) | Prev: 单广青：此地名为太平村，今日正是端午，村民大多去祠堂看扮钟馗的戏了，有趣倒也有趣，可惜那戏台太小，哪比得上城里 | Next: 单广青：传说中的剑仙我没见过，倒是太平村的临睦茶，是为一绝，若送去京城，也许能与寿阳的宁香一较长短。"
+  },
+  "D03758": {
+    "message": "Shan Guangqing: I've never seen legendary sword immortals, but Taiping Village's Linmu Tea is truly exceptional. If sent to the capital, it might rival Shouyang's Ningxiang Tea.",
+    "description": "Script: Q02.csb (#170/266) | Prev: 单广青：听说太平村附近的深山里住着仙人，可我远道而来，在此半年有余，上山不下十几次，却从未见过仙人的踪影…… | Next: 单广青：茶可解渴，也能解毒，传说炎帝神农尝百草，日遇七十二毒，得茶而解之。"
+  },
+  "D03759": {
+    "message": "Shan Guangqing: Tea can quench thirst and also detoxify. Legend says Emperor Yan Shennong tasted hundreds of herbs, encountered seventy-two poisons in a day, and was cured by tea.",
+    "description": "Script: Q02.csb (#171/266) | Prev: 单广青：传说中的剑仙我没见过，倒是太平村的临睦茶，是为一绝，若送去京城，也许能与寿阳的宁香一较长短。 | Next: 云庚年：我孙女的手艺不错，今天过端阳，她正在厨房里忙着准备饭菜呢！"
+  },
+  "D03760": {
+    "message": "Yun Gengnian: My granddaughter's cooking is quite good. It's the Dragon Boat Festival today, she's busy in the kitchen preparing the meal!",
+    "description": "Script: Q02.csb (#172/266) | Prev: 单广青：茶可解渴，也能解毒，传说炎帝神农尝百草，日遇七十二毒，得茶而解之。 | Next: 云庚年：村里的茶叶收成一直不错，可惜总没商人来村里买，我跟云靳说，应该找几个年轻力壮的小伙子，用马车拉了茶叶，"
+  },
+  "D03761": {
+    "message": "Yun Gengnian: The village's tea harvest has always been good, but sadly, no merchants come to buy. I told Yun Jin we should find some strong young men, load the tea onto carts, and sell it in the city ourselves!",
+    "description": "Script: Q02.csb (#173/266) | Prev: 云庚年：我孙女的手艺不错，今天过端阳，她正在厨房里忙着准备饭菜呢！ | Next: 云庚年：上一回村里几个小伙子拉了一车茶叶去寿阳，没几日茶叶就卖完了。现在咱们村的茶叶不愁卖不了，只怕没货卖！"
+  },
+  "D03762": {
+    "message": "Yun Gengnian: Last time, a few young men from the village pulled a cart of tea leaves to Shouyang, and they sold out in just a few days. Now, our village's tea isn't worried about selling; we're only afraid of running out of stock!",
+    "description": "Script: Q02.csb (#174/266) | Prev: 云庚年：村里的茶叶收成一直不错，可惜总没商人来村里买，我跟云靳说，应该找几个年轻力壮的小伙子，用马车拉了茶叶， | Next: 玲珑：大家都说剑仙保佑着咱们村～可是为什么每年端午节都是扮钟馗，不是扮剑仙呢？"
+  },
+  "D03763": {
+    "message": "Linglong: Everyone says the Sword Immortal protects our village~ But why do we always dress up as Zhong Kui instead of the Sword Immortal for the Dragon Boat Festival every year?",
+    "description": "Script: Q02.csb (#175/266) | Prev: 云庚年：上一回村里几个小伙子拉了一车茶叶去寿阳，没几日茶叶就卖完了。现在咱们村的茶叶不愁卖不了，只怕没货卖！ | Next: 小山子：这个……大概是因为钟馗比剑仙还厉害吧！"
+  },
+  "D03764": {
+    "message": "Xiao Shanzi: This... probably because Zhong Kui is even more powerful than sword immortals!",
+    "description": "Script: Q02.csb (#176/266) | Prev: 玲珑：大家都说剑仙保佑着咱们村～可是为什么每年端午节都是扮钟馗，不是扮剑仙呢？ | Next: 玲珑：那为什么从来没人说钟馗降妖的故事呢？"
+  },
+  "D03765": {
+    "message": "Linglong: Then why does no one ever tell stories of Zhong Kui subduing demons?",
+    "description": "Script: Q02.csb (#177/266) | Prev: 小山子：这个……大概是因为钟馗比剑仙还厉害吧！ | Next: 小山子：钟馗不是捉妖的，是捉鬼的啦～"
+  },
+  "D03766": {
+    "message": "Xiao Shanzi: Zhong Kui doesn't catch demons, he catches ghosts~",
+    "description": "Script: Q02.csb (#178/266) | Prev: 玲珑：那为什么从来没人说钟馗降妖的故事呢？ | Next: 玲珑：端午节时要把艾草、菖蒲和大蒜挂在门口，听阿娘说这样就没有鬼怪来害人了～"
+  },
+  "D03767": {
+    "message": "Linglong: During the Dragon Boat Festival, we hang mugwort, calamus, and garlic at the door. Mom says this keeps ghosts and monsters from harming people~",
+    "description": "Script: Q02.csb (#179/266) | Prev: 小山子：钟馗不是捉妖的，是捉鬼的啦～ | Next: 玲珑：上次小山哥在湖边看见了剑仙，要是我也去湖边玩，是不是也能见到剑仙？"
+  },
+  "D03768": {
+    "message": "Linglong: Last time, Brother Xiaoshan saw a Sword Immortal by the lake. If I go play by the lake too, might I also see a Sword Immortal?",
+    "description": "Script: Q02.csb (#180/266) | Prev: 玲珑：端午节时要把艾草、菖蒲和大蒜挂在门口，听阿娘说这样就没有鬼怪来害人了～ | Next: 玲珑：爹说家里的茶叶卖得很好，这次去城里，会给我买新衣服～等爹回来，就有新衣服穿喽！"
+  },
+  "D03769": {
+    "message": "Linglong: Dad said the family's tea is selling very well. This time when he goes to the city, he'll buy me new clothes~ When Dad returns, I'll have new clothes to wear!",
+    "description": "Script: Q02.csb (#181/266) | Prev: 玲珑：上次小山哥在湖边看见了剑仙，要是我也去湖边玩，是不是也能见到剑仙？ | Next: 小山子：好想到戏台前头去看魁山伯伯扮钟馗、打小鬼，可是那里围着好多人，挤也挤不进去！"
+  },
+  "D03770": {
+    "message": "Xiao Shanzi: I really want to go to the front of the stage to see Uncle Kuishan play Zhong Kui and beat the little ghosts, but there are so many people crowded there, I can't squeeze in!",
+    "description": "Script: Q02.csb (#182/266) | Prev: 玲珑：爹说家里的茶叶卖得很好，这次去城里，会给我买新衣服～等爹回来，就有新衣服穿喽！ | Next: 小山子：阿爹和阿娘常上山采银杏，我好想跟他们一块儿去！可是阿爹说山上有猛兽，不肯带我去。"
+  },
+  "D03771": {
+    "message": "Xiao Shanzi: Dad and Mom often go up the mountain to pick ginkgo nuts. I really want to go with them! But Dad says there are fierce beasts on the mountain and won't take me.",
+    "description": "Script: Q02.csb (#183/266) | Prev: 小山子：好想到戏台前头去看魁山伯伯扮钟馗、打小鬼，可是那里围着好多人，挤也挤不进去！ | Next: 小山子：告诉你，我见过剑仙哦～就在巢湖边上，有几个仙人踩着剑从天上飞过去，一眨眼就不见了～"
+  },
+  "D03772": {
+    "message": "Xiao Shanzi: Let me tell you, I've seen sword immortals~ Right by the Chao Lake, several immortals flew past on swords and disappeared in the blink of an eye~",
+    "description": "Script: Q02.csb (#184/266) | Prev: 小山子：阿爹和阿娘常上山采银杏，我好想跟他们一块儿去！可是阿爹说山上有猛兽，不肯带我去。 | Next: 小山子：最近茶颜姐姐总是忙着烘茶揉茶，都不陪我玩，还说什么大人的事情小孩子不会懂，我已经不是什么都不懂的小孩子"
+  },
+  "D03773": {
+    "message": "Xiao Shanzi: Recently, Sister Chayan has been busy roasting and rolling tea leaves and won't play with me. She even says adult matters are beyond children, but I'm not a kid who doesn't understand anything anymore!",
+    "description": "Script: Q02.csb (#185/266) | Prev: 小山子：告诉你，我见过剑仙哦～就在巢湖边上，有几个仙人踩着剑从天上飞过去，一眨眼就不见了～ | Next: 云颂：别看魁山在台上的样子高大威猛、又打鬼来又驱邪，其实他人很好，小孩子们都很喜欢他。"
+  },
+  "D03774": {
+    "message": "Yun Song: Don't be fooled by Kuishan's imposing stage presence, where he battles ghosts and exorcises evil. He's actually a very kind person, and all the children adore him.",
+    "description": "Script: Q02.csb (#186/266) | Prev: 小山子：最近茶颜姐姐总是忙着烘茶揉茶，都不陪我玩，还说什么大人的事情小孩子不会懂，我已经不是什么都不懂的小孩子 | Next: 云颂：这云氏宗祠是先皇为封赏我们云家一位战功卓著的先祖而下令建的，算到如今也有百多年了～可惜云家自那以后就再也"
+  },
+  "D03775": {
+    "message": "Yun Song: This Yun Family Ancestral Hall was built by imperial decree to reward an ancestor of our Yun family for his outstanding military achievements. It has been over a hundred years now~ Sadly, the Yun family hasn't produced any great figures since then...",
+    "description": "Script: Q02.csb (#187/266) | Prev: 云颂：别看魁山在台上的样子高大威猛、又打鬼来又驱邪，其实他人很好，小孩子们都很喜欢他。 | Next: 云颂：村里人的祖宗牌位大都在这祠堂里，这段日子听说湖里闹妖怪，就经常有人来上香，求祖宗保平安。"
+  },
+  "D03776": {
+    "message": "Yun Song: Most of the villagers' ancestral tablets are in this ancestral hall. Lately, with talk of demons in the lake, many come to offer incense, praying for their ancestors' protection.",
+    "description": "Script: Q02.csb (#188/266) | Prev: 云颂：这云氏宗祠是先皇为封赏我们云家一位战功卓著的先祖而下令建的，算到如今也有百多年了～可惜云家自那以后就再也 | Next: 云颂：如今茶叶卖得好，大伙儿日子也过得好，祠堂里的贡品也比以前多多了。"
+  },
+  "D03777": {
+    "message": "Yun Song: Now that tea sells well, everyone's lives are better, and the offerings in the ancestral hall are much more plentiful than before.",
+    "description": "Script: Q02.csb (#189/266) | Prev: 云颂：村里人的祖宗牌位大都在这祠堂里，这段日子听说湖里闹妖怪，就经常有人来上香，求祖宗保平安。 | Next: 虎头王：俺是住在山上的猎户，今天下山来赶集，正巧赶上端午节，又能吃粽子又能看戏～不错不错！"
+  },
+  "D03778": {
+    "message": "Hutou Wang: I'm a hunter living in the mountains. I came down to the market today and happened to catch the Dragon Boat Festival. I can eat zongzi and watch the opera~ Not bad, not bad!",
+    "description": "Script: Q02.csb (#190/266) | Prev: 云颂：如今茶叶卖得好，大伙儿日子也过得好，祠堂里的贡品也比以前多多了。 | Next: 虎头王：俺常常来太平村卖兽皮、换柴米，这村子每年到了这几天都会特别热闹～"
+  },
+  "D03779": {
+    "message": "Hutou Wang: I often come to Taiping Village to sell hides and trade for supplies. This village gets especially lively these few days every year~",
+    "description": "Script: Q02.csb (#191/266) | Prev: 虎头王：俺是住在山上的猎户，今天下山来赶集，正巧赶上端午节，又能吃粽子又能看戏～不错不错！ | Next: 秋兰：扮钟馗的戏～每年也就只有端午能看到，整出戏分三段，正对应避祸、祈福、驱邪这三件事。"
+  },
+  "D03780": {
+    "message": "Qiulan: The play where they impersonate Zhong Kui~ you can only see it during the Dragon Boat Festival each year. The whole play is in three parts, corresponding exactly to avoiding disaster, praying for blessings, and exorcising evil.",
+    "description": "Script: Q02.csb (#192/266) | Prev: 虎头王：俺常常来太平村卖兽皮、换柴米，这村子每年到了这几天都会特别热闹～ | Next: 秋兰：下月初我就要嫁人了，嫁到很远很远的海边……这一去，以后就再也吃不到小李裹的糯米粽、看不到王大哥扮的钟馗了"
+  },
+  "D03781": {
+    "message": "Qiulan: Next month, I'm getting married and moving far, far away to the seaside... Once I go, I'll never get to eat Xiao Li's glutinous rice dumplings or see Big Brother Wang play Zhong Kui again...",
+    "description": "Script: Q02.csb (#193/266) | Prev: 秋兰：扮钟馗的戏～每年也就只有端午能看到，整出戏分三段，正对应避祸、祈福、驱邪这三件事。 | Next: 云小宝：今天是端午节，有好吃的粽子吃！可是……为什么不是天天过节呢？"
+  },
+  "D03782": {
+    "message": "Yun Xiaobao: It's Dragon Boat Festival today, we get to eat delicious zongzi! But... why isn't every day a festival?",
+    "description": "Script: Q02.csb (#194/266) | Prev: 秋兰：下月初我就要嫁人了，嫁到很远很远的海边……这一去，以后就再也吃不到小李裹的糯米粽、看不到王大哥扮的钟馗了 | Next: 云小宝：你喜欢钟馗，还是喜欢剑仙？我就最喜欢剑仙了，剑仙一定比钟馗好看得多，又会飞，还有厉害的宝剑来除妖！"
+  },
+  "D03783": {
+    "message": "Yun Xiaobao: Do you like Zhong Kui or sword immortals? I like sword immortals best! They must be much better-looking than Zhong Kui, can fly, and have powerful swords to slay demons!",
+    "description": "Script: Q02.csb (#195/266) | Prev: 云小宝：今天是端午节，有好吃的粽子吃！可是……为什么不是天天过节呢？ | Next: 云小宝：小山子总说他见过剑仙，可是问他剑仙长什么样，他又说不清，我看他一定在骗人！"
+  },
+  "D03784": {
+    "message": "Yun Xiaobao: Little Shanzi always says he's seen a sword immortal, but when you ask what the sword immortal looks like, he can't explain clearly. I think he must be lying!",
+    "description": "Script: Q02.csb (#196/266) | Prev: 云小宝：你喜欢钟馗，还是喜欢剑仙？我就最喜欢剑仙了，剑仙一定比钟馗好看得多，又会飞，还有厉害的宝剑来除妖！ | Next: 云小宝：娘说今年和往年不一样，我们的茶叶卖了好价钱，以后天天都能吃鱼吃肉！"
+  },
+  "D03785": {
+    "message": "Yun Xiaobao: Mom says this year is different from before. Our tea sold for a good price. From now on, we can eat fish and meat every day!",
+    "description": "Script: Q02.csb (#197/266) | Prev: 云小宝：小山子总说他见过剑仙，可是问他剑仙长什么样，他又说不清，我看他一定在骗人！ | Next: 蔡三刀：这几天小李的肉粽卖得好啊，我这儿的猪肉都让他给包了，只剩下猪头猪尾猪脚爪。"
+  },
+  "D03786": {
+    "message": "Cai Sandao: Xiao Li's meat zongzi have been selling well these days. He's bought up all my pork, leaving only the head, tail, and trotters.",
+    "description": "Script: Q02.csb (#198/266) | Prev: 云小宝：娘说今年和往年不一样，我们的茶叶卖了好价钱，以后天天都能吃鱼吃肉！ | Next: 蔡三刀：那些小鬼，总说剑仙会踩着云在天上飞，要我说，剑仙剑仙，当然是踩着剑飞，否则就该叫云仙了不是～"
+  },
+  "D03787": {
+    "message": "Cai Sandao: Those little ghosts always say sword immortals fly on clouds. I say, sword immortals should fly on swords-otherwise they'd be cloud immortals, right~",
+    "description": "Script: Q02.csb (#199/266) | Prev: 蔡三刀：这几天小李的肉粽卖得好啊，我这儿的猪肉都让他给包了，只剩下猪头猪尾猪脚爪。 | Next: 蔡三刀：这可是今天早上刚从猎户手里收来的山猪，扛条后腿回家烧着吃，保准味美无比！"
+  },
+  "D03788": {
+    "message": "Cai Sandao: This wild boar was just brought in from a hunter this morning. Take a hind leg home to roast, guaranteed delicious beyond compare!",
+    "description": "Script: Q02.csb (#200/266) | Prev: 蔡三刀：那些小鬼，总说剑仙会踩着云在天上飞，要我说，剑仙剑仙，当然是踩着剑飞，否则就该叫云仙了不是～ | Next: 蔡三刀：我们太平村的茶叶都进京了，什么时候我的山猪肉也能卖到京城去呢 ？"
+  },
+  "D03789": {
+    "message": "Cai Sandao: Our Taiping Village tea has reached the capital. When will my wild boar meat also sell in the capital?",
+    "description": "Script: Q02.csb (#201/266) | Prev: 蔡三刀：这可是今天早上刚从猎户手里收来的山猪，扛条后腿回家烧着吃，保准味美无比！ | Next: 云湘秀：年年端午，村里都有扮钟馗的戏，魁山大哥演这钟馗也有些年头了。"
+  },
+  "D03790": {
+    "message": "Yun Xiangxiu: Every Dragon Boat Festival, the village has a play where someone acts as Zhong Kui. Brother Kuishan has played Zhong Kui for years.",
+    "description": "Script: Q02.csb (#202/266) | Prev: 蔡三刀：我们太平村的茶叶都进京了，什么时候我的山猪肉也能卖到京城去呢 ？ | Next: 云湘秀：我爹最喜欢吃的就是清炒蕨菜了～做起来也简单，蕨菜在附近山坡上就能挖到。"
+  },
+  "D03791": {
+    "message": "Yun Xiangxiu: My dad's favorite dish is stir-fried fern fronds~ Simple to make too. You can dig up fern fronds on the nearby hillsides.",
+    "description": "Script: Q02.csb (#203/266) | Prev: 云湘秀：年年端午，村里都有扮钟馗的戏，魁山大哥演这钟馗也有些年头了。 | Next: 云湘秀：你看起来有些面善呢，以前是不是来过我们村？……"
+  },
+  "D03792": {
+    "message": "Yun Xiangxiu: You look somewhat familiar, have you been to our village before?...",
+    "description": "Script: Q02.csb (#204/266) | Prev: 云湘秀：我爹最喜欢吃的就是清炒蕨菜了～做起来也简单，蕨菜在附近山坡上就能挖到。 | Next: 云湘秀：茶笋炖肉是我们太平村的好菜，以前茶叶卖得不好，大伙儿日子不好过，这道菜只有逢年过节才能吃上。"
+  },
+  "D03793": {
+    "message": "Yun Xiangxiu: Tea Bamboo Shoot Stewed Pork is a specialty dish of Taiping Village. Back when tea sales were poor and times were tough, we could only eat this dish during festivals.",
+    "description": "Script: Q02.csb (#205/266) | Prev: 云湘秀：你看起来有些面善呢，以前是不是来过我们村？…… | Next: 李慎：我、我怎么觉得你眼熟得很？可这身打扮明明就没见过啊……"
+  },
+  "D03794": {
+    "message": "Li Shen: I, I feel like you look very familiar? But I've definitely never seen this outfit before...",
+    "description": "Script: Q02.csb (#206/266) | Prev: 云湘秀：茶笋炖肉是我们太平村的好菜，以前茶叶卖得不好，大伙儿日子不好过，这道菜只有逢年过节才能吃上。 | Next: 茶颜：村子里原本只有一个云家，像我们这些外姓人，都是从别处迁来的。"
+  },
+  "D03795": {
+    "message": "Chayan: Originally, there was only the Yun family in the village. Those of us with other surnames all moved here from elsewhere.",
+    "description": "Script: Q02.csb (#207/266) | Prev: 李慎：我、我怎么觉得你眼熟得很？可这身打扮明明就没见过啊…… | Next: 茶颜：传说附近的山里住着剑仙，是一男一女～男仙英俊神武，女仙更是如观音娘娘般温柔美丽～"
+  },
+  "D03796": {
+    "message": "Chayan: Legend says sword immortals live in the nearby mountains-a man and a woman~ The male immortal is handsome and mighty, the female immortal gentle and beautiful like Guanyin~",
+    "description": "Script: Q02.csb (#208/266) | Prev: 茶颜：村子里原本只有一个云家，像我们这些外姓人，都是从别处迁来的。 | Next: 茶颜：每年总有几天，村长会召集村里人到祠堂去议事，但是爹从来不带我一起，说是那种时候女孩子不准进祠堂……"
+  },
+  "D03797": {
+    "message": "Chayan: Every year, there are a few days when the village chief summons everyone to the ancestral hall for discussions. But Father never takes me along, saying girls aren't allowed in the ancestral hall at such times...",
+    "description": "Script: Q02.csb (#209/266) | Prev: 茶颜：传说附近的山里住着剑仙，是一男一女～男仙英俊神武，女仙更是如观音娘娘般温柔美丽～ | Next: 茶颜：今年的茶叶不但长得特别好，卖得也特别好，村里人开始有些闲钱了，再也不用羡慕寿阳人了～"
+  },
+  "D03798": {
+    "message": "Chayan: This year's tea leaves not only grew exceptionally well but also sold very well. The villagers are starting to have some spare money and no longer need to envy the people of Shouyang~",
+    "description": "Script: Q02.csb (#210/266) | Prev: 茶颜：每年总有几天，村长会召集村里人到祠堂去议事，但是爹从来不带我一起，说是那种时候女孩子不准进祠堂…… | Next: 赵元吉：唉，我七次赶考，七次都未能中秀才，难道真的与功名无缘？"
+  },
+  "D03799": {
+    "message": "Zhao Yuanji: Sigh, I've taken the imperial exams seven times, and seven times I've failed to even become a xiucai. Could it be that I truly have no fate with scholarly honors?",
+    "description": "Script: Q02.csb (#211/266) | Prev: 茶颜：今年的茶叶不但长得特别好，卖得也特别好，村里人开始有些闲钱了，再也不用羡慕寿阳人了～ | Next: 赵元吉：一生为墨客，几世作茶仙～既然考不上功名，就在此地当个茶仙也不错。"
+  },
+  "D03800": {
+    "message": "Zhao Yuanji: A lifetime as an ink scholar, several lives as a tea immortal~ Since I can't pass the imperial exams, being a tea immortal here isn't bad.",
+    "description": "Script: Q02.csb (#212/266) | Prev: 赵元吉：唉，我七次赶考，七次都未能中秀才，难道真的与功名无缘？ | Next: 徐婆婆：记得有一年端午啊，祠堂里“钟馗”演得好好的，就是云家那个小惹祸精，居然在钟馗的戏袍上系了一串鞭炮！那场"
+  },
+  "D03801": {
+    "message": "Granny Xu: I remember one Dragon Boat Festival, the 'Zhong Kui' opera at the ancestral hall was going smoothly, until that little troublemaker from the Yun family tied a string of firecrackers to Zhong Kui's costume! What a scene-pure chaos!",
+    "description": "Script: Q02.csb (#213/266) | Prev: 赵元吉：一生为墨客，几世作茶仙～既然考不上功名，就在此地当个茶仙也不错。 | Next: 徐婆婆：年纪大了就是苦啊，想吃粽子，又怕粘口吞不下……"
+  },
+  "D03802": {
+    "message": "Granny Xu: Getting old is tough. I want to eat zongzi, but I'm afraid it'll stick in my mouth and I won't be able to swallow...",
+    "description": "Script: Q02.csb (#214/266) | Prev: 徐婆婆：记得有一年端午啊，祠堂里“钟馗”演得好好的，就是云家那个小惹祸精，居然在钟馗的戏袍上系了一串鞭炮！那场 | Next: 徐婆婆：剑仙也好，妖怪也好，我老太婆这辈子都还没见过，现在只求祖宗保佑，让我安安稳稳过完剩下的日子就是了……"
+  },
+  "D03803": {
+    "message": "Granny Xu: Sword immortals or yaoguais, I, an old woman, have never seen either in my life. Now I just pray to our ancestors to let me live out the rest of my days peacefully...",
+    "description": "Script: Q02.csb (#215/266) | Prev: 徐婆婆：年纪大了就是苦啊，想吃粽子，又怕粘口吞不下…… | Next: 徐婆婆：小李卖的茶叶蛋又香又入味，可惜我牙不利索，吃得慢，没吃到半个，蛋就凉了……"
+  },
+  "D03804": {
+    "message": "Granny Xu: Little Li's tea eggs are fragrant and flavorful. Too bad my teeth aren't sharp, I eat slowly, and before I finish half, the eggs are cold...",
+    "description": "Script: Q02.csb (#216/266) | Prev: 徐婆婆：剑仙也好，妖怪也好，我老太婆这辈子都还没见过，现在只求祖宗保佑，让我安安稳稳过完剩下的日子就是了…… | Next: 金兰：别看我相公平时只帮村里人打些农具，其实他打造兵器的手艺才是最好的！"
+  },
+  "D03805": {
+    "message": "Jin Lan: Don't think my husband only makes farm tools for villagers. Actually, his skill in forging weapons is the best!",
+    "description": "Script: Q02.csb (#217/266) | Prev: 徐婆婆：小李卖的茶叶蛋又香又入味，可惜我牙不利索，吃得慢，没吃到半个，蛋就凉了…… | Next: 金兰：记得小时候，村里云家的小哥哥总爱捣蛋，大伙都躲着他，那会儿只有我和我如今的相公，经常和他在一起玩。"
+  },
+  "D03806": {
+    "message": "Jin Lan: I remember when I was little, the young brother from the Yun family in the village was always mischievous, and everyone avoided him. Back then, only my current husband and I often played with him.",
+    "description": "Script: Q02.csb (#218/266) | Prev: 金兰：别看我相公平时只帮村里人打些农具，其实他打造兵器的手艺才是最好的！ | Next: 金兰：哎？我没认错的话，你就是前阵子的那个……你真是云家小哥的儿子？都长这么大了？"
+  },
+  "D03807": {
+    "message": "Jin Lan: Huh? If I'm not mistaken, you're the one from a while back... You're really the son of the Yun family lad? You've grown so big?",
+    "description": "Script: Q02.csb (#219/266) | Prev: 金兰：记得小时候，村里云家的小哥哥总爱捣蛋，大伙都躲着他，那会儿只有我和我如今的相公，经常和他在一起玩。 | Next: 金兰：李家打铁的手艺是祖上传下来的，传儿传媳不传女～"
+  },
+  "D03808": {
+    "message": "Jin Lan: The Li family's blacksmithing skill is passed down from ancestors-to sons and daughters-in-law, not daughters~",
+    "description": "Script: Q02.csb (#220/266) | Prev: 金兰：哎？我没认错的话，你就是前阵子的那个……你真是云家小哥的儿子？都长这么大了？ | Next: 李九金：你想买农具的话，到门口找我娘子！有现成打好了的。"
+  },
+  "D03809": {
+    "message": "Li Jiujin: If you want farming tools, find my wife at the door! We have ready-made ones.",
+    "description": "Script: Q02.csb (#221/266) | Prev: 金兰：李家打铁的手艺是祖上传下来的，传儿传媳不传女～ | Next: 李九金：我和弟弟从小就爱铸兵器，可惜当年只有云家小哥欣赏咱们的手艺……后来他说要去闯江湖，弟弟也说要搜集最好的"
+  },
+  "D03810": {
+    "message": "Li Jiujin: My brother and I loved forging weapons since childhood. Sadly, only Yun appreciated our craft back then... Later, he said he'd venture into the world, and my brother wanted to collect the best weapon blueprints. They left together and never returned...",
+    "description": "Script: Q02.csb (#222/266) | Prev: 李九金：你想买农具的话，到门口找我娘子！有现成打好了的。 | Next: 李九金：剑仙用的剑，既能用来踩着飞，也能用来杀妖怪，一定不是寻常兵器，要能见识一下就好了～"
+  },
+  "D03811": {
+    "message": "Li Jiujin: The swords used by sword immortals can be used to fly on and kill monsters. They must be extraordinary weapons. I wish I could see one~",
+    "description": "Script: Q02.csb (#223/266) | Prev: 李九金：我和弟弟从小就爱铸兵器，可惜当年只有云家小哥欣赏咱们的手艺……后来他说要去闯江湖，弟弟也说要搜集最好的 | Next: 李九金：村里人都种茶去了，没人种稻，也没人来我这儿打镰刀，正好让我有时间钻研武器图谱。"
+  },
+  "D03812": {
+    "message": "Li Jiujin: The villagers have all gone to grow tea. No one grows rice, and no one comes to me for sickles. It's given me time to study weapon blueprints.",
+    "description": "Script: Q02.csb (#224/266) | Prev: 李九金：剑仙用的剑，既能用来踩着飞，也能用来杀妖怪，一定不是寻常兵器，要能见识一下就好了～ | Next: 云阿菊：哎？你不就是那个……？"
+  },
+  "D03813": {
+    "message": "Yun Aju: Huh? Aren't you that...?",
+    "description": "Script: Q02.csb (#225/266) | Prev: 李九金：村里人都种茶去了，没人种稻，也没人来我这儿打镰刀，正好让我有时间钻研武器图谱。 | Next: 云阿菊：不对、不对……都这么多年了，那孩子怎么可能还是这个年纪……"
+  },
+  "D03814": {
+    "message": "Yun Aju: No, no... It's been so many years, how could that child still be this age...",
+    "description": "Script: Q02.csb (#226/266) | Prev: 云阿菊：哎？你不就是那个……？ | Next: 云阿菊：我儿子和媳妇经常在巢湖捕鱼，巢湖离这儿也不远，从村北出去一直走就是了。"
+  },
+  "D03815": {
+    "message": "Yun Aju: My son and daughter-in-law often fish in Chao Lake. It isn't far from here. Just head north from the village and keep going.",
+    "description": "Script: Q02.csb (#227/266) | Prev: 云阿菊：不对、不对……都这么多年了，那孩子怎么可能还是这个年纪…… | Next: 云阿菊：听说巢湖在闹妖怪，村里人都不敢去，只有我那傻儿子，说什么有剑仙护佑，啥都不怕。"
+  },
+  "D03816": {
+    "message": "Yun Aju: I heard there are demons causing trouble at Chao Lake. The villagers are too scared to go, but my foolish son says he's not afraid of anything because the Sword Immortals will protect him.",
+    "description": "Script: Q02.csb (#228/266) | Prev: 云阿菊：我儿子和媳妇经常在巢湖捕鱼，巢湖离这儿也不远，从村北出去一直走就是了。 | Next: 云阿菊：媳妇怀了小娃娃，儿子说要给她补补，这些日子除了捕鱼，有时还上山打野味。"
+  },
+  "D03817": {
+    "message": "Yun Aju: My daughter-in-law is pregnant. My son says he wants to nourish her. Lately, besides fishing, he sometimes hunts game in the mountains.",
+    "description": "Script: Q02.csb (#229/266) | Prev: 云阿菊：听说巢湖在闹妖怪，村里人都不敢去，只有我那傻儿子，说什么有剑仙护佑，啥都不怕。 | Next: 王章寿：从这儿往北一直走，穿过林子，要不了多久就能到巢湖边上了。"
+  },
+  "D03818": {
+    "message": "Wang Zhangshou: Head north from here, straight through the woods, and you'll reach the shore of Chao Lake before long.",
+    "description": "Script: Q02.csb (#230/266) | Prev: 云阿菊：媳妇怀了小娃娃，儿子说要给她补补，这些日子除了捕鱼，有时还上山打野味。 | Next: 王章寿：今天村里热闹得很～家家户户都在庆贺端阳节，我早上打了鱼过来卖，没多久就全卖完了。"
+  },
+  "D03819": {
+    "message": "Wang Zhangshou: The village is very lively today~ Every household is celebrating the Dragon Boat Festival. I caught fish to sell this morning, and they were all gone in no time.",
+    "description": "Script: Q02.csb (#231/266) | Prev: 王章寿：从这儿往北一直走，穿过林子，要不了多久就能到巢湖边上了。 | Next: 王章寿：那天我和闺女在湖上收网，一不小心掉水里，脚上被水草给缠住，我还以为死定了！后来也不知怎么着就上了岸，要"
+  },
+  "D03820": {
+    "message": "Wang Zhangshou: That day, my daughter and I were pulling in the nets on the lake when I accidentally fell in. My foot got tangled in weeds-I thought I was done for! Later, somehow I ended up ashore. If you say a sword immortal saved me, it doesn't quite seem like it...",
+    "description": "Script: Q02.csb (#232/266) | Prev: 王章寿：今天村里热闹得很～家家户户都在庆贺端阳节，我早上打了鱼过来卖，没多久就全卖完了。 | Next: 王章寿：闺女说我年纪大了，让我别再上船打鱼，可不上船的话，每天又能做啥呀？"
+  },
+  "D03821": {
+    "message": "Wang Zhangshou: My daughter says I'm too old and shouldn't go fishing on the boat anymore. But if I don't go on the boat, what can I do every day?",
+    "description": "Script: Q02.csb (#233/266) | Prev: 王章寿：那天我和闺女在湖上收网，一不小心掉水里，脚上被水草给缠住，我还以为死定了！后来也不知怎么着就上了岸，要 | Next: 姚若琴：当年我刚刚嫁到这儿的时候，村里有个姓云的小鬼，竟把我煮了想给婆婆吃的粥，整锅偷去送乞丐！我现在想想都还"
+  },
+  "D03822": {
+    "message": "Yao Ruoqin: Back when I first married into this village, there was a little brat surnamed Yun who actually stole the whole pot of porridge I cooked for my mother-in-law and gave it to beggars! I still get angry thinking about it!",
+    "description": "Script: Q02.csb (#234/266) | Prev: 王章寿：闺女说我年纪大了，让我别再上船打鱼，可不上船的话，每天又能做啥呀？ | Next: 姚若琴：别看我这铺子不大，可麻雀虽小五脏俱全，南杂北货无一不有～不过不许赊帐哦！"
+  },
+  "D03823": {
+    "message": "Yao Ruoqin: Don't judge my shop by its size. Though small, it has all the essentials, goods from north and south~ But no credit allowed!",
+    "description": "Script: Q02.csb (#235/266) | Prev: 姚若琴：当年我刚刚嫁到这儿的时候，村里有个姓云的小鬼，竟把我煮了想给婆婆吃的粥，整锅偷去送乞丐！我现在想想都还 | Next: 姚若琴：当初我从家乡嫁过来，本以为有了依靠，却没想到相公常常出远门，一年到头也见不上几面，唉……"
+  },
+  "D03824": {
+    "message": "Yao Ruoqin: When I married here from my hometown, I thought I'd have someone to rely on, but my husband is often away on long trips. We hardly see each other all year. Sigh...",
+    "description": "Script: Q02.csb (#236/266) | Prev: 姚若琴：别看我这铺子不大，可麻雀虽小五脏俱全，南杂北货无一不有～不过不许赊帐哦！ | Next: 姚若琴：相公从城里托人捎了个玉镯子给我，说是最近的茶叶生意突然好起来，可他却没说什么时候能回来，也没说什么时候"
+  },
+  "D03825": {
+    "message": "Yao Ruoqin: My husband sent someone from the city to bring me a jade bracelet, saying the tea business has suddenly picked up recently. But he didn't say when he can come back, nor when he'll take me to the city...",
+    "description": "Script: Q02.csb (#237/266) | Prev: 姚若琴：当初我从家乡嫁过来，本以为有了依靠，却没想到相公常常出远门，一年到头也见不上几面，唉…… | Next: 赵元吉：外面怎么这么吵……害我书都读不进去，眼看三年一度的“乡贡”就在秋天，这……让我如何是好啊！"
+  },
+  "D03826": {
+    "message": "Zhao Yuanji: Why is it so noisy outside... I can't even focus on reading. The triennial 'local tribute exam' is this autumn-how am I supposed to prepare?",
+    "description": "Script: Q02.csb (#238/266) | Prev: 姚若琴：相公从城里托人捎了个玉镯子给我，说是最近的茶叶生意突然好起来，可他却没说什么时候能回来，也没说什么时候 | Next: 云天河：热闹不好吗？山上没这么多人，也就没意思了～"
+  },
+  "D03827": {
+    "message": "Yun Tianhe: Isn't lively good? The mountain doesn't have many people, so it's boring~",
+    "description": "Script: Q02.csb (#239/266) | Prev: 赵元吉：外面怎么这么吵……害我书都读不进去，眼看三年一度的“乡贡”就在秋天，这……让我如何是好啊！ | Next: 赵元吉：然也，然也～兄台一语惊醒梦中人，山上清静，我干脆去那里结庐苦读算了。"
+  },
+  "D03828": {
+    "message": "Zhao Yuanji: Indeed, indeed~ Your words have awakened me. The mountain is quiet; I might as well build a hut there and study hard.",
+    "description": "Script: Q02.csb (#240/266) | Prev: 云天河：热闹不好吗？山上没这么多人，也就没意思了～ | Next: 李宝儿：两根筷子夹着碗，屏障在西也在南，东面不平北面平，黄山胜过九华山～"
+  },
+  "D03829": {
+    "message": "Li Bao'er: Two chopsticks hold a bowl, barriers lie west and south. East is uneven, north is flat, Mount Huang surpasses Jiuhua Mountain~",
+    "description": "Script: Q02.csb (#241/266) | Prev: 赵元吉：然也，然也～兄台一语惊醒梦中人，山上清静，我干脆去那里结庐苦读算了。 | Next: 李宝儿：嘻嘻，告诉你们！昨天我在湖边玩儿，看到湖里面爬出一只妖怪，有三只脑袋，九条手臂，张牙舞爪的样子，可吓人"
+  },
+  "D03830": {
+    "message": "Li Bao'er: Hehe, let me tell you! Yesterday, while playing by the lake, I saw a demon crawl out of the water. It had three heads and nine arms, with a ferocious, clawing appearance-so scary! It told me it would come to capture Yunfang tonight!",
+    "description": "Script: Q02.csb (#242/266) | Prev: 李宝儿：两根筷子夹着碗，屏障在西也在南，东面不平北面平，黄山胜过九华山～ | Next: 云芳：啊！呜……哥哥！！哥哥救我！！呜……"
+  },
+  "D03831": {
+    "message": "Yun Fang: Ah! Woo... Brother!! Brother save me!! Woo...",
+    "description": "Script: Q02.csb (#243/266) | Prev: 李宝儿：嘻嘻，告诉你们！昨天我在湖边玩儿，看到湖里面爬出一只妖怪，有三只脑袋，九条手臂，张牙舞爪的样子，可吓人 | Next: 云喜：云芳，你别理他，他是故意吓唬你的！"
+  },
+  "D03832": {
+    "message": "Yun Xi: Yun Fang, don't mind him, he's just trying to scare you on purpose!",
+    "description": "Script: Q02.csb (#244/266) | Prev: 云芳：啊！呜……哥哥！！哥哥救我！！呜…… | Next: 李宝儿：云芳总是嚷着要跟我上山去玩儿，我才不要带这种爱哭的女孩子上山呢！"
+  },
+  "D03833": {
+    "message": "Li Bao'er: Yun Fang always nags to go up the mountain with me. I don't want to take such a crybaby girl up the mountain!",
+    "description": "Script: Q02.csb (#245/266) | Prev: 云喜：云芳，你别理他，他是故意吓唬你的！ | Next: 云喜：端阳节，食五黄；门插艾，香满堂；吃粽子，蘸白糖，天中五瑞虎称王。钟馗挂在大墙上，蝎子、蜈蚣无处藏～～"
+  },
+  "D03834": {
+    "message": "Yun Xi: On Dragon Boat Festival, eat the five yellows; hang mugwort on the door, filling the hall with fragrance; eat zongzi dipped in white sugar, the five auspicious herbs reign supreme. Zhong Kui hangs on the wall, scorpions and centipedes have nowhere to hide~~",
+    "description": "Script: Q02.csb (#246/266) | Prev: 李宝儿：云芳总是嚷着要跟我上山去玩儿，我才不要带这种爱哭的女孩子上山呢！ | Next: 云喜：宝儿，你要是再欺负我妹妹，我们以后就再也不和你玩儿了！！"
+  },
+  "D03835": {
+    "message": "Yun Xi: Bao'er, if you bully my sister again, we'll never play with you again!!",
+    "description": "Script: Q02.csb (#247/266) | Prev: 云喜：端阳节，食五黄；门插艾，香满堂；吃粽子，蘸白糖，天中五瑞虎称王。钟馗挂在大墙上，蝎子、蜈蚣无处藏～～ | Next: 李宝儿：嘻，我只是瞎编了几句想逗逗她，谁知道会把她吓哭嘛！"
+  },
+  "D03836": {
+    "message": "Li Bao'er: Hehe, I just made up a few lines to tease her, who knew it would scare her to tears!",
+    "description": "Script: Q02.csb (#248/266) | Prev: 云喜：宝儿，你要是再欺负我妹妹，我们以后就再也不和你玩儿了！！ | Next: 云喜：宝儿总是欺负云芳，可是云芳还是很喜欢和宝儿一起玩……真不知道女孩子都是怎么想的～"
+  },
+  "D03837": {
+    "message": "Yun Xi: Bao'er always bullies Yun Fang, but Yun Fang still likes playing with Bao'er... I really don't know what girls are thinking~",
+    "description": "Script: Q02.csb (#249/266) | Prev: 李宝儿：嘻，我只是瞎编了几句想逗逗她，谁知道会把她吓哭嘛！ | Next: 云芳：粽子香，香厨房；艾叶香，香满堂。桃枝插在大门上，出门一望麦儿黄，这儿端阳，那儿端阳～"
+  },
+  "D03838": {
+    "message": "Yun Fang: Zongzi fragrant, fragrant in the kitchen; mugwort fragrant, fragrant fills the hall. Peach branches on the door, look out to golden wheat fields, here's Dragon Boat, there's Dragon Boat~",
+    "description": "Script: Q02.csb (#250/266) | Prev: 云喜：宝儿总是欺负云芳，可是云芳还是很喜欢和宝儿一起玩……真不知道女孩子都是怎么想的～ | Next: 云芳：宝儿说巢湖里面有妖怪，晚上会来抓我走，我……我好害怕！呜……"
+  },
+  "D03839": {
+    "message": "Yun Fang: Bao'er said there are demons in Chao Lake, they'll come and take me away at night. I... I'm so scared! Woo...",
+    "description": "Script: Q02.csb (#251/266) | Prev: 云芳：粽子香，香厨房；艾叶香，香满堂。桃枝插在大门上，出门一望麦儿黄，这儿端阳，那儿端阳～ | Next: 云芳：为什么哥哥和宝儿都不肯带云芳到山上去玩呢……"
+  },
+  "D03840": {
+    "message": "Yun Fang: Why won't brother and Bao'er take Yun Fang up the mountain to play...",
+    "description": "Script: Q02.csb (#252/266) | Prev: 云芳：宝儿说巢湖里面有妖怪，晚上会来抓我走，我……我好害怕！呜…… | Next: 云三娘：九金其实还有个弟弟，从小喜欢打兵器，后来和云家那个惹祸精一起出了村，就再也没回来过。"
+  },
+  "D03841": {
+    "message": "Yun Sanniang: Jiujin actually had a younger brother who loved forging weapons since childhood. Later, he left the village with that troublemaker from the Yun family and never returned.",
+    "description": "Script: Q02.csb (#253/266) | Prev: 云芳：为什么哥哥和宝儿都不肯带云芳到山上去玩呢…… | Next: 云三娘：金兰的手艺是跟着九金学的，算到如今也有三、四年了，如今这大李铁铺卖的农具，大都是金兰打造的。"
+  },
+  "D03842": {
+    "message": "Yun Sanniang: Jin Lan learned her craft from Jiujin, and it's been three or four years now. Most of the farming tools sold at Dali Iron Shop these days are forged by Jin Lan.",
+    "description": "Script: Q02.csb (#254/266) | Prev: 云三娘：九金其实还有个弟弟，从小喜欢打兵器，后来和云家那个惹祸精一起出了村，就再也没回来过。 | Next: 云三娘：村里的茶叶卖得好，大伙儿都去种茶了，用不到什么大农具，九金得了空闲，这几天又在钻研武器图谱了。"
+  },
+  "D03843": {
+    "message": "Yun Sanniang: Village tea sells well, everyone grows tea now, less need for big farm tools. Jiujin has free time, studying weapon blueprints again lately.",
+    "description": "Script: Q02.csb (#255/266) | Prev: 云三娘：金兰的手艺是跟着九金学的，算到如今也有三、四年了，如今这大李铁铺卖的农具，大都是金兰打造的。 | Next: 王小鹏：今天是端阳节，阿爹的鱼一会儿就卖完了，现在阿爹还要带我去看戏吃粽子呢！"
+  },
+  "D03844": {
+    "message": "Wang Xiaopeng: It's the Dragon Boat Festival today, and Dad's fish sold out in no time. Now he's taking me to watch the opera and eat zongzi!",
+    "description": "Script: Q02.csb (#256/266) | Prev: 云三娘：村里的茶叶卖得好，大伙儿都去种茶了，用不到什么大农具，九金得了空闲，这几天又在钻研武器图谱了。 | Next: 王小鹏：最近湖面上多了好多漩涡，风浪也比从前大，姐姐都不让我和爹上船了……"
+  },
+  "D03845": {
+    "message": "Wang Xiaopeng: There have been many more whirlpools on the lake lately, and the waves are bigger than before. My sister won't let me or dad on the boat anymore...",
+    "description": "Script: Q02.csb (#257/266) | Prev: 王小鹏：今天是端阳节，阿爹的鱼一会儿就卖完了，现在阿爹还要带我去看戏吃粽子呢！ | Next: 王小鹏：姐姐说的对，阿爹年纪大了，就算湖上很太平，也不该让阿爹再上船。何况我也长大了，可以帮姐姐一起撒网收网了"
+  },
+  "D03846": {
+    "message": "Wang Xiaopeng: Sister is right. Father is old; even if the lake is peaceful, he shouldn't go out on the boat anymore. Besides, I've grown up and can help sister cast and haul the nets!",
+    "description": "Script: Q02.csb (#258/266) | Prev: 王小鹏：最近湖面上多了好多漩涡，风浪也比从前大，姐姐都不让我和爹上船了…… | Next: 茶馨：白头老媪簪红花，黑头女娘三髻丫。背上儿眠上山去，采桑已闲当采茶。"
+  },
+  "D03847": {
+    "message": "Cha Xin: White-haired old woman adorns red flower, black-haired young maiden with triple buns. Carrying a sleeping child up the mountain, done picking mulberries, now picking tea.",
+    "description": "Script: Q02.csb (#259/266) | Prev: 王小鹏：姐姐说的对，阿爹年纪大了，就算湖上很太平，也不该让阿爹再上船。何况我也长大了，可以帮姐姐一起撒网收网了 | Next: 茶馨：都说巢湖上有妖怪，最近捕鱼卖鱼的人少了，想给阿娘买条鲫鱼补身子都不成了，唉……"
+  },
+  "D03848": {
+    "message": "Cha Xin: They all say there are demons on Chao Lake. Recently, fewer people are fishing and selling fish. I can't even buy a crucian carp to nourish Mother. Sigh...",
+    "description": "Script: Q02.csb (#260/266) | Prev: 茶馨：白头老媪簪红花，黑头女娘三髻丫。背上儿眠上山去，采桑已闲当采茶。 | Next: 茶馨：茶叶摘了之后，要烘干揉细，才能泡着喝。如果是要送到大城里去卖的，还得制成饼团才行。"
+  },
+  "D03849": {
+    "message": "Cha Xin: After tea leaves are picked, they need to be dried and finely rolled before they can be brewed. If they're to be sold in big cities, they must also be pressed into cakes or balls.",
+    "description": "Script: Q02.csb (#261/266) | Prev: 茶馨：都说巢湖上有妖怪，最近捕鱼卖鱼的人少了，想给阿娘买条鲫鱼补身子都不成了，唉…… | Next: 姚若琴：没想到……我还以为相公他出了什么事，日日睡不安稳，没想到他竟在陈州迷恋一个风尘女子，我……我怎么这样命"
+  },
+  "D03850": {
+    "message": "Yao Ruoqin: I never expected... I thought something had happened to my husband, losing sleep every day, but he's actually infatuated with a courtesan in Chenzhou... I... why is my fate so bitter!",
+    "description": "Script: Q02.csb (#262/266) | Prev: 茶馨：茶叶摘了之后，要烘干揉细，才能泡着喝。如果是要送到大城里去卖的，还得制成饼团才行。 | Next: 姚若琴：唉，不好意思，让小哥你见笑了，我这儿也没别的好东西，这两个东西你拿着，别客气。"
+  },
+  "D03851": {
+    "message": "Yao Ruoqin: Ah, sorry to make you laugh, young man. I don't have anything else good here. Take these two things, don't be shy.",
+    "description": "Script: Q02.csb (#263/266) | Prev: 姚若琴：没想到……我还以为相公他出了什么事，日日睡不安稳，没想到他竟在陈州迷恋一个风尘女子，我……我怎么这样命 | Next: 李慎：嘿！不错不错，小哥你办事倒是挺利索～来，这些是咱太平村的点心，就送给你当酬劳吧！"
+  },
+  "D03852": {
+    "message": "Li Shen: Hey! Not bad, not bad. You're quite efficient, young man~ Here, these are some dim sums from our Taiping Village. Take them as your reward!",
+    "description": "Script: Q02.csb (#264/266) | Prev: 姚若琴：唉，不好意思，让小哥你见笑了，我这儿也没别的好东西，这两个东西你拿着，别客气。 | Next: 相公他虽然常常出远门，但两、三个月总能回来一趟，可这回去了陈州，已经快半年了，还没个音信！小哥，如果你路过陈州"
+  },
+  "D03853": {
+    "message": "Although my husband often travels far, he usually returns every two or three months. But this time he went to Chenzhou, and it's been almost half a year with no word! Young man, if you pass through Chenzhou, please<colour red=255 green=187 blue=0 alpha=255> help inquire about my husband Yun Yaoqing's whereabouts</colour><dc0>! Thank you!</dc0><br/><dc0>Will you help ask around?</dc0>",
+    "description": "Script: Q02.csb (#265/266) | Prev: 李慎：嘿！不错不错，小哥你办事倒是挺利索～来，这些是咱太平村的点心，就送给你当酬劳吧！ | Next: 嘿，小哥我看你怎么有点面熟呢……你说要帮我办事？那太好了！玲珑那小姑娘突然想吃醉枣糕，我李慎可从来不拒绝像玲珑 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D03854": {
+    "message": "Hey, young man, you look somewhat familiar... You say you'll help me with something? That's great! That little girl Linglong suddenly wants to eat drunken date cake, and I, Li Shen, never refuse a cute little girl like Linglong! So... could you<colour red=255 green=187 blue=0 alpha=255> run an errand to Chenzhou for me and bring back five portions of Drunken Jujube</colour><dc0>?</dc0><br/><dc0>Will you help me go buy them?</dc0>",
+    "description": "Script: Q02.csb (#266/266) | Prev: 相公他虽然常常出远门，但两、三个月总能回来一趟，可这回去了陈州，已经快半年了，还没个音信！小哥，如果你路过陈州 | Tags: preserve all <...> markup tags exactly"
+  }
+}

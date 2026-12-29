@@ -1,0 +1,4082 @@
+{
+  "B00386": {
+    "message": "文字編號",
+    "description": "Table: MapInfo | Field: [列名]STRING_ID"
+  },
+  "B00664": {
+    "message": "任務變量",
+    "description": "Table: Mission | Field: [列名]TRUNK"
+  },
+  "B00665": {
+    "message": "任務編號",
+    "description": "Table: Mission | Field: [列名]QUEST_ID"
+  },
+  "B00666": {
+    "message": "任務名稱",
+    "description": "Table: Mission | Field: [列名]NAME"
+  },
+  "B00667": {
+    "message": "任務圖片",
+    "description": "Table: Mission | Field: [列名]PICTURE"
+  },
+  "B00668": {
+    "message": "說明文字",
+    "description": "Table: Mission | Field: [列名]DESCRIPTION"
+  },
+  "B00669": {
+    "message": "劇情完成度",
+    "description": "Table: Mission | Field: [列名]STORY_PER"
+  },
+  "B00670": {
+    "message": "任務變灰",
+    "description": "Table: Mission | Field: [列名]STORY_SHOW"
+  },
+  "B00671": {
+    "message": "回房拿弓箭",
+    "description": "Table: Mission | Field: NAME@1"
+  },
+  "B00672": {
+    "message": "想獵山豬，兩手空空可不行，回小木屋取了弓和劍再說吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@1"
+  },
+  "B00673": {
+    "message": "進洞抓山豬",
+    "description": "Table: Mission | Field: NAME@2"
+  },
+  "B00674": {
+    "message": "現在可以去西北面的石沉溪洞追山豬啦！",
+    "description": "Table: Mission | Field: DESCRIPTION@2"
+  },
+  "B00675": {
+    "message": "洞中找豬妖",
+    "description": "Table: Mission | Field: NAME@3"
+  },
+  "B00676": {
+    "message": "不知豬妖到底跑去了哪兒，看來得去山洞裡面找找了。",
+    "description": "Table: Mission | Field: DESCRIPTION@3"
+  },
+  "B00677": {
+    "message": "洞中找豬妖",
+    "description": "Table: Mission | Field: NAME@4"
+  },
+  "B00678": {
+    "message": "不知豬妖到底跑去了哪兒，看來得去山洞裡面找找了。",
+    "description": "Table: Mission | Field: DESCRIPTION@4"
+  },
+  "B00679": {
+    "message": "進密室查看",
+    "description": "Table: Mission | Field: NAME@5"
+  },
+  "B00680": {
+    "message": "菱紗已經闖進了密室，快跟去看看！",
+    "description": "Table: Mission | Field: DESCRIPTION@5"
+  },
+  "B00681": {
+    "message": "回屋收拾",
+    "description": "Table: Mission | Field: NAME@6"
+  },
+  "B00682": {
+    "message": "萬一爹生氣找來就慘了，還是回木屋收拾東西跟菱紗一起下山吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@6"
+  },
+  "B00683": {
+    "message": "樹屋取物",
+    "description": "Table: Mission | Field: NAME@7"
+  },
+  "B00684": {
+    "message": "重要的東西都拿了，下山之前，再去一次樹屋就好，樹屋就在青鸞峰那棵大樹上面～",
+    "description": "Table: Mission | Field: DESCRIPTION@7"
+  },
+  "B00685": {
+    "message": "入世下山",
+    "description": "Table: Mission | Field: NAME@8"
+  },
+  "B00686": {
+    "message": "東西都收拾好了，可以從青鸞峰西南面的紫雲架下山。",
+    "description": "Table: Mission | Field: DESCRIPTION@8"
+  },
+  "B00687": {
+    "message": "村中閒逛",
+    "description": "Table: Mission | Field: NAME@9"
+  },
+  "B00688": {
+    "message": "菱紗去找村長了，現在可以在村子裡隨便逛逛。",
+    "description": "Table: Mission | Field: DESCRIPTION@9"
+  },
+  "B00689": {
+    "message": "回村無路",
+    "description": "Table: Mission | Field: NAME@10"
+  },
+  "B00690": {
+    "message": "已經不能待在太平村裡了，只有先去村外的樹林再說。",
+    "description": "Table: Mission | Field: DESCRIPTION@10"
+  },
+  "B00691": {
+    "message": "湖邊過夜",
+    "description": "Table: Mission | Field: NAME@11"
+  },
+  "B00692": {
+    "message": "天快黑了，菱紗不喜歡睡樹林，所以盡快趕到巢湖湖邊吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@11"
+  },
+  "B00693": {
+    "message": "夜半獵熊",
+    "description": "Table: Mission | Field: NAME@12"
+  },
+  "B00694": {
+    "message": "餓得睡不著覺，不如去樹林裡獵熊。",
+    "description": "Table: Mission | Field: DESCRIPTION@12"
+  },
+  "B00695": {
+    "message": "前去壽陽",
+    "description": "Table: Mission | Field: NAME@13"
+  },
+  "B00696": {
+    "message": "沿著湖邊往西北走就能到壽陽城，無論是要吃東西還是要休息，總是城裡比較方便。",
+    "description": "Table: Mission | Field: DESCRIPTION@13"
+  },
+  "B00697": {
+    "message": "陽春客棧",
+    "description": "Table: Mission | Field: NAME@14"
+  },
+  "B00698": {
+    "message": "菱紗餓了，所以要先去南城門附近的「陽春客棧」買東西吃。",
+    "description": "Table: Mission | Field: DESCRIPTION@14"
+  },
+  "B00699": {
+    "message": "等待菱紗",
+    "description": "Table: Mission | Field: NAME@15"
+  },
+  "B00700": {
+    "message": "因為要等菱紗從客棧出來，所以最好不要亂跑，就在客棧四周逛逛吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@15"
+  },
+  "B00701": {
+    "message": "拜訪柳府",
+    "description": "Table: Mission | Field: NAME@16"
+  },
+  "B00702": {
+    "message": "那個裴劍的「老大」好像認識爹的樣子，還是先去他說的地方看看好了，記得是在壽陽北城門附近的「柳府」。",
+    "description": "Table: Mission | Field: DESCRIPTION@16"
+  },
+  "B00703": {
+    "message": "應邀去前廳",
+    "description": "Table: Mission | Field: NAME@17"
+  },
+  "B00704": {
+    "message": "柳波波還在屋子裡等著，現在還是先別亂逛，快點進屋要緊。",
+    "description": "Table: Mission | Field: DESCRIPTION@17"
+  },
+  "B00705": {
+    "message": "離開柳府",
+    "description": "Table: Mission | Field: NAME@18"
+  },
+  "B00706": {
+    "message": "菱紗說要離開這裡，所以現在就走吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@18"
+  },
+  "B00707": {
+    "message": "院中迷路",
+    "description": "Table: Mission | Field: NAME@19"
+  },
+  "B00708": {
+    "message": "這個院子好像和白天的時候不一樣了，最好快點走出去！那些發光的門看起來很奇特，要特別留意！",
+    "description": "Table: Mission | Field: DESCRIPTION@19"
+  },
+  "B00709": {
+    "message": "去找菱紗",
+    "description": "Table: Mission | Field: NAME@20"
+  },
+  "B00710": {
+    "message": "天亮了，先到外面院子裡去，找到菱紗再說。",
+    "description": "Table: Mission | Field: DESCRIPTION@20"
+  },
+  "B00711": {
+    "message": "前廳議事",
+    "description": "Table: Mission | Field: NAME@21"
+  },
+  "B00712": {
+    "message": "菱紗和柳波波他們都在前廳，前廳好像就是昨天晚上和柳波波吃飯的那個屋子。",
+    "description": "Table: Mission | Field: DESCRIPTION@21"
+  },
+  "B00713": {
+    "message": "北門出城",
+    "description": "Table: Mission | Field: NAME@22"
+  },
+  "B00714": {
+    "message": "最近女蘿岩中有妖怪傷人，現在要去調查一番。從壽陽北城門出去就是八公山女蘿岩。",
+    "description": "Table: Mission | Field: DESCRIPTION@22"
+  },
+  "B00715": {
+    "message": "北門出城",
+    "description": "Table: Mission | Field: NAME@23"
+  },
+  "B00716": {
+    "message": "最近女蘿岩中有妖怪傷人，現在要去調查一番。從壽陽北城門出去就是八公山女蘿岩。",
+    "description": "Table: Mission | Field: DESCRIPTION@23"
+  },
+  "B00717": {
+    "message": "尋找菱紗",
+    "description": "Table: Mission | Field: NAME@24"
+  },
+  "B00718": {
+    "message": "菱紗不小心踩了陷阱掉到下層去了！當務之急就是找到她！",
+    "description": "Table: Mission | Field: DESCRIPTION@24"
+  },
+  "B00719": {
+    "message": "罪魁禍首",
+    "description": "Table: Mission | Field: NAME@25"
+  },
+  "B00720": {
+    "message": "菱紗已經平安無事，現在還是繼續深入女蘿岩，調查妖怪傷人之事。",
+    "description": "Table: Mission | Field: DESCRIPTION@25"
+  },
+  "B00721": {
+    "message": "土靈遁地",
+    "description": "Table: Mission | Field: NAME@26"
+  },
+  "B00722": {
+    "message": "所謂好心有好報，拿到土靈珠，可以用它直接回到女蘿岩入口處哦！",
+    "description": "Table: Mission | Field: DESCRIPTION@26"
+  },
+  "B00723": {
+    "message": "回府交代",
+    "description": "Table: Mission | Field: NAME@27"
+  },
+  "B00724": {
+    "message": "妖怪傷人之事已經查清，現在可以回壽陽柳府向柳波波和柳波母交代一下女蘿岩的事情了。",
+    "description": "Table: Mission | Field: DESCRIPTION@27"
+  },
+  "B00725": {
+    "message": "府中清閒",
+    "description": "Table: Mission | Field: NAME@28"
+  },
+  "B00726": {
+    "message": "菱紗瞬間又跑沒影了，現在只剩自己一個，柳府院景雅致，後院更是花開繁盛，不如就在府中逛逛。",
+    "description": "Table: Mission | Field: DESCRIPTION@28"
+  },
+  "B00727": {
+    "message": "回房休息",
+    "description": "Table: Mission | Field: NAME@29"
+  },
+  "B00728": {
+    "message": "明天就要動身去陳州，現在還是回客房休息一下吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@29"
+  },
+  "B00729": {
+    "message": "門口會合",
+    "description": "Table: Mission | Field: NAME@30"
+  },
+  "B00730": {
+    "message": "菱紗、夢璃都已經在柳府門外等著了，還不快去和她們會合？",
+    "description": "Table: Mission | Field: DESCRIPTION@30"
+  },
+  "B00731": {
+    "message": "啟程往陳州",
+    "description": "Table: Mission | Field: NAME@31"
+  },
+  "B00732": {
+    "message": "從壽陽北城門出去，八公山東北面上山便是淮南王陵，菱紗說從那裡去陳州會比較近。",
+    "description": "Table: Mission | Field: DESCRIPTION@31"
+  },
+  "B00733": {
+    "message": "進入王陵",
+    "description": "Table: Mission | Field: NAME@32"
+  },
+  "B00734": {
+    "message": "衛兵被夢璃迷倒了，乘此機會，盡快進入淮南王陵吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@32"
+  },
+  "B00735": {
+    "message": "向北前行",
+    "description": "Table: Mission | Field: NAME@33"
+  },
+  "B00736": {
+    "message": "雖然菱紗有點認不清楚方向，不過還是相信她指的道路，往北走走看好了。",
+    "description": "Table: Mission | Field: DESCRIPTION@33"
+  },
+  "B00737": {
+    "message": "查清禍害",
+    "description": "Table: Mission | Field: NAME@34"
+  },
+  "B00738": {
+    "message": "淮南王陵竟然風水生變，生出許多厲鬼來，為免壽陽百姓遭難，還是進入陵墓深處，查清此事較好。",
+    "description": "Table: Mission | Field: DESCRIPTION@34"
+  },
+  "B00739": {
+    "message": "進入秘道",
+    "description": "Table: Mission | Field: NAME@35"
+  },
+  "B00740": {
+    "message": "誤打誤撞之下竟然開啟了一條秘道！反正現在別的路都被封死了，就試著從秘道走走看吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@35"
+  },
+  "B00741": {
+    "message": "破解機關",
+    "description": "Table: Mission | Field: NAME@36"
+  },
+  "B00742": {
+    "message": "無法原路返回，現在只能試著破解眼前的機關，看看能不能打開新的秘道。",
+    "description": "Table: Mission | Field: DESCRIPTION@36"
+  },
+  "B00743": {
+    "message": "離開王墓",
+    "description": "Table: Mission | Field: NAME@37"
+  },
+  "B00744": {
+    "message": "從淮南王陵的地道出去，再翻過碗丘山，就能到陳州了。",
+    "description": "Table: Mission | Field: DESCRIPTION@37"
+  },
+  "B00745": {
+    "message": "城中尋人",
+    "description": "Table: Mission | Field: NAME@38"
+  },
+  "B00746": {
+    "message": "剛進陳州，天河、夢璃二人便不見了，快在城裡找找他們吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@38"
+  },
+  "B00747": {
+    "message": "客棧休息",
+    "description": "Table: Mission | Field: NAME@39"
+  },
+  "B00748": {
+    "message": "晚上還要幫琴姬的忙，如果在城裡逛累了，就去客棧休息一下。",
+    "description": "Table: Mission | Field: DESCRIPTION@39"
+  },
+  "B00749": {
+    "message": "夜入千佛塔",
+    "description": "Table: Mission | Field: NAME@40"
+  },
+  "B00750": {
+    "message": "從客棧西邊的渡口乘船，去湖心島和琴姬會合，準備進入千佛塔吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@40"
+  },
+  "B00751": {
+    "message": "塔中尋牌位",
+    "description": "Table: Mission | Field: NAME@41"
+  },
+  "B00752": {
+    "message": "秦家是陳州首富，秦公子的牌位一定在千佛塔最上面的幾層，想要順利走到上層，需注意四周的機關。",
+    "description": "Table: Mission | Field: DESCRIPTION@41"
+  },
+  "B00753": {
+    "message": "下樓找夢璃",
+    "description": "Table: Mission | Field: NAME@42"
+  },
+  "B00754": {
+    "message": "天亮了，琴姬已離開陳州，現在還是下樓去找夢璃吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@42"
+  },
+  "B00755": {
+    "message": "城門會合",
+    "description": "Table: Mission | Field: NAME@43"
+  },
+  "B00756": {
+    "message": "如果一切都準備好了，就到城門口去找懷朔和璇璣，準備飛去仙山！",
+    "description": "Table: Mission | Field: DESCRIPTION@43"
+  },
+  "B00757": {
+    "message": "恢復體力",
+    "description": "Table: Mission | Field: NAME@44"
+  },
+  "B00758": {
+    "message": "初到西域播仙鎮，菱紗似乎有些不舒服，聽說鎮外上仙山的路很難走，不如到客棧休息一晚再上山。",
+    "description": "Table: Mission | Field: DESCRIPTION@44"
+  },
+  "B00759": {
+    "message": "往南上山",
+    "description": "Table: Mission | Field: NAME@45"
+  },
+  "B00760": {
+    "message": "休息一晚後，菱紗又恢復了精神，現在只要從播仙鎮的南面出去，就能上仙山了。",
+    "description": "Table: Mission | Field: DESCRIPTION@45"
+  },
+  "B00761": {
+    "message": "仙山試煉",
+    "description": "Table: Mission | Field: NAME@46"
+  },
+  "B00762": {
+    "message": "太一仙徑只是對上山求仙之人的小小試煉，想要通過試煉，就要盡快走上山頂。",
+    "description": "Table: Mission | Field: DESCRIPTION@46"
+  },
+  "B00763": {
+    "message": "仙山試煉",
+    "description": "Table: Mission | Field: NAME@47"
+  },
+  "B00764": {
+    "message": "太一仙徑只是對上山求仙之人的小小試煉，想要通過試煉，就要盡快走上山頂。",
+    "description": "Table: Mission | Field: DESCRIPTION@47"
+  },
+  "B00765": {
+    "message": "入門考驗",
+    "description": "Table: Mission | Field: NAME@48"
+  },
+  "B00766": {
+    "message": "如果準備好接受入門考驗了，就上前告訴掌門，進行試煉吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@48"
+  },
+  "B00767": {
+    "message": "詢問老者",
+    "description": "Table: Mission | Field: NAME@49"
+  },
+  "B00768": {
+    "message": "瞬間被掌門送到一個奇特的地方，現在也不知道該怎麼辦，前方有個老人，不如就去問問他吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@49"
+  },
+  "B00769": {
+    "message": "尋找美酒",
+    "description": "Table: Mission | Field: NAME@50"
+  },
+  "B00770": {
+    "message": "找九十九罈美酒，把酒仙翁背後的酒缶裝滿就能過關，但若超過時間還沒找齊，可就不好說啦！",
+    "description": "Table: Mission | Field: DESCRIPTION@50"
+  },
+  "B00771": {
+    "message": "繼續闖關",
+    "description": "Table: Mission | Field: NAME@51"
+  },
+  "B00772": {
+    "message": "順利過了酒仙翁給予的考驗，接下去只要踏上新開啟的法陣，就能進入下一關。",
+    "description": "Table: Mission | Field: DESCRIPTION@51"
+  },
+  "B00773": {
+    "message": "收集寶石",
+    "description": "Table: Mission | Field: NAME@52"
+  },
+  "B00774": {
+    "message": "找齊十三顆九眼石，拿回去給財神，就能過關了。",
+    "description": "Table: Mission | Field: DESCRIPTION@52"
+  },
+  "B00775": {
+    "message": "去弟子房休息",
+    "description": "Table: Mission | Field: NAME@53"
+  },
+  "B00776": {
+    "message": "終於正式拜入了崑崙瓊華派，按照紫英師叔指點，現在要去前山劍舞坪附近的弟子房休息，天河房間是門口有石獅子的那一間。",
+    "description": "Table: Mission | Field: DESCRIPTION@53"
+  },
+  "B00777": {
+    "message": "劍舞坪修行",
+    "description": "Table: Mission | Field: NAME@54"
+  },
+  "B00778": {
+    "message": "師叔說去劍舞坪找他，要正式開始在崑崙瓊華派的修行了。",
+    "description": "Table: Mission | Field: DESCRIPTION@54"
+  },
+  "B00779": {
+    "message": "御劍下山",
+    "description": "Table: Mission | Field: NAME@55"
+  },
+  "B00780": {
+    "message": "想要御劍下山好好玩一通，先得從前山山門出去才行。",
+    "description": "Table: Mission | Field: DESCRIPTION@55"
+  },
+  "B00781": {
+    "message": "東南荒漠",
+    "description": "Table: Mission | Field: NAME@56"
+  },
+  "B00782": {
+    "message": "東南方的沙地煙塵無盡，似乎十分廣闊，不如就先御劍去那裡看看。",
+    "description": "Table: Mission | Field: DESCRIPTION@56"
+  },
+  "B00783": {
+    "message": "荒漠深處",
+    "description": "Table: Mission | Field: NAME@57"
+  },
+  "B00784": {
+    "message": "站在一條已經乾涸的河床之上，不知這荒蕪的沙海深處，到底有些什麼？不如就入內一探。",
+    "description": "Table: Mission | Field: DESCRIPTION@57"
+  },
+  "B00785": {
+    "message": "稟報掌門",
+    "description": "Table: Mission | Field: NAME@58"
+  },
+  "B00786": {
+    "message": "月牙村的情況十分緊急，需要立即和紫英一起回崑崙瓊華派，稟報掌門，借用水靈珠。",
+    "description": "Table: Mission | Field: DESCRIPTION@58"
+  },
+  "B00787": {
+    "message": "回房休息",
+    "description": "Table: Mission | Field: NAME@59"
+  },
+  "B00788": {
+    "message": "掌門不肯借出水靈珠，現在也沒有別的辦法可想，先回房休息一下再說。",
+    "description": "Table: Mission | Field: DESCRIPTION@59"
+  },
+  "B00789": {
+    "message": "前去禁地",
+    "description": "Table: Mission | Field: NAME@60"
+  },
+  "B00790": {
+    "message": "「這是劍」莫名飛起，直指後山禁地，不如就去承天劍台後的禁地一探究竟！",
+    "description": "Table: Mission | Field: DESCRIPTION@60"
+  },
+  "B00791": {
+    "message": "前去禁地",
+    "description": "Table: Mission | Field: NAME@61"
+  },
+  "B00792": {
+    "message": "「這是劍」莫名飛起，直指後山禁地，不如就去承天劍台後的禁地一探究竟！",
+    "description": "Table: Mission | Field: DESCRIPTION@61"
+  },
+  "B00793": {
+    "message": "進入山洞",
+    "description": "Table: Mission | Field: NAME@62"
+  },
+  "B00794": {
+    "message": "沒想到從爹娘墓室中帶出的古玉能打開山洞大門，現在當然是要進去看看啦！",
+    "description": "Table: Mission | Field: DESCRIPTION@62"
+  },
+  "B00795": {
+    "message": "離開禁地",
+    "description": "Table: Mission | Field: NAME@63"
+  },
+  "B00796": {
+    "message": "玄霄說改日再去找他，現在也只有先離開禁地再說。",
+    "description": "Table: Mission | Field: DESCRIPTION@63"
+  },
+  "B00797": {
+    "message": "回房睡覺",
+    "description": "Table: Mission | Field: NAME@64"
+  },
+  "B00798": {
+    "message": "紫英已經派人送水和食物去月牙村，暫時可以不用擔心，現在還是快點回房睡覺吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@64"
+  },
+  "B00799": {
+    "message": "思過結束",
+    "description": "Table: Mission | Field: NAME@65"
+  },
+  "B00800": {
+    "message": "聽懷朔說，子時已到，可以離開思返谷了。",
+    "description": "Table: Mission | Field: DESCRIPTION@65"
+  },
+  "B00801": {
+    "message": "再去禁地",
+    "description": "Table: Mission | Field: NAME@66"
+  },
+  "B00802": {
+    "message": "距離昨天見到玄霄已經過了一整天，現在應該可以再去禁地找他了吧？",
+    "description": "Table: Mission | Field: DESCRIPTION@66"
+  },
+  "B00803": {
+    "message": "再去禁地",
+    "description": "Table: Mission | Field: NAME@67"
+  },
+  "B00804": {
+    "message": "距離昨天見到玄霄已經過了一整天，現在應該可以再去禁地找他了吧？",
+    "description": "Table: Mission | Field: DESCRIPTION@67"
+  },
+  "B00805": {
+    "message": "尋訪長老",
+    "description": "Table: Mission | Field: NAME@68"
+  },
+  "B00806": {
+    "message": "要幫玄霄，得先穿過瓊華派後山醉花蔭，到清風澗找兩位長老。太一宮前棧橋的岔路便可通往醉花蔭。",
+    "description": "Table: Mission | Field: DESCRIPTION@68"
+  },
+  "B00807": {
+    "message": "尋訪長老",
+    "description": "Table: Mission | Field: NAME@69"
+  },
+  "B00808": {
+    "message": "要幫玄霄，得先穿過瓊華派後山醉花蔭，到清風澗找兩位長老。太一宮前棧橋的岔路便可通往醉花蔭。",
+    "description": "Table: Mission | Field: DESCRIPTION@69"
+  },
+  "B00809": {
+    "message": "前往即墨",
+    "description": "Table: Mission | Field: NAME@70"
+  },
+  "B00810": {
+    "message": "得到長老指點，首先可以御劍去即墨，尋訪光紀寒圖的下落。",
+    "description": "Table: Mission | Field: DESCRIPTION@70"
+  },
+  "B00811": {
+    "message": "書生尋女",
+    "description": "Table: Mission | Field: NAME@71"
+  },
+  "B00812": {
+    "message": "要幫夏元辰尋找女兒，可以從即墨東北的山道去隱香山。",
+    "description": "Table: Mission | Field: DESCRIPTION@71"
+  },
+  "B00813": {
+    "message": "隱香尋人",
+    "description": "Table: Mission | Field: NAME@72"
+  },
+  "B00814": {
+    "message": "夏元辰失去了蹤影，更不知他的女兒到底身在何處，唯今之計只有深入隱香山一探。",
+    "description": "Table: Mission | Field: DESCRIPTION@72"
+  },
+  "B00815": {
+    "message": "回到即墨",
+    "description": "Table: Mission | Field: NAME@73"
+  },
+  "B00816": {
+    "message": "順利救下夏元辰和蓮寶，還得知了光紀寒圖的下落，現在只要回即墨，去夏元辰家就行啦！夏元辰家就在狐仙廟的下面。",
+    "description": "Table: Mission | Field: DESCRIPTION@73"
+  },
+  "B00817": {
+    "message": "回到即墨",
+    "description": "Table: Mission | Field: NAME@74"
+  },
+  "B00818": {
+    "message": "順利救下夏元辰和蓮寶，還得知了光紀寒圖的下落，現在只要回即墨，去夏元辰家就行啦！夏元辰家就在狐仙廟的下面。",
+    "description": "Table: Mission | Field: DESCRIPTION@74"
+  },
+  "B00819": {
+    "message": "上樓取圖",
+    "description": "Table: Mission | Field: NAME@75"
+  },
+  "B00820": {
+    "message": "夏元辰在樓上屋子等著，出門到上一層的房間去找他吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@75"
+  },
+  "B00821": {
+    "message": "夜市花燈",
+    "description": "Table: Mission | Field: NAME@76"
+  },
+  "B00822": {
+    "message": "即墨一行終於功德圓滿，聽說晚上還會有花燈夜市，不如出門逛逛。",
+    "description": "Table: Mission | Field: DESCRIPTION@76"
+  },
+  "B00823": {
+    "message": "御劍回山",
+    "description": "Table: Mission | Field: NAME@77"
+  },
+  "B00824": {
+    "message": "拿到第一件寒器光紀寒圖，可以先回崑崙瓊華派了。",
+    "description": "Table: Mission | Field: DESCRIPTION@77"
+  },
+  "B00825": {
+    "message": "禁地交圖",
+    "description": "Table: Mission | Field: NAME@78"
+  },
+  "B00826": {
+    "message": "快去禁地把光紀寒圖交給玄霄吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@78"
+  },
+  "B00827": {
+    "message": "離開禁地",
+    "description": "Table: Mission | Field: NAME@79"
+  },
+  "B00828": {
+    "message": "玄霄想安靜一段時間，不要繼續待在禁地叨擾他了。",
+    "description": "Table: Mission | Field: DESCRIPTION@79"
+  },
+  "B00829": {
+    "message": "歇息一晚",
+    "description": "Table: Mission | Field: NAME@80"
+  },
+  "B00830": {
+    "message": "先回房睡一晚，明天再啟程找另外兩件寒器不遲。",
+    "description": "Table: Mission | Field: DESCRIPTION@80"
+  },
+  "B00831": {
+    "message": "準備動身",
+    "description": "Table: Mission | Field: NAME@81"
+  },
+  "B00832": {
+    "message": "睡飽了，昨天夢璃身體不適，不知現在怎樣了，出門找他們去吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@81"
+  },
+  "B00833": {
+    "message": "炎帝神農洞",
+    "description": "Table: Mission | Field: NAME@82"
+  },
+  "B00834": {
+    "message": "雖然菱紗看起來有些疲憊，不過她堅持不用休息，現在就動身去炎帝神農洞吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@82"
+  },
+  "B00835": {
+    "message": "查探炎洞",
+    "description": "Table: Mission | Field: NAME@83"
+  },
+  "B00836": {
+    "message": "炎帝神農洞酷熱異常，但長老所說應該沒錯，不如深入尋找這第二件寒器。",
+    "description": "Table: Mission | Field: DESCRIPTION@83"
+  },
+  "B00837": {
+    "message": "月幽之境",
+    "description": "Table: Mission | Field: NAME@84"
+  },
+  "B00838": {
+    "message": "楚碧痕好像知道至陰至寒之物在哪裡，她要求你們送她回家，而她就住在洞中的「月幽之境」。",
+    "description": "Table: Mission | Field: DESCRIPTION@84"
+  },
+  "B00839": {
+    "message": "炙焰洞取石",
+    "description": "Table: Mission | Field: NAME@85"
+  },
+  "B00840": {
+    "message": "到月幽之境西北的炙焰洞，將藏於其中的炙炎石取來。",
+    "description": "Table: Mission | Field: DESCRIPTION@85"
+  },
+  "B00841": {
+    "message": "回月幽之境",
+    "description": "Table: Mission | Field: NAME@86"
+  },
+  "B00842": {
+    "message": "把炙炎石帶回月幽之境，交給梭羅樹仙姐妹。",
+    "description": "Table: Mission | Field: DESCRIPTION@86"
+  },
+  "B00843": {
+    "message": "回崑崙瓊華派",
+    "description": "Table: Mission | Field: NAME@87"
+  },
+  "B00844": {
+    "message": "已經取得梭羅果，不要繼續待在這個讓人難過的地方了，回去崑崙瓊華派吧……",
+    "description": "Table: Mission | Field: DESCRIPTION@87"
+  },
+  "B00845": {
+    "message": "求見掌門",
+    "description": "Table: Mission | Field: NAME@88"
+  },
+  "B00846": {
+    "message": "有弟子說菱紗是盜賊，要求掌門將菱紗驅逐，此事須立即去瓊華宮求見掌門，請掌門寬待。",
+    "description": "Table: Mission | Field: DESCRIPTION@88"
+  },
+  "B00847": {
+    "message": "前往巢湖",
+    "description": "Table: Mission | Field: NAME@89"
+  },
+  "B00848": {
+    "message": "既然決定找齊三寒器之後就下山，也就不必再找掌門寬待菱紗之事，直接御劍去巢湖找第三樣寒器吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@89"
+  },
+  "B00849": {
+    "message": "尋找漩渦",
+    "description": "Table: Mission | Field: NAME@90"
+  },
+  "B00850": {
+    "message": "漁民所說的大漩渦應該就在湖中的百翎洲附近，四處找尋一下吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@90"
+  },
+  "B00851": {
+    "message": "潛水尋妖",
+    "description": "Table: Mission | Field: NAME@91"
+  },
+  "B00852": {
+    "message": "已經學會瓊華派水息之術，可以從湖面上的漩渦潛入水底一探究竟。",
+    "description": "Table: Mission | Field: DESCRIPTION@91"
+  },
+  "B00853": {
+    "message": "深入妖穴",
+    "description": "Table: Mission | Field: NAME@92"
+  },
+  "B00854": {
+    "message": "水下殷商遺跡竟然是一個妖怪聚居的場所，也許鯤鱗就在這裡也說不定，不妨向這裡的妖打探打探。",
+    "description": "Table: Mission | Field: DESCRIPTION@92"
+  },
+  "B00855": {
+    "message": "前去長老家",
+    "description": "Table: Mission | Field: NAME@93"
+  },
+  "B00856": {
+    "message": "在居巢國巧遇槐米他們，為了報恩，槐米去詢問長老關於鯤鱗的事情，可以到中間平台最上層的長老家門外去等槐米的消息。",
+    "description": "Table: Mission | Field: DESCRIPTION@93"
+  },
+  "B00857": {
+    "message": "離開居巢國",
+    "description": "Table: Mission | Field: NAME@94"
+  },
+  "B00858": {
+    "message": "在槐米的幫助下，順利得到了鯤鱗，不過居巢國的長老態度並不友善，現在還是快些上岸較好。",
+    "description": "Table: Mission | Field: DESCRIPTION@94"
+  },
+  "B00859": {
+    "message": "送寒器回瓊華",
+    "description": "Table: Mission | Field: NAME@95"
+  },
+  "B00860": {
+    "message": "三件寒器都找到了，現在就回瓊華派去吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@95"
+  },
+  "B00861": {
+    "message": "單獨去禁地",
+    "description": "Table: Mission | Field: NAME@96"
+  },
+  "B00862": {
+    "message": "到後山禁地去找玄霄，將兩件寒器交給他，也好問問和紫英吵架的事情該怎麼辦。",
+    "description": "Table: Mission | Field: DESCRIPTION@96"
+  },
+  "B00863": {
+    "message": "離開禁地",
+    "description": "Table: Mission | Field: NAME@97"
+  },
+  "B00864": {
+    "message": "玄霄即將破冰，囑咐要一人運功，現在先離開禁地吧，可以先回房休息，之後再想怎麼和紫英和好的事情。",
+    "description": "Table: Mission | Field: DESCRIPTION@97"
+  },
+  "B00865": {
+    "message": "尋找夢璃",
+    "description": "Table: Mission | Field: NAME@98"
+  },
+  "B00866": {
+    "message": "妖界已臨，外面十分危險，夢璃卻一個人跑了出去，快去把夢璃找回來吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@98"
+  },
+  "B00867": {
+    "message": "追上卷雲台",
+    "description": "Table: Mission | Field: NAME@99"
+  },
+  "B00868": {
+    "message": "有弟子看見夢璃往卷雲台跑去，那裡正是妖界出現的地方，快追去看看！",
+    "description": "Table: Mission | Field: DESCRIPTION@99"
+  },
+  "B00869": {
+    "message": "再尋玄霄",
+    "description": "Table: Mission | Field: NAME@100"
+  },
+  "B00870": {
+    "message": "不知道怎樣才能穿過結界去尋回夢璃，現在只有去禁地問玄霄有無方法。",
+    "description": "Table: Mission | Field: DESCRIPTION@100"
+  },
+  "B00871": {
+    "message": "向長老求助",
+    "description": "Table: Mission | Field: NAME@101"
+  },
+  "B00872": {
+    "message": "十九年前之事、玄霄之事，還有夢璃突然離開之事，都毫無頭緒，如今只能去清風澗找兩位長老想想辦法。",
+    "description": "Table: Mission | Field: DESCRIPTION@101"
+  },
+  "B00873": {
+    "message": "不周山",
+    "description": "Table: Mission | Field: NAME@102"
+  },
+  "B00874": {
+    "message": "先去西北大荒不周山尋找進入鬼界的通途，其餘的事情容後再說。",
+    "description": "Table: Mission | Field: DESCRIPTION@102"
+  },
+  "B00875": {
+    "message": "尋找鬼界入口",
+    "description": "Table: Mission | Field: NAME@103"
+  },
+  "B00876": {
+    "message": "鬼界入口一定就在不周山的某處，四處找一下吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@103"
+  },
+  "B00877": {
+    "message": "依言赴約",
+    "description": "Table: Mission | Field: NAME@104"
+  },
+  "B00878": {
+    "message": "銜燭之龍說，只要能走上盤龍鎮柱，他就會考慮開啟通往鬼界的法陣。",
+    "description": "Table: Mission | Field: DESCRIPTION@104"
+  },
+  "B00879": {
+    "message": "進入鬼界",
+    "description": "Table: Mission | Field: NAME@105"
+  },
+  "B00880": {
+    "message": "通往鬼界的法陣已經打開了，隨時可以通過法陣進入鬼界。",
+    "description": "Table: Mission | Field: DESCRIPTION@105"
+  },
+  "B00881": {
+    "message": "尋找翳影枝",
+    "description": "Table: Mission | Field: NAME@106"
+  },
+  "B00882": {
+    "message": "無常殿四周一片寬廣，也不知道翳影枝到底在哪裡，仔細找找吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@106"
+  },
+  "B00883": {
+    "message": "前往轉輪鏡台",
+    "description": "Table: Mission | Field: NAME@107"
+  },
+  "B00884": {
+    "message": "無常殿附近有一處轉輪鏡台，聽說在那裡可以見到死去的親人。",
+    "description": "Table: Mission | Field: DESCRIPTION@107"
+  },
+  "B00885": {
+    "message": "逃往放逐淵",
+    "description": "Table: Mission | Field: NAME@108"
+  },
+  "B00886": {
+    "message": "在轉輪鏡台前和死去的親人私會已經驚動了鬼界，現在只能逃去放逐淵。",
+    "description": "Table: Mission | Field: DESCRIPTION@108"
+  },
+  "B00887": {
+    "message": "前往冥河",
+    "description": "Table: Mission | Field: NAME@109"
+  },
+  "B00888": {
+    "message": "穿過放逐淵，就是冥河，登上停在那裡的青竹船，就能回到陽間了！",
+    "description": "Table: Mission | Field: DESCRIPTION@109"
+  },
+  "B00889": {
+    "message": "離開酆都",
+    "description": "Table: Mission | Field: NAME@110"
+  },
+  "B00890": {
+    "message": "順利回到人間，現在可以從酆都城門御劍回瓊華派。",
+    "description": "Table: Mission | Field: DESCRIPTION@110"
+  },
+  "B00891": {
+    "message": "前去封神陵",
+    "description": "Table: Mission | Field: NAME@111"
+  },
+  "B00892": {
+    "message": "明明知道盜墓會折壽，菱紗依然堅持要去封神陵最後一次盜墓，雖然不贊同她的做法，但總不能讓她一個人去冒險。",
+    "description": "Table: Mission | Field: DESCRIPTION@111"
+  },
+  "B00893": {
+    "message": "入陵尋寶",
+    "description": "Table: Mission | Field: NAME@112"
+  },
+  "B00894": {
+    "message": "菱紗的曾祖父曾經說過封神陵中有一件寶物，菱紗想將之取出。",
+    "description": "Table: Mission | Field: DESCRIPTION@112"
+  },
+  "B00895": {
+    "message": "前往妖界",
+    "description": "Table: Mission | Field: NAME@113"
+  },
+  "B00896": {
+    "message": "不管怎樣，終於取得后羿射日弓了，現在還是快回瓊華派，進入妖界尋找夢璃吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@113"
+  },
+  "B00897": {
+    "message": "前往妖界",
+    "description": "Table: Mission | Field: NAME@114"
+  },
+  "B00898": {
+    "message": "不管怎樣，終於取得后羿射日弓了，現在還是快回瓊華派，進入妖界尋找夢璃吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@114"
+  },
+  "B00899": {
+    "message": "前往幻瞑宮",
+    "description": "Table: Mission | Field: NAME@115"
+  },
+  "B00900": {
+    "message": "夢璃邀請大家前往璇夢底層的幻瞑宮見妖界的主人，也就是夢璃的親生母親。",
+    "description": "Table: Mission | Field: DESCRIPTION@115"
+  },
+  "B00901": {
+    "message": "裡幻瞑宮",
+    "description": "Table: Mission | Field: NAME@116"
+  },
+  "B00902": {
+    "message": "夢璃想帶大家進入裡幻瞑宮，弄清十九年前之事。準備好進入裡幻瞑宮後，就去告訴嬋幽。",
+    "description": "Table: Mission | Field: DESCRIPTION@116"
+  },
+  "B00903": {
+    "message": "幻瞑危機",
+    "description": "Table: Mission | Field: NAME@117"
+  },
+  "B00904": {
+    "message": "瓊華派已經破除結界，殺進了幻瞑界，現在還是快點回到幻瞑宮去看看！",
+    "description": "Table: Mission | Field: DESCRIPTION@117"
+  },
+  "B00905": {
+    "message": "護衛幻瞑",
+    "description": "Table: Mission | Field: NAME@118"
+  },
+  "B00906": {
+    "message": "瓊華派果然已經殺了進來，不管怎麼樣，先去外圍看看情況。",
+    "description": "Table: Mission | Field: DESCRIPTION@118"
+  },
+  "B00907": {
+    "message": "幻瞑界入口",
+    "description": "Table: Mission | Field: NAME@119"
+  },
+  "B00908": {
+    "message": "去幻瞑界入口，找到瓊華派的人！不許他們再對付夢貘一族！",
+    "description": "Table: Mission | Field: DESCRIPTION@119"
+  },
+  "B00909": {
+    "message": "繼位儀式",
+    "description": "Table: Mission | Field: NAME@120"
+  },
+  "B00910": {
+    "message": "夢璃即將成為妖界的主人，邀請天河、菱紗、紫英前往裡幻瞑宮。",
+    "description": "Table: Mission | Field: DESCRIPTION@120"
+  },
+  "B00911": {
+    "message": "再訪長老",
+    "description": "Table: Mission | Field: NAME@121"
+  },
+  "B00912": {
+    "message": "現在只有去問問兩位長老，還有什麼辦法可以阻止玄霄使用雙劍。",
+    "description": "Table: Mission | Field: DESCRIPTION@121"
+  },
+  "B00913": {
+    "message": "重回青鸞峰",
+    "description": "Table: Mission | Field: NAME@122"
+  },
+  "B00914": {
+    "message": "宗煉長老的手記可能被雲天青藏在青鸞峰，不妨回青鸞峰仔細找一找。",
+    "description": "Table: Mission | Field: DESCRIPTION@122"
+  },
+  "B00915": {
+    "message": "進入木屋",
+    "description": "Table: Mission | Field: NAME@123"
+  },
+  "B00916": {
+    "message": "天河已經跑去了木屋，快點進去和他一起找手記吧～",
+    "description": "Table: Mission | Field: DESCRIPTION@123"
+  },
+  "B00917": {
+    "message": "照看菱紗",
+    "description": "Table: Mission | Field: NAME@124"
+  },
+  "B00918": {
+    "message": "菱紗還在屋裡休息，不知道現在的狀況如何了，進屋去看看她吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@124"
+  },
+  "B00919": {
+    "message": "尋找菱紗",
+    "description": "Table: Mission | Field: NAME@125"
+  },
+  "B00920": {
+    "message": "菱紗突然不見了，快點在青鸞峰上找找她！",
+    "description": "Table: Mission | Field: DESCRIPTION@125"
+  },
+  "B00921": {
+    "message": "再往播仙鎮",
+    "description": "Table: Mission | Field: NAME@126"
+  },
+  "B00922": {
+    "message": "先去播仙鎮看看情況，再想辦法上瓊華派，勸玄霄放棄飛升！",
+    "description": "Table: Mission | Field: DESCRIPTION@126"
+  },
+  "B00923": {
+    "message": "飛上瓊華",
+    "description": "Table: Mission | Field: NAME@127"
+  },
+  "B00924": {
+    "message": "瓊華派尚未飛至天光之處，御劍而上，應該還能到達！",
+    "description": "Table: Mission | Field: DESCRIPTION@127"
+  },
+  "B00925": {
+    "message": "前往秘台",
+    "description": "Table: Mission | Field: NAME@128"
+  },
+  "B00926": {
+    "message": "玄霄和夙瑤可能在卷雲台側的秘台之上，直接去卷雲台找他們吧！",
+    "description": "Table: Mission | Field: DESCRIPTION@128"
+  },
+  "B00927": {
+    "message": "購買醉棗",
+    "description": "Table: Mission | Field: NAME@200"
+  },
+  "B00928": {
+    "message": "帶五份醉棗給太平村的李慎，醉棗在陳州的小吃攤可以買到。",
+    "description": "Table: Mission | Field: DESCRIPTION@200"
+  },
+  "B00929": {
+    "message": "醉棗香糕",
+    "description": "Table: Mission | Field: NAME@201"
+  },
+  "B00930": {
+    "message": "太平村李慎委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@201"
+  },
+  "B00931": {
+    "message": "陳州尋人",
+    "description": "Table: Mission | Field: NAME@202"
+  },
+  "B00932": {
+    "message": "到陳州去打聽茶葉商人雲遙慶的下落。",
+    "description": "Table: Mission | Field: DESCRIPTION@202"
+  },
+  "B00933": {
+    "message": "回村帶信",
+    "description": "Table: Mission | Field: NAME@203"
+  },
+  "B00934": {
+    "message": "回太平村把雲遙慶的情況告訴雲記雜貨的老闆娘。",
+    "description": "Table: Mission | Field: DESCRIPTION@203"
+  },
+  "B00935": {
+    "message": "夫君遠行",
+    "description": "Table: Mission | Field: NAME@204"
+  },
+  "B00936": {
+    "message": "太平村姚若琴委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@204"
+  },
+  "B00937": {
+    "message": "尋找小吃",
+    "description": "Table: Mission | Field: NAME@205"
+  },
+  "B00938": {
+    "message": "壽陽小吃攤老闆說要收集醉棗、炸散子、奶茶、手抓飯、醪酒、紅綠八寶飯各一份給他。",
+    "description": "Table: Mission | Field: DESCRIPTION@205"
+  },
+  "B00939": {
+    "message": "各地美食",
+    "description": "Table: Mission | Field: NAME@206"
+  },
+  "B00940": {
+    "message": "壽陽吳丹委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@206"
+  },
+  "B00941": {
+    "message": "即墨的女子",
+    "description": "Table: Mission | Field: NAME@207"
+  },
+  "B00942": {
+    "message": "如果有機會去即墨，記得為壽陽鐵澤居的劉鐵山到海邊找一位名叫張豔的女子。",
+    "description": "Table: Mission | Field: DESCRIPTION@207"
+  },
+  "B00943": {
+    "message": "交還玉石",
+    "description": "Table: Mission | Field: NAME@208"
+  },
+  "B00944": {
+    "message": "張豔不收劉師父給的東西，還對你說了一些莫名其妙的話，得把這件事情告訴壽陽鐵澤居的劉鐵山。",
+    "description": "Table: Mission | Field: DESCRIPTION@208"
+  },
+  "B00945": {
+    "message": "寶玉問情",
+    "description": "Table: Mission | Field: NAME@209"
+  },
+  "B00946": {
+    "message": "壽陽劉鐵山委託完成",
+    "description": "Table: Mission | Field: DESCRIPTION@209"
+  },
+  "B00947": {
+    "message": "尋找銀器",
+    "description": "Table: Mission | Field: NAME@210"
+  },
+  "B00948": {
+    "message": "為陳州玲瓏齋的老闆娘找一把銀角梳，以便她能湊齊一套銀器當聘禮。",
+    "description": "Table: Mission | Field: DESCRIPTION@210"
+  },
+  "B00949": {
+    "message": "銀器聘禮",
+    "description": "Table: Mission | Field: NAME@211"
+  },
+  "B00950": {
+    "message": "陳州鄭燦英委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@211"
+  },
+  "B00951": {
+    "message": "歸還銀錢",
+    "description": "Table: Mission | Field: NAME@212"
+  },
+  "B00952": {
+    "message": "幫吉順把多餘的錢還給夏拉，夏拉就在車馬驛上面的葡萄架附近。",
+    "description": "Table: Mission | Field: DESCRIPTION@212"
+  },
+  "B00953": {
+    "message": "回覆吉順",
+    "description": "Table: Mission | Field: NAME@213"
+  },
+  "B00954": {
+    "message": "夏拉已經收下了吉順的錢，回去告訴吉順吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@213"
+  },
+  "B00955": {
+    "message": "吉順大餅",
+    "description": "Table: Mission | Field: NAME@214"
+  },
+  "B00956": {
+    "message": "播仙鎮吉順委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@214"
+  },
+  "B00957": {
+    "message": "尋找神秘人",
+    "description": "Table: Mission | Field: NAME@215"
+  },
+  "B00958": {
+    "message": "幫車馬驛老闆狄麗拜爾找出那個揚言要「竊婚」的人。",
+    "description": "Table: Mission | Field: DESCRIPTION@215"
+  },
+  "B00959": {
+    "message": "事實真相",
+    "description": "Table: Mission | Field: NAME@216"
+  },
+  "B00960": {
+    "message": "把塔依夫的事情告訴狄麗拜爾。",
+    "description": "Table: Mission | Field: DESCRIPTION@216"
+  },
+  "B00961": {
+    "message": "月圓竊婚",
+    "description": "Table: Mission | Field: NAME@217"
+  },
+  "B00962": {
+    "message": "播仙鎮狄麗拜爾委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@217"
+  },
+  "B00963": {
+    "message": "尋找秘笈",
+    "description": "Table: Mission | Field: NAME@218"
+  },
+  "B00964": {
+    "message": "為虛合找一本《釘耙秘笈》。",
+    "description": "Table: Mission | Field: DESCRIPTION@218"
+  },
+  "B00965": {
+    "message": "瓊華鋤法",
+    "description": "Table: Mission | Field: NAME@219"
+  },
+  "B00966": {
+    "message": "崑崙瓊華派虛合委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@219"
+  },
+  "B00967": {
+    "message": "尋找寶劍",
+    "description": "Table: Mission | Field: NAME@220"
+  },
+  "B00968": {
+    "message": "為明鍛帶一把玉柄龍吟劍去。",
+    "description": "Table: Mission | Field: DESCRIPTION@220"
+  },
+  "B00969": {
+    "message": "玉柄龍吟",
+    "description": "Table: Mission | Field: NAME@221"
+  },
+  "B00970": {
+    "message": "崑崙瓊華派明鍛委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@221"
+  },
+  "B00971": {
+    "message": "丟失的寶石",
+    "description": "Table: Mission | Field: NAME@222"
+  },
+  "B00972": {
+    "message": "找到長河鐵鋪老闆丟失在月牙河谷的月長石。",
+    "description": "Table: Mission | Field: DESCRIPTION@222"
+  },
+  "B00973": {
+    "message": "月長石",
+    "description": "Table: Mission | Field: NAME@223"
+  },
+  "B00974": {
+    "message": "月牙村李元勇委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@223"
+  },
+  "B00975": {
+    "message": "狐仙所竊",
+    "description": "Table: Mission | Field: NAME@224"
+  },
+  "B00976": {
+    "message": "幫余子堅找回被狐仙拿走的紫蘊玄蔘。",
+    "description": "Table: Mission | Field: DESCRIPTION@224"
+  },
+  "B00977": {
+    "message": "紫蘊玄蔘",
+    "description": "Table: Mission | Field: NAME@225"
+  },
+  "B00978": {
+    "message": "即墨余子堅委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@225"
+  },
+  "B00979": {
+    "message": "一盤點心",
+    "description": "Table: Mission | Field: NAME@226"
+  },
+  "B00980": {
+    "message": "幫宋老闆將一盤糕點拿給在海邊棧橋上的任老爹品嚐。",
+    "description": "Table: Mission | Field: DESCRIPTION@226"
+  },
+  "B00981": {
+    "message": "回覆宋圓",
+    "description": "Table: Mission | Field: NAME@227"
+  },
+  "B00982": {
+    "message": "把任老爹說的話轉告宋老闆。",
+    "description": "Table: Mission | Field: DESCRIPTION@227"
+  },
+  "B00983": {
+    "message": "即墨美食",
+    "description": "Table: Mission | Field: NAME@228"
+  },
+  "B00984": {
+    "message": "即墨宋圓委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@228"
+  },
+  "B00985": {
+    "message": "髮帶主人",
+    "description": "Table: Mission | Field: NAME@229"
+  },
+  "B00986": {
+    "message": "幫方正問問街坊鄰居，有誰丟了髮帶沒有。",
+    "description": "Table: Mission | Field: DESCRIPTION@229"
+  },
+  "B00987": {
+    "message": "羞澀的女子",
+    "description": "Table: Mission | Field: NAME@230"
+  },
+  "B00988": {
+    "message": "回去告訴方正李秀華的心意。",
+    "description": "Table: Mission | Field: DESCRIPTION@230"
+  },
+  "B00989": {
+    "message": "繡名髮帶",
+    "description": "Table: Mission | Field: NAME@231"
+  },
+  "B00990": {
+    "message": "即墨方正委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@231"
+  },
+  "B00991": {
+    "message": "尋找靈骨",
+    "description": "Table: Mission | Field: NAME@232"
+  },
+  "B00992": {
+    "message": "從百翎洲的大狂身上取得一塊靈骨突，交給居巢國聚寶盆的老闆。",
+    "description": "Table: Mission | Field: DESCRIPTION@232"
+  },
+  "B00993": {
+    "message": "大狂之靈",
+    "description": "Table: Mission | Field: NAME@233"
+  },
+  "B00994": {
+    "message": "居巢國火焱委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@233"
+  },
+  "B00995": {
+    "message": "尋找紙筆",
+    "description": "Table: Mission | Field: NAME@234"
+  },
+  "B00996": {
+    "message": "為居巢國鐵鉞銅爵的老闆找木炭和獸皮各10份。",
+    "description": "Table: Mission | Field: DESCRIPTION@234"
+  },
+  "B00997": {
+    "message": "居巢書院",
+    "description": "Table: Mission | Field: NAME@235"
+  },
+  "B00998": {
+    "message": "居巢國河頤委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@235"
+  },
+  "B00999": {
+    "message": "潤澤之物",
+    "description": "Table: Mission | Field: NAME@236"
+  },
+  "B01000": {
+    "message": "找一片濡潤葉，拿給鬼界藥鋪的老闆。",
+    "description": "Table: Mission | Field: DESCRIPTION@236"
+  },
+  "B01001": {
+    "message": "治病救鬼",
+    "description": "Table: Mission | Field: NAME@237"
+  },
+  "B01002": {
+    "message": "鬼界王濟新委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@237"
+  },
+  "B01003": {
+    "message": "桃木之劍",
+    "description": "Table: Mission | Field: NAME@238"
+  },
+  "B01004": {
+    "message": "為酆都辟邪鐵鋪的老闆找一把木劍來。",
+    "description": "Table: Mission | Field: DESCRIPTION@238"
+  },
+  "B01005": {
+    "message": "辟邪木劍",
+    "description": "Table: Mission | Field: NAME@239"
+  },
+  "B01006": {
+    "message": "酆都甘將委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@239"
+  },
+  "B01007": {
+    "message": "療傷之藥",
+    "description": "Table: Mission | Field: NAME@240"
+  },
+  "B01008": {
+    "message": "為綺夢幽實的枕影找紫陌清風、無衣神水各5份。",
+    "description": "Table: Mission | Field: DESCRIPTION@240"
+  },
+  "B01009": {
+    "message": "舊傷難癒",
+    "description": "Table: Mission | Field: NAME@241"
+  },
+  "B01010": {
+    "message": "幻瞑界枕影委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@241"
+  },
+  "B01011": {
+    "message": "舉火之材",
+    "description": "Table: Mission | Field: NAME@242"
+  },
+  "B01012": {
+    "message": "將一顆煉火珠送去給冷焰寮的老闆。",
+    "description": "Table: Mission | Field: DESCRIPTION@242"
+  },
+  "B01013": {
+    "message": "煉火為靈",
+    "description": "Table: Mission | Field: NAME@243"
+  },
+  "B01014": {
+    "message": "幻瞑界溪玉幻委託完成。",
+    "description": "Table: Mission | Field: DESCRIPTION@243"
+  },
+  "B01015": {
+    "message": "尚書之子",
+    "description": "Table: Mission | Field: NAME@300"
+  },
+  "B01016": {
+    "message": "在陳州街頭遇到的少年自稱景陽，是當朝禮部尚書之子，畫得一手百年難遇的爛畫。以後如果有機會，不妨回陳州來看看他。",
+    "description": "Table: Mission | Field: DESCRIPTION@300"
+  },
+  "B01017": {
+    "message": "錢莊取錢",
+    "description": "Table: Mission | Field: NAME@301"
+  },
+  "B01018": {
+    "message": "景陽為了給遭人陷害、丟官臥病的父親買藥，在街頭賣字畫。菱紗念其一片孝心，而景大人又是好官，打算去寶氣錢莊取錢幫他。",
+    "description": "Table: Mission | Field: DESCRIPTION@301"
+  },
+  "B01019": {
+    "message": "蜀中巨富",
+    "description": "Table: Mission | Field: NAME@302"
+  },
+  "B01020": {
+    "message": "景陽稱自己的後代之中有一人能成為蜀中巨富，欠菱紗的錢，到那時再還便是……看來這輩子就別想收回這筆帳啦！（蜀中巨富完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@302"
+  },
+  "B01021": {
+    "message": "蜀山弟子",
+    "description": "Table: Mission | Field: NAME@303"
+  },
+  "B01022": {
+    "message": "那位面冷心熱的蜀山門人說自己正在追蹤門中叛徒。看他御劍的方向似乎往東北去了，有時間不妨前去幫忙？",
+    "description": "Table: Mission | Field: DESCRIPTION@303"
+  },
+  "B01023": {
+    "message": "子矛之誓",
+    "description": "Table: Mission | Field: NAME@304"
+  },
+  "B01024": {
+    "message": "道臻不惜違抗師命，盜取蜀山靈丹，為的乃是幼時保護弟弟的誓言。如今道臻已獨自回蜀山向師門請罪。（子矛之誓完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@304"
+  },
+  "B01025": {
+    "message": "鳳凰花枝",
+    "description": "Table: Mission | Field: NAME@305"
+  },
+  "B01026": {
+    "message": "幫玄霄去後山醉花蔭中取一截鳳凰花枝來。",
+    "description": "Table: Mission | Field: DESCRIPTION@305"
+  },
+  "B01027": {
+    "message": "鳳凰花仙",
+    "description": "Table: Mission | Field: NAME@306"
+  },
+  "B01028": {
+    "message": "將花仙沐風贈予的鳳凰花枝拿回禁地給玄霄。",
+    "description": "Table: Mission | Field: DESCRIPTION@306"
+  },
+  "B01029": {
+    "message": "鳳凰長離",
+    "description": "Table: Mission | Field: NAME@307"
+  },
+  "B01030": {
+    "message": "見到鳳凰花枝的玄霄，似乎回憶起一些塵封的往事，花落花又開，逝去的時光卻再也無法挽回……（鳳凰長離完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@307"
+  },
+  "B01031": {
+    "message": "懷朔捉蟲",
+    "description": "Table: Mission | Field: NAME@308"
+  },
+  "B01032": {
+    "message": "在草地上幫懷朔捉了一些叫聲好聽的蟲子，聽說這些蟲是璇璣想要的？",
+    "description": "Table: Mission | Field: DESCRIPTION@308"
+  },
+  "B01033": {
+    "message": "夏蟲輕鳴",
+    "description": "Table: Mission | Field: NAME@309"
+  },
+  "B01034": {
+    "message": "璇璣似乎不想要懷朔捉到的蟲子了，反而是懷朔自己覺得這些蟲子有趣，養在了房間裡。不知以後又會怎樣？",
+    "description": "Table: Mission | Field: DESCRIPTION@309"
+  },
+  "B01035": {
+    "message": "夏螟蟲",
+    "description": "Table: Mission | Field: NAME@310"
+  },
+  "B01036": {
+    "message": "瓊華派脫離山體飛升而起，害死無數修行低微的弟子，璇璣也未能倖免……（夏螟蟲完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@310"
+  },
+  "B01037": {
+    "message": "幻化夢境",
+    "description": "Table: Mission | Field: NAME@311"
+  },
+  "B01038": {
+    "message": "沉睡九年的歐陽小姐是被一種霸道的咒術困於夢中，若是他日能見到施咒的法陣，一定要前去破除咒陣，救出歐陽小姐。",
+    "description": "Table: Mission | Field: DESCRIPTION@311"
+  },
+  "B01039": {
+    "message": "愛恨難明",
+    "description": "Table: Mission | Field: NAME@312"
+  },
+  "B01040": {
+    "message": "歐陽明珠得知相伴九年的戀人厲江流乃是自己殺父仇人之後，竟毅然赴死……可憐還在陳州守著自家小姐的鍾伯……有機會的話回去探望一下吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@312"
+  },
+  "B01041": {
+    "message": "明珠有淚",
+    "description": "Table: Mission | Field: NAME@313"
+  },
+  "B01042": {
+    "message": "回到陳州的時候，鍾伯已在料理自家小姐的後事，結束之後便要遷居別處了。（明珠有淚完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@313"
+  },
+  "B01043": {
+    "message": "嗜酒女子",
+    "description": "Table: Mission | Field: NAME@314"
+  },
+  "B01044": {
+    "message": "那個有「會動的木頭老鼠」的女子說要去陳州喝酒，如果想找她，不如去陳州的酒肆看看？",
+    "description": "Table: Mission | Field: DESCRIPTION@314"
+  },
+  "B01045": {
+    "message": "夙莘師叔",
+    "description": "Table: Mission | Field: NAME@315"
+  },
+  "B01046": {
+    "message": "聽夙莘大姐的相公說，碗丘山有野獸傷人，還是快跟去，看看能不能幫上忙吧。",
+    "description": "Table: Mission | Field: DESCRIPTION@315"
+  },
+  "B01047": {
+    "message": "機關人",
+    "description": "Table: Mission | Field: NAME@316"
+  },
+  "B01048": {
+    "message": "夙莘大姐不願回瓊華派，只給了紫英一個木頭箱子，說若是掌門問起，就在掌門面前打開這個箱子。",
+    "description": "Table: Mission | Field: DESCRIPTION@316"
+  },
+  "B01049": {
+    "message": "偃師",
+    "description": "Table: Mission | Field: NAME@317"
+  },
+  "B01050": {
+    "message": "從夙莘大姐給的木頭箱子裡面飛出一隻機關鷹，張口說話卻是夙莘的聲音，說的卻也是自己不願再回瓊華派。掌門對此十分失望。（偃師完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@317"
+  },
+  "B01051": {
+    "message": "會飛的豬",
+    "description": "Table: Mission | Field: NAME@318"
+  },
+  "B01052": {
+    "message": "在太一仙徑，從怪物手裡搶到一隻會飛的小豬。這隻豬看起來很勇敢，不僅不怕天河，還一直跟著天河。",
+    "description": "Table: Mission | Field: DESCRIPTION@318"
+  },
+  "B01053": {
+    "message": "通靈仙獸",
+    "description": "Table: Mission | Field: NAME@319"
+  },
+  "B01054": {
+    "message": "原來這只一直跟著天河的小東西就是傳說中的五毒獸，為了報答天河，所以才一直跟著他。聽到天河說想烤了它，它傷心地飛走了……",
+    "description": "Table: Mission | Field: DESCRIPTION@319"
+  },
+  "B01055": {
+    "message": "五毒獸",
+    "description": "Table: Mission | Field: NAME@320"
+  },
+  "B01056": {
+    "message": "小五毒獸忽然送來很多寶石，依舊想跟著天河修行。不過在夢璃的勸說下，它最終還是離開了。（五毒獸完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@320"
+  },
+  "B01057": {
+    "message": "魔劍",
+    "description": "Table: Mission | Field: NAME@321"
+  },
+  "B01058": {
+    "message": "聽小葵所說，此劍乃是一柄魔劍，動輒反噬持劍之人，十分危險。紫英誓要尋找淨化此劍的方式，因此將之帶走。（魔劍完成）",
+    "description": "Table: Mission | Field: DESCRIPTION@321"
+  },
+  "B01059": {
+    "message": "劇情變量",
+    "description": "Table: Story | Field: [列名]ID"
+  },
+  "B01060": {
+    "message": "劇情名稱",
+    "description": "Table: Story | Field: [列名]NAME"
+  },
+  "B01061": {
+    "message": "劇情說明",
+    "description": "Table: Story | Field: [列名]MEMO"
+  },
+  "B01062": {
+    "message": "晚起祭父",
+    "description": "Table: Story | Field: NAME@10300"
+  },
+  "B01063": {
+    "message": "　　黃山青鸞峰上，人跡罕至。某日正午時分，少年雲天河正拜祭亡父雲天青。\n　　正當天河要將早晨抓到的小山豬烤了當供品時，屋外傳來一陣山豬吼叫。天河出門發現一頭大山豬吐氣揚塵，瞬間跑進了一側的石沉溪洞。天河當下回房，取來慣用的長弓和寶劍，追進了石沉溪洞。",
+    "description": "Table: Story | Field: MEMO@10300 | Newlines: preserve 1 line break(s)"
+  },
+  "B01064": {
+    "message": "神秘墓室",
+    "description": "Table: Story | Field: NAME@11300"
+  },
+  "B01065": {
+    "message": "　　天河驚訝地發現洞門上的機關竟被破解！懷疑是山豬精闖入山洞，天河心中著急，迅速追去，卻在洞中遇到一位紅衣少女。少女身手敏捷，拋出迷煙後瞬間消失。天河肯定少女就是山豬精所變，所以繼續深入石沉溪洞尋找。\n　　天河在山洞之中回想起與父親雲天青的相處，此時紅衣少女突然出現，經過一番解釋，天河才知少女並非山豬精所變。天河正要追問少女闖入山洞的目的，空中忽然出現一個自稱「魁召」的符靈，不由分說便攻擊兩人。\n　　天河、菱紗二人不敵魁召。最終天河張弓搭劍拚命一搏，未料魁召見到天河手中的「這是劍」，竟俯首認主，之後化作了一張符紙。同時，山洞冰壁上出現了一道暗門。\n　　通過暗門，赫然發現天河父母的棺木。查看一番之後，天河手中劍光大盛，天河好奇之餘隨意揮劍，未料劍氣激發，瞬間將墓室毀去！",
+    "description": "Table: Story | Field: MEMO@11300 | Newlines: preserve 3 line break(s)"
+  },
+  "B01066": {
+    "message": "決意下山",
+    "description": "Table: Story | Field: NAME@20300"
+  },
+  "B01067": {
+    "message": "　　天河心中十分害怕父親的懲罰，同時又對菱紗所說的山下世界以及父母神秘的過往很有興趣，終於下定決心，帶著這是劍以及從父母墓室取出的古玉，和菱紗一起下山。\n　　兩人從紫雲架下山，來到了黃山腳下的太平村。時值端午，村中祠堂的戲台正上演「鍾馗打鬼」的好戲，熱鬧非常。\n　　眼看天色不早，菱紗前去村長家請求借宿一晚。",
+    "description": "Table: Story | Field: MEMO@20300 | Newlines: preserve 2 line break(s)"
+  },
+  "B01068": {
+    "message": "無心闖禍",
+    "description": "Table: Story | Field: NAME@20700"
+  },
+  "B01069": {
+    "message": "　　因為要等待菱紗，天河四處閒逛，吃了小吃攤上的粽子，卻不懂金錢買賣之事，菱紗趕到時，老闆已經惱怒不堪。然而一波未平，一波又起，村人追逐母雞，揚言要殺雞，天河信以為真，張弓射劍相助村人，母雞立斃當場，終於引起了村民眾怒。\n　　食攤老闆請來「鍾馗」教訓天河，天河、菱紗二人聯手把「鍾馗」打敗，引起更大的騷動，將村長也引來。村長一眼認出天河乃是雲天青之子，並歷數雲天青年少時在村中的叛逆頑皮等劣跡，最終將天河、菱紗趕出太平村。",
+    "description": "Table: Story | Field: MEMO@20700 | Newlines: preserve 1 line break(s)"
+  },
+  "B01070": {
+    "message": "露宿湖邊",
+    "description": "Table: Story | Field: NAME@21600"
+  },
+  "B01071": {
+    "message": "　　兩人無法再回太平村，天色卻已漸漸暗下，無奈之下天河、菱紗一路趕到巢湖湖邊，生火露宿。雖然菱紗準備了乾糧，甚至拿出了粽子，但是天河胃口卻出奇得大，吃光所有的食物仍不覺飽。夜半時分，天河跑到樹叢中意圖展現獵豬絕活，卻引來了一群妖怪！\n   天河、菱紗全力戰妖，然而雙拳難敵四掌，兩人終究受傷不敵，眼看就要喪命，一英武少年御劍而來，幾招便斬殺群妖，之後又瞬間御劍離去，看得天河羨慕不已。\n　　忽然又有一男（懷朔）一女（璇璣）從樹林間跑來，似乎正在追那少年，言談之間似是趕往陳州。\n　　看著兩人遠去的背影，菱紗告知天河這便是傳說中的劍仙，而天河卻一心想著之前那名少年厲害的劍術以及來去如風的御劍之法。隨後二人發現，那少年衣衫上的圖案，竟同天河所攜古玉上的圖案相同！當下便決定趕去陳州尋找懷朔、璇璣。",
+    "description": "Table: Story | Field: MEMO@21600 | Newlines: preserve 3 line break(s)"
+  },
+  "B01072": {
+    "message": "壽陽揭榜",
+    "description": "Table: Story | Field: NAME@21900"
+  },
+  "B01073": {
+    "message": "　　次日清晨，菱紗、天河來到壽陽城。菱紗去客棧購買食物，再一次被單獨留在街上的天河四處張望，在一處告示牌上見到一幅菱紗畫像。不明就裡的天河順手揭下畫像，未料引來一群捕快意圖逮捕菱紗。\n　　此時壽陽城中捕頭裴劍來到，邀請天河去縣令柳世封府上做客。無奈之下菱紗被捕快帶走，而天河則跟隨裴劍來到柳府。",
+    "description": "Table: Story | Field: MEMO@21900 | Newlines: preserve 1 line break(s)"
+  },
+  "B01074": {
+    "message": "柳府故人",
+    "description": "Table: Story | Field: NAME@30300"
+  },
+  "B01075": {
+    "message": "　　在柳府見到縣令柳世封夫婦，原來柳世封竟是雲天青成年後行俠仗義所結識的故友之一。然而雲天青生前行蹤飄忽，柳世封對雲天青之事也不甚瞭解，只是告知雲天青當年曾送一女嬰至柳府，便是如今的柳家小姐。\n　　半夜在柳府客房之中，吃飽喝足的天河被惱怒的菱紗叫醒。菱紗得知柳世封並不知道雲天青曾在何處修仙，當下便要求天河同自己一起離開壽陽，繼續趕往陳州。兩人走出房門，卻陷入了一片迷霧之中。\n　　一路上破解機關，來到柳府後院，卻見一貌若天仙的女子正在等待天河。上前一問，方知此女正是柳家小姐柳夢璃，施法是為了一試天河身手。夢璃心中常念雲天青對自己的救命之恩，得知雲天青已身故之後，心中十分感傷。言談之間，柳世封也已趕到。夢璃提出讓菱紗以幫忙調查女蘿岩妖怪之事為代價，撤除城中對她的緝拿告示，菱紗一口答應。次日，天河、菱紗、夢璃三人結伴上山調查。",
+    "description": "Table: Story | Field: MEMO@30300 | Newlines: preserve 2 line break(s)"
+  },
+  "B01076": {
+    "message": "女蘿槐妖",
+    "description": "Table: Story | Field: NAME@31300"
+  },
+  "B01077": {
+    "message": "　　女蘿岩遍地都是槐妖的屍體，顯然已經有人先到一步，殺盡了此處的槐妖。\n　　菱紗不慎踩到陷阱，掉入山洞深處，氣惱非常，誓要找出那挖陷阱之人。於是三人繼續調查直到女蘿岩最深處，卻只見到一群瑟瑟發抖的小妖，之前的陷阱，正是它們所為。\n　　夢璃上前詢問小妖事情因果，小妖說出由於人們過度採摘離香草，導致槐妖缺乏食物，因此才會傷人示警，未料卻驚動了入世劍仙，進洞將成年的槐妖全都殺死，這幾隻小妖妖氣較弱，未被劍仙發現，才逃過一劫。\n　　三人勸說小槐妖離開女蘿岩，夢璃更是保證令壽陽百姓適度採摘離香草，讓它們不會沒有食物。小槐妖感激之餘，贈送土靈珠作為謝禮。三人使用土靈珠瞬間回到了女蘿岩的入口之處，卻見又有兩人御劍而來，不是別人，正是懷朔、璇璣。為免兩人進洞傷及小槐妖，天河急中生智，撒謊將兩人騙走。夢璃感動於天河、菱紗心地善良，對兩人的態度變得親切溫和起來，並說想一起前去求仙。",
+    "description": "Table: Story | Field: MEMO@31300 | Newlines: preserve 3 line break(s)"
+  },
+  "B01078": {
+    "message": "淮南王陵",
+    "description": "Table: Story | Field: NAME@41700"
+  },
+  "B01079": {
+    "message": "　　回到柳府，夢璃向父母請求隨天河、菱紗同去求仙。柳世封夫婦雖然不捨，但終究答應。次日清晨，夢璃贈天河一把玉腰弓，使得天河十分高興。別過柳世封夫婦之後，三人往陳州而去。\n　　八公山東北的淮南王陵中有地道直達陳州郊外碗丘山，菱紗帶路上山，騙過陵墓外面的守衛，從秘道潛入淮南王陵。然而淮南王陵中竟然風水突變，厲鬼處處。\n　　三人誤打誤撞之下，闖入淮南王丹室，放出了淮南王及八公的怨魂。原來，當年淮南王及八公在此煉丹，服下所謂的「太霞仙丹」之後，竟然立斃！給淮南王煉丹的道士十分驚恐，將淮南王及八公的怨魂封印在赤緋玉壺之中。三人合力將淮南王怨魂打敗，並尋出路離開淮南王陵。",
+    "description": "Table: Story | Field: MEMO@41700 | Newlines: preserve 2 line break(s)"
+  },
+  "B01080": {
+    "message": "陳州行俠",
+    "description": "Table: Story | Field: NAME@51400"
+  },
+  "B01081": {
+    "message": "　　一路來到陳州。弦歌台上有一撫琴女子，自稱「琴姬」，乃是陳州首富秦家的媳婦。琴姬與其相公因喜好音律而結識，但琴姬出生江湖，過不慣衣香鬢影的生活，並不為公婆所喜，所以在數年之前負氣離家，遠遊在外，求仙訪道。\n　　琴姬漂泊四方，終於忍不住對相公的思念，回到陳州，但其相公已然病逝。琴姬為此誓言封劍以表悔恨之心，然則相公的牌位供於武僧把守的千佛塔中，秦家人不讓琴姬前去拜祭，因此琴姬以一曲為價，請人帶她入塔祭夫。菱紗等人答應幫忙。\n    夜間，眾人闖入千佛塔，一路尋到塔中秦逸的牌位之前，卻有一美貌少婦正在等待琴姬。少婦自稱姜氏，乃是秦逸重病之時，家中為沖喜而娶進門的妾。姜氏斥責琴姬對不起亡夫，要求琴姬上香之後立即遠離陳州，永不得返，琴姬應允。\n　　在夫君秦逸的牌位前上香之後，琴姬及眾人離開千佛塔。陳州碼頭，琴姬為眾人彈唱一曲，次日便絕跡陳州。而在千佛塔中的姜氏，卻在那夜殉情自盡，追隨亡夫而去。\n　　次日天明，天河、菱紗來到客棧大堂，再次巧遇懷朔、璇璣。懷朔、璇璣答應帶三人御劍飛去西域的播仙鎮。然而，此後上山求仙之路需自己行走以示求仙之誠心。",
+    "description": "Table: Story | Field: MEMO@51400 | Newlines: preserve 4 line break(s)"
+  },
+  "B01082": {
+    "message": "太一仙徑",
+    "description": "Table: Story | Field: NAME@60800"
+  },
+  "B01083": {
+    "message": "　　初至西域，菱紗忽感身體不適，天河堅持在播仙鎮住宿一晚再上山。借宿一晚後，三人從太一仙徑出發去山上。\n　　天河在上山途中遭怪物的驚雷襲擊，菱紗與夢璃欲聯手抗敵，此時英武少年再度御劍出現，瞬間將怪物除去。少年劍客聽聞三人是要上山求仙，便後悔自己出手相助，言罷御劍而去，如此冷淡的態度惹得菱紗忍不住抱怨。\n　　三人在半山腰結識一位意圖求仙的女俠，經由女俠的說明，得知此山之顛是崑崙八派中的崑崙瓊華派，此派供奉九天玄女娘娘，派中收徒極為嚴格，諸多上山之人因為通不過考驗而不得入門。其中有一部分人便滯留在半山腰結廬修行，希望能夠再度上山試煉。\n　　三人謝過女俠之後，繼續上山，終於抵達崑崙瓊華派。",
+    "description": "Table: Story | Field: MEMO@60800 | Newlines: preserve 3 line break(s)"
+  },
+  "B01084": {
+    "message": "初入瓊華",
+    "description": "Table: Story | Field: NAME@61300"
+  },
+  "B01085": {
+    "message": "　　站在瓊華派山門之外，但見畫簷飛角、瓊樓玉宇，好一派仙家氣象！\n　　三人靠近山門，卻遭守門弟子阻攔。正失望之時，卻有一弟子前來，稱掌門召三人去瓊華宮相見。\n　　天河三人驚喜地進入瓊華宮拜見掌門。原來瓊華派當代掌門乃是一名女子，名夙瑤。夙瑤提起雲天青曾在派中修行，她念及故人，可破例收天河等人入門，當然，前提是天河等人能夠通過入門的試煉。天河自是一口答應，於是夙瑤施法，將三人送往須臾幻境。\n　　順利通過須臾幻境的試煉後，天河三人正式拜入崑崙瓊華派門下，夙瑤請來一位年輕的修行弟子擔當三人的授業師叔，三人一看那位師叔竟是兩次相遇的少年劍客慕容紫英。",
+    "description": "Table: Story | Field: MEMO@61300 | Newlines: preserve 3 line break(s)"
+  },
+  "B01086": {
+    "message": "修仙習劍",
+    "description": "Table: Story | Field: NAME@70500"
+  },
+  "B01087": {
+    "message": "　　在瓊華派度過的第一個晚上，天河心念父親的事情，輾轉難眠，導致次日早晨晚起……被紫英訓斥一番之後，天河換上了瓊華派弟子的衣飾。\n　　紫英向天河、菱紗、夢璃三人傳授瓊華派修仙心法以及御劍之術，另外告知一些門規和戒律，其中提起後山禁地不可入內，以及十九年一度輪迴的妖界即將出現之事。此妖界在十九年前曾重創瓊華派，故門派弟子皆如臨大敵，已有殊死一戰的準備。\n　　紫英另有要事離開，剛剛學會御劍之術的三人則蠢蠢欲動，決定拋開因聽到妖界之事而產生的沉重心情，御劍下山遊玩一番。",
+    "description": "Table: Story | Field: MEMO@70500 | Newlines: preserve 2 line break(s)"
+  },
+  "B01088": {
+    "message": "沙地助人",
+    "description": "Table: Story | Field: NAME@71200"
+  },
+  "B01089": {
+    "message": "　　三人御劍來到一處荒漠之中，沿著乾涸的河床一路走進荒漠深處，竟然發現一個村落。\n　　村民因缺水少食而過得異常艱辛，已有母親為免剛出生的嬰孩受苦，而想親手殺死自己的孩子。三人見狀立刻加以阻攔，並送上隨身攜帶的水和食物。紫英一臉怒意追到村中，本想嚴懲天河等人私自下山，但在看見村中如此慘狀之後，懲罰之事也只能先擱下，當務之急是想辦法改變村子現狀。\n　　村長告知，只要有水靈珠，就可以令村中河源復甦。水靈珠乃是瓊華派寶物。紫英答應村長回到門派後向掌門借水靈珠，拯救村子。\n　　御劍回瓊華派拜見掌門，夙瑤卻一口回絕出借水靈珠之事，天河等人失望之餘，只能再做打算。而夙瑤則留下紫英，特地囑咐不必教天河等人更高深的仙法劍術，紫英不解掌門的安排，卻也不能忤逆掌門之命。",
+    "description": "Table: Story | Field: MEMO@71200 | Newlines: preserve 3 line break(s)"
+  },
+  "B01090": {
+    "message": "寒劍夜鳴",
+    "description": "Table: Story | Field: NAME@80100"
+  },
+  "B01091": {
+    "message": "　　夜半，這是劍不知何時淩空飛起，劍尖直指後山禁地！並發出鳴叫之聲。天河三人滿腹疑惑，當下決定去禁地一探。\n　　一路行至後山，闖入禁地外劍林，劍林盡頭有一道巨大的石門。天河從石沉溪洞裡取出的古玉，竟然令石門開啟！\n　　石門後的山洞極其古怪，分為兩邊，一邊極熱，而另一邊極寒。行至洞中極寒之處，只見處處寒冰，其中的巨大冰柱裡，竟有一人被封於其中！\n　　正驚訝間，忽聞人聲，居然是冰柱中的人以生靈形態發話。此人自稱玄霄，玄霄告知天河，他手持之劍名為「望舒劍」，和冰封的「羲和劍」原是一對，皆由瓊華派鑄造。而天河手中的古玉則名「靈光藻玉」，專用以開啟禁地之門。天河的雙親曾經拜入瓊華派修仙，玄霄是他二人師兄。\n　　夜半查房撲空、怒火中燒的紫英尋至禁地。紫英聽聞冰中人竟是玄霄，立刻恭敬行禮，並說自己的師公宗煉交代過，凡玄霄之事，當盡力相助。自己雖然從未見過玄霄，但師公之命不可不從。玄霄命紫英不得將天河等人來禁地之事告知掌門，之後令眾人離去。",
+    "description": "Table: Story | Field: MEMO@80100 | Newlines: preserve 4 line break(s)"
+  },
+  "B01092": {
+    "message": "三件寒器",
+    "description": "Table: Story | Field: NAME@90100"
+  },
+  "B01093": {
+    "message": "　　次日，天河再次睡過頭，被紫英罰去思返谷思過，直至子時方可離開。\n　　天河始終牽掛著只有一面之緣的玄霄，並想從他那裡多問一些關於自己父母的事。於是在子時之後再往禁地。禁地之內，天河問及玄霄被冰封的原因，玄霄說自己曾犯大過，所以遭到懲戒，日久年深，瓊華派也無人再理會他。他雖輕易就可破冰而出，但因自己修練功法導致體內灼熱之氣大盛，這些年來自創「凝冰訣」加以抑制，不過為了萬無一失，還是要有三件至陰至寒之物從旁相輔，才不至於在破冰後走火入魔。\n　　天河願意幫玄霄找三件寒器，玄霄被天河誠意感動，讓他去瓊華派後山尋找兩位隱居的長老青陽、重光，詢問三寒器之事。玄霄還將自創的「凝冰訣」傳給了天河。\n　　後山清風澗，兩位長老雖已不問派中諸事，但聽到事關玄霄，仍舊盡力相助。青陽長老告知玄霄破冰所需三件寒器，分別可往即墨、巢湖、炎帝神農洞尋找。而且青陽見菱紗體虛，便讓重光傳授了菱紗一套心法，讓她勤加修練。",
+    "description": "Table: Story | Field: MEMO@90100 | Newlines: preserve 3 line break(s)"
+  },
+  "B01094": {
+    "message": "狐仙之亂",
+    "description": "Table: Story | Field: NAME@91200"
+  },
+  "B01095": {
+    "message": "　　四人御劍前往即墨。時值狐仙大壽，整個即墨家家張燈結綵，理當喜氣洋洋，然而百姓卻似有難言之隱。天河等人正疑惑時，遇一夏姓書生，焦急地四處尋找走失的養女，說女兒可能被狐仙帶走，其他人雖然同情，但懼於狐大仙平日的淫威，卻不敢相幫。天河等人決定幫書生夏元辰一起尋找女兒。\n　　隨夏元辰前往即墨附近的隱香山找到狐三太爺，夏元辰的養女蓮寶果然是被他帶走。狐三太爺常以捉弄山下百姓為樂，而夏元辰真身為山神，總喜歡幫助凡人，令他十分不快，才會故意整治夏元辰。\n　　天河四人怒斥狐三太爺所為，夢璃智破他施展的仙術，救下蓮寶，並最終將他驅逐出隱香山。為感謝眾人相救之恩，夏元辰將逝世戀人所愛之物「光紀寒圖」贈與眾人。\n　　當夜，即墨百姓歡慶狐大仙被趕跑之事，將天河等人尊為英雄，面對火樹銀花，眾人都沉浸在喜慶的氣氛中，天河首次感到行俠仗義的快樂。",
+    "description": "Table: Story | Field: MEMO@91200 | Newlines: preserve 3 line break(s)"
+  },
+  "B01096": {
+    "message": "結拜兄弟",
+    "description": "Table: Story | Field: NAME@91400"
+  },
+  "B01097": {
+    "message": "　　回到瓊華派之後，夢璃感到身體不適，菱紗陪她回房休息。　　 \n　　天河、紫英來到禁地，將光紀寒圖交給玄霄。玄霄見天河確是真情流露，為自己破冰之事奔忙，終於一改之前冷淡的態度，甚至不顧輩份禮法，與天河結拜，從此兄弟相稱。\n　　天河自幼孤單，面對玄霄這個結拜大哥，感到既新奇又開心。\n　　次日，四人前往炎帝神農洞，找尋第二件寒器。",
+    "description": "Table: Story | Field: MEMO@91400 | Newlines: preserve 3 line break(s)"
+  },
+  "B01098": {
+    "message": "梭羅樹仙",
+    "description": "Table: Story | Field: NAME@101400"
+  },
+  "B01099": {
+    "message": "　　炎帝神農洞中酷熱異常，眾人從妖怪手中救下一名半仙之體的少女。少女名為楚碧痕，居於「月幽之境」，並說自己也許知道眾人所尋的「至陰至寒之物」所在何處。\n　　在月幽之境中見到楚碧痕的姐姐楚寒鏡。一番交談下來，原來這對姐妹是此地的梭羅樹仙，皆是半仙之體，需要炎帝神農洞深處的「炙炎石」身合，才能真正成仙，離開此地。而她們身合時會令梭羅樹結果，梭羅果便是第二件寒器。\n　　妹妹楚碧痕一心想要成仙，離開這裡，而姐姐楚寒鏡卻似乎有難言之隱，不願透露炙炎石的所在。但是楚寒鏡終究抵不過妹妹癡纏，勉強拜託天河四人去洞中取炙炎石。\n　　天河等人尋來炙炎石，楚碧痕態度立變，說出姐妹二人只有一人能夠成仙的事實，怨恨楚寒鏡一直瞞著她。眾人大驚。楚碧痕不顧姐姐勸告，催動法力，意欲同炙炎石身合成仙，未料梭羅果雖成，楚碧痕卻魂飛魄散。\n　　楚寒鏡十分悲傷，原來，她的主人神農曾經告訴她，若心中存有私慾，即使梭羅果成，也無法成仙。她知道楚碧痕心懷算計，終究不能成正果，所以寧可自己也不去找炙炎石，兩人長久相伴。\n　　梭羅樹一生只結一果，最終連楚寒鏡也魂飛魄散。 眾人經歷此事，心情都十分低落。",
+    "description": "Table: Story | Field: MEMO@101400 | Newlines: preserve 5 line break(s)"
+  },
+  "B01100": {
+    "message": "月夜惜別",
+    "description": "Table: Story | Field: NAME@110200"
+  },
+  "B01101": {
+    "message": "　　剛回到瓊華派，一群弟子圍上前來，稱菱紗乃是盜賊，眾弟子已將此事上報掌門，要求掌門驅逐菱紗。\n　　來到瓊華宮外，掌門卻閉門不見天河四人。天河說出心中不快，覺得上山以後許多事情都不自在，想在找齊三件寒器之後離開瓊華派。菱紗、夢璃也是此意。紫英心中不捨，卻也無法阻攔。滿月的清輝淡淡灑落，四人在月下相談，已隱有惜別之意。\n　　次日天明，四人便整裝待發，前去巢湖附近，打探最後一件寒器的下落。",
+    "description": "Table: Story | Field: MEMO@110200 | Newlines: preserve 2 line break(s)"
+  },
+  "B01102": {
+    "message": "水下居巢",
+    "description": "Table: Story | Field: NAME@110701"
+  },
+  "B01103": {
+    "message": "　　御劍落在巢湖湖邊，救醒一溺水村民。得知最近湖面上出現很多漩渦，常有漁人溺水，醒來後便已在岸邊，疑是水中妖怪所為。四人向漁人借船，至湖中的百翎洲，運用水息之術潛入水底探查。\n　　水底乃是一處殷商遺跡，已被一群大小妖怪佔據，成為一處水下妖巢。紫英見狀，便要拔劍除妖，菱紗則以要找的寒器「鯤鱗」也許就在這裡，暫時不宜和此處的妖怪相鬥為由，制止紫英。\n　　繼續探查妖巢，竟然遇到當日在女蘿岩所救的小槐妖。故友相見，天河、菱紗、夢璃不由十分欣喜，然而小槐妖卻認出紫英正是殺害自己父母的仇人！雙方劍拔弩張，紫英要殺死小槐妖，天河卻堅決阻攔紫英。最終紫英憤然離去，與天河決裂。\n　　小槐妖告知天河等人此處是「居巢國」，住在這裡的都是心地善良的小妖，不會害人。最近水面上出現漩渦，也不是居巢國所為。\n　　為感謝天河等人再三相助，小槐妖前去居巢國長老處取得「鯤鱗」相贈。",
+    "description": "Table: Story | Field: MEMO@110701 | Newlines: preserve 4 line break(s)"
+  },
+  "B01104": {
+    "message": "兄弟話別",
+    "description": "Table: Story | Field: NAME@120400"
+  },
+  "B01105": {
+    "message": "　　離開居巢國，夢璃先行回壽陽一趟，請縣衙貼出告示，告知漁民最近不要到湖上捕魚。天河則對之前同紫英爭吵之事十分介懷。\n　　回到瓊華派，天河情緒低落至極，單獨去見玄霄。玄霄開導天河一番，告知爭吵之事並非真正無解。天河將兩件寒器交給玄霄，並說自己打算下山。玄霄挽留，但並不勉強天河。最終玄霄向天河借用望舒劍，作破冰之用，打算立即破冰，以抗妖界即將來臨的危機。",
+    "description": "Table: Story | Field: MEMO@120400 | Newlines: preserve 1 line break(s)"
+  },
+  "B01106": {
+    "message": "妖界降臨",
+    "description": "Table: Story | Field: NAME@120700"
+  },
+  "B01107": {
+    "message": "　　天河睡夢之中，忽然覺得身邊有人，醒來見夢璃在屋內。夢璃投入天河懷中，向天河深情告白，天河雖然感動，但不明所以。此時菱紗進屋，稱妖界已至！夢璃聞言立刻匆匆離去。\n　　天河欲追夢璃，然而山搖地動，同時菱紗無故昏迷。待菱紗醒來，天河急忙前去尋找夢璃。\n　　卷雲台上，即將離去的夢璃告知天河，此妖界是自己的故鄉。十九年前是雲天青在戰亂中救了自己一命，如今自己已經回憶起一切，說完夢璃便進入妖界。天河追去，卻被妖界的結界力量攻擊，幸好紫英及時趕到，救下受傷的天河。",
+    "description": "Table: Story | Field: MEMO@120700 | Newlines: preserve 2 line break(s)"
+  },
+  "B01108": {
+    "message": "禁地生變",
+    "description": "Table: Story | Field: NAME@121100"
+  },
+  "B01109": {
+    "message": "　　天河醒來之後，對夢璃、妖界之事產生諸多疑惑，打算去禁地詢問玄霄。\n　　紫英贈劍與天河，天河想到紫英雖和自己爭吵，但剛才危難之際救自己一命，還替自己打造寶劍，不由十分感動。\n　　天河、菱紗、紫英三人來到禁地石門前，卻被一干弟子阻攔，稱掌門在內，其他弟子不得進入。天河執意要見玄霄。喧嘩聲中，夙瑤從禁地中走出，告知天河，玄霄只是利用他而已，不會再見他。而玄霄當年之所以被冰封，歸根結底也是由於雲天青、夙玉十九年前背叛瓊華派，攜望舒劍逃下山所致。\n　　天河聞言極其震驚，完全不知該如何應對。紫英、菱紗覺得既然無法見到玄霄，能做的也只有先找夢璃，不如去清風澗問問兩位長老有何辦法。",
+    "description": "Table: Story | Field: MEMO@121100 | Newlines: preserve 3 line break(s)"
+  },
+  "B01110": {
+    "message": "大荒不周",
+    "description": "Table: Story | Field: NAME@130500"
+  },
+  "B01111": {
+    "message": "　　清風澗中，青陽長老瞭解禁地之事後，只說夙瑤不知輕重，卻並不斷言十九年前孰是孰非，甚至不願提及當年舊事。\n　　青陽長老告知，想穿越妖界的結界，需要取得鬼界寶物「翳影枝」 ，而傳說中西北大荒的不周山，有進入鬼界的通途。\n　　三人御劍至不周山，在不周山盡頭遭遇鎮守此地的上古神獸——銜燭之龍。銜燭之龍覺得天河性情異於常人，它不但首次見到凡人不懼怕神龍，而且微小的凡人竟認為我命由我不由天。銜燭之龍對天河的態度充滿著好奇、蔑視、欣賞與捉弄等等複雜情緒，在替天河打開了通過鬼界之路時，暗示天河會為此行付出代價，並且在天河陽壽盡時會再度出現，隨後隱於雲端。\n　　天河發覺體內炙寒交織，紫英以為他走火入魔，連忙運功助他順息，不料不久之後，天河體內的兩道氣息歸於平靜，再無異狀。紫英深感怪異，卻不知原由。",
+    "description": "Table: Story | Field: MEMO@130500 | Newlines: preserve 3 line break(s)"
+  },
+  "B01112": {
+    "message": "重逢天青",
+    "description": "Table: Story | Field: NAME@130700"
+  },
+  "B01113": {
+    "message": "　　在鬼界無常殿外，菱紗施展空空妙手取得三枝翳影枝，卻意外聽說無常殿附近有一處轉輪鏡台，可以見到死去親人的魂魄。\n　　來到轉輪鏡台，天河果然見到父親雲天青。雲天青道出往事，瓊華派為升仙煉鑄羲和、望舒雙劍，並以雙劍網縛妖界，吸取妖界靈力。眾妖也傾巢而出，與瓊華派弟子大戰，雙方不斷有死傷，連掌門太清真人都不幸被害，而妖界之主雖不再露面，但下次出現又有誰能抵擋？\n　　雲天青、夙玉不願這場戰爭繼續下去，攜望舒劍和雲天青救下的一個幼年妖逃下山。雙劍去一，瓊華派功虧一簣。之後，夙玉因失去羲和之力，遭望舒劍寒氣反噬，生下天河不久便過世了，而曾運功為夙玉驅寒的雲天青亦因寒氣侵體而亡。同樣的，玄霄失去望舒之力，變得狂暴難抑，被冰封也就不難想像。",
+    "description": "Table: Story | Field: MEMO@130700 | Newlines: preserve 2 line break(s)"
+  },
+  "B01114": {
+    "message": "冥河故人",
+    "description": "Table: Story | Field: NAME@131200"
+  },
+  "B01115": {
+    "message": "　　雲天青話未說完，忽然消失。眾人面前出現三隻奇怪的鳥示警天河等人，因為在轉輪鏡台前私會乃觸犯鬼界律法，此時鬼卒已經前來捉拿眾人。另有一鬼卒壬癸出現，因天河等人之前曾相助夏元辰與蓮寶，所以指點他們逃往放逐淵。\n　　天河等人聽壬癸指引，從放逐淵一路逃到冥河之畔，登上河邊的青竹船，渡往陽世。\n　　青竹船上，菱紗認出划船的鬼吏正是最疼愛自己的大伯韓北曠。親人相認，韓北曠勸菱紗不要再盜墓，韓氏一族因生前驚擾死者，遭受天譴，陽壽皆十分短暫，死後在鬼界做鬼吏繼續贖罪，直到贖清所有罪孽。菱紗這才知道，盜墓果真是驚擾死者之罪，自己以往一心尋找世間的長命之法，似乎如何努力皆為枉然。",
+    "description": "Table: Story | Field: MEMO@131200 | Newlines: preserve 2 line break(s)"
+  },
+  "B01116": {
+    "message": "亙古神陵",
+    "description": "Table: Story | Field: NAME@140100"
+  },
+  "B01117": {
+    "message": "　　青竹船行到陽間的酆都龍河，縱然千般不捨，菱紗也只能和韓北曠分別。正當天河與紫英打算回瓊華派時，菱紗卻說要去盜墓！天河、紫英不明菱紗何意，明明知道會損陽壽，竟然還堅持要去。二人勸解菱紗無用，最終只得忍氣陪同。\n　　御劍來到一處懸於天地之間的遺跡，菱紗告知此處乃是傳說中的封神陵。今日來此，她要取得一件寶物。\n　　三人進入封神南宮，見一上古神弓，光華流溢，天河不由十分喜愛。菱紗說這就是自己想送給天河的禮物，此去妖界，凶吉未卜，假如日後無緣再取此寶物贈予天河，會是自己一生遺憾。言語之間，對天河的情意已不言而喻，但也充分表現菱紗對於自身陽壽甚短而對感情一事的悲觀與壓抑。天河雖感動，一想到菱紗為自己折損陽壽，仍覺感傷。\n　　菱紗伸手取弓，現身的封神陵守護神將——句芒將菱紗斥為罪人，不配觸碰神弓。而當菱紗說出拿這把弓是給天河所用，句芒探視天河，認為天河是三世純淨之人，並相當驚訝一介凡人身上竟有神龍之息，故令后羿射日弓認他為主人。",
+    "description": "Table: Story | Field: MEMO@140100 | Newlines: preserve 3 line break(s)"
+  },
+  "B01118": {
+    "message": "妖界幻瞑",
+    "description": "Table: Story | Field: NAME@140700"
+  },
+  "B01119": {
+    "message": "　　在瓊華派卷雲台上，天河三人使用翳影枝進入妖界。\n　　初入妖界，立刻便被妖界守衛視為敵人。在雙方相持之時，久未見到的夢璃出現，制止了爭鬥。\n　　久別重逢，自然有許多話要說，但夢璃的態度卻相當冷淡，令天河等人不解。夢璃請眾人去幻瞑宮見妖界之主，也就是她的親生母親嬋幽。",
+    "description": "Table: Story | Field: MEMO@140700 | Newlines: preserve 2 line break(s)"
+  },
+  "B01120": {
+    "message": "玄霄往夢",
+    "description": "Table: Story | Field: NAME@141200"
+  },
+  "B01121": {
+    "message": "　　幻瞑宮中，嬋幽對眾人的態度並不友善，但因念及雲天青當年對夢璃的救命之恩，還是答應讓天河進入裡幻瞑宮，去瞭解十九年前幻瞑瓊華之爭的始末。\n　　原來幻瞑界是「夢貘」一族，牠們以夢為食，也能夠將吞食的夢境重現。\n　　夢璃催動法力，天河等人進入十九年前的夢中，見到瓊華派許多往事，終於真正明白了玄霄被冰封的因果。",
+    "description": "Table: Story | Field: MEMO@141200 | Newlines: preserve 2 line break(s)"
+  },
+  "B01122": {
+    "message": "噩夢紛爭",
+    "description": "Table: Story | Field: NAME@150100"
+  },
+  "B01123": {
+    "message": "　　幻瞑界結界遭瓊華派所破，瓊華派弟子已經攻入！天河四人在幻瞑界外圍見到一眾瓊華派弟子屠戮夢貘。紫英上前阻止，瓊華派弟子竟然對紫英也痛下殺手，懷朔擋在紫英身前，被同門一劍穿心而亡。\n　　在幻瞑界入口，天河終於得見破冰之後的玄霄。玄霄滿身煞氣，和在禁地時判若兩人，三寒器與凝冰訣之力足以抗衡玄霄體內灼陽之氣，但卻無法抑制玄霄心魔漸生。\n　　玄霄並不承認利用天河，仍將天河視為兄弟。天河憤怒揮劍攻擊，卻被夙瑤以望舒劍抵擋，菱紗當場昏迷。玄霄道出羲和、望舒雙劍之力，需有宿主方能催動，而昔日望舒的宿主夙玉已死，如今望舒的宿主不是別人，正是體質、命格與夙玉都一樣的菱紗！菱紗修行尚淺，根本無法經受望舒之力的消耗。\n　　天河聞言驚愕不已，這才明白為何在石沉溪洞之中，菱紗碰觸望舒劍，望舒劍便發光並且力量大增，那便是望舒再度覺醒之時。而菱紗一直體虛，也是由於望舒之力不斷被吸取……\n　　玄霄勸天河同他一起升仙，並將水靈珠贈與天河，說是完成他的心願。天河斷然拒絕升仙之事，上前奪取望舒劍。玄霄念及天河曾助自己破冰，未傷天河，並且撤去對幻瞑界的網縛，帶瓊華眾人離去。",
+    "description": "Table: Story | Field: MEMO@150100 | Newlines: preserve 4 line break(s)"
+  },
+  "B01124": {
+    "message": "生離之痛",
+    "description": "Table: Story | Field: NAME@160200"
+  },
+  "B01125": {
+    "message": "　　菱紗醒來，見天河因望舒劍之事自責，反而勸天河不要在意她的性命。天河難抑心中悲傷，與菱紗緊緊擁抱。\n　　夢璃則要繼任嬋幽的族長之位，從此無法離開幻瞑界。離別之際，眾人十分傷懷。嬋幽見狀，取出「夢見樽」，以眾人的思念之情，創造出另一個只有外貌而無魂魄的傀儡「夢璃」。\n　　夢璃接過族長之位，忍住心痛，將天河等人送回人間，並與天河約定一個不確定時間的未來，甚至下次再見可能是天河轉世之後。\n　　三人回到人間， 心情極其低落的天河想再上瓊華派找玄霄奪回望舒劍，紫英、菱紗竭力阻止。三人最終決定再去一次清風澗，詢問兩位長老可有方法阻止玄霄。",
+    "description": "Table: Story | Field: MEMO@160200 | Newlines: preserve 3 line break(s)"
+  },
+  "B01126": {
+    "message": "宗煉手記",
+    "description": "Table: Story | Field: NAME@161000"
+  },
+  "B01127": {
+    "message": "　　清風澗中，眾人驚見已經死去的重光長老，以及全身功力盡廢的青陽長老。原來玄霄曾來此地，想要找到宗煉長老留下的手記。如今正是瓊華派以雙劍飛升的關鍵時刻，玄霄擔心手記中會有不利於雙劍的記載，不想其落於他人之手。重光見玄霄狂態，已然走火入魔，勸他放棄飛升未果，便即動手。不料玄霄功力遠勝往昔，重光被殺，青陽功力盡廢，但玄霄未取青陽性命，就此離去。\n　　青陽告知三人，要阻止玄霄，唯一可能便是宗煉的手記，而這本手記早已交付給雲天青。如今玄霄心魔深種，用雙劍飛升成仙之舉必會禍及瓊華派，也危及菱紗性命。\n　　天河為尋手記，重返青鸞峰，終於拿到這件重要之物。此時菱紗身體狀況更加惡劣，即使天河運功為菱紗驅寒，也不如之前有用。而紫英研究手記所得，竟除了勸玄霄放棄飛升、或者殺死玄霄之外，再無他法。天河與紫英失望之餘，相對地更加清楚即將面對的宿命。\n　　天河下定決心再上瓊華派，未必是與玄霄兵刃相向，只要能勸玄霄放棄飛升，任何事情他都願意做，雖然在心底，天河已經隱隱有了不祥之感……",
+    "description": "Table: Story | Field: MEMO@161000 | Newlines: preserve 3 line break(s)"
+  },
+  "B01128": {
+    "message": "劇情變量",
+    "description": "Table: StoryDesc | Field: [列名]ID"
+  },
+  "B01129": {
+    "message": "章節數",
+    "description": "Table: StoryDesc | Field: [列名]CHAPTER"
+  },
+  "B01130": {
+    "message": "劇情說明",
+    "description": "Table: StoryDesc | Field: [列名]MEMO"
+  },
+  "B01131": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@10201"
+  },
+  "B01132": {
+    "message": "1-1.貢豬祭父",
+    "description": "Table: StoryDesc | Field: MEMO@10201"
+  },
+  "B01133": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@10300"
+  },
+  "B01134": {
+    "message": "1-2-1.沉溪獵豬",
+    "description": "Table: StoryDesc | Field: MEMO@10300"
+  },
+  "B01135": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@10400"
+  },
+  "B01136": {
+    "message": "1-2-2.沉溪獵豬",
+    "description": "Table: StoryDesc | Field: MEMO@10400"
+  },
+  "B01137": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@10500"
+  },
+  "B01138": {
+    "message": "1-2-3.沉溪獵豬",
+    "description": "Table: StoryDesc | Field: MEMO@10500"
+  },
+  "B01139": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@11100"
+  },
+  "B01140": {
+    "message": "1-3-1.紅衣少女",
+    "description": "Table: StoryDesc | Field: MEMO@11100"
+  },
+  "B01141": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@11400"
+  },
+  "B01142": {
+    "message": "1-3-2.紅衣少女",
+    "description": "Table: StoryDesc | Field: MEMO@11400"
+  },
+  "B01143": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@11500"
+  },
+  "B01144": {
+    "message": "1-4-1.入世",
+    "description": "Table: StoryDesc | Field: MEMO@11500"
+  },
+  "B01145": {
+    "message": "序章",
+    "description": "Table: StoryDesc | Field: CHAPTER@11600"
+  },
+  "B01146": {
+    "message": "1-4-2.入世",
+    "description": "Table: StoryDesc | Field: MEMO@11600"
+  },
+  "B01147": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@20300"
+  },
+  "B01148": {
+    "message": "1-4-3.入世",
+    "description": "Table: StoryDesc | Field: MEMO@20300"
+  },
+  "B01149": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@20600"
+  },
+  "B01150": {
+    "message": "2-1-1.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@20600"
+  },
+  "B01151": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@20700"
+  },
+  "B01152": {
+    "message": "2-1-2.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@20700"
+  },
+  "B01153": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@20900"
+  },
+  "B01154": {
+    "message": "2-1-3.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@20900"
+  },
+  "B01155": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@21600"
+  },
+  "B01156": {
+    "message": "2-1-4.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@21600"
+  },
+  "B01157": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@21700"
+  },
+  "B01158": {
+    "message": "2-1-5.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@21700"
+  },
+  "B01159": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@21800"
+  },
+  "B01160": {
+    "message": "2-1-6.初涉紅塵",
+    "description": "Table: StoryDesc | Field: MEMO@21800"
+  },
+  "B01161": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@21900"
+  },
+  "B01162": {
+    "message": "2-2-1.徒惹官非",
+    "description": "Table: StoryDesc | Field: MEMO@21900"
+  },
+  "B01163": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@21901"
+  },
+  "B01164": {
+    "message": "2-3-1.禮請天河",
+    "description": "Table: StoryDesc | Field: MEMO@21901"
+  },
+  "B01165": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@22100"
+  },
+  "B01166": {
+    "message": "2-3-2.禮請天河",
+    "description": "Table: StoryDesc | Field: MEMO@22100"
+  },
+  "B01167": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@22300"
+  },
+  "B01168": {
+    "message": "2-4-1.迷香夢繞",
+    "description": "Table: StoryDesc | Field: MEMO@22300"
+  },
+  "B01169": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@30101"
+  },
+  "B01170": {
+    "message": "2-4-2.迷香夢繞",
+    "description": "Table: StoryDesc | Field: MEMO@30101"
+  },
+  "B01171": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@30200"
+  },
+  "B01172": {
+    "message": "2-4-3.迷香夢繞",
+    "description": "Table: StoryDesc | Field: MEMO@30200"
+  },
+  "B01173": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@30201"
+  },
+  "B01174": {
+    "message": "2-5-1.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@30201"
+  },
+  "B01175": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@30300"
+  },
+  "B01176": {
+    "message": "2-5-2.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@30300"
+  },
+  "B01177": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@30900"
+  },
+  "B01178": {
+    "message": "2-5-3.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@30900"
+  },
+  "B01179": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@31000"
+  },
+  "B01180": {
+    "message": "2-5-4.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@31000"
+  },
+  "B01181": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@31200"
+  },
+  "B01182": {
+    "message": "2-5-5.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@31200"
+  },
+  "B01183": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@31300"
+  },
+  "B01184": {
+    "message": "2-5-6.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@31300"
+  },
+  "B01185": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@31400"
+  },
+  "B01186": {
+    "message": "2-5-7.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@31400"
+  },
+  "B01187": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@31500"
+  },
+  "B01188": {
+    "message": "2-5-8.女蘿平妖",
+    "description": "Table: StoryDesc | Field: MEMO@31500"
+  },
+  "B01189": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@40100"
+  },
+  "B01190": {
+    "message": "3-1-1.少年行",
+    "description": "Table: StoryDesc | Field: MEMO@40100"
+  },
+  "B01191": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@40300"
+  },
+  "B01192": {
+    "message": "3-1-2.少年行",
+    "description": "Table: StoryDesc | Field: MEMO@40300"
+  },
+  "B01193": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@40301"
+  },
+  "B01194": {
+    "message": "3-1-4.少年行",
+    "description": "Table: StoryDesc | Field: MEMO@40301"
+  },
+  "B01195": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@40500"
+  },
+  "B01196": {
+    "message": "3-2-1.風水驚變",
+    "description": "Table: StoryDesc | Field: MEMO@40500"
+  },
+  "B01197": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@40800"
+  },
+  "B01198": {
+    "message": "3-2-2.風水驚變",
+    "description": "Table: StoryDesc | Field: MEMO@40800"
+  },
+  "B01199": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@41000"
+  },
+  "B01200": {
+    "message": "3-2-3.風水驚變",
+    "description": "Table: StoryDesc | Field: MEMO@41000"
+  },
+  "B01201": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@41602"
+  },
+  "B01202": {
+    "message": "3-2-4.風水驚變",
+    "description": "Table: StoryDesc | Field: MEMO@41602"
+  },
+  "B01203": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@50200"
+  },
+  "B01204": {
+    "message": "3-3-1.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@50200"
+  },
+  "B01205": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@50300"
+  },
+  "B01206": {
+    "message": "3-3-2.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@50300"
+  },
+  "B01207": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@50400"
+  },
+  "B01208": {
+    "message": "3-3-3.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@50400"
+  },
+  "B01209": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@50402"
+  },
+  "B01210": {
+    "message": "3-3-4.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@50402"
+  },
+  "B01211": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@51100"
+  },
+  "B01212": {
+    "message": "3-3-5.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@51100"
+  },
+  "B01213": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@51200"
+  },
+  "B01214": {
+    "message": "3-3-6.弦歌問情",
+    "description": "Table: StoryDesc | Field: MEMO@51200"
+  },
+  "B01215": {
+    "message": "第一章",
+    "description": "Table: StoryDesc | Field: CHAPTER@51600"
+  },
+  "B01216": {
+    "message": "4-1-1.尋仙崑崙",
+    "description": "Table: StoryDesc | Field: MEMO@51600"
+  },
+  "B01217": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@60200"
+  },
+  "B01218": {
+    "message": "4-1-2.尋仙崑崙",
+    "description": "Table: StoryDesc | Field: MEMO@60200"
+  },
+  "B01219": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@60300"
+  },
+  "B01220": {
+    "message": "4-1-3.尋仙崑崙",
+    "description": "Table: StoryDesc | Field: MEMO@60300"
+  },
+  "B01221": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@60700"
+  },
+  "B01222": {
+    "message": "4-1-4.尋仙崑崙",
+    "description": "Table: StoryDesc | Field: MEMO@60700"
+  },
+  "B01223": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@60901"
+  },
+  "B01224": {
+    "message": "4-1-5.尋仙崑崙",
+    "description": "Table: StoryDesc | Field: MEMO@60901"
+  },
+  "B01225": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@61001"
+  },
+  "B01226": {
+    "message": "4-2-1.幻境試煉",
+    "description": "Table: StoryDesc | Field: MEMO@61001"
+  },
+  "B01227": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@61002"
+  },
+  "B01228": {
+    "message": "4-2-2.幻境試煉",
+    "description": "Table: StoryDesc | Field: MEMO@61002"
+  },
+  "B01229": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@61003"
+  },
+  "B01230": {
+    "message": "4-2-3.幻境試煉",
+    "description": "Table: StoryDesc | Field: MEMO@61003"
+  },
+  "B01231": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@61004"
+  },
+  "B01232": {
+    "message": "4-2-4.幻境試煉",
+    "description": "Table: StoryDesc | Field: MEMO@61004"
+  },
+  "B01233": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@61300"
+  },
+  "B01234": {
+    "message": "4-3-1.御劍逍遙",
+    "description": "Table: StoryDesc | Field: MEMO@61300"
+  },
+  "B01235": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@70200"
+  },
+  "B01236": {
+    "message": "4-3-2.御劍逍遙",
+    "description": "Table: StoryDesc | Field: MEMO@70200"
+  },
+  "B01237": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@70400"
+  },
+  "B01238": {
+    "message": "4-3-3.御劍逍遙",
+    "description": "Table: StoryDesc | Field: MEMO@70400"
+  },
+  "B01239": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@70500"
+  },
+  "B01240": {
+    "message": "4-3-4.御劍逍遙",
+    "description": "Table: StoryDesc | Field: MEMO@70500"
+  },
+  "B01241": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@70600"
+  },
+  "B01242": {
+    "message": "4-3-5.御劍逍遙",
+    "description": "Table: StoryDesc | Field: MEMO@70600"
+  },
+  "B01243": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@70900"
+  },
+  "B01244": {
+    "message": "4-4-2.嘆滄桑",
+    "description": "Table: StoryDesc | Field: MEMO@70900"
+  },
+  "B01245": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@71200"
+  },
+  "B01246": {
+    "message": "4-4-3.嘆滄桑",
+    "description": "Table: StoryDesc | Field: MEMO@71200"
+  },
+  "B01247": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@71400"
+  },
+  "B01248": {
+    "message": "5-1-1.寒劍夜鳴",
+    "description": "Table: StoryDesc | Field: MEMO@71400"
+  },
+  "B01249": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@71500"
+  },
+  "B01250": {
+    "message": "5-1-2.寒劍夜鳴",
+    "description": "Table: StoryDesc | Field: MEMO@71500"
+  },
+  "B01251": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@71900"
+  },
+  "B01252": {
+    "message": "5-1-3.寒劍夜鳴",
+    "description": "Table: StoryDesc | Field: MEMO@71900"
+  },
+  "B01253": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@72200"
+  },
+  "B01254": {
+    "message": "5-1-4.寒劍夜鳴",
+    "description": "Table: StoryDesc | Field: MEMO@72200"
+  },
+  "B01255": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@80100"
+  },
+  "B01256": {
+    "message": "5-1-5.寒劍夜鳴",
+    "description": "Table: StoryDesc | Field: MEMO@80100"
+  },
+  "B01257": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@80400"
+  },
+  "B01258": {
+    "message": "5-2-1.心事難明",
+    "description": "Table: StoryDesc | Field: MEMO@80400"
+  },
+  "B01259": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@80600"
+  },
+  "B01260": {
+    "message": "5-2-2.心事難明",
+    "description": "Table: StoryDesc | Field: MEMO@80600"
+  },
+  "B01261": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@80700"
+  },
+  "B01262": {
+    "message": "5-2-3.心事難明",
+    "description": "Table: StoryDesc | Field: MEMO@80700"
+  },
+  "B01263": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@80800"
+  },
+  "B01264": {
+    "message": "5-3-1.三寒器",
+    "description": "Table: StoryDesc | Field: MEMO@80800"
+  },
+  "B01265": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@81000"
+  },
+  "B01266": {
+    "message": "5-3-2.三寒器",
+    "description": "Table: StoryDesc | Field: MEMO@81000"
+  },
+  "B01267": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90100"
+  },
+  "B01268": {
+    "message": "5-3-3.三寒器",
+    "description": "Table: StoryDesc | Field: MEMO@90100"
+  },
+  "B01269": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90300"
+  },
+  "B01270": {
+    "message": "6-1-1.為禍一方",
+    "description": "Table: StoryDesc | Field: MEMO@90300"
+  },
+  "B01271": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90400"
+  },
+  "B01272": {
+    "message": "6-1-2.為禍一方",
+    "description": "Table: StoryDesc | Field: MEMO@90400"
+  },
+  "B01273": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90800"
+  },
+  "B01274": {
+    "message": "6-1-3.為禍一方",
+    "description": "Table: StoryDesc | Field: MEMO@90800"
+  },
+  "B01275": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90900"
+  },
+  "B01276": {
+    "message": "6-2-1.萬家同慶",
+    "description": "Table: StoryDesc | Field: MEMO@90900"
+  },
+  "B01277": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@90901"
+  },
+  "B01278": {
+    "message": "6-2-2.萬家同慶",
+    "description": "Table: StoryDesc | Field: MEMO@90901"
+  },
+  "B01279": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@91000"
+  },
+  "B01280": {
+    "message": "6-2-3.萬家同慶",
+    "description": "Table: StoryDesc | Field: MEMO@91000"
+  },
+  "B01281": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@91200"
+  },
+  "B01282": {
+    "message": "6-2-4.萬家同慶",
+    "description": "Table: StoryDesc | Field: MEMO@91200"
+  },
+  "B01283": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@91300"
+  },
+  "B01284": {
+    "message": "6-3-1.義結金蘭",
+    "description": "Table: StoryDesc | Field: MEMO@91300"
+  },
+  "B01285": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@91400"
+  },
+  "B01286": {
+    "message": "6-3-2.義結金蘭",
+    "description": "Table: StoryDesc | Field: MEMO@91400"
+  },
+  "B01287": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@100100"
+  },
+  "B01288": {
+    "message": "6-3-3.義結金蘭",
+    "description": "Table: StoryDesc | Field: MEMO@100100"
+  },
+  "B01289": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@100200"
+  },
+  "B01290": {
+    "message": "6-3-4.義結金蘭",
+    "description": "Table: StoryDesc | Field: MEMO@100200"
+  },
+  "B01291": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@100300"
+  },
+  "B01292": {
+    "message": "6-4-1.神農僕眾",
+    "description": "Table: StoryDesc | Field: MEMO@100300"
+  },
+  "B01293": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@100500"
+  },
+  "B01294": {
+    "message": "6-4-2.神農僕眾",
+    "description": "Table: StoryDesc | Field: MEMO@100500"
+  },
+  "B01295": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@100700"
+  },
+  "B01296": {
+    "message": "6-4-3.神農僕眾",
+    "description": "Table: StoryDesc | Field: MEMO@100700"
+  },
+  "B01297": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@101100"
+  },
+  "B01298": {
+    "message": "6-4-4.神農僕眾",
+    "description": "Table: StoryDesc | Field: MEMO@101100"
+  },
+  "B01299": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@101400"
+  },
+  "B01300": {
+    "message": "6-4-5.神農僕眾",
+    "description": "Table: StoryDesc | Field: MEMO@101400"
+  },
+  "B01301": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@101500"
+  },
+  "B01302": {
+    "message": "6-5-1.非願",
+    "description": "Table: StoryDesc | Field: MEMO@101500"
+  },
+  "B01303": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110200"
+  },
+  "B01304": {
+    "message": "6-5-2.非願",
+    "description": "Table: StoryDesc | Field: MEMO@110200"
+  },
+  "B01305": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110300"
+  },
+  "B01306": {
+    "message": "7-1-1.水中妖界",
+    "description": "Table: StoryDesc | Field: MEMO@110300"
+  },
+  "B01307": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110500"
+  },
+  "B01308": {
+    "message": "7-1-2.水中妖界",
+    "description": "Table: StoryDesc | Field: MEMO@110500"
+  },
+  "B01309": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110600"
+  },
+  "B01310": {
+    "message": "7-1-3.水中妖界",
+    "description": "Table: StoryDesc | Field: MEMO@110600"
+  },
+  "B01311": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110700"
+  },
+  "B01312": {
+    "message": "7-2-1.相爭難休",
+    "description": "Table: StoryDesc | Field: MEMO@110700"
+  },
+  "B01313": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@110701"
+  },
+  "B01314": {
+    "message": "7-2-2.相爭難休",
+    "description": "Table: StoryDesc | Field: MEMO@110701"
+  },
+  "B01315": {
+    "message": "第二章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120100"
+  },
+  "B01316": {
+    "message": "7-2-3.相爭難休",
+    "description": "Table: StoryDesc | Field: MEMO@120100"
+  },
+  "B01317": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120200"
+  },
+  "B01318": {
+    "message": "7-2-4.相爭難休",
+    "description": "Table: StoryDesc | Field: MEMO@120200"
+  },
+  "B01319": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120300"
+  },
+  "B01320": {
+    "message": "7-4-1.仙妖亂",
+    "description": "Table: StoryDesc | Field: MEMO@120300"
+  },
+  "B01321": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120400"
+  },
+  "B01322": {
+    "message": "7-4-2.仙妖亂",
+    "description": "Table: StoryDesc | Field: MEMO@120400"
+  },
+  "B01323": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120401"
+  },
+  "B01324": {
+    "message": "7-4-3.仙妖亂",
+    "description": "Table: StoryDesc | Field: MEMO@120401"
+  },
+  "B01325": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120500"
+  },
+  "B01326": {
+    "message": "7-4-4.仙妖亂",
+    "description": "Table: StoryDesc | Field: MEMO@120500"
+  },
+  "B01327": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120501"
+  },
+  "B01328": {
+    "message": "7-4-5.仙妖亂",
+    "description": "Table: StoryDesc | Field: MEMO@120501"
+  },
+  "B01329": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@120800"
+  },
+  "B01330": {
+    "message": "7-5-1.往事",
+    "description": "Table: StoryDesc | Field: MEMO@120800"
+  },
+  "B01331": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@121100"
+  },
+  "B01332": {
+    "message": "7-5-2.往事",
+    "description": "Table: StoryDesc | Field: MEMO@121100"
+  },
+  "B01333": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130100"
+  },
+  "B01334": {
+    "message": "7-5-3.往事",
+    "description": "Table: StoryDesc | Field: MEMO@130100"
+  },
+  "B01335": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130200"
+  },
+  "B01336": {
+    "message": "8-1-1.龍顏怒",
+    "description": "Table: StoryDesc | Field: MEMO@130200"
+  },
+  "B01337": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130201"
+  },
+  "B01338": {
+    "message": "8-1-2.龍顏怒",
+    "description": "Table: StoryDesc | Field: MEMO@130201"
+  },
+  "B01339": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130500"
+  },
+  "B01340": {
+    "message": "8-1-3.龍顏怒",
+    "description": "Table: StoryDesc | Field: MEMO@130500"
+  },
+  "B01341": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130501"
+  },
+  "B01342": {
+    "message": "8-2-1.是昔流芳",
+    "description": "Table: StoryDesc | Field: MEMO@130501"
+  },
+  "B01343": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130600"
+  },
+  "B01344": {
+    "message": "8-2-2.是昔流芳",
+    "description": "Table: StoryDesc | Field: MEMO@130600"
+  },
+  "B01345": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@130700"
+  },
+  "B01346": {
+    "message": "8-2-3.是昔流芳",
+    "description": "Table: StoryDesc | Field: MEMO@130700"
+  },
+  "B01347": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@131000"
+  },
+  "B01348": {
+    "message": "8-2-4.是昔流芳",
+    "description": "Table: StoryDesc | Field: MEMO@131000"
+  },
+  "B01349": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@131200"
+  },
+  "B01350": {
+    "message": "8-2-5.是昔流芳",
+    "description": "Table: StoryDesc | Field: MEMO@131200"
+  },
+  "B01351": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@131300"
+  },
+  "B01352": {
+    "message": "8-3-1.心願",
+    "description": "Table: StoryDesc | Field: MEMO@131300"
+  },
+  "B01353": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@131500"
+  },
+  "B01354": {
+    "message": "8-3-2.心願",
+    "description": "Table: StoryDesc | Field: MEMO@131500"
+  },
+  "B01355": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@140100"
+  },
+  "B01356": {
+    "message": "8-3-3.心願",
+    "description": "Table: StoryDesc | Field: MEMO@140100"
+  },
+  "B01357": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@140101"
+  },
+  "B01358": {
+    "message": "8-3-4.心願",
+    "description": "Table: StoryDesc | Field: MEMO@140101"
+  },
+  "B01359": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@140700"
+  },
+  "B01360": {
+    "message": "8-4-1.妖界之主",
+    "description": "Table: StoryDesc | Field: MEMO@140700"
+  },
+  "B01361": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@140701"
+  },
+  "B01362": {
+    "message": "8-4-2.妖界之主",
+    "description": "Table: StoryDesc | Field: MEMO@140701"
+  },
+  "B01363": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@141201"
+  },
+  "B01364": {
+    "message": "9-1-1.瓊華重夢",
+    "description": "Table: StoryDesc | Field: MEMO@141201"
+  },
+  "B01365": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@141400"
+  },
+  "B01366": {
+    "message": "9-2-1.焚心以火",
+    "description": "Table: StoryDesc | Field: MEMO@141400"
+  },
+  "B01367": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@141700"
+  },
+  "B01368": {
+    "message": "9-2-2.焚心以火",
+    "description": "Table: StoryDesc | Field: MEMO@141700"
+  },
+  "B01369": {
+    "message": "第三章",
+    "description": "Table: StoryDesc | Field: CHAPTER@150200"
+  },
+  "B01370": {
+    "message": "9-3-1.君莫思歸",
+    "description": "Table: StoryDesc | Field: MEMO@150200"
+  },
+  "B01371": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@160200"
+  },
+  "B01372": {
+    "message": "9-3-2.君莫思歸",
+    "description": "Table: StoryDesc | Field: MEMO@160200"
+  },
+  "B01373": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@160400"
+  },
+  "B01374": {
+    "message": "9-4-1.步虛詞終",
+    "description": "Table: StoryDesc | Field: MEMO@160400"
+  },
+  "B01375": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@160500"
+  },
+  "B01376": {
+    "message": "9-5-1.歡樂苦短",
+    "description": "Table: StoryDesc | Field: MEMO@160500"
+  },
+  "B01377": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@160800"
+  },
+  "B01378": {
+    "message": "9-5-2.歡樂苦短",
+    "description": "Table: StoryDesc | Field: MEMO@160800"
+  },
+  "B01379": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@160900"
+  },
+  "B01380": {
+    "message": "9-6-1.死生悠茫",
+    "description": "Table: StoryDesc | Field: MEMO@160900"
+  },
+  "B01381": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@161000"
+  },
+  "B01382": {
+    "message": "9-6-2.死生悠茫",
+    "description": "Table: StoryDesc | Field: MEMO@161000"
+  },
+  "B01383": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@161100"
+  },
+  "B01384": {
+    "message": "9-7-1.終局",
+    "description": "Table: StoryDesc | Field: MEMO@161100"
+  },
+  "B01385": {
+    "message": "第四章",
+    "description": "Table: StoryDesc | Field: CHAPTER@161200"
+  },
+  "B01386": {
+    "message": "9-7-2.終局",
+    "description": "Table: StoryDesc | Field: MEMO@161200"
+  },
+  "B03660": {
+    "message": "場景",
+    "description": "Table: Scene | Field: [列名]SCENE"
+  },
+  "B03661": {
+    "message": "區塊",
+    "description": "Table: Scene | Field: [列名]SECTION"
+  },
+  "B03662": {
+    "message": "名稱",
+    "description": "Table: Scene | Field: [列名]NAME"
+  },
+  "B03663": {
+    "message": "類型",
+    "description": "Table: Scene | Field: [列名]TYPE"
+  },
+  "B03664": {
+    "message": "土靈珠",
+    "description": "Table: Scene | Field: [列名]EARTHBALL"
+  },
+  "B03665": {
+    "message": "青鸞峰",
+    "description": "Table: Scene | Field: NAME@1"
+  },
+  "B03666": {
+    "message": "青鸞峰",
+    "description": "Table: Scene | Field: NAME@2"
+  },
+  "B03667": {
+    "message": "小木屋",
+    "description": "Table: Scene | Field: NAME@3"
+  },
+  "B03668": {
+    "message": "小木屋",
+    "description": "Table: Scene | Field: NAME@4"
+  },
+  "B03669": {
+    "message": "小木屋",
+    "description": "Table: Scene | Field: NAME@5"
+  },
+  "B03670": {
+    "message": "樹屋",
+    "description": "Table: Scene | Field: NAME@6"
+  },
+  "B03671": {
+    "message": "樹屋",
+    "description": "Table: Scene | Field: NAME@7"
+  },
+  "B03672": {
+    "message": "太平村",
+    "description": "Table: Scene | Field: NAME@8"
+  },
+  "B03673": {
+    "message": "大李鐵舖",
+    "description": "Table: Scene | Field: NAME@9"
+  },
+  "B03674": {
+    "message": "石匠舖",
+    "description": "Table: Scene | Field: NAME@10"
+  },
+  "B03675": {
+    "message": "村長家廚房",
+    "description": "Table: Scene | Field: NAME@11"
+  },
+  "B03676": {
+    "message": "村長家上層",
+    "description": "Table: Scene | Field: NAME@12"
+  },
+  "B03677": {
+    "message": "祠堂",
+    "description": "Table: Scene | Field: NAME@13"
+  },
+  "B03678": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@14"
+  },
+  "B03679": {
+    "message": "村長家下層",
+    "description": "Table: Scene | Field: NAME@15"
+  },
+  "B03680": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@16"
+  },
+  "B03681": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@17"
+  },
+  "B03682": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@18"
+  },
+  "B03683": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@19"
+  },
+  "B03684": {
+    "message": "壽陽城",
+    "description": "Table: Scene | Field: NAME@20"
+  },
+  "B03685": {
+    "message": "如意舖",
+    "description": "Table: Scene | Field: NAME@21"
+  },
+  "B03686": {
+    "message": "涵草堂",
+    "description": "Table: Scene | Field: NAME@22"
+  },
+  "B03687": {
+    "message": "鐵澤居",
+    "description": "Table: Scene | Field: NAME@23"
+  },
+  "B03688": {
+    "message": "陽春客棧大堂",
+    "description": "Table: Scene | Field: NAME@24"
+  },
+  "B03689": {
+    "message": "陽春客棧走廊",
+    "description": "Table: Scene | Field: NAME@25"
+  },
+  "B03690": {
+    "message": "陽春客棧客房甲",
+    "description": "Table: Scene | Field: NAME@26"
+  },
+  "B03691": {
+    "message": "陽春客棧客房乙",
+    "description": "Table: Scene | Field: NAME@27"
+  },
+  "B03692": {
+    "message": "民居甲廳堂",
+    "description": "Table: Scene | Field: NAME@28"
+  },
+  "B03693": {
+    "message": "民居乙廳堂",
+    "description": "Table: Scene | Field: NAME@29"
+  },
+  "B03694": {
+    "message": "民居甲臥房",
+    "description": "Table: Scene | Field: NAME@30"
+  },
+  "B03695": {
+    "message": "民居乙臥房",
+    "description": "Table: Scene | Field: NAME@31"
+  },
+  "B03696": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@32"
+  },
+  "B03697": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@33"
+  },
+  "B03698": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@34"
+  },
+  "B03699": {
+    "message": "民居已",
+    "description": "Table: Scene | Field: NAME@35"
+  },
+  "B03700": {
+    "message": "民居庚",
+    "description": "Table: Scene | Field: NAME@36"
+  },
+  "B03701": {
+    "message": "柳府",
+    "description": "Table: Scene | Field: NAME@37"
+  },
+  "B03702": {
+    "message": "柳府",
+    "description": "Table: Scene | Field: NAME@38"
+  },
+  "B03703": {
+    "message": "廚房",
+    "description": "Table: Scene | Field: NAME@39"
+  },
+  "B03704": {
+    "message": "下人臥房",
+    "description": "Table: Scene | Field: NAME@40"
+  },
+  "B03705": {
+    "message": "客房",
+    "description": "Table: Scene | Field: NAME@41"
+  },
+  "B03706": {
+    "message": "客房",
+    "description": "Table: Scene | Field: NAME@42"
+  },
+  "B03707": {
+    "message": "前廳",
+    "description": "Table: Scene | Field: NAME@43"
+  },
+  "B03708": {
+    "message": "前廳",
+    "description": "Table: Scene | Field: NAME@44"
+  },
+  "B03709": {
+    "message": "經堂",
+    "description": "Table: Scene | Field: NAME@45"
+  },
+  "B03710": {
+    "message": "書房",
+    "description": "Table: Scene | Field: NAME@46"
+  },
+  "B03711": {
+    "message": "主人臥房",
+    "description": "Table: Scene | Field: NAME@47"
+  },
+  "B03712": {
+    "message": "工房",
+    "description": "Table: Scene | Field: NAME@48"
+  },
+  "B03713": {
+    "message": "夢璃閨房",
+    "description": "Table: Scene | Field: NAME@49"
+  },
+  "B03714": {
+    "message": "陳州城",
+    "description": "Table: Scene | Field: NAME@50"
+  },
+  "B03715": {
+    "message": "陳州城",
+    "description": "Table: Scene | Field: NAME@51"
+  },
+  "B03716": {
+    "message": "瓔珞齋",
+    "description": "Table: Scene | Field: NAME@52"
+  },
+  "B03717": {
+    "message": "瓔珞齋",
+    "description": "Table: Scene | Field: NAME@53"
+  },
+  "B03718": {
+    "message": "寶氣錢莊",
+    "description": "Table: Scene | Field: NAME@54"
+  },
+  "B03719": {
+    "message": "升平客棧大堂",
+    "description": "Table: Scene | Field: NAME@55"
+  },
+  "B03720": {
+    "message": "升平客棧大堂",
+    "description": "Table: Scene | Field: NAME@56"
+  },
+  "B03721": {
+    "message": "升平客棧走廊",
+    "description": "Table: Scene | Field: NAME@57"
+  },
+  "B03722": {
+    "message": "升平客棧走廊",
+    "description": "Table: Scene | Field: NAME@58"
+  },
+  "B03723": {
+    "message": "升平客棧客房甲",
+    "description": "Table: Scene | Field: NAME@59"
+  },
+  "B03724": {
+    "message": "升平客棧客房乙",
+    "description": "Table: Scene | Field: NAME@60"
+  },
+  "B03725": {
+    "message": "升平客棧客房丙",
+    "description": "Table: Scene | Field: NAME@61"
+  },
+  "B03726": {
+    "message": "升平客棧客房甲",
+    "description": "Table: Scene | Field: NAME@62"
+  },
+  "B03727": {
+    "message": "升平客棧客房乙",
+    "description": "Table: Scene | Field: NAME@63"
+  },
+  "B03728": {
+    "message": "升平客棧客房丙",
+    "description": "Table: Scene | Field: NAME@64"
+  },
+  "B03729": {
+    "message": "千鬥酒坊廳堂",
+    "description": "Table: Scene | Field: NAME@65"
+  },
+  "B03730": {
+    "message": "千鬥酒坊雅座",
+    "description": "Table: Scene | Field: NAME@66"
+  },
+  "B03731": {
+    "message": "懸壺醫館",
+    "description": "Table: Scene | Field: NAME@67"
+  },
+  "B03732": {
+    "message": "懸壺醫館",
+    "description": "Table: Scene | Field: NAME@68"
+  },
+  "B03733": {
+    "message": "百煉清鋼",
+    "description": "Table: Scene | Field: NAME@69"
+  },
+  "B03734": {
+    "message": "百煉清鋼",
+    "description": "Table: Scene | Field: NAME@70"
+  },
+  "B03735": {
+    "message": "董廣號下層",
+    "description": "Table: Scene | Field: NAME@71"
+  },
+  "B03736": {
+    "message": "董廣號上層",
+    "description": "Table: Scene | Field: NAME@72"
+  },
+  "B03737": {
+    "message": "倚欄歌榭",
+    "description": "Table: Scene | Field: NAME@73"
+  },
+  "B03738": {
+    "message": "倚欄歌榭",
+    "description": "Table: Scene | Field: NAME@74"
+  },
+  "B03739": {
+    "message": "馴象人房",
+    "description": "Table: Scene | Field: NAME@75"
+  },
+  "B03740": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@76"
+  },
+  "B03741": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@77"
+  },
+  "B03742": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@78"
+  },
+  "B03743": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@79"
+  },
+  "B03744": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@80"
+  },
+  "B03745": {
+    "message": "民居已",
+    "description": "Table: Scene | Field: NAME@81"
+  },
+  "B03746": {
+    "message": "湖心島",
+    "description": "Table: Scene | Field: NAME@82"
+  },
+  "B03747": {
+    "message": "湖心島",
+    "description": "Table: Scene | Field: NAME@83"
+  },
+  "B03748": {
+    "message": "大雄寶殿",
+    "description": "Table: Scene | Field: NAME@84"
+  },
+  "B03749": {
+    "message": "僧房甲",
+    "description": "Table: Scene | Field: NAME@85"
+  },
+  "B03750": {
+    "message": "僧房乙",
+    "description": "Table: Scene | Field: NAME@86"
+  },
+  "B03751": {
+    "message": "僧房丙",
+    "description": "Table: Scene | Field: NAME@87"
+  },
+  "B03752": {
+    "message": "廚房",
+    "description": "Table: Scene | Field: NAME@88"
+  },
+  "B03753": {
+    "message": "播仙鎮",
+    "description": "Table: Scene | Field: NAME@89"
+  },
+  "B03754": {
+    "message": "播仙鎮",
+    "description": "Table: Scene | Field: NAME@90"
+  },
+  "B03755": {
+    "message": "車馬驛客房甲",
+    "description": "Table: Scene | Field: NAME@91"
+  },
+  "B03756": {
+    "message": "車馬驛客房乙",
+    "description": "Table: Scene | Field: NAME@92"
+  },
+  "B03757": {
+    "message": "車馬驛客房丙",
+    "description": "Table: Scene | Field: NAME@93"
+  },
+  "B03758": {
+    "message": "車馬驛大堂",
+    "description": "Table: Scene | Field: NAME@94"
+  },
+  "B03759": {
+    "message": "綠洲酒肆",
+    "description": "Table: Scene | Field: NAME@95"
+  },
+  "B03760": {
+    "message": "精鐵鑄",
+    "description": "Table: Scene | Field: NAME@96"
+  },
+  "B03761": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@97"
+  },
+  "B03762": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@98"
+  },
+  "B03763": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@99"
+  },
+  "B03764": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@100"
+  },
+  "B03765": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@101"
+  },
+  "B03766": {
+    "message": "前山",
+    "description": "Table: Scene | Field: NAME@102"
+  },
+  "B03767": {
+    "message": "前山",
+    "description": "Table: Scene | Field: NAME@103"
+  },
+  "B03768": {
+    "message": "祭地",
+    "description": "Table: Scene | Field: NAME@104"
+  },
+  "B03769": {
+    "message": "敬天",
+    "description": "Table: Scene | Field: NAME@105"
+  },
+  "B03770": {
+    "message": "瓊華宮",
+    "description": "Table: Scene | Field: NAME@106"
+  },
+  "B03771": {
+    "message": "瓊華宮",
+    "description": "Table: Scene | Field: NAME@107"
+  },
+  "B03772": {
+    "message": "菱紗、夢璃房間",
+    "description": "Table: Scene | Field: NAME@108"
+  },
+  "B03773": {
+    "message": "雲天河房間",
+    "description": "Table: Scene | Field: NAME@109"
+  },
+  "B03774": {
+    "message": "雲天河房間",
+    "description": "Table: Scene | Field: NAME@110"
+  },
+  "B03775": {
+    "message": "慕容紫英房間",
+    "description": "Table: Scene | Field: NAME@111"
+  },
+  "B03776": {
+    "message": "長老房間甲",
+    "description": "Table: Scene | Field: NAME@112"
+  },
+  "B03777": {
+    "message": "長老房間乙",
+    "description": "Table: Scene | Field: NAME@113"
+  },
+  "B03778": {
+    "message": "入門弟子房間甲",
+    "description": "Table: Scene | Field: NAME@114"
+  },
+  "B03779": {
+    "message": "入門弟子房間乙",
+    "description": "Table: Scene | Field: NAME@115"
+  },
+  "B03780": {
+    "message": "入門弟子房間丙",
+    "description": "Table: Scene | Field: NAME@116"
+  },
+  "B03781": {
+    "message": "入室弟子房間丁",
+    "description": "Table: Scene | Field: NAME@117"
+  },
+  "B03782": {
+    "message": "入室弟子房間戊",
+    "description": "Table: Scene | Field: NAME@118"
+  },
+  "B03783": {
+    "message": "廚房",
+    "description": "Table: Scene | Field: NAME@119"
+  },
+  "B03784": {
+    "message": "玄珠心鏡",
+    "description": "Table: Scene | Field: NAME@120"
+  },
+  "B03785": {
+    "message": "玄珠心鏡",
+    "description": "Table: Scene | Field: NAME@121"
+  },
+  "B03786": {
+    "message": "龍芽道丹",
+    "description": "Table: Scene | Field: NAME@122"
+  },
+  "B03787": {
+    "message": "龍芽道丹",
+    "description": "Table: Scene | Field: NAME@123"
+  },
+  "B03788": {
+    "message": "劍閣-水",
+    "description": "Table: Scene | Field: NAME@124"
+  },
+  "B03789": {
+    "message": "劍閣-火",
+    "description": "Table: Scene | Field: NAME@125"
+  },
+  "B03790": {
+    "message": "劍閣-雷",
+    "description": "Table: Scene | Field: NAME@126"
+  },
+  "B03791": {
+    "message": "劍閣-風",
+    "description": "Table: Scene | Field: NAME@127"
+  },
+  "B03792": {
+    "message": "劍閣-土",
+    "description": "Table: Scene | Field: NAME@128"
+  },
+  "B03793": {
+    "message": "太一宮",
+    "description": "Table: Scene | Field: NAME@129"
+  },
+  "B03794": {
+    "message": "雲經閣",
+    "description": "Table: Scene | Field: NAME@130"
+  },
+  "B03795": {
+    "message": "祥符閣",
+    "description": "Table: Scene | Field: NAME@131"
+  },
+  "B03796": {
+    "message": "玄女觀",
+    "description": "Table: Scene | Field: NAME@132"
+  },
+  "B03797": {
+    "message": "萬安殿",
+    "description": "Table: Scene | Field: NAME@133"
+  },
+  "B03798": {
+    "message": "卷雲台",
+    "description": "Table: Scene | Field: NAME@134"
+  },
+  "B03799": {
+    "message": "卷雲台",
+    "description": "Table: Scene | Field: NAME@135"
+  },
+  "B03800": {
+    "message": "思返谷",
+    "description": "Table: Scene | Field: NAME@136"
+  },
+  "B03801": {
+    "message": "思返谷",
+    "description": "Table: Scene | Field: NAME@137"
+  },
+  "B03802": {
+    "message": "後山禁地",
+    "description": "Table: Scene | Field: NAME@138"
+  },
+  "B03803": {
+    "message": "月牙村",
+    "description": "Table: Scene | Field: NAME@139"
+  },
+  "B03804": {
+    "message": "村長家",
+    "description": "Table: Scene | Field: NAME@140"
+  },
+  "B03805": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@141"
+  },
+  "B03806": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@142"
+  },
+  "B03807": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@143"
+  },
+  "B03808": {
+    "message": "清風澗",
+    "description": "Table: Scene | Field: NAME@144"
+  },
+  "B03809": {
+    "message": "即墨",
+    "description": "Table: Scene | Field: NAME@145"
+  },
+  "B03810": {
+    "message": "即墨",
+    "description": "Table: Scene | Field: NAME@146"
+  },
+  "B03811": {
+    "message": "安潮客棧大堂",
+    "description": "Table: Scene | Field: NAME@147"
+  },
+  "B03812": {
+    "message": "安潮客棧大堂",
+    "description": "Table: Scene | Field: NAME@148"
+  },
+  "B03813": {
+    "message": "安潮客棧客房甲",
+    "description": "Table: Scene | Field: NAME@149"
+  },
+  "B03814": {
+    "message": "安潮客棧客房乙",
+    "description": "Table: Scene | Field: NAME@150"
+  },
+  "B03815": {
+    "message": "安潮客棧客房甲",
+    "description": "Table: Scene | Field: NAME@151"
+  },
+  "B03816": {
+    "message": "安潮客棧客房乙",
+    "description": "Table: Scene | Field: NAME@152"
+  },
+  "B03817": {
+    "message": "臨濤小酌大堂",
+    "description": "Table: Scene | Field: NAME@153"
+  },
+  "B03818": {
+    "message": "慈濟堂",
+    "description": "Table: Scene | Field: NAME@154"
+  },
+  "B03819": {
+    "message": "慈濟堂",
+    "description": "Table: Scene | Field: NAME@155"
+  },
+  "B03820": {
+    "message": "狐仙廟正堂",
+    "description": "Table: Scene | Field: NAME@156"
+  },
+  "B03821": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@157"
+  },
+  "B03822": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@158"
+  },
+  "B03823": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@159"
+  },
+  "B03824": {
+    "message": "夏元辰家下層",
+    "description": "Table: Scene | Field: NAME@160"
+  },
+  "B03825": {
+    "message": "民居戊下層",
+    "description": "Table: Scene | Field: NAME@161"
+  },
+  "B03826": {
+    "message": "夏元辰家上層",
+    "description": "Table: Scene | Field: NAME@162"
+  },
+  "B03827": {
+    "message": "民居戊上層",
+    "description": "Table: Scene | Field: NAME@163"
+  },
+  "B03828": {
+    "message": "夏元辰家上層",
+    "description": "Table: Scene | Field: NAME@164"
+  },
+  "B03829": {
+    "message": "民居戊上層",
+    "description": "Table: Scene | Field: NAME@165"
+  },
+  "B03830": {
+    "message": "居巢國",
+    "description": "Table: Scene | Field: NAME@166"
+  },
+  "B03831": {
+    "message": "鐵鉞銅爵",
+    "description": "Table: Scene | Field: NAME@167"
+  },
+  "B03832": {
+    "message": "萬年青",
+    "description": "Table: Scene | Field: NAME@168"
+  },
+  "B03833": {
+    "message": "聚寶盆",
+    "description": "Table: Scene | Field: NAME@169"
+  },
+  "B03834": {
+    "message": "長老居所",
+    "description": "Table: Scene | Field: NAME@170"
+  },
+  "B03835": {
+    "message": "巢神殿",
+    "description": "Table: Scene | Field: NAME@171"
+  },
+  "B03836": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@172"
+  },
+  "B03837": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@173"
+  },
+  "B03838": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@174"
+  },
+  "B03839": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@175"
+  },
+  "B03840": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@176"
+  },
+  "B03841": {
+    "message": "民居已",
+    "description": "Table: Scene | Field: NAME@177"
+  },
+  "B03842": {
+    "message": "民居庚",
+    "description": "Table: Scene | Field: NAME@178"
+  },
+  "B03843": {
+    "message": "民居辛",
+    "description": "Table: Scene | Field: NAME@179"
+  },
+  "B03844": {
+    "message": "民居壬",
+    "description": "Table: Scene | Field: NAME@180"
+  },
+  "B03845": {
+    "message": "無常殿",
+    "description": "Table: Scene | Field: NAME@181"
+  },
+  "B03846": {
+    "message": "灼星鑄魂",
+    "description": "Table: Scene | Field: NAME@182"
+  },
+  "B03847": {
+    "message": "招魂司",
+    "description": "Table: Scene | Field: NAME@183"
+  },
+  "B03848": {
+    "message": "司房甲",
+    "description": "Table: Scene | Field: NAME@184"
+  },
+  "B03849": {
+    "message": "司房乙",
+    "description": "Table: Scene | Field: NAME@185"
+  },
+  "B03850": {
+    "message": "鬼卒房間甲",
+    "description": "Table: Scene | Field: NAME@186"
+  },
+  "B03851": {
+    "message": "鬼卒房間乙",
+    "description": "Table: Scene | Field: NAME@187"
+  },
+  "B03852": {
+    "message": "鬼卒房間丙",
+    "description": "Table: Scene | Field: NAME@188"
+  },
+  "B03853": {
+    "message": "轉輪鏡台",
+    "description": "Table: Scene | Field: NAME@189"
+  },
+  "B03854": {
+    "message": "青竹船",
+    "description": "Table: Scene | Field: NAME@190"
+  },
+  "B03855": {
+    "message": "酆都",
+    "description": "Table: Scene | Field: NAME@191"
+  },
+  "B03856": {
+    "message": "辟邪鐵舖",
+    "description": "Table: Scene | Field: NAME@192"
+  },
+  "B03857": {
+    "message": "祥福雜貨",
+    "description": "Table: Scene | Field: NAME@193"
+  },
+  "B03858": {
+    "message": "回春藥棧",
+    "description": "Table: Scene | Field: NAME@194"
+  },
+  "B03859": {
+    "message": "浮生小築下層",
+    "description": "Table: Scene | Field: NAME@195"
+  },
+  "B03860": {
+    "message": "浮生小築上層",
+    "description": "Table: Scene | Field: NAME@196"
+  },
+  "B03861": {
+    "message": "符法堂",
+    "description": "Table: Scene | Field: NAME@197"
+  },
+  "B03862": {
+    "message": "旺財記",
+    "description": "Table: Scene | Field: NAME@198"
+  },
+  "B03863": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@199"
+  },
+  "B03864": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@200"
+  },
+  "B03865": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@201"
+  },
+  "B03866": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@202"
+  },
+  "B03867": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@203"
+  },
+  "B03868": {
+    "message": "民居已",
+    "description": "Table: Scene | Field: NAME@204"
+  },
+  "B03869": {
+    "message": "民居庚",
+    "description": "Table: Scene | Field: NAME@205"
+  },
+  "B03870": {
+    "message": "幻瞑界外圍",
+    "description": "Table: Scene | Field: NAME@206"
+  },
+  "B03871": {
+    "message": "旋夢",
+    "description": "Table: Scene | Field: NAME@207"
+  },
+  "B03872": {
+    "message": "月神殿",
+    "description": "Table: Scene | Field: NAME@208"
+  },
+  "B03873": {
+    "message": "戰堂",
+    "description": "Table: Scene | Field: NAME@209"
+  },
+  "B03874": {
+    "message": "冷焰寮",
+    "description": "Table: Scene | Field: NAME@210"
+  },
+  "B03875": {
+    "message": "綺夢幽實",
+    "description": "Table: Scene | Field: NAME@211"
+  },
+  "B03876": {
+    "message": "幻境乾坤",
+    "description": "Table: Scene | Field: NAME@212"
+  },
+  "B03877": {
+    "message": "幻瞑宮",
+    "description": "Table: Scene | Field: NAME@213"
+  },
+  "B03878": {
+    "message": "民居甲",
+    "description": "Table: Scene | Field: NAME@214"
+  },
+  "B03879": {
+    "message": "民居乙",
+    "description": "Table: Scene | Field: NAME@215"
+  },
+  "B03880": {
+    "message": "民居丙",
+    "description": "Table: Scene | Field: NAME@216"
+  },
+  "B03881": {
+    "message": "民居丁",
+    "description": "Table: Scene | Field: NAME@217"
+  },
+  "B03882": {
+    "message": "民居戊",
+    "description": "Table: Scene | Field: NAME@218"
+  },
+  "B03883": {
+    "message": "民居已",
+    "description": "Table: Scene | Field: NAME@219"
+  },
+  "B03884": {
+    "message": "民居庚",
+    "description": "Table: Scene | Field: NAME@220"
+  },
+  "B03885": {
+    "message": "民居辛",
+    "description": "Table: Scene | Field: NAME@221"
+  },
+  "B03886": {
+    "message": "民居壬",
+    "description": "Table: Scene | Field: NAME@222"
+  },
+  "B03887": {
+    "message": "裡之旋夢",
+    "description": "Table: Scene | Field: NAME@223"
+  },
+  "B03888": {
+    "message": "裡幻瞑宮",
+    "description": "Table: Scene | Field: NAME@224"
+  },
+  "B03889": {
+    "message": "石沉溪洞",
+    "description": "Table: Scene | Field: NAME@225"
+  },
+  "B03890": {
+    "message": "石沉溪洞密室",
+    "description": "Table: Scene | Field: NAME@226"
+  },
+  "B03891": {
+    "message": "石沉溪洞",
+    "description": "Table: Scene | Field: NAME@227"
+  },
+  "B03892": {
+    "message": "紫雲架頂部",
+    "description": "Table: Scene | Field: NAME@228"
+  },
+  "B03893": {
+    "message": "紫雲架底部",
+    "description": "Table: Scene | Field: NAME@229"
+  },
+  "B03894": {
+    "message": "湖邊樹林",
+    "description": "Table: Scene | Field: NAME@230"
+  },
+  "B03895": {
+    "message": "湖邊樹林",
+    "description": "Table: Scene | Field: NAME@231"
+  },
+  "B03896": {
+    "message": "百翎洲",
+    "description": "Table: Scene | Field: NAME@232"
+  },
+  "B03897": {
+    "message": "柳府",
+    "description": "Table: Scene | Field: NAME@233"
+  },
+  "B03898": {
+    "message": "八公山",
+    "description": "Table: Scene | Field: NAME@234"
+  },
+  "B03899": {
+    "message": "女蘿岩一層",
+    "description": "Table: Scene | Field: NAME@235"
+  },
+  "B03900": {
+    "message": "女蘿岩二層",
+    "description": "Table: Scene | Field: NAME@236"
+  },
+  "B03901": {
+    "message": "女蘿岩五層東",
+    "description": "Table: Scene | Field: NAME@237"
+  },
+  "B03902": {
+    "message": "女蘿岩六層西",
+    "description": "Table: Scene | Field: NAME@238"
+  },
+  "B03903": {
+    "message": "女蘿岩六層東",
+    "description": "Table: Scene | Field: NAME@239"
+  },
+  "B03904": {
+    "message": "女蘿岩三層西",
+    "description": "Table: Scene | Field: NAME@240"
+  },
+  "B03905": {
+    "message": "女蘿岩四層東",
+    "description": "Table: Scene | Field: NAME@241"
+  },
+  "B03906": {
+    "message": "女蘿岩五層西",
+    "description": "Table: Scene | Field: NAME@242"
+  },
+  "B03907": {
+    "message": "女蘿岩六層中",
+    "description": "Table: Scene | Field: NAME@243"
+  },
+  "B03908": {
+    "message": "女蘿岩七層西",
+    "description": "Table: Scene | Field: NAME@244"
+  },
+  "B03909": {
+    "message": "女蘿岩三層東",
+    "description": "Table: Scene | Field: NAME@245"
+  },
+  "B03910": {
+    "message": "女蘿岩四層西",
+    "description": "Table: Scene | Field: NAME@246"
+  },
+  "B03911": {
+    "message": "女蘿岩七層東",
+    "description": "Table: Scene | Field: NAME@247"
+  },
+  "B03912": {
+    "message": "前廳",
+    "description": "Table: Scene | Field: NAME@248"
+  },
+  "B03913": {
+    "message": "通道一",
+    "description": "Table: Scene | Field: NAME@249"
+  },
+  "B03914": {
+    "message": "前殿",
+    "description": "Table: Scene | Field: NAME@250"
+  },
+  "B03915": {
+    "message": "後殿",
+    "description": "Table: Scene | Field: NAME@251"
+  },
+  "B03916": {
+    "message": "通道二",
+    "description": "Table: Scene | Field: NAME@252"
+  },
+  "B03917": {
+    "message": "丹室",
+    "description": "Table: Scene | Field: NAME@253"
+  },
+  "B03918": {
+    "message": "通道三",
+    "description": "Table: Scene | Field: NAME@254"
+  },
+  "B03919": {
+    "message": "通道四",
+    "description": "Table: Scene | Field: NAME@255"
+  },
+  "B03920": {
+    "message": "碗丘山",
+    "description": "Table: Scene | Field: NAME@256"
+  },
+  "B03921": {
+    "message": "墓室甲",
+    "description": "Table: Scene | Field: NAME@257"
+  },
+  "B03922": {
+    "message": "墓室乙",
+    "description": "Table: Scene | Field: NAME@258"
+  },
+  "B03923": {
+    "message": "墓室丙",
+    "description": "Table: Scene | Field: NAME@259"
+  },
+  "B03924": {
+    "message": "煉丹室甲",
+    "description": "Table: Scene | Field: NAME@260"
+  },
+  "B03925": {
+    "message": "煉丹室乙",
+    "description": "Table: Scene | Field: NAME@261"
+  },
+  "B03926": {
+    "message": "千佛塔一層",
+    "description": "Table: Scene | Field: NAME@262"
+  },
+  "B03927": {
+    "message": "千佛塔二、三層",
+    "description": "Table: Scene | Field: NAME@263"
+  },
+  "B03928": {
+    "message": "千佛塔四、五層",
+    "description": "Table: Scene | Field: NAME@264"
+  },
+  "B03929": {
+    "message": "千佛塔六、七層",
+    "description": "Table: Scene | Field: NAME@265"
+  },
+  "B03930": {
+    "message": "千佛塔八層",
+    "description": "Table: Scene | Field: NAME@266"
+  },
+  "B03931": {
+    "message": "紫微道",
+    "description": "Table: Scene | Field: NAME@267"
+  },
+  "B03932": {
+    "message": "白灝道",
+    "description": "Table: Scene | Field: NAME@268"
+  },
+  "B03933": {
+    "message": "寂玄道",
+    "description": "Table: Scene | Field: NAME@269"
+  },
+  "B03934": {
+    "message": "須臾幻境－酒",
+    "description": "Table: Scene | Field: NAME@270"
+  },
+  "B03935": {
+    "message": "須臾幻境－財",
+    "description": "Table: Scene | Field: NAME@271"
+  },
+  "B03936": {
+    "message": "月牙河谷",
+    "description": "Table: Scene | Field: NAME@272"
+  },
+  "B03937": {
+    "message": "醉花蔭",
+    "description": "Table: Scene | Field: NAME@273"
+  },
+  "B03938": {
+    "message": "狐仙居",
+    "description": "Table: Scene | Field: NAME@274"
+  },
+  "B03939": {
+    "message": "烈焰洞",
+    "description": "Table: Scene | Field: NAME@275"
+  },
+  "B03940": {
+    "message": "月幽之境",
+    "description": "Table: Scene | Field: NAME@276"
+  },
+  "B03941": {
+    "message": "炙焰洞",
+    "description": "Table: Scene | Field: NAME@277"
+  },
+  "B03942": {
+    "message": "不周山",
+    "description": "Table: Scene | Field: NAME@278"
+  },
+  "B03943": {
+    "message": "盤龍鎮柱",
+    "description": "Table: Scene | Field: NAME@279"
+  },
+  "B03944": {
+    "message": "放逐淵",
+    "description": "Table: Scene | Field: NAME@280"
+  },
+  "B03945": {
+    "message": "封神陵外圍",
+    "description": "Table: Scene | Field: NAME@281"
+  },
+  "B03946": {
+    "message": "封神陵",
+    "description": "Table: Scene | Field: NAME@282"
+  },
+  "B03947": {
+    "message": "南宮一層",
+    "description": "Table: Scene | Field: NAME@283"
+  },
+  "B03948": {
+    "message": "南宮二層",
+    "description": "Table: Scene | Field: NAME@284"
+  },
+  "B03949": {
+    "message": "封神宮一層",
+    "description": "Table: Scene | Field: NAME@285"
+  },
+  "B03950": {
+    "message": "幻瞑界外圍",
+    "description": "Table: Scene | Field: NAME@286"
+  },
+  "B03951": {
+    "message": "前山",
+    "description": "Table: Scene | Field: NAME@287"
+  },
+  "B03952": {
+    "message": "卷雲台",
+    "description": "Table: Scene | Field: NAME@288"
+  },
+  "B03953": {
+    "message": "劍林",
+    "description": "Table: Scene | Field: NAME@289"
+  },
+  "B03954": {
+    "message": "劍林",
+    "description": "Table: Scene | Field: NAME@290"
+  },
+  "B03955": {
+    "message": "歐陽家",
+    "description": "Table: Scene | Field: NAME@291"
+  }
+}

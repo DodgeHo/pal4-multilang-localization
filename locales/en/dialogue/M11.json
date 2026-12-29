@@ -1,0 +1,102 @@
+{
+  "D01777": {
+    "message": "1. Go to Crescent Village",
+    "description": "Script: M11.csb (#1/25) | Next: 2.御剑飞行"
+  },
+  "D01778": {
+    "message": "2. Sword Flight",
+    "description": "Script: M11.csb (#2/25) | Prev: 1.去月牙村 | Next: 3.什么都不做"
+  },
+  "D01779": {
+    "message": "3. Do Nothing",
+    "description": "Script: M11.csb (#3/25) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colo"
+  },
+  "D01780": {
+    "message": "Proceed to?",
+    "description": "Script: M11.csb (#4/25) | Prev: 3.什么都不做 | Next: 1.御剑飞行 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01781": {
+    "message": "1. Sword Flight",
+    "description": "Script: M11.csb (#5/25) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colo | Next: 2.什么都不做"
+  },
+  "D01782": {
+    "message": "2. Do Nothing",
+    "description": "Script: M11.csb (#6/25) | Prev: 1.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>御剑飞行</colo"
+  },
+  "D01783": {
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
+    "description": "Script: M11.csb (#7/25) | Prev: 2.什么都不做 | Next: 云天河：这儿的土怎么和播仙镇的不太一样？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01784": {
+    "message": "Yun Tianhe: Why is the soil here different from Boxian Town's?",
+    "description": "Script: M11.csb (#8/25) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>御剑飞行</colo | Next: 韩菱纱：哪儿有土？分明全是沙子。"
+  },
+  "D01785": {
+    "message": "Han Lingsha: Where's the soil? It's clearly all sand.",
+    "description": "Script: M11.csb (#9/25) | Prev: 云天河：这儿的土怎么和播仙镇的不太一样？ | Next: 韩菱纱：看样子这里原本有条河，后来水都干了，才会变这样。"
+  },
+  "D01786": {
+    "message": "Han Lingsha: Looks like there was originally a river here, but the water dried up later, which is why it's like this now.",
+    "description": "Script: M11.csb (#10/25) | Prev: 韩菱纱：哪儿有土？分明全是沙子。 | Next: 柳梦璃：……这，就是沙漠吗？我在书上念到过，大地干涸，树木都会枯死，人也会迁徙离开……"
+  },
+  "D01787": {
+    "message": "Liu Mengli: ... So... this is a desert? I read about it in books-the land parched, trees withering and dying, people migrating away...",
+    "description": "Script: M11.csb (#11/25) | Prev: 韩菱纱：看样子这里原本有条河，后来水都干了，才会变这样。 | Next: 云天河：沙漠？那沙漠的另一边是什么？"
+  },
+  "D01788": {
+    "message": "Yun Tianhe: Desert? What's on the other side of that desert?",
+    "description": "Script: M11.csb (#12/25) | Prev: 柳梦璃：……这，就是沙漠吗？我在书上念到过，大地干涸，树木都会枯死，人也会迁徙离开…… | Next: 韩菱纱：不知道，可能是绿洲，也有可能什么都没。"
+  },
+  "D01789": {
+    "message": "Han Lingsha: Don't know, might be an oasis, or maybe nothing at all.",
+    "description": "Script: M11.csb (#13/25) | Prev: 云天河：沙漠？那沙漠的另一边是什么？ | Next: 云天河：呵呵，那我们过去看看不就知道了？"
+  },
+  "D01790": {
+    "message": "Yun Tianhe: Hehe, then why don't we go take a look and find out?",
+    "description": "Script: M11.csb (#14/25) | Prev: 韩菱纱：不知道，可能是绿洲，也有可能什么都没。 | Next: 韩菱纱：什么？！哪有人会跑去沙漠里玩？"
+  },
+  "D01791": {
+    "message": "Han Lingsha: What?! Who would go play in the desert?",
+    "description": "Script: M11.csb (#15/25) | Prev: 云天河：呵呵，那我们过去看看不就知道了？ | Next: 云天河：不行吗？"
+  },
+  "D01792": {
+    "message": "Yun Tianhe: Can't we?",
+    "description": "Script: M11.csb (#16/25) | Prev: 韩菱纱：什么？！哪有人会跑去沙漠里玩？ | Next: 韩菱纱：哎，跟你说不清，反正那里面很没意思，又危险，去了也白去。"
+  },
+  "D01793": {
+    "message": "Han Lingsha: Ah, it's hard to explain. Anyway, that place is boring and dangerous, going there is pointless.",
+    "description": "Script: M11.csb (#17/25) | Prev: 云天河：不行吗？ | Next: 柳梦璃：<colour red=255 green=187 blue=0 alpha=255>其实……进去看看"
+  },
+  "D01794": {
+    "message": "Liu Mengli: <colour red=255 green=187 blue=0 alpha=255>Actually... there's no harm in going in to take a look.</colour>",
+    "description": "Script: M11.csb (#18/25) | Prev: 韩菱纱：哎，跟你说不清，反正那里面很没意思，又危险，去了也白去。 | Next: 柳梦璃：我们身上都有水袋……若有危险，也随时都可以御剑离开不是吗？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01795": {
+    "message": "Liu Mengli: We all have water pouches... If there's danger, we can always leave by Sword Flight, right?",
+    "description": "Script: M11.csb (#19/25) | Prev: 柳梦璃：<colour red=255 green=187 blue=0 alpha=255>其实……进去看看 | Next: 韩菱纱：…………"
+  },
+  "D01796": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: M11.csb (#20/25) | Prev: 柳梦璃：我们身上都有水袋……若有危险，也随时都可以御剑离开不是吗？ | Next: 韩菱纱：好吧好吧，拗不过你们两个……"
+  },
+  "D01797": {
+    "message": "Han Lingsha: Fine, fine, can't argue with you two...",
+    "description": "Script: M11.csb (#21/25) | Prev: 韩菱纱：………… | Next: 云天河：哈哈，太好了！"
+  },
+  "D01798": {
+    "message": "Yun Tianhe: Haha, great!",
+    "description": "Script: M11.csb (#22/25) | Prev: 韩菱纱：好吧好吧，拗不过你们两个…… | Next: 韩菱纱：梦璃，你未免对那个傻瓜太好了吧？"
+  },
+  "D01799": {
+    "message": "Han Lingsha: Mengli, aren't you being too good to that fool?",
+    "description": "Script: M11.csb (#23/25) | Prev: 云天河：哈哈，太好了！ | Next: 柳梦璃：没有啊，是我自己想去看看……"
+  },
+  "D01800": {
+    "message": "Liu Mengli: No, I wanted to go see for myself...",
+    "description": "Script: M11.csb (#24/25) | Prev: 韩菱纱：梦璃，你未免对那个傻瓜太好了吧？ | Next: 韩菱纱：唉，一个愿打，一个愿挨，倒显得我是大坏蛋～"
+  },
+  "D01801": {
+    "message": "Han Lingsha: Sigh, it takes two to tango. This all makes me look like the big villain~",
+    "description": "Script: M11.csb (#25/25) | Prev: 柳梦璃：没有啊，是我自己想去看看……"
+  }
+}

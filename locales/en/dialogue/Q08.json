@@ -1,0 +1,1046 @@
+{
+  "D07763": {
+    "message": "1. Go to Drunken Bower",
+    "description": "Script: Q08.csb (#1/261) | Next: 2.御剑飞行"
+  },
+  "D07764": {
+    "message": "2. Sword Flight",
+    "description": "Script: Q08.csb (#2/261) | Prev: 1.去醉花荫 | Next: 3.什么都不做"
+  },
+  "D07765": {
+    "message": "3. Do Nothing",
+    "description": "Script: Q08.csb (#3/261) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去醉花荫</colo"
+  },
+  "D07766": {
+    "message": "Proceed to?",
+    "description": "Script: Q08.csb (#4/261) | Prev: 3.什么都不做 | Next: 云天河：房门锁住了…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07767": {
+    "message": "Yun Tianhe: The door's locked...",
+    "description": "Script: Q08.csb (#5/261) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去醉花荫</colo | Next: 云天河：不要去打扰青阳长老了……"
+  },
+  "D07768": {
+    "message": "Yun Tianhe: Don't disturb Elder Qingyang anymore...",
+    "description": "Script: Q08.csb (#6/261) | Prev: 云天河：房门锁住了…… | Next: 云天河：喂～～这里有人吗？"
+  },
+  "D07769": {
+    "message": "Yun Tianhe: Hey~~ Anyone here?",
+    "description": "Script: Q08.csb (#7/261) | Prev: 云天河：不要去打扰青阳长老了…… | Next: 慕容紫英：不得失礼。"
+  },
+  "D07770": {
+    "message": "Murong Ziying: Do not be rude.",
+    "description": "Script: Q08.csb (#8/261) | Prev: 云天河：喂～～这里有人吗？ | Next: 慕容紫英：弟子慕容紫英，有要事前来求见二位长老。"
+  },
+  "D07771": {
+    "message": "Murong Ziying: Disciple Murong Ziying, I have important matters and request an audience with the two elders.",
+    "description": "Script: Q08.csb (#9/261) | Prev: 慕容紫英：不得失礼。 | Next: 青阳：是掌门夙瑶命你来的？"
+  },
+  "D07772": {
+    "message": "Qingyang: Did Sect Leader Suyao send you?",
+    "description": "Script: Q08.csb (#10/261) | Prev: 慕容紫英：弟子慕容紫英，有要事前来求见二位长老。 | Next: 青阳：掌门治派有方，我二人又隐退已久，再没有任何事情能够帮她，你回去吧。"
+  },
+  "D07773": {
+    "message": "Qingyang: This sect leader manages the sect well, and we two have long retired. There's nothing more we can help her with. You may go back.",
+    "description": "Script: Q08.csb (#11/261) | Prev: 青阳：是掌门夙瑶命你来的？ | Next: 慕容紫英：并非掌门，而是玄霄师叔命我们来的。"
+  },
+  "D07774": {
+    "message": "Murong Ziying: It wasn't the Sect Leader, but our Martial Uncle Xuanxiao who ordered us to come.",
+    "description": "Script: Q08.csb (#12/261) | Prev: 青阳：掌门治派有方，我二人又隐退已久，再没有任何事情能够帮她，你回去吧。 | Next: 重光：玄霄？！"
+  },
+  "D07775": {
+    "message": "Chongguang: Xuanxiao?!",
+    "description": "Script: Q08.csb (#13/261) | Prev: 慕容紫英：并非掌门，而是玄霄师叔命我们来的。 | Next: 重光：你！刚才说的的确是玄霄？"
+  },
+  "D07776": {
+    "message": "Chongguang: You! Was that really Xuanxiao you mentioned just now?",
+    "description": "Script: Q08.csb (#14/261) | Prev: 重光：玄霄？！ | Next: 慕容紫英：是，弟子不敢有所欺瞒！"
+  },
+  "D07777": {
+    "message": "Murong Ziying: Yes, this disciple would not dare deceive you!",
+    "description": "Script: Q08.csb (#15/261) | Prev: 重光：你！刚才说的的确是玄霄？ | Next: 青阳：你们这些后辈弟子，又如何会见到玄霄？"
+  },
+  "D07778": {
+    "message": "Qingyang: How could junior disciples like you have seen Xuanxiao?",
+    "description": "Script: Q08.csb (#16/261) | Prev: 慕容紫英：是，弟子不敢有所欺瞒！ | Next: 云天河：是我……我们偷偷跑去禁地，然后就认识他了～"
+  },
+  "D07779": {
+    "message": "Yun Tianhe: It's me... We sneaked into the forbidden area and then met him~",
+    "description": "Script: Q08.csb (#17/261) | Prev: 青阳：你们这些后辈弟子，又如何会见到玄霄？ | Next: 青阳：天青？！你怎么……"
+  },
+  "D07780": {
+    "message": "Qingyang: Tianqing?! How did you...",
+    "description": "Script: Q08.csb (#18/261) | Prev: 云天河：是我……我们偷偷跑去禁地，然后就认识他了～ | Next: 重光：青阳，你看清楚，他并非云天青，不过是容貌相似罢了。"
+  },
+  "D07781": {
+    "message": "Chongguang: Qingyang, look clearly. He is not Yun Tianqing, merely bearing a similar appearance.",
+    "description": "Script: Q08.csb (#19/261) | Prev: 青阳：天青？！你怎么…… | Next: 柳梦璃：二位长老也认识云叔……云天青吗？"
+  },
+  "D07782": {
+    "message": "Liu Mengli: Do you two elders also know Uncle Yun... Yun Tianqing?",
+    "description": "Script: Q08.csb (#20/261) | Prev: 重光：青阳，你看清楚，他并非云天青，不过是容貌相似罢了。 | Next: 青阳：派中弟子，我们怎会不识……"
+  },
+  "D07783": {
+    "message": "Qingyang: Disciples of our sect, how could we not recognize him...",
+    "description": "Script: Q08.csb (#21/261) | Prev: 柳梦璃：二位长老也认识云叔……云天青吗？ | Next: 重光：闲话休提，玄霄差你们前来，必是有大事，快快说出！"
+  },
+  "D07784": {
+    "message": "Chongguang: Enough idle talk. Xuanxiao sent you here, there must be important business. Speak quickly!",
+    "description": "Script: Q08.csb (#22/261) | Prev: 青阳：派中弟子，我们怎会不识…… | Next: 云天河：哦……玄霄他被封在冰里，现在想要出来了。"
+  },
+  "D07785": {
+    "message": "Yun Tianhe: Oh... Xuanxiao is sealed in ice, and now he wants to come out.",
+    "description": "Script: Q08.csb (#23/261) | Prev: 重光：闲话休提，玄霄差你们前来，必是有大事，快快说出！ | Next: 青阳：……！！"
+  },
+  "D07786": {
+    "message": "Qingyang: ...!!",
+    "description": "Script: Q08.csb (#24/261) | Prev: 云天河：哦……玄霄他被封在冰里，现在想要出来了。 | Next: 云天河：不过还需要三件天下最阴寒的东西帮他抑制身体阳气，他说只有长老才知道哪里能找到。"
+  },
+  "D07787": {
+    "message": "Yun Tianhe: But he still needs three of the world's most Yin-cold things to help suppress the Yang energy in his body. He said only the elders know where to find them.",
+    "description": "Script: Q08.csb (#25/261) | Prev: 青阳：……！！ | Next: 重光：……玄霄看来如何？他竟有十足把握能破冰而出？！"
+  },
+  "D07788": {
+    "message": "Chongguang: ... How does Xuanxiao seem? He's actually fully confident he can break free from the ice?!",
+    "description": "Script: Q08.csb (#26/261) | Prev: 云天河：不过还需要三件天下最阴寒的东西帮他抑制身体阳气，他说只有长老才知道哪里能找到。 | Next: 云天河：啊？什么如何？"
+  },
+  "D07789": {
+    "message": "Yun Tianhe: Huh? What how?",
+    "description": "Script: Q08.csb (#27/261) | Prev: 重光：……玄霄看来如何？他竟有十足把握能破冰而出？！ | Next: 云天河：好好一个人，被关上那么多年，肯定很郁闷，要是我的话，一个月也受不了……"
+  },
+  "D07790": {
+    "message": "Yun Tianhe: A perfectly fine person, locked up for so many years, must be really depressed. If it were me, I couldn't stand even a month...",
+    "description": "Script: Q08.csb (#28/261) | Prev: 云天河：啊？什么如何？ | Next: 重光：玄霄体内烈阳纵横，单靠几件寒器，怎可能压得住？"
+  },
+  "D07791": {
+    "message": "Chongguang: Xuanxiao's body is filled with raging yang energy; how could a few cold artifacts possibly suppress it?",
+    "description": "Script: Q08.csb (#29/261) | Prev: 云天河：好好一个人，被关上那么多年，肯定很郁闷，要是我的话，一个月也受不了…… | Next: 云天河：他说练了一种叫作“凝冰诀”的功夫，已经好很多了，要那三样东西，也是为了以防万一。"
+  },
+  "D07792": {
+    "message": "Yun Tianhe: He said he practiced a technique called Cryomancy, feels much better now. Those three items are just for precaution.",
+    "description": "Script: Q08.csb (#30/261) | Prev: 重光：玄霄体内烈阳纵横，单靠几件寒器，怎可能压得住？ | Next: 重光：……凝冰诀…………"
+  },
+  "D07793": {
+    "message": "Chongguang: ... Cryomancy...",
+    "description": "Script: Q08.csb (#31/261) | Prev: 云天河：他说练了一种叫作“凝冰诀”的功夫，已经好很多了，要那三样东西，也是为了以防万一。 | Next: 云天河：嗯，凝冰诀！我也练了一点点。"
+  },
+  "D07794": {
+    "message": "Yun Tianhe: Hmm, Cryomancy! I practiced a little bit too.",
+    "description": "Script: Q08.csb (#32/261) | Prev: 重光：……凝冰诀………… | Next: 重光：……"
+  },
+  "D07795": {
+    "message": "Chongguang: ...",
+    "description": "Script: Q08.csb (#33/261) | Prev: 云天河：嗯，凝冰诀！我也练了一点点。 | Next: 重光：初学凝冰诀便有此等阴寒之气，玄霄修练多年，看来的确有把握！"
+  },
+  "D07796": {
+    "message": "Chongguang: To possess such yin-cold energy upon first learning Cryomancy-Xuanxiao, after years of cultivation, indeed seems confident!",
+    "description": "Script: Q08.csb (#34/261) | Prev: 重光：…… | Next: 重光：……只是你不似玄霄体内烈阳纵横，修练凝冰诀竟不会觉得阴寒难耐？"
+  },
+  "D07797": {
+    "message": "Chongguang: ... But unlike Xuanxiao, who has intense yang energy within, you don't feel unbearably cold while cultivating Cryomancy?",
+    "description": "Script: Q08.csb (#35/261) | Prev: 重光：初学凝冰诀便有此等阴寒之气，玄霄修练多年，看来的确有把握！ | Next: 云天河：不觉得……"
+  },
+  "D07798": {
+    "message": "Yun Tianhe: I don't feel that way...",
+    "description": "Script: Q08.csb (#36/261) | Prev: 重光：……只是你不似玄霄体内烈阳纵横，修练凝冰诀竟不会觉得阴寒难耐？ | Next: 重光：嗯……"
+  },
+  "D07799": {
+    "message": "Chongguang: Hmm...",
+    "description": "Script: Q08.csb (#37/261) | Prev: 云天河：不觉得…… | Next: 青阳：这委实太过惊人……以短短十九年，便能抑制体内阳气，玄霄当真是个不世出的奇才，可叹造化弄人，当年偏偏落到被"
+  },
+  "D07800": {
+    "message": "Qingyang: This is truly astounding... To suppress yang energy in just nineteen years, Xuanxiao is indeed a rare genius. Sadly, fate played tricks; back then, he ended up frozen...",
+    "description": "Script: Q08.csb (#38/261) | Prev: 重光：嗯…… | Next: 青阳：他个性素来孤傲，从不向人求助，今日既已相托，我和重光自当尽力帮忙。"
+  },
+  "D07801": {
+    "message": "Qingyang: His nature has always been aloof and proud, never asking for help. Since he entrusted us today, Chongguang and I will do our utmost to assist.",
+    "description": "Script: Q08.csb (#39/261) | Prev: 青阳：这委实太过惊人……以短短十九年，便能抑制体内阳气，玄霄当真是个不世出的奇才，可叹造化弄人，当年偏偏落到被 | Next: 青阳：……这位小兄弟，你可是云天青和夙玉的儿子？"
+  },
+  "D07802": {
+    "message": "Qingyang: ... Young brother, are you the son of Yun Tianqing and Suyu?",
+    "description": "Script: Q08.csb (#40/261) | Prev: 青阳：他个性素来孤傲，从不向人求助，今日既已相托，我和重光自当尽力帮忙。 | Next: 云天河：是啊。"
+  },
+  "D07803": {
+    "message": "Yun Tianhe: Yeah.",
+    "description": "Script: Q08.csb (#41/261) | Prev: 青阳：……这位小兄弟，你可是云天青和夙玉的儿子？ | Next: 青阳：……这，或许都是天意吧……"
+  },
+  "D07804": {
+    "message": "Qingyang: ...This... perhaps it's all fate...",
+    "description": "Script: Q08.csb (#42/261) | Prev: 云天河：是啊。 | Next: 云天河：……？"
+  },
+  "D07805": {
+    "message": "Yun Tianhe: ...?",
+    "description": "Script: Q08.csb (#43/261) | Prev: 青阳：……这，或许都是天意吧…… | Next: 青阳：看你背上剑匣，你可是宗炼的传人？"
+  },
+  "D07806": {
+    "message": "Qingyang: Seeing the sword case on your back, are you Zonglian's successor?",
+    "description": "Script: Q08.csb (#44/261) | Prev: 云天河：……？ | Next: 慕容紫英：宗炼长老乃是弟子师公。"
+  },
+  "D07807": {
+    "message": "Murong Ziying: Elder Zonglian is this disciple's grandmaster.",
+    "description": "Script: Q08.csb (#45/261) | Prev: 青阳：看你背上剑匣，你可是宗炼的传人？ | Next: 青阳：果然，想必你的铸剑秘术已尽得宗炼真传，假以时日，或许又是一个可以铸就羲和剑、望舒剑之人。"
+  },
+  "D07808": {
+    "message": "Qingyang: Indeed, it seems you have fully inherited Zonglian's secret sword-forging techniques. Given time, you might become another one capable of forging Xihe Sword and Wangshu Sword.",
+    "description": "Script: Q08.csb (#46/261) | Prev: 慕容紫英：宗炼长老乃是弟子师公。 | Next: 慕容紫英：羲和、望舒……？"
+  },
+  "D07809": {
+    "message": "Murong Ziying: Xihe, Wangshu...?",
+    "description": "Script: Q08.csb (#47/261) | Prev: 青阳：果然，想必你的铸剑秘术已尽得宗炼真传，假以时日，或许又是一个可以铸就羲和剑、望舒剑之人。 | Next: 青阳：望舒便是这位小兄弟所持之剑，而羲和则是玄霄佩剑。"
+  },
+  "D07810": {
+    "message": "Qingyang: Wangshu is the sword this young brother holds, while Xihe is Xuanxiao's sword.",
+    "description": "Script: Q08.csb (#48/261) | Prev: 慕容紫英：羲和、望舒……？ | Next: 慕容紫英：……！天河的剑，竟是本门之物？！还是由师公所铸？！"
+  },
+  "D07811": {
+    "message": "Murong Ziying: ...! Tianhe's sword is actually from our sect?! And forged by Grandmaster?!",
+    "description": "Script: Q08.csb (#49/261) | Prev: 青阳：望舒便是这位小兄弟所持之剑，而羲和则是玄霄佩剑。 | Next: 青阳：……也不算他一人所铸……你还是莫要再多问了，不过是些烟云旧事罢了。"
+  },
+  "D07812": {
+    "message": "Qingyang: ... It wasn't forged by him alone... Better not ask more. It's just some past events, like fleeting clouds.",
+    "description": "Script: Q08.csb (#50/261) | Prev: 慕容紫英：……！天河的剑，竟是本门之物？！还是由师公所铸？！ | Next: 慕容紫英：……弟子不明，既然望舒剑是本门之物，掌门为何不索回？"
+  },
+  "D07813": {
+    "message": "Murong Ziying: ... Disciple does not understand. Since Wangshu Sword is an artifact of our sect, why doesn't the Sect Leader demand its return?",
+    "description": "Script: Q08.csb (#51/261) | Prev: 青阳：……也不算他一人所铸……你还是莫要再多问了，不过是些烟云旧事罢了。 | Next: 重光：她上回不拿，并不表示永远不拿。"
+  },
+  "D07814": {
+    "message": "Chongguang: Not taking it last time doesn't mean she will never take it.",
+    "description": "Script: Q08.csb (#52/261) | Prev: 慕容紫英：……弟子不明，既然望舒剑是本门之物，掌门为何不索回？ | Next: 云天河：哦……她果然就是小气……"
+  },
+  "D07815": {
+    "message": "Yun Tianhe: Oh... She really is stingy...",
+    "description": "Script: Q08.csb (#53/261) | Prev: 重光：她上回不拿，并不表示永远不拿。 | Next: 青阳：……这位紫衣姑娘气色不佳，灵力又是你们之中最弱的……"
+  },
+  "D07816": {
+    "message": "Qingyang: ... This young lady in purple looks unwell, and her spiritual power is the weakest among you...",
+    "description": "Script: Q08.csb (#54/261) | Prev: 云天河：哦……她果然就是小气…… | Next: 青阳：重光，我看不如由你传授她一套心法，让她自行修炼吧。"
+  },
+  "D07817": {
+    "message": "Qingyang: Chongguang, I think it would be better for you to teach her a set of mental cultivation techniques and let her practice on her own.",
+    "description": "Script: Q08.csb (#55/261) | Prev: 青阳：……这位紫衣姑娘气色不佳，灵力又是你们之中最弱的…… | Next: 重光：……也好。"
+  },
+  "D07818": {
+    "message": "Chongguang: ... That's nice too.",
+    "description": "Script: Q08.csb (#56/261) | Prev: 青阳：重光，我看不如由你传授她一套心法，让她自行修炼吧。 | Next: 韩菱纱：是说我吗？要教我心法？嘻嘻，太谢谢了！"
+  },
+  "D07819": {
+    "message": "Han Lingsha: Me? You'll teach me a set of cultivation technique? Hehe, thank you so much!",
+    "description": "Script: Q08.csb (#57/261) | Prev: 重光：……也好。 | Next: 重光：口诀我只说一遍，你听好！"
+  },
+  "D07820": {
+    "message": "Chongguang: I'll only say the incantation once, listen carefully!",
+    "description": "Script: Q08.csb (#58/261) | Prev: 韩菱纱：是说我吗？要教我心法？嘻嘻，太谢谢了！ | Next: 韩菱纱：身上……暖暖的？"
+  },
+  "D07821": {
+    "message": "Han Lingsha: My body... feels warm?",
+    "description": "Script: Q08.csb (#59/261) | Prev: 重光：口诀我只说一遍，你听好！ | Next: 韩菱纱：琼华派的道法真是厉害，我上山前动不动就头晕，后来练了紫英教的心法，也好了许多～"
+  },
+  "D07822": {
+    "message": "Han Lingsha: Qionghua Sect's techniques are amazing. Before coming here, I often felt dizzy, but after practicing the method Ziying taught, I've improved a lot~",
+    "description": "Script: Q08.csb (#60/261) | Prev: 韩菱纱：身上……暖暖的？ | Next: 青阳：……"
+  },
+  "D07823": {
+    "message": "Qingyang: ...",
+    "description": "Script: Q08.csb (#61/261) | Prev: 韩菱纱：琼华派的道法真是厉害，我上山前动不动就头晕，后来练了紫英教的心法，也好了许多～ | Next: 柳梦璃：二位长老，看二位神色凝重，可是有什么不对？"
+  },
+  "D07824": {
+    "message": "Liu Mengli: Elders, seeing your grave expressions, is something wrong?",
+    "description": "Script: Q08.csb (#62/261) | Prev: 青阳：…… | Next: 青阳：没什么……你们听好，天下至阴至寒之物虽不多，但也不少于五件，只是踪迹难觅，能寻到三件，已属不易。"
+  },
+  "D07825": {
+    "message": "Qingyang: It's nothing... Listen well. Although there aren't many supremely yin and cold objects in the world, there are no fewer than five. They're just hard to find. Obtaining three is already quite an achievement.",
+    "description": "Script: Q08.csb (#63/261) | Prev: 柳梦璃：二位长老，看二位神色凝重，可是有什么不对？ | Next: 青阳：我也只是听过一些传言，其中之一<colour red=255 green=187 blue=0 alph"
+  },
+  "D07826": {
+    "message": "Qingyang: I've only heard some rumors. One of them is that the<colour red=255 green=187 blue=0 alpha=255> 'Guangji Cold Map'</colour><dc0> appeared centuries ago by the sea-in what is now</dc0><colour red=255 green=187 blue=0 alpha=255> Jimo</colour><dc0>. The</dc0><colour red=255 green=187 blue=0 alpha=255> 'Kun Scale'</colour><dc0> is a scale from a great northern fish, which swam near</dc0><colour red=255 green=187 blue=0 alpha=255> Chao Lake</colour><dc0> a few years ago. As for the third item, I don't know what it is, only that it's hidden in the legendary</dc0><colour red=255 green=187 blue=0 alpha=255> Emperor Yan-Shennong Cave</colour><dc0>.</dc0>",
+    "description": "Script: Q08.csb (#64/261) | Prev: 青阳：没什么……你们听好，天下至阴至寒之物虽不多，但也不少于五件，只是踪迹难觅，能寻到三件，已属不易。 | Next: 青阳：这些地方，我们不妨过去一探。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07827": {
+    "message": "Qingyang: We might as well go and investigate these places.",
+    "description": "Script: Q08.csb (#65/261) | Prev: 青阳：我也只是听过一些传言，其中之一<colour red=255 green=187 blue=0 alph | Next: 云天河：“我们”？……可是，我答应玄霄要帮他，我想自己试试……"
+  },
+  "D07828": {
+    "message": "Yun Tianhe: 'We'? ...But, I promised Xuanxiao I'd help him, I want to try it myself...",
+    "description": "Script: Q08.csb (#66/261) | Prev: 青阳：这些地方，我们不妨过去一探。 | Next: 重光：哼！有胆识，那便自己去吧。"
+  },
+  "D07829": {
+    "message": "Chongguang: Hmph! You have courage, then go ahead yourself.",
+    "description": "Script: Q08.csb (#67/261) | Prev: 云天河：“我们”？……可是，我答应玄霄要帮他，我想自己试试…… | Next: 慕容紫英：请二位长老见谅，天河言辞不当，但绝非拒绝长老好意……"
+  },
+  "D07830": {
+    "message": "Murong Ziying: Please forgive us, Elders. Tianhe spoke inappropriately, but he definitely isn't rejecting your kindness...",
+    "description": "Script: Q08.csb (#68/261) | Prev: 重光：哼！有胆识，那便自己去吧。 | Next: 青阳：……无妨，年轻人多些历练也是好事，如遇困难再来清风涧，我们必定相助。"
+  },
+  "D07831": {
+    "message": "Qingyang: ..., it's fine. More experience is good for young people. If you encounter difficulties, come to Breezy Brook. We'll surely help.",
+    "description": "Script: Q08.csb (#69/261) | Prev: 慕容紫英：请二位长老见谅，天河言辞不当，但绝非拒绝长老好意…… | Next: 慕容紫英：多谢长老！"
+  },
+  "D07832": {
+    "message": "Murong Ziying: Thank you, Elders!",
+    "description": "Script: Q08.csb (#70/261) | Prev: 青阳：……无妨，年轻人多些历练也是好事，如遇困难再来清风涧，我们必定相助。 | Next: 重光：都去吧。"
+  },
+  "D07833": {
+    "message": "Chongguang: All of you go.",
+    "description": "Script: Q08.csb (#71/261) | Prev: 慕容紫英：多谢长老！ | Next: 青阳：……年光飞逝，转眼又是十九年了。"
+  },
+  "D07834": {
+    "message": "Qingyang: ... The years fly by, and in the blink of an eye, another nineteen years have passed.",
+    "description": "Script: Q08.csb (#72/261) | Prev: 重光：都去吧。 | Next: 重光：十九年、三十八年，亦或是昆仑、妖界之争再多少次地往复轮回，又有分别吗？世间除了“玄霄”，还有什么是与你我"
+  },
+  "D07835": {
+    "message": "Chongguang: Nineteen years, or thirty-eight years, or however many cycles of conflict between Kunlun and the yao realm repeat-what difference does it make? In this world, besides Xuanxiao, what else is truly relevant to you and me?",
+    "description": "Script: Q08.csb (#73/261) | Prev: 青阳：……年光飞逝，转眼又是十九年了。 | Next: 青阳：……你说的对，他若能破冰而出，你我终可放下愧疚，安心离世了。"
+  },
+  "D07836": {
+    "message": "Qingyang: ... You're right. If he can break free from the ice, we can finally let go of our guilt and pass away in peace.",
+    "description": "Script: Q08.csb (#74/261) | Prev: 重光：十九年、三十八年，亦或是昆仑、妖界之争再多少次地往复轮回，又有分别吗？世间除了“玄霄”，还有什么是与你我 | Next: 重光：…………"
+  },
+  "D07837": {
+    "message": "Chongguang: ............",
+    "description": "Script: Q08.csb (#75/261) | Prev: 青阳：……你说的对，他若能破冰而出，你我终可放下愧疚，安心离世了。 | Next: 韩菱纱：那个重光长老，是不是已经修成仙身了？头发、眉毛虽是白的，脸却好年轻！"
+  },
+  "D07838": {
+    "message": "Han Lingsha: That Elder Chongguang, has he already attained an immortal body? His hair and eyebrows are white, but his face looks so young!",
+    "description": "Script: Q08.csb (#76/261) | Prev: 重光：………… | Next: 慕容紫英：那只是他修炼的道法所至。两位长老的寿命自是比寻常人久上二十年、三十年，但也并非长生不老。"
+  },
+  "D07839": {
+    "message": "Murong Ziying: That's merely a result of his cultivation method. The two elders' lifespans are indeed twenty or thirty years longer than ordinary people's, but they are not immortal.",
+    "description": "Script: Q08.csb (#77/261) | Prev: 韩菱纱：那个重光长老，是不是已经修成仙身了？头发、眉毛虽是白的，脸却好年轻！ | Next: 韩菱纱：……无聊，我翻遍书库里所有典籍，也没见琼华派哪个人是修成仙身的……"
+  },
+  "D07840": {
+    "message": "Han Lingsha: ..., how boring. I've searched all the ancient texts in the library and haven't seen anyone from Qionghua Sect actually achieve immortality...",
+    "description": "Script: Q08.csb (#78/261) | Prev: 慕容紫英：那只是他修炼的道法所至。两位长老的寿命自是比寻常人久上二十年、三十年，但也并非长生不老。 | Next: 慕容紫英：书库？典籍？"
+  },
+  "D07841": {
+    "message": "Murong Ziying: Library? Ancient texts?",
+    "description": "Script: Q08.csb (#79/261) | Prev: 韩菱纱：……无聊，我翻遍书库里所有典籍，也没见琼华派哪个人是修成仙身的…… | Next: 韩菱纱：没、没有啦……我是说，我们什么时候动身去找那三样东西？"
+  },
+  "D07842": {
+    "message": "Han Lingsha: N-no... I mean, when are we going to set off to find those three things?",
+    "description": "Script: Q08.csb (#80/261) | Prev: 慕容紫英：书库？典籍？ | Next: 云天河：当然是马上就去！"
+  },
+  "D07843": {
+    "message": "Yun Tianhe: Of course, we'll go right away!",
+    "description": "Script: Q08.csb (#81/261) | Prev: 韩菱纱：没、没有啦……我是说，我们什么时候动身去找那三样东西？ | Next: 柳梦璃：那，要从哪一样开始找呢？"
+  },
+  "D07844": {
+    "message": "Liu Mengli: So, which one should we look for first?",
+    "description": "Script: Q08.csb (#82/261) | Prev: 云天河：当然是马上就去！ | Next: 慕容紫英：既然都不简单，任何一样也没有差别了，不如就<colour red=255 green=187 blu"
+  },
+  "D07845": {
+    "message": "Murong Ziying: Since none are simple, any one is as good as another.<colour red=255 green=187 blue=0 alpha=255> Let's start by searching for the Guangji Cold Map first</colour><dc0>.</dc0>",
+    "description": "Script: Q08.csb (#83/261) | Prev: 柳梦璃：那，要从哪一样开始找呢？ | Next: 韩菱纱：好啊，去<colour red=255 green=187 blue=0 alpha=255>即墨</ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07846": {
+    "message": "Han Lingsha: Alright, let's go to<colour red=255 green=187 blue=0 alpha=255> Jimo</colour><dc0>. I can lead the way, I know it-it's right</dc0><colour red=255 green=187 blue=0 alpha=255> to the northeast, by the sea</colour><dc0>.</dc0>",
+    "description": "Script: Q08.csb (#84/261) | Prev: 慕容紫英：既然都不简单，任何一样也没有差别了，不如就<colour red=255 green=187 blu | Next: 慕容紫英：青阳、重光二位长老，弟子慕容紫英求见！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07847": {
+    "message": "Murong Ziying: Elders Qingyang and Chongguang, disciple Murong Ziying requests an audience!",
+    "description": "Script: Q08.csb (#85/261) | Prev: 韩菱纱：好啊，去<colour red=255 green=187 blue=0 alpha=255>即墨</ | Next: 青阳：已找齐了三件至阴至寒之物？"
+  },
+  "D07848": {
+    "message": "Qingyang: Have you gathered all three items of extreme yin and cold?",
+    "description": "Script: Q08.csb (#86/261) | Prev: 慕容紫英：青阳、重光二位长老，弟子慕容紫英求见！ | Next: 慕容紫英：……不错，弟子等已将三样东西交给师叔，他似乎也已破冰而出。"
+  },
+  "D07849": {
+    "message": "Murong Ziying: ... Good, we have already handed the three items to Martial Uncle, and it seems he has broken free from the ice.",
+    "description": "Script: Q08.csb (#87/261) | Prev: 青阳：已找齐了三件至阴至寒之物？ | Next: 青阳：唔……如此甚好、如此甚好啊！"
+  },
+  "D07850": {
+    "message": "Qingyang: Hmm... Very good, very good indeed!",
+    "description": "Script: Q08.csb (#88/261) | Prev: 慕容紫英：……不错，弟子等已将三样东西交给师叔，他似乎也已破冰而出。 | Next: 重光：今日来此，可是玄霄还有他事相求？"
+  },
+  "D07851": {
+    "message": "Chongguang: Coming here today, does Xuanxiao have another request?",
+    "description": "Script: Q08.csb (#89/261) | Prev: 青阳：唔……如此甚好、如此甚好啊！ | Next: 云天河：长老！我想问你们，我爹和我娘当初真的是带着望舒剑逃走？才会害了大哥、不，害了玄霄，害他被冰封？！"
+  },
+  "D07852": {
+    "message": "Yun Tianhe: Elders! I want to ask you, did my father and mother really escape with Wangshu Sword back then? Is that why they harmed Big Brother-no, harmed Xuanxiao, got him sealed in ice?!",
+    "description": "Script: Q08.csb (#90/261) | Prev: 重光：今日来此，可是玄霄还有他事相求？ | Next: 青阳：这些话，你从哪里听来的？！"
+  },
+  "D07853": {
+    "message": "Qingyang: Where did you hear these words?!",
+    "description": "Script: Q08.csb (#91/261) | Prev: 云天河：长老！我想问你们，我爹和我娘当初真的是带着望舒剑逃走？才会害了大哥、不，害了玄霄，害他被冰封？！ | Next: 云天河：是掌门告诉我的……"
+  },
+  "D07854": {
+    "message": "Yun Tianhe: The Sect Leader told me...",
+    "description": "Script: Q08.csb (#92/261) | Prev: 青阳：这些话，你从哪里听来的？！ | Next: 重光：岂有此理！夙瑶竟如此不知轻重！"
+  },
+  "D07855": {
+    "message": "Chongguang: Outrageous! Suyao is so reckless!",
+    "description": "Script: Q08.csb (#93/261) | Prev: 云天河：是掌门告诉我的…… | Next: 云天河：长老……这都是真的吗？"
+  },
+  "D07856": {
+    "message": "Yun Tianhe: Elders... is all this true?",
+    "description": "Script: Q08.csb (#94/261) | Prev: 重光：岂有此理！夙瑶竟如此不知轻重！ | Next: 青阳：……唉，孩子，你知道了又能如何呢？当年之事千头万绪，无论其中因果如何，你爹和你娘确实带走了望舒剑，此举令"
+  },
+  "D07857": {
+    "message": "Qingyang: ... Sigh, child, what can you do even if you know? The events of that year are tangled and complex. Regardless of cause and effect, your father and mother indeed took Wangshu Sword. This act caused Qionghua Sect's ascension to fail, rendering those disciples' deaths and injuries meaningless...",
+    "description": "Script: Q08.csb (#95/261) | Prev: 云天河：长老……这都是真的吗？ | Next: 青阳：最悲惨之人，莫过于玄霄，他内息失调终致走火入魔，不得不被冰封……"
+  },
+  "D07858": {
+    "message": "Qingyang: The most tragic person is undoubtedly Xuanxiao. His internal energy became disordered, leading to demonic madness, and he had to be sealed in ice...",
+    "description": "Script: Q08.csb (#96/261) | Prev: 青阳：……唉，孩子，你知道了又能如何呢？当年之事千头万绪，无论其中因果如何，你爹和你娘确实带走了望舒剑，此举令 | Next: 云天河：这么说来，真的是我爹娘害了他……"
+  },
+  "D07859": {
+    "message": "Yun Tianhe: So it really was my father and mother who harmed him...",
+    "description": "Script: Q08.csb (#97/261) | Prev: 青阳：最悲惨之人，莫过于玄霄，他内息失调终致走火入魔，不得不被冰封…… | Next: 重光：世事因果自有天意，十九年后，若不是你帮忙，玄霄又怎能破冰？"
+  },
+  "D07860": {
+    "message": "Chongguang: The cause and effect of worldly affairs follow heaven's will. Nineteen years later, if not for your help, how could Xuanxiao break the ice?",
+    "description": "Script: Q08.csb (#98/261) | Prev: 云天河：这么说来，真的是我爹娘害了他…… | Next: 韩菱纱：……但是，就算掌门和玄霄想取回望舒剑，也不该骗我们啊！为什么不光明正大说出来呢？！"
+  },
+  "D07861": {
+    "message": "Han Lingsha: ... But even if the Sect Leader and Xuanxiao wanted to retrieve Wangshu Sword, they shouldn't have deceived us! Why not say it openly?!",
+    "description": "Script: Q08.csb (#99/261) | Prev: 重光：世事因果自有天意，十九年后，若不是你帮忙，玄霄又怎能破冰？ | Next: 慕容紫英：菱纱！"
+  },
+  "D07862": {
+    "message": "Murong Ziying: Lingsha!",
+    "description": "Script: Q08.csb (#100/261) | Prev: 韩菱纱：……但是，就算掌门和玄霄想取回望舒剑，也不该骗我们啊！为什么不光明正大说出来呢？！ | Next: 青阳：…………夙瑶嘛，她的资质原本也算得上出类拔萃，奈何老掌门的其他几位弟子更是万中选一之人……"
+  },
+  "D07863": {
+    "message": "Qingyang: ............ Suyao, her aptitude was originally considered outstanding, but the old Sect Leader's other disciples were truly one in a million...",
+    "description": "Script: Q08.csb (#101/261) | Prev: 慕容紫英：菱纱！ | Next: 青阳：夙瑶虽十分刻苦，但若不是大弟子玄震死于十九年前的大战，夙玉、云天青出逃，而玄霄又被冰封，无论如何也轮不到"
+  },
+  "D07864": {
+    "message": "Qingyang: Though Suyao is very diligent, if the oldest disciple Xuanzhen hadn't died in the great battle nineteen years ago, Suyu and Yun Tianqing hadn't fled, and Xuanxiao hadn't been frozen, she would never have become Sect Leader.",
+    "description": "Script: Q08.csb (#102/261) | Prev: 青阳：…………夙瑶嘛，她的资质原本也算得上出类拔萃，奈何老掌门的其他几位弟子更是万中选一之人…… | Next: 青阳：所以……她难免患得患失，任何事情都想思虑周全，她这么做，也有不得已的原因啊……"
+  },
+  "D07865": {
+    "message": "Qingyang: So... she inevitably worries about gains and losses, wanting to consider everything thoroughly. She acts this way, there are unavoidable reasons for it...",
+    "description": "Script: Q08.csb (#103/261) | Prev: 青阳：夙瑶虽十分刻苦，但若不是大弟子玄震死于十九年前的大战，夙玉、云天青出逃，而玄霄又被冰封，无论如何也轮不到 | Next: 韩菱纱：有什么不得已的原因——"
+  },
+  "D07866": {
+    "message": "Han Lingsha: What unavoidable reasons-",
+    "description": "Script: Q08.csb (#104/261) | Prev: 青阳：所以……她难免患得患失，任何事情都想思虑周全，她这么做，也有不得已的原因啊…… | Next: 重光：够了！当年之事不必再多纠缠，许多事情也不会再有改变。你们若是没有其他事，便请回。"
+  },
+  "D07867": {
+    "message": "Chongguang: Enough! No need to dwell on the past; many things cannot be changed. If you have no other business, please leave.",
+    "description": "Script: Q08.csb (#105/261) | Prev: 韩菱纱：有什么不得已的原因—— | Next: 韩菱纱：可是……"
+  },
+  "D07868": {
+    "message": "Han Lingsha: But...",
+    "description": "Script: Q08.csb (#106/261) | Prev: 重光：够了！当年之事不必再多纠缠，许多事情也不会再有改变。你们若是没有其他事，便请回。 | Next: 慕容紫英：长老且慢，我们尚有一事相求，如今妖界又临——"
+  },
+  "D07869": {
+    "message": "Murong Ziying: Elders, wait. We still have one request. Now that the Yao Realm is approaching again-",
+    "description": "Script: Q08.csb (#107/261) | Prev: 韩菱纱：可是…… | Next: 青阳：哦？掌门若要报十九年前之仇，应是准备多时了，不必我二人再出手了吧……"
+  },
+  "D07870": {
+    "message": "Qingyang: Oh? If the Sect Leader seeks revenge for nineteen years ago, she must have prepared long ago. No need for us two to intervene anymore...",
+    "description": "Script: Q08.csb (#108/261) | Prev: 慕容紫英：长老且慢，我们尚有一事相求，如今妖界又临—— | Next: 重光：不错，冰封玄霄，我与青阳心存愧疚，至于其他事，则不会理会。"
+  },
+  "D07871": {
+    "message": "Chongguang: Correct. Regarding sealing Xuanxiao in ice, Qingyang and I feel remorse. As for other matters, we will not interfere.",
+    "description": "Script: Q08.csb (#109/261) | Prev: 青阳：哦？掌门若要报十九年前之仇，应是准备多时了，不必我二人再出手了吧…… | Next: 慕容紫英：二位长老误会了，弟子所言，或许匪夷所思，却又千真万确……弟子有个朋友，不，弟子的师侄柳梦璃，她穿过妖"
+  },
+  "D07872": {
+    "message": "Murong Ziying: Elders, you misunderstand. What I say may sound unbelievable, but it is absolutely true... I have a friend-no, my junior Martial Niece Liu Mengli-she passed through the barrier at the yao realm entrance and vanished without a trace...",
+    "description": "Script: Q08.csb (#110/261) | Prev: 重光：不错，冰封玄霄，我与青阳心存愧疚，至于其他事，则不会理会。 | Next: 青阳：嗯？！且把当时情形细细说来！"
+  },
+  "D07873": {
+    "message": "Qingyang: Huh?! Tell me the situation at that time in detail!",
+    "description": "Script: Q08.csb (#111/261) | Prev: 慕容紫英：二位长老误会了，弟子所言，或许匪夷所思，却又千真万确……弟子有个朋友，不，弟子的师侄柳梦璃，她穿过妖 | Next: 慕容紫英：便让天河来说吧，是他亲眼所见……"
+  },
+  "D07874": {
+    "message": "Murong Ziying: Let Tianhe tell it, he saw it with his own eyes...",
+    "description": "Script: Q08.csb (#112/261) | Prev: 青阳：嗯？！且把当时情形细细说来！ | Next: 青阳：奇怪……如此说来，人是不能穿过那结界的，柳梦璃却又毫发无伤，莫非……她是妖？"
+  },
+  "D07875": {
+    "message": "Qingyang: Strange... If that's the case, humans cannot pass through that barrier. Yet Liu Mengli emerged unscathed. Could it be... she is a yao?",
+    "description": "Script: Q08.csb (#113/261) | Prev: 慕容紫英：便让天河来说吧，是他亲眼所见…… | Next: 重光：不可能。她的灵力虽比常人高出许多，但若真是妖物，又怎能瞒过你我之眼？"
+  },
+  "D07876": {
+    "message": "Chongguang: Impossible. Though her spiritual power is much higher than ordinary people's, if she were truly a yao, how could she deceive our eyes?",
+    "description": "Script: Q08.csb (#114/261) | Prev: 青阳：奇怪……如此说来，人是不能穿过那结界的，柳梦璃却又毫发无伤，莫非……她是妖？ | Next: 青阳：如此就更奇了……"
+  },
+  "D07877": {
+    "message": "Qingyang: That makes it even stranger...",
+    "description": "Script: Q08.csb (#115/261) | Prev: 重光：不可能。她的灵力虽比常人高出许多，但若真是妖物，又怎能瞒过你我之眼？ | Next: 慕容紫英：……看来二位长老也不知究竟是怎么一回事，我们多有打扰了……"
+  },
+  "D07878": {
+    "message": "Murong Ziying: ... It seems the two elders also don't know exactly what happened. We've disturbed you...",
+    "description": "Script: Q08.csb (#116/261) | Prev: 青阳：如此就更奇了…… | Next: 云天河：等等！长老，你们有没有办法让人穿过那个结界？要是梦璃一直不出来，我们就追进去找她！"
+  },
+  "D07879": {
+    "message": "Yun Tianhe: Wait! Elders, do you have a way for us to pass through that barrier? If Mengli doesn't come out, we'll chase in after her!",
+    "description": "Script: Q08.csb (#117/261) | Prev: 慕容紫英：……看来二位长老也不知究竟是怎么一回事，我们多有打扰了…… | Next: 云天河：琼华派说不定很快就要和妖界打起来了，她一直待在那里，不是很危险？！"
+  },
+  "D07880": {
+    "message": "Yun Tianhe: Qionghua Sect might soon fight the yao realm. If she stays there, isn't it very dangerous?!",
+    "description": "Script: Q08.csb (#118/261) | Prev: 云天河：等等！长老，你们有没有办法让人穿过那个结界？要是梦璃一直不出来，我们就追进去找她！ | Next: 重光：荒谬！人入妖界，岂不是如同羊入虎口？！"
+  },
+  "D07881": {
+    "message": "Chongguang: Preposterous! Humans entering the yao realm is like sheep entering a tiger's den?!",
+    "description": "Script: Q08.csb (#119/261) | Prev: 云天河：琼华派说不定很快就要和妖界打起来了，她一直待在那里，不是很危险？！ | Next: 慕容紫英：长老，弟子知道这想法乃是异想天开，但弟子也一同请求，若是二位有此办法，请一定告诉我们！"
+  },
+  "D07882": {
+    "message": "Murong Ziying: Elders, this disciple knows this idea is far-fetched, but I also join in requesting: if you two have such a method, please tell us!",
+    "description": "Script: Q08.csb (#120/261) | Prev: 重光：荒谬！人入妖界，岂不是如同羊入虎口？！ | Next: 韩菱纱：对！就算再难也要试一试！"
+  },
+  "D07883": {
+    "message": "Han Lingsha: Yes! Even if it's difficult, we must try!",
+    "description": "Script: Q08.csb (#121/261) | Prev: 慕容紫英：长老，弟子知道这想法乃是异想天开，但弟子也一同请求，若是二位有此办法，请一定告诉我们！ | Next: 青阳：……你们，真的不怕？妖界可不是儿戏之地，人若闯入，说不定顷刻便会身首异处。"
+  },
+  "D07884": {
+    "message": "Qingyang: ... You all, truly unafraid? The yao realm is no place for games. If humans intrude, they might lose their heads in an instant.",
+    "description": "Script: Q08.csb (#122/261) | Prev: 韩菱纱：对！就算再难也要试一试！ | Next: 慕容紫英：长老，您这么说就是有办法了？！"
+  },
+  "D07885": {
+    "message": "Murong Ziying: Elder, does that mean you have a way?!",
+    "description": "Script: Q08.csb (#123/261) | Prev: 青阳：……你们，真的不怕？妖界可不是儿戏之地，人若闯入，说不定顷刻便会身首异处。 | Next: 青阳：……唉……这世上有种叫“翳影枝”的东西，用它就可以穿过大部分的结界，妖界的结界或许也可以……"
+  },
+  "D07886": {
+    "message": "Qingyang: ... Sigh... There's a thing called Shadowveil Sprig in this world. It can pass through most barriers, perhaps even the yao realm's...",
+    "description": "Script: Q08.csb (#124/261) | Prev: 慕容紫英：长老，您这么说就是有办法了？！ | Next: 韩菱纱：真的吗？那个翳影枝要去哪里才能弄到呢？"
+  },
+  "D07887": {
+    "message": "Han Lingsha: Really? Where can we get that Shadowveil Sprig?",
+    "description": "Script: Q08.csb (#125/261) | Prev: 青阳：……唉……这世上有种叫“翳影枝”的东西，用它就可以穿过大部分的结界，妖界的结界或许也可以…… | Next: 青阳：翳影枝为鬼界之物，因为鬼卒几乎要去世间所有地方勾魂，自然也必须穿越某些结界，这翳影枝便由厉害的鬼卒随身携"
+  },
+  "D07888": {
+    "message": "Qingyang: The Shadowveil Sprig is an object from the ghost realm. Since ghost guards must go almost everywhere in the world to collect souls, they naturally must pass through certain barriers. This Shadowveil Sprig is carried by powerful ghost guards.",
+    "description": "Script: Q08.csb (#126/261) | Prev: 韩菱纱：真的吗？那个翳影枝要去哪里才能弄到呢？ | Next: 韩菱纱：那我们就得找鬼卒抢过来啰？"
+  },
+  "D07889": {
+    "message": "Han Lingsha: So we have to snatch it from the ghost guards?",
+    "description": "Script: Q08.csb (#127/261) | Prev: 青阳：翳影枝为鬼界之物，因为鬼卒几乎要去世间所有地方勾魂，自然也必须穿越某些结界，这翳影枝便由厉害的鬼卒随身携 | Next: 青阳：不可能、不可能。先不说寻常人能否遇到鬼卒，有些鬼卒也比你们厉害不知多少倍，岂是轻易能够得手？"
+  },
+  "D07890": {
+    "message": "Qingyang: Impossible, impossible. Forget whether ordinary people can even encounter ghost guards-some are far stronger than you. How could you easily succeed?",
+    "description": "Script: Q08.csb (#128/261) | Prev: 韩菱纱：那我们就得找鬼卒抢过来啰？ | Next: 韩菱纱：这可怎么办？"
+  },
+  "D07891": {
+    "message": "Han Lingsha: What should we do?",
+    "description": "Script: Q08.csb (#129/261) | Prev: 青阳：不可能、不可能。先不说寻常人能否遇到鬼卒，有些鬼卒也比你们厉害不知多少倍，岂是轻易能够得手？ | Next: 青阳：……若是真的想要翳影枝，就只能去鬼界一闯。"
+  },
+  "D07892": {
+    "message": "Qingyang: ... If you truly want the Shadowveil Sprig, you'll have to venture into the Ghost Realm.",
+    "description": "Script: Q08.csb (#130/261) | Prev: 韩菱纱：这可怎么办？ | Next: 云天河：鬼界？是什么地方？"
+  },
+  "D07893": {
+    "message": "Yun Tianhe: Ghost Realm? What kind of place?",
+    "description": "Script: Q08.csb (#131/261) | Prev: 青阳：……若是真的想要翳影枝，就只能去鬼界一闯。 | Next: 青阳：就是人们所说的阴间，群鬼聚集之地。翳影枝源于鬼界，到那里去找，自然能够找到。"
+  },
+  "D07894": {
+    "message": "Qingyang: It's what people call the Netherworld, where ghosts gather. The Shadowveil Sprig originates from the Ghost Realm. Going there to search is natural.",
+    "description": "Script: Q08.csb (#132/261) | Prev: 云天河：鬼界？是什么地方？ | Next: 慕容紫英：可是自古阴阳相隔，生人想要进去阴间，必定是困难重重吧？"
+  },
+  "D07895": {
+    "message": "Murong Ziying: But since ancient times, the realms of yin and yang have been separate. For the living to enter the Netherworld must be extremely difficult, right?",
+    "description": "Script: Q08.csb (#133/261) | Prev: 青阳：就是人们所说的阴间，群鬼聚集之地。翳影枝源于鬼界，到那里去找，自然能够找到。 | Next: 青阳：天地既有六界，则六界之间必有往来，从人界入鬼界的方法亦不在少数，最简单的一种，便是由凡间的鬼城酆都所进入"
+  },
+  "D07896": {
+    "message": "Qingyang: Since heaven and earth have six realms, there must be travel between them. There are also many ways to enter the Ghost Realm from the Human Realm. The simplest one is to enter from the mortal world's ghost city, Fengdu, but that only leads to the outskirts of the Ghost Realm. If you wish to obtain the Shadowveil Sprig, you must go to Impermanence Hall. For that, you'll have to look at Mount Buzhou.",
+    "description": "Script: Q08.csb (#134/261) | Prev: 慕容紫英：可是自古阴阳相隔，生人想要进去阴间，必定是困难重重吧？ | Next: 慕容紫英：不周山？可是传说在大荒之中、支撑天地的那座山？"
+  },
+  "D07897": {
+    "message": "Murong Ziying: Mount Buzhou? The legendary mountain in the Great Wasteland that supports heaven and earth?",
+    "description": "Script: Q08.csb (#135/261) | Prev: 青阳：天地既有六界，则六界之间必有往来，从人界入鬼界的方法亦不在少数，最简单的一种，便是由凡间的鬼城酆都所进入 | Next: 青阳：不错，相传那里有进入幽冥之国、即是鬼界的入口，但究竟要如何开启，我也并不知晓。"
+  },
+  "D07898": {
+    "message": "Qingyang: Correct. Legend has it that there is an entrance to the Netherworld, that is, the Ghost Realm, but exactly how to open it, I do not know either.",
+    "description": "Script: Q08.csb (#136/261) | Prev: 慕容紫英：不周山？可是传说在大荒之中、支撑天地的那座山？ | Next: 云天河：不管怎么样，都要去试试看！"
+  },
+  "D07899": {
+    "message": "Yun Tianhe: No matter what, we have to go and try!",
+    "description": "Script: Q08.csb (#137/261) | Prev: 青阳：不错，相传那里有进入幽冥之国、即是鬼界的入口，但究竟要如何开启，我也并不知晓。 | Next: 慕容紫英：我与你自然能去一试，但菱纱近来身体欠佳，还是不要去了……"
+  },
+  "D07900": {
+    "message": "Murong Ziying: You and I can certainly give it a try, but Lingsha hasn't been well lately, better not go...",
+    "description": "Script: Q08.csb (#138/261) | Prev: 云天河：不管怎么样，都要去试试看！ | Next: 韩菱纱：我没关系的，不过就是有点累，睡一觉醒来什么都好了！"
+  },
+  "D07901": {
+    "message": "Han Lingsha: I'm fine, just a bit tired. I'll sleep it off and wake up completely better!",
+    "description": "Script: Q08.csb (#139/261) | Prev: 慕容紫英：我与你自然能去一试，但菱纱近来身体欠佳，还是不要去了…… | Next: 青阳：……我见这位姑娘确实气色不佳，最近……可是时常体虚畏寒？"
+  },
+  "D07902": {
+    "message": "Qingyang: ... I see this young lady indeed looks unwell. Recently... have you often felt physically weak and afraid of cold?",
+    "description": "Script: Q08.csb (#140/261) | Prev: 韩菱纱：我没关系的，不过就是有点累，睡一觉醒来什么都好了！ | Next: 韩菱纱：对啊，长老你怎么知道？"
+  },
+  "D07903": {
+    "message": "Han Lingsha: Right, Elder, how did you know?",
+    "description": "Script: Q08.csb (#141/261) | Prev: 青阳：……我见这位姑娘确实气色不佳，最近……可是时常体虚畏寒？ | Next: 青阳：重光，我看……不如你将“红魄”送给这位姑娘吧？"
+  },
+  "D07904": {
+    "message": "Qingyang: Chongguang, I think... why don't you give the Red Soul Jade to this young lady?",
+    "description": "Script: Q08.csb (#142/261) | Prev: 韩菱纱：对啊，长老你怎么知道？ | Next: 重光：为何？"
+  },
+  "D07905": {
+    "message": "Chongguang: Why?",
+    "description": "Script: Q08.csb (#143/261) | Prev: 青阳：重光，我看……不如你将“红魄”送给这位姑娘吧？ | Next: 青阳：唉，你我留着那样东西，又哪里还有什么用处，不如送给她吧，就当是……"
+  },
+  "D07906": {
+    "message": "Qingyang: Sigh, what use do we have keeping such a thing? Better give it to her, consider it as...",
+    "description": "Script: Q08.csb (#144/261) | Prev: 重光：为何？ | Next: 重光：不必多说。"
+  },
+  "D07907": {
+    "message": "Chongguang: No need to say more.",
+    "description": "Script: Q08.csb (#145/261) | Prev: 青阳：唉，你我留着那样东西，又哪里还有什么用处，不如送给她吧，就当是…… | Next: 韩菱纱：哇！这么盛的红光，还让人觉得暖暖的，这到底是什么好宝贝？"
+  },
+  "D07908": {
+    "message": "Han Lingsha: Wow! Such a brilliant red light, and it feels so warm too. What kind of amazing treasure is this?",
+    "description": "Script: Q08.csb (#146/261) | Prev: 重光：不必多说。 | Next: 青阳：此乃红魄，是世间极难寻到的一种暖玉，当初羲和剑也有一部分是以此铸造。你将它配在胸口，体虚之象会好很多。"
+  },
+  "D07909": {
+    "message": "Qingyang: This is Red Soul Jade, an extremely rare warm jade. Part of Xihe Sword was forged from it. Wear it over your chest, and your weak constitution will improve greatly.",
+    "description": "Script: Q08.csb (#147/261) | Prev: 韩菱纱：哇！这么盛的红光，还让人觉得暖暖的，这到底是什么好宝贝？ | Next: 韩菱纱：谢谢长老，你们真是好人！"
+  },
+  "D07910": {
+    "message": "Han Lingsha: Thank you, elders, you're truly good people!",
+    "description": "Script: Q08.csb (#148/261) | Prev: 青阳：此乃红魄，是世间极难寻到的一种暖玉，当初羲和剑也有一部分是以此铸造。你将它配在胸口，体虚之象会好很多。 | Next: 慕容紫英：多谢二位长老指点，弟子等这就去寻访不周山了。"
+  },
+  "D07911": {
+    "message": "Murong Ziying: Thank you both for your guidance, elders. We will now go search for Mount Buzhou.",
+    "description": "Script: Q08.csb (#149/261) | Prev: 韩菱纱：谢谢长老，你们真是好人！ | Next: 青阳：……去吧，若真的无法可施，也不必勉强。"
+  },
+  "D07912": {
+    "message": "Qingyang: ... Go ahead. If there truly is no solution, don't force it.",
+    "description": "Script: Q08.csb (#150/261) | Prev: 慕容紫英：多谢二位长老指点，弟子等这就去寻访不周山了。 | Next: 重光：何必多管闲事？你让他们去不周山，岂不是凶多吉少？"
+  },
+  "D07913": {
+    "message": "Chongguang: Why meddle in others' affairs? Sending them to Mount Buzhou is likely more perilous than safe.",
+    "description": "Script: Q08.csb (#151/261) | Prev: 青阳：……去吧，若真的无法可施，也不必勉强。 | Next: 青阳：就算我不说出那个办法，他们也不可能轻言放弃，只会自己乱闯，更加凶险。"
+  },
+  "D07914": {
+    "message": "Qingyang: Even if I don't reveal that method, they won't give up easily. They'll just charge recklessly, making it even more dangerous.",
+    "description": "Script: Q08.csb (#152/261) | Prev: 重光：何必多管闲事？你让他们去不周山，岂不是凶多吉少？ | Next: 重光：这么多年来，你还是老样子，对后辈总存拂照之念……当初捉拿云天青和夙玉时，若不是你心软，又怎会让他二人逃脱"
+  },
+  "D07915": {
+    "message": "Chongguang: All these years, you're still the same, always protective of the younger generation... Back when capturing Yun Tianqing and Suyu, if you hadn't been soft-hearted, how could they have escaped? Leading to today's situation?",
+    "description": "Script: Q08.csb (#153/261) | Prev: 青阳：就算我不说出那个办法，他们也不可能轻言放弃，只会自己乱闯，更加凶险。 | Next: 青阳：说我心软，你又何尝不是？不然你为何要传授那小姑娘心法，又为何愿意将红魄给她？"
+  },
+  "D07916": {
+    "message": "Qingyang: You say I'm soft-hearted, but aren't you the same? Otherwise, why teach that girl the mental technique, and why give her the Red Soul Jade?",
+    "description": "Script: Q08.csb (#154/261) | Prev: 重光：这么多年来，你还是老样子，对后辈总存拂照之念……当初捉拿云天青和夙玉时，若不是你心软，又怎会让他二人逃脱 | Next: 重光：……罢了，论口舌我向来不如你，但我心中明白，如今活于世上，我早已算不上一个好人，甚至连人都算不上，我们为"
+  },
+  "D07917": {
+    "message": "Chongguang: ... Enough. I've never been as eloquent as you, but I know in my heart that living in this world, I can no longer be called a good man-not even a real man. We live to atone, yet we keep committing new sins...",
+    "description": "Script: Q08.csb (#155/261) | Prev: 青阳：说我心软，你又何尝不是？不然你为何要传授那小姑娘心法，又为何愿意将红魄给她？ | Next: 青阳：…………"
+  },
+  "D07918": {
+    "message": "Qingyang: ............",
+    "description": "Script: Q08.csb (#156/261) | Prev: 重光：……罢了，论口舌我向来不如你，但我心中明白，如今活于世上，我早已算不上一个好人，甚至连人都算不上，我们为 | Next: 云天河：紫英，那个不周山，你知道在哪里吗？"
+  },
+  "D07919": {
+    "message": "Yun Tianhe: Ziying, that Mount Buzhou, do you know where it is?",
+    "description": "Script: Q08.csb (#157/261) | Prev: 青阳：………… | Next: 慕容紫英：我也只是听师公说起过大致所在，他曾去<colour red=255 green=187 blue=0"
+  },
+  "D07920": {
+    "message": "Murong Ziying: I've only heard my grandmaster mention its approximate location; he once went to<colour red=255 green=187 blue=0 alpha=255> Mount Buzhou</colour><dc0> to search for sword-forging materials. In any case, let's first</dc0><colour red=255 green=187 blue=0 alpha=255> fly by sword northward</colour><dc0>, we should be able to find it.</dc0>",
+    "description": "Script: Q08.csb (#158/261) | Prev: 云天河：紫英，那个不周山，你知道在哪里吗？ | Next: 云天河：嗯…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07921": {
+    "message": "Yun Tianhe: Mm...",
+    "description": "Script: Q08.csb (#159/261) | Prev: 慕容紫英：我也只是听师公说起过大致所在，他曾去<colour red=255 green=187 blue=0 | Next: 韩菱纱：天河，你别心事重重的，事情总要一件件慢慢解决，烦恼再多也没用。你爹娘和玄霄就算有什么恩恩怨怨，但你毕竟"
+  },
+  "D07922": {
+    "message": "Han Lingsha: Tianhe, don't be so burdened with worries. Things must be resolved one by one, slowly. Having more worries is useless. Even if there were any grudges between your parents and Xuanxiao, you did help him after all. There will always be a chance to meet and clarify things in the future...",
+    "description": "Script: Q08.csb (#160/261) | Prev: 云天河：嗯…… | Next: 韩菱纱：现在先想方法找梦璃，急的事先解决，你说对不对呢～"
+  },
+  "D07923": {
+    "message": "Han Lingsha: Let's focus on finding Mengli first. The urgent matter takes priority, don't you think so~",
+    "description": "Script: Q08.csb (#161/261) | Prev: 韩菱纱：天河，你别心事重重的，事情总要一件件慢慢解决，烦恼再多也没用。你爹娘和玄霄就算有什么恩恩怨怨，但你毕竟 | Next: 云天河：知道了……<colour red=255 green=187 blue=0 alpha=255>我们马"
+  },
+  "D07924": {
+    "message": "Yun Tianhe: Got it...<colour red=255 green=187 blue=0 alpha=255>Let's head to Mount Buzhou right away!</colour>",
+    "description": "Script: Q08.csb (#162/261) | Prev: 韩菱纱：现在先想方法找梦璃，急的事先解决，你说对不对呢～ | Next: 韩菱纱：呀——！那是……重光长老？！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D07925": {
+    "message": "Han Lingsha: Yaa-! That's... Elder Chongguang?!",
+    "description": "Script: Q08.csb (#163/261) | Prev: 云天河：知道了……<colour red=255 green=187 blue=0 alpha=255>我们马 | Next: 慕容紫英：长老！重光长老！！"
+  },
+  "D07926": {
+    "message": "Murong Ziying: Elder! Elder Chongguang!!",
+    "description": "Script: Q08.csb (#164/261) | Prev: 韩菱纱：呀——！那是……重光长老？！ | Next: ？？：…………重光他已西去了……"
+  },
+  "D07927": {
+    "message": "??: .........Chongguang has already passed away...",
+    "description": "Script: Q08.csb (#165/261) | Prev: 慕容紫英：长老！重光长老！！ | Next: 韩菱纱：你、你是……？！怎么会……？"
+  },
+  "D07928": {
+    "message": "Han Lingsha: You... you are...?! How can it be...?",
+    "description": "Script: Q08.csb (#166/261) | Prev: ？？：…………重光他已西去了…… | Next: 慕容紫英：……青阳……长老？"
+  },
+  "D07929": {
+    "message": "Murong Ziying: ... Qingyang... Elder?",
+    "description": "Script: Q08.csb (#167/261) | Prev: 韩菱纱：你、你是……？！怎么会……？ | Next: 青阳：不必惊惶，不过是功力尽散，看来垂老矣矣罢了。"
+  },
+  "D07930": {
+    "message": "Qingyang: No need to panic. It's merely that my cultivation has dissipated, leaving me appearing aged and feeble.",
+    "description": "Script: Q08.csb (#168/261) | Prev: 慕容紫英：……青阳……长老？ | Next: 慕容紫英：长老……到底、到底发生了什么事？为什么会这样？！"
+  },
+  "D07931": {
+    "message": "Murong Ziying: Elder... what exactly happened? Why is it like this?!",
+    "description": "Script: Q08.csb (#169/261) | Prev: 青阳：不必惊惶，不过是功力尽散，看来垂老矣矣罢了。 | Next: 青阳：……玄霄才离开不久……咳、咳咳——"
+  },
+  "D07932": {
+    "message": "Qingyang: Xuanxiao just left not long ago... cough, cough--",
+    "description": "Script: Q08.csb (#170/261) | Prev: 慕容紫英：长老……到底、到底发生了什么事？为什么会这样？！ | Next: 云天河：玄霄！他！他来这里干什么？！"
+  },
+  "D07933": {
+    "message": "Yun Tianhe: Xuanxiao! He! What did he do?!",
+    "description": "Script: Q08.csb (#171/261) | Prev: 青阳：……玄霄才离开不久……咳、咳咳—— | Next: 青阳：……紫英，你先将重光送去屋里吧，不能让他尸骨曝于此地。"
+  },
+  "D07934": {
+    "message": "Qingyang: ... Ziying, please take Chongguang into the house first. We can't leave his remains exposed here.",
+    "description": "Script: Q08.csb (#172/261) | Prev: 云天河：玄霄！他！他来这里干什么？！ | Next: 慕容紫英：是，弟子遵命……"
+  },
+  "D07935": {
+    "message": "Murong Ziying: Yes, this disciple obeys...",
+    "description": "Script: Q08.csb (#173/261) | Prev: 青阳：……紫英，你先将重光送去屋里吧，不能让他尸骨曝于此地。 | Next: 慕容紫英：长老，是玄霄……杀了……重光长老？！"
+  },
+  "D07936": {
+    "message": "Murong Ziying: Elder, was it Xuanxiao... who killed... Elder Chongguang?!",
+    "description": "Script: Q08.csb (#174/261) | Prev: 慕容紫英：是，弟子遵命…… | Next: 青阳：他来此，是为寻一本宗炼留下的手记。"
+  },
+  "D07937": {
+    "message": "Qingyang: He came here to look for a journal left by Zonglian.",
+    "description": "Script: Q08.csb (#175/261) | Prev: 慕容紫英：长老，是玄霄……杀了……重光长老？！ | Next: 慕容紫英：师公的手记？！"
+  },
+  "D07938": {
+    "message": "Murong Ziying: Grandmaster's journal?!",
+    "description": "Script: Q08.csb (#176/261) | Prev: 青阳：他来此，是为寻一本宗炼留下的手记。 | Next: 青阳：不错，宗炼生前留下的数本手记，都记载着铸剑、养剑之秘术，如今大部分藏于琼华派五灵剑阁之中……"
+  },
+  "D07939": {
+    "message": "Qingyang: Yes. Several journals left by Zonglian record secrets of sword forging and nurturing. Most are now in Qionghua Sect's Five Elements Sword Pavilion...",
+    "description": "Script: Q08.csb (#177/261) | Prev: 慕容紫英：师公的手记？！ | Next: 青阳：但其中有一本，却是连掌门都未曾得见……"
+  },
+  "D07940": {
+    "message": "Qingyang: But among them, there is one that even the Sect Leader has never seen...",
+    "description": "Script: Q08.csb (#178/261) | Prev: 青阳：不错，宗炼生前留下的数本手记，都记载着铸剑、养剑之秘术，如今大部分藏于琼华派五灵剑阁之中…… | Next: 青阳：……咳咳……"
+  },
+  "D07941": {
+    "message": "Qingyang: ...Cough cough...",
+    "description": "Script: Q08.csb (#179/261) | Prev: 青阳：但其中有一本，却是连掌门都未曾得见…… | Next: 慕容紫英：长老！"
+  },
+  "D07942": {
+    "message": "Murong Ziying: Elder!",
+    "description": "Script: Q08.csb (#180/261) | Prev: 青阳：……咳咳…… | Next: 青阳：……无碍。且听我讲完。"
+  },
+  "D07943": {
+    "message": "Qingyang: ...It's fine. Let me finish.",
+    "description": "Script: Q08.csb (#181/261) | Prev: 慕容紫英：长老！ | Next: 慕容紫英：是……"
+  },
+  "D07944": {
+    "message": "Murong Ziying: Yes...",
+    "description": "Script: Q08.csb (#182/261) | Prev: 青阳：……无碍。且听我讲完。 | Next: 青阳：宗炼如琼华派历代执剑长老那样，为铸剑耗费一生心血，尤以羲和、望舒双剑为甚。双剑穷吾派三代之力，至宗炼手中"
+  },
+  "D07945": {
+    "message": "Qingyang: Like the successive sword-crafting elders of Qionghua Sect, Zonglian devoted his life's effort to forging swords, especially the dual swords Xihe and Wangshu. The dual swords consumed three generations of our sect's strength and were completed in Zonglian's hands. In this age, no one understands the intricacies of the dual swords better than he did.",
+    "description": "Script: Q08.csb (#183/261) | Prev: 慕容紫英：是…… | Next: 青阳：玄霄担心手记中有不利于双剑之记载，他如今正是飞升之前的紧要关头，何况多年修行，与羲和剑早已密不可分，自然"
+  },
+  "D07946": {
+    "message": "Qingyang: Xuanxiao worries the journal contains records unfavorable to the dual swords. He's now at a critical juncture before ascension; moreover, after years of cultivation, he's long been inseparable from Xihe Sword, naturally unwilling for the journal to fall into others' hands.",
+    "description": "Script: Q08.csb (#184/261) | Prev: 青阳：宗炼如琼华派历代执剑长老那样，为铸剑耗费一生心血，尤以羲和、望舒双剑为甚。双剑穷吾派三代之力，至宗炼手中 | Next: 韩菱纱：那后来呢？后来怎样？！"
+  },
+  "D07947": {
+    "message": "Han Lingsha: And then? What happened next?!",
+    "description": "Script: Q08.csb (#185/261) | Prev: 青阳：玄霄担心手记中有不利于双剑之记载，他如今正是飞升之前的紧要关头，何况多年修行，与羲和剑早已密不可分，自然 | Next: 青阳：……人生一世，经历多少风浪起伏，但我和重光做梦也料不到，十九年后重逢玄霄，他周身炽烈无比，眉宇间尽是狂态"
+  },
+  "D07948": {
+    "message": "Qingyang: ... In a lifetime, one experiences many ups and downs, but Chongguang and I never dreamed that nineteen years later, upon reuniting with Xuanxiao, he would be surrounded by intense heat, his brow filled with madness and killing intent... This is a sign of falling into evil, a sign of falling into evil...",
+    "description": "Script: Q08.csb (#186/261) | Prev: 韩菱纱：那后来呢？后来怎样？！ | Next: 青阳：我告诉玄霄，宗炼经历与妖界之战，早已万念俱灰，将手记毁去，他虽半信半疑，但也只得作罢。"
+  },
+  "D07949": {
+    "message": "Qingyang: I told Xuanxiao that Zonglian, having experienced the war with the yao realm, was utterly disheartened long ago and destroyed his journal. Though half-believing, he had to let it go.",
+    "description": "Script: Q08.csb (#187/261) | Prev: 青阳：……人生一世，经历多少风浪起伏，但我和重光做梦也料不到，十九年后重逢玄霄，他周身炽烈无比，眉宇间尽是狂态 | Next: 慕容紫英：如此……重光长老又怎会……"
+  },
+  "D07950": {
+    "message": "Murong Ziying: If so... how could Elder Chongguang...",
+    "description": "Script: Q08.csb (#188/261) | Prev: 青阳：我告诉玄霄，宗炼经历与妖界之战，早已万念俱灰，将手记毁去，他虽半信半疑，但也只得作罢。 | Next: 青阳：事不由人，就算玄霄已有去意，我和重光又怎能让他就此离开？"
+  },
+  "D07951": {
+    "message": "Qingyang: Things don't always go as one wishes. Even if Xuanxiao already intends to leave, how could Chongguang and I just let him go like that?",
+    "description": "Script: Q08.csb (#189/261) | Prev: 慕容紫英：如此……重光长老又怎会…… | Next: 青阳：我二人劝他放弃飞升之计，他如今心魔深种，照此行事终会酿成大祸。但玄霄一意孤行，早已听不进去，重光便先行发"
+  },
+  "D07952": {
+    "message": "Qingyang: We two advised him to abandon the ascension plan. Now deeply consumed by his inner demonic madness, proceeding this way will eventually cause great disaster. But Xuanxiao, stubbornly insisting, long stopped listening. Chongguang took the initiative to attack, trying to seize his Xihe Sword by force...",
+    "description": "Script: Q08.csb (#190/261) | Prev: 青阳：事不由人，就算玄霄已有去意，我和重光又怎能让他就此离开？ | Next: 慕容紫英：双剑缺一不可，重光长老想要以此阻止飞升？"
+  },
+  "D07953": {
+    "message": "Murong Ziying: Both swords are indispensable. Does Elder Chongguang intend to use this to stop the ascension?",
+    "description": "Script: Q08.csb (#191/261) | Prev: 青阳：我二人劝他放弃飞升之计，他如今心魔深种，照此行事终会酿成大祸。但玄霄一意孤行，早已听不进去，重光便先行发 | Next: 青阳：不错……只是玄霄功力与十九年前不可同日而语，重光全力相拼也远不敌他……我欲助重光，运功过度，之后气息逆行"
+  },
+  "D07954": {
+    "message": "Qingyang: Indeed... But Xuanxiao's power is far greater than nineteen years ago. Chongguang fought with all his might but was no match for him... I tried to assist Chongguang, overexerted myself, causing my qi to reverse in my meridians, which led to my current state...",
+    "description": "Script: Q08.csb (#192/261) | Prev: 慕容紫英：双剑缺一不可，重光长老想要以此阻止飞升？ | Next: 韩菱纱：长老……"
+  },
+  "D07955": {
+    "message": "Han Lingsha: Elder...",
+    "description": "Script: Q08.csb (#193/261) | Prev: 青阳：不错……只是玄霄功力与十九年前不可同日而语，重光全力相拼也远不敌他……我欲助重光，运功过度，之后气息逆行 | Next: 青阳：姑娘，你心中定然怪我和重光，早知望舒剑一事，却不肯说出……"
+  },
+  "D07956": {
+    "message": "Qingyang: Young lady, you surely resent me and Chongguang, for knowing about Wangshu Sword matter yet refusing to speak of it...",
+    "description": "Script: Q08.csb (#194/261) | Prev: 韩菱纱：长老…… | Next: 青阳：我二人不敢奢望你原谅……昔日相助玄霄，望他破冰之后修身养性，哪里料到会有今日之局……凝冰诀与三寒器之力终"
+  },
+  "D07957": {
+    "message": "Qingyang: We dare not ask for your forgiveness... In the past, we helped Xuanxiao, hoping that after breaking from ice, he would cultivate his character and nurture his nature. Who could have foreseen today's situation... The power of Cryomancy and Three Cold Artifacts ultimately could not withstand his desires...",
+    "description": "Script: Q08.csb (#195/261) | Prev: 青阳：姑娘，你心中定然怪我和重光，早知望舒剑一事，却不肯说出…… | Next: 云天河：……"
+  },
+  "D07958": {
+    "message": "Yun Tianhe: ...",
+    "description": "Script: Q08.csb (#196/261) | Prev: 青阳：我二人不敢奢望你原谅……昔日相助玄霄，望他破冰之后修身养性，哪里料到会有今日之局……凝冰诀与三寒器之力终 | Next: 青阳：如今说什么都已太迟，我与重光一错再错……虽不愿承认，但恐怕琼华派数代苦心，终将付诸流水，羲和、望舒双剑再"
+  },
+  "D07959": {
+    "message": "Qingyang: It's too late for words now. Chongguang and I erred repeatedly... Though loath to admit it, Qionghua Sect's generations of effort may come to naught. No matter how peerless Xihe and Wangshu swords, they're but a mirage, an empty dream...",
+    "description": "Script: Q08.csb (#197/261) | Prev: 云天河：…… | Next: 慕容紫英：……长老何出此言？"
+  },
+  "D07960": {
+    "message": "Murong Ziying: ... Elder, why say such a thing?",
+    "description": "Script: Q08.csb (#198/261) | Prev: 青阳：如今说什么都已太迟，我与重光一错再错……虽不愿承认，但恐怕琼华派数代苦心，终将付诸流水，羲和、望舒双剑再 | Next: 青阳：飞升成仙，虽是凡人所向，但成与不成，皆看天意。"
+  },
+  "D07961": {
+    "message": "Qingyang: Ascending to immortality, though desired by mortals, success or failure depends on heaven's will.",
+    "description": "Script: Q08.csb (#199/261) | Prev: 慕容紫英：……长老何出此言？ | Next: 青阳：合玄霄、夙瑶之力，或能令双剑成为剑柱，然而即便琼华派升起，接近昆仑山上天光所在处，玄霄如此心魔深种，如何"
+  },
+  "D07962": {
+    "message": "Qingyang: Combining Xuanxiao and Suyao's power might enable the dual swords to become sword pillars. However, even if the Qionghua Sect ascends and approaches Kunlun Radiance Site atop the mountain, with Xuanxiao so deeply consumed by his inner demonic madness, how can he shed his mortal flesh and become an immortal?",
+    "description": "Script: Q08.csb (#200/261) | Prev: 青阳：飞升成仙，虽是凡人所向，但成与不成，皆看天意。 | Next: 慕容紫英：神农之言……善心身合成仙，私念难成仙身……"
+  },
+  "D07963": {
+    "message": "Murong Ziying: Shennong's words... A good heart, makes a body to become immortal; selfish thoughts hinder the immortal form...",
+    "description": "Script: Q08.csb (#201/261) | Prev: 青阳：合玄霄、夙瑶之力，或能令双剑成为剑柱，然而即便琼华派升起，接近昆仑山上天光所在处，玄霄如此心魔深种，如何 | Next: 韩菱纱： （唉……梭罗树仙……）"
+  },
+  "D07964": {
+    "message": "Han Lingsha: (Sigh... the Suoluo Tree Immortals...)",
+    "description": "Script: Q08.csb (#202/261) | Prev: 慕容紫英：神农之言……善心身合成仙，私念难成仙身…… | Next: 青阳：如今只怕反成了逆天而行，后果不堪设想……"
+  },
+  "D07965": {
+    "message": "Qingyang: Now I fear it has become defying heaven, the consequences are unimaginable...",
+    "description": "Script: Q08.csb (#203/261) | Prev: 韩菱纱： （唉……梭罗树仙……） | Next: 云天河：意思是说，玄霄……他会死？"
+  },
+  "D07966": {
+    "message": "Yun Tianhe: Meaning, Xuanxiao... he will die?",
+    "description": "Script: Q08.csb (#204/261) | Prev: 青阳：如今只怕反成了逆天而行，后果不堪设想…… | Next: 青阳：死……或是堕入邪道、永不超生。"
+  },
+  "D07967": {
+    "message": "Qingyang: Death... or falling into evil, never to be redeemed.",
+    "description": "Script: Q08.csb (#205/261) | Prev: 云天河：意思是说，玄霄……他会死？ | Next: 云天河：……！！"
+  },
+  "D07968": {
+    "message": "Yun Tianhe: ...!!",
+    "description": "Script: Q08.csb (#206/261) | Prev: 青阳：死……或是堕入邪道、永不超生。 | Next: 慕容紫英：长老，难道就没有其他办法阻止琼华派飞升吗？弟子等前来，也正是为了此事！"
+  },
+  "D07969": {
+    "message": "Murong Ziying: Elder, is there truly no other way to stop Qionghua Sect's ascension? We disciples came precisely for this matter!",
+    "description": "Script: Q08.csb (#207/261) | Prev: 云天河：……！！ | Next: 青阳：办法……那唯一的一线希望，却要问一问云天河了。"
+  },
+  "D07970": {
+    "message": "Qingyang: Other ways... that one slender hope, but we must ask Yun Tianhe about it.",
+    "description": "Script: Q08.csb (#208/261) | Prev: 慕容紫英：长老，难道就没有其他办法阻止琼华派飞升吗？弟子等前来，也正是为了此事！ | Next: 云天河：问我……？"
+  },
+  "D07971": {
+    "message": "Yun Tianhe: Ask me...?",
+    "description": "Script: Q08.csb (#209/261) | Prev: 青阳：办法……那唯一的一线希望，却要问一问云天河了。 | Next: 青阳：天青生前，可曾交付给你一本手记？"
+  },
+  "D07972": {
+    "message": "Qingyang: Before Tianqing passed, did he give you a journal?",
+    "description": "Script: Q08.csb (#210/261) | Prev: 云天河：问我……？ | Next: 云天河：……爹是留了些书给我，可他什么也没交代……"
+  },
+  "D07973": {
+    "message": "Yun Tianhe: ... Father left me some books, but he never said anything about them...",
+    "description": "Script: Q08.csb (#211/261) | Prev: 青阳：天青生前，可曾交付给你一本手记？ | Next: 青阳：唉，你再想想吧，那些书中或许就有宗炼的手记——"
+  },
+  "D07974": {
+    "message": "Qingyang: Sigh, think about it again. Those books might contain Zonglian's journal.",
+    "description": "Script: Q08.csb (#212/261) | Prev: 云天河：……爹是留了些书给我，可他什么也没交代…… | Next: 慕容紫英：长老，弟子不明……师公的手记，怎会在云前辈那里……"
+  },
+  "D07975": {
+    "message": "Murong Ziying: Elder, this disciple doesn't understand... how did Grandmaster's journal end up with Senior Yun...",
+    "description": "Script: Q08.csb (#213/261) | Prev: 青阳：唉，你再想想吧，那些书中或许就有宗炼的手记—— | Next: 青阳：……当年我率众弟子捉拿逃出门派的天青与夙玉，几次交手，却总因一时心软，放他们离去……"
+  },
+  "D07976": {
+    "message": "Qingyang: ... Back when I led the disciples to capture Tianqing and Suyu who fled the sect, we clashed several times, but I always let them go in a moment of soft-heartedness...",
+    "description": "Script: Q08.csb (#214/261) | Prev: 慕容紫英：长老，弟子不明……师公的手记，怎会在云前辈那里…… | Next: 青阳：事后想来，心中悔恨交织，若是将夙玉带回门派中，玄霄万万不会走火入魔，亦不会落到被冰封禁地的下场……"
+  },
+  "D07977": {
+    "message": "Qingyang: Looking back afterward, my heart is filled with regret and remorse. If I had brought Suyu back to the sect, Xuanxiao would never have fallen into demonic madness, nor would he have ended up sealed in ice at the Forbidden Area...",
+    "description": "Script: Q08.csb (#215/261) | Prev: 青阳：……当年我率众弟子捉拿逃出门派的天青与夙玉，几次交手，却总因一时心软，放他们离去…… | Next: 青阳：……与重光隐居之后，我不时下山探访，想要找回夙玉。"
+  },
+  "D07978": {
+    "message": "Qingyang: ... After going into seclusion with Chongguang, I would occasionally go down the mountain to search, hoping to find Suyu.",
+    "description": "Script: Q08.csb (#216/261) | Prev: 青阳：事后想来，心中悔恨交织，若是将夙玉带回门派中，玄霄万万不会走火入魔，亦不会落到被冰封禁地的下场…… | Next: 青阳：然而辗转数年，当我在青鸾峰寻到天青时，夙玉却已过世了，那一刻，我自觉想救玄霄已是无望……天下之大，要去何"
+  },
+  "D07979": {
+    "message": "Qingyang: However, after several years of searching, when I found Tianqing at Qingluan Peak, Suyu had already passed away. At that moment, I felt all hope of saving Xuanxiao was lost... In this vast world, where could one find a woman whose fate and constitution matched Suyu's, let alone have her cultivate immortal arts to balance Xuanxiao's blazing yang power...",
+    "description": "Script: Q08.csb (#217/261) | Prev: 青阳：……与重光隐居之后，我不时下山探访，想要找回夙玉。 | Next: 云天河：……爹，就是那个时候知道了玄霄被冰封……"
+  },
+  "D07980": {
+    "message": "Yun Tianhe: ... Father... that's when he found out Xuanxiao had been sealed in ice...",
+    "description": "Script: Q08.csb (#218/261) | Prev: 青阳：然而辗转数年，当我在青鸾峰寻到天青时，夙玉却已过世了，那一刻，我自觉想救玄霄已是无望……天下之大，要去何 | Next: 青阳：天青他得知玄霄被囚，心中亦是痛苦不堪，而当时他体内的寒冰之气已不可遏制，命不久矣……我又如何责怪于他？"
+  },
+  "D07981": {
+    "message": "Qingyang: When Tianqing learned Xuanxiao was imprisoned, he too was in agony. By then, the icy energy within him was uncontrollable, and he hadn't long to live... How could I blame him?",
+    "description": "Script: Q08.csb (#219/261) | Prev: 云天河：……爹，就是那个时候知道了玄霄被冰封…… | Next: 青阳：或许……我与重光、宗炼已隐约生念，造就双剑、和妖界之争，是否步步皆错……所以宗炼才会半生都在找寻一种方法"
+  },
+  "D07982": {
+    "message": "Qingyang: Perhaps... Chongguang, Zonglian, and I have vaguely begun to wonder whether forging the dual swords and the war with the yao realm were mistakes at every step... That's why Zonglian spent rest of his life searching for a way to stop the hosts from continuing to use the dual swords if their power went out of control...",
+    "description": "Script: Q08.csb (#220/261) | Prev: 青阳：天青他得知玄霄被囚，心中亦是痛苦不堪，而当时他体内的寒冰之气已不可遏制，命不久矣……我又如何责怪于他？ | Next: 慕容紫英：……！师公……那个办法，他老人家找到了吗？！"
+  },
+  "D07983": {
+    "message": "Murong Ziying: ...! Grandmaster... Did he find that method?!",
+    "description": "Script: Q08.csb (#221/261) | Prev: 青阳：或许……我与重光、宗炼已隐约生念，造就双剑、和妖界之争，是否步步皆错……所以宗炼才会半生都在找寻一种方法 | Next: 青阳：他离世前并未再提，只将关于双剑的手记托付于我，叮嘱万万不可轻易示人，而我不愿琼华派任何人再得到这本手记，"
+  },
+  "D07984": {
+    "message": "Qingyang: Before he passed, he didn't mention it again, only entrusted me with the journal on the dual swords, urging they must never be shown to others lightly. Unwilling for anyone in Qionghua Sect to obtain this journal again, I handed it over to Tianqing...",
+    "description": "Script: Q08.csb (#222/261) | Prev: 慕容紫英：……！师公……那个办法，他老人家找到了吗？！ | Next: 慕容紫英：长老的意思是，若能寻到师公的手记，其中或有记载阻止琼华派飞升之法？"
+  },
+  "D07985": {
+    "message": "Murong Ziying: Elder means, if we can find Grandmaster's journal, there might be a method recorded within to stop Qionghua Sect's ascension?",
+    "description": "Script: Q08.csb (#223/261) | Prev: 青阳：他离世前并未再提，只将关于双剑的手记托付于我，叮嘱万万不可轻易示人，而我不愿琼华派任何人再得到这本手记， | Next: 青阳：……或许……有此一线希望！"
+  },
+  "D07986": {
+    "message": "Qingyang: ...maybe just maybe... there might be one slender hope!",
+    "description": "Script: Q08.csb (#224/261) | Prev: 慕容紫英：长老的意思是，若能寻到师公的手记，其中或有记载阻止琼华派飞升之法？ | Next: 云天河：可是……爹根本没提过什么手记啊……我们要不要回青鸾峰找找？"
+  },
+  "D07987": {
+    "message": "Yun Tianhe: But... Father never mentioned any journal... Should we go back to Qingluan Peak to look for it?",
+    "description": "Script: Q08.csb (#225/261) | Prev: 青阳：……或许……有此一线希望！ | Next: 青阳：……我恳求诸位，若是寻到办法，定要阻止玄霄和夙瑶。一是为韩姑娘的性命，我和重光大错铸成，悔之已晚……"
+  },
+  "D07988": {
+    "message": "Qingyang: ... I beg you all, if you find a way, you must stop Xuanxiao and Suyao. First, for Miss Han's life-Chongguang and I made a grave mistake, and it's too late for regrets...",
+    "description": "Script: Q08.csb (#226/261) | Prev: 云天河：可是……爹根本没提过什么手记啊……我们要不要回青鸾峰找找？ | Next: 韩菱纱：青阳长老……"
+  },
+  "D07989": {
+    "message": "Han Lingsha: Elder Qingyang...",
+    "description": "Script: Q08.csb (#227/261) | Prev: 青阳：……我恳求诸位，若是寻到办法，定要阻止玄霄和夙瑶。一是为韩姑娘的性命，我和重光大错铸成，悔之已晚…… | Next: 青阳：二是为了琼华派门人的安危，逆天而行、人不胜天……尤其是玄霄，他如魔附身，心智早已不受控制，亦是身不由己，"
+  },
+  "D07990": {
+    "message": "Qingyang: Second, for the safety of the Qionghua Sect disciples, defying heaven's will, man cannot overcome heaven... especially Xuanxiao. He is as if possessed by a demon, his mind long out of control, also helpless. Nineteen years ago, we couldn't save him; nineteen years later, we must still watch him descend into madness and evil...",
+    "description": "Script: Q08.csb (#228/261) | Prev: 韩菱纱：青阳长老…… | Next: 云天河：……身不由己……还能救他吗？他早已经不是当初的玄霄了……"
+  },
+  "D07991": {
+    "message": "Yun Tianhe: ... Helpless... Can he still be saved? He's no longer the Xuanxiao he once was...",
+    "description": "Script: Q08.csb (#229/261) | Prev: 青阳：二是为了琼华派门人的安危，逆天而行、人不胜天……尤其是玄霄，他如魔附身，心智早已不受控制，亦是身不由己， | Next: 青阳：……不尽然，他的心中或许还存着一丝善念……"
+  },
+  "D07992": {
+    "message": "Qingyang: ... Not entirely. Perhaps there is still a trace of goodness in his heart...",
+    "description": "Script: Q08.csb (#230/261) | Prev: 云天河：……身不由己……还能救他吗？他早已经不是当初的玄霄了…… | Next: 云天河：真的？！"
+  },
+  "D07993": {
+    "message": "Yun Tianhe: Really?!",
+    "description": "Script: Q08.csb (#231/261) | Prev: 青阳：……不尽然，他的心中或许还存着一丝善念…… | Next: 青阳：玄霄未取我性命，应是念了昔日的拂照之恩……"
+  },
+  "D07994": {
+    "message": "Qingyang: Xuanxiao did not take my life, likely remembering the kindness I showed him in the past...",
+    "description": "Script: Q08.csb (#232/261) | Prev: 云天河：真的？！ | Next: 云天河：这么说……他还有救？！还能变回以前的玄霄……？"
+  },
+  "D07995": {
+    "message": "Yun Tianhe: So... he can still be saved?! Can Xuanxiao return to be his old nature...?",
+    "description": "Script: Q08.csb (#233/261) | Prev: 青阳：玄霄未取我性命，应是念了昔日的拂照之恩…… | Next: 慕容紫英：长老，弟子尚有一事未明……纵然师叔已经走火入魔，掌门却仍是神智清明，琼华派飞升，凶吉未卜，掌门难道不"
+  },
+  "D07996": {
+    "message": "Murong Ziying: Elder, this disciple still has one thing unclear... Even if Martial Uncle has fallen into demonic madness, the Sect Leader remains clear-headed. The ascension of Qionghua Sect is uncertain in outcome. Wouldn't the Sect Leader stop now?",
+    "description": "Script: Q08.csb (#234/261) | Prev: 云天河：这么说……他还有救？！还能变回以前的玄霄……？ | Next: 青阳：……夙瑶素来好强，自是要倾尽全力，达成吾派数代以来的宏愿，她身在局中，怎能轻易放下执念？何况玄霄也不可能"
+  },
+  "D07997": {
+    "message": "Qingyang: ... Suyao has always been strong-willed, naturally giving her all to achieve our sect's grand aspiration over generations. She is in the thick of it-how can she easily let go of her obsession? Besides, Xuanxiao wouldn't let her stop...",
+    "description": "Script: Q08.csb (#235/261) | Prev: 慕容紫英：长老，弟子尚有一事未明……纵然师叔已经走火入魔，掌门却仍是神智清明，琼华派飞升，凶吉未卜，掌门难道不 | Next: 青阳：且夙瑶并非望舒之主，勉力施为，定要玄霄相助才能使用望舒剑，又不得不臣服于他……如今整个门派，怕是系于玄霄"
+  },
+  "D07998": {
+    "message": "Qingyang: Moreover, Suyao isn't the host of Wangshu Sword; to force its use, she requires Xuanxiao's help, thus having to submit to him... Now, the whole sect likely hangs on a whim of Xuanxiao...",
+    "description": "Script: Q08.csb (#236/261) | Prev: 青阳：……夙瑶素来好强，自是要倾尽全力，达成吾派数代以来的宏愿，她身在局中，怎能轻易放下执念？何况玄霄也不可能 | Next: 慕容紫英：…………"
+  },
+  "D07999": {
+    "message": "Murong Ziying: ......",
+    "description": "Script: Q08.csb (#237/261) | Prev: 青阳：且夙瑶并非望舒之主，勉力施为，定要玄霄相助才能使用望舒剑，又不得不臣服于他……如今整个门派，怕是系于玄霄 | Next: 青阳：你们去吧，以寻到手记为先……"
+  },
+  "D08000": {
+    "message": "Qingyang: You go ahead; finding the journal is the priority...",
+    "description": "Script: Q08.csb (#238/261) | Prev: 慕容紫英：………… | Next: 青阳：玄霄、夙瑶升仙之前不欲受扰，已在琼华派外做成结界，任何人都不能靠近，结界撤去之时，便是剑柱大成之日！"
+  },
+  "D08001": {
+    "message": "Qingyang: Xuanxiao and Suyao, not wishing to be disturbed before ascending, have created a barrier outside Qionghua Sect. No one can approach; when the barrier lifts, the sword pillars will be complete!",
+    "description": "Script: Q08.csb (#239/261) | Prev: 青阳：你们去吧，以寻到手记为先…… | Next: 慕容紫英：时间刻不容缓，弟子等这便赶去青鸾峰了……"
+  },
+  "D08002": {
+    "message": "Murong Ziying: Time is of the essence, we disciples will head to Qingluan Peak immediately...",
+    "description": "Script: Q08.csb (#240/261) | Prev: 青阳：玄霄、夙瑶升仙之前不欲受扰，已在琼华派外做成结界，任何人都不能靠近，结界撤去之时，便是剑柱大成之日！ | Next: 青阳：去吧……我功力已散，阳寿将尽，只求在此静伴老友片刻……"
+  },
+  "D08003": {
+    "message": "Qingyang: Go ahead... My power is gone, my life is ending. I just wish to stay quietly with my old friend a while...",
+    "description": "Script: Q08.csb (#241/261) | Prev: 慕容紫英：时间刻不容缓，弟子等这便赶去青鸾峰了…… | Next: 韩菱纱：……青阳长老……留他一个人在这里，真的不要紧吗？"
+  },
+  "D08004": {
+    "message": "Han Lingsha: ... Elder Qingyang... Is it really alright to leave him alone here?",
+    "description": "Script: Q08.csb (#242/261) | Prev: 青阳：去吧……我功力已散，阳寿将尽，只求在此静伴老友片刻…… | Next: 慕容紫英：一切就按长老吩咐的去做吧。"
+  },
+  "D08005": {
+    "message": "Murong Ziying: Everything shall be done as the elder instructed.",
+    "description": "Script: Q08.csb (#243/261) | Prev: 韩菱纱：……青阳长老……留他一个人在这里，真的不要紧吗？ | Next: 韩菱纱：……他和重光长老，都是可怜的人……十九年来没有一点安心，现在……现在又…………"
+  },
+  "D08006": {
+    "message": "Han Lingsha: ... He and Elder Chongguang are both pitiful people... For nineteen years, they've had no peace, and now... now again...",
+    "description": "Script: Q08.csb (#244/261) | Prev: 慕容紫英：一切就按长老吩咐的去做吧。 | Next: 慕容紫英：已经发生的事，不能再改变……但若是我们能阻止师叔，对两位长老，甚至是对师公来说，定然是莫大的欣慰……"
+  },
+  "D08007": {
+    "message": "Murong Ziying: What has happened cannot be changed... But if we can stop Martial Uncle, that would bring great comfort to the two elders, and even to Grandmaster...",
+    "description": "Script: Q08.csb (#245/261) | Prev: 韩菱纱：……他和重光长老，都是可怜的人……十九年来没有一点安心，现在……现在又………… | Next: 云天河：对，至少还有那本手记在。"
+  },
+  "D08008": {
+    "message": "Yun Tianhe: Right, at least we still have that journal.",
+    "description": "Script: Q08.csb (#246/261) | Prev: 慕容紫英：已经发生的事，不能再改变……但若是我们能阻止师叔，对两位长老，甚至是对师公来说，定然是莫大的欣慰…… | Next: 云天河：菱纱，只要能救你，还有……让玄霄变回以前的玄霄……哪怕是一点点希望，我们都要去试！"
+  },
+  "D08009": {
+    "message": "Yun Tianhe: Lingsha, as long as we can save you, and... turn Xuanxiao back into his old self... even if there's just one slender hope, we have to try!",
+    "description": "Script: Q08.csb (#247/261) | Prev: 云天河：对，至少还有那本手记在。 | Next: 慕容紫英：不错，师公一生铸剑无数，技艺之精湛、所知之广博，非我能望其项背，他的手记中一定写有十分重要的东西。"
+  },
+  "D08010": {
+    "message": "Murong Ziying: Indeed, Grandmaster forged countless swords in his lifetime. His exquisite skill and vast knowledge are beyond my reach. His journal must contain something very important.",
+    "description": "Script: Q08.csb (#248/261) | Prev: 云天河：菱纱，只要能救你，还有……让玄霄变回以前的玄霄……哪怕是一点点希望，我们都要去试！ | Next: 韩菱纱：嗯……"
+  },
+  "D08011": {
+    "message": "Han Lingsha: Hmm...",
+    "description": "Script: Q08.csb (#249/261) | Prev: 慕容紫英：不错，师公一生铸剑无数，技艺之精湛、所知之广博，非我能望其项背，他的手记中一定写有十分重要的东西。 | Next: 云天河：…………呃，我……有件事…………"
+  },
+  "D08012": {
+    "message": "Yun Tianhe: ...... Uh, I... I have something to say...",
+    "description": "Script: Q08.csb (#250/261) | Prev: 韩菱纱：嗯…… | Next: 韩菱纱：什么？"
+  },
+  "D08013": {
+    "message": "Han Lingsha: What?",
+    "description": "Script: Q08.csb (#251/261) | Prev: 云天河：…………呃，我……有件事………… | Next: 云天河：我想起……爹的书……我烤肉时生火图方便……都……都烧得差不多了…………"
+  },
+  "D08014": {
+    "message": "Yun Tianhe: I remember... Father's books... I used them to start fires for convenience when roasting meat... all... almost all burned up...",
+    "description": "Script: Q08.csb (#252/261) | Prev: 韩菱纱：什么？ | Next: 慕容紫英：………………"
+  },
+  "D08015": {
+    "message": "Murong Ziying: .........",
+    "description": "Script: Q08.csb (#253/261) | Prev: 云天河：我想起……爹的书……我烤肉时生火图方便……都……都烧得差不多了………… | Next: 韩菱纱：………………"
+  },
+  "D08016": {
+    "message": "Han Lingsha: ...... ...",
+    "description": "Script: Q08.csb (#254/261) | Prev: 慕容紫英：……………… | Next: 韩菱纱：你！你这傻瓜！大傻瓜！那种东西也能随便乱烧吗？！"
+  },
+  "D08017": {
+    "message": "Han Lingsha: You! You fool! Big fool! How could you just burn something like that randomly?!",
+    "description": "Script: Q08.csb (#255/261) | Prev: 韩菱纱：……………… | Next: 云天河：话是这么说没错，但是……那个时候，我又不知道它很重要……"
+  },
+  "D08018": {
+    "message": "Yun Tianhe: That's true, but... Back then, I didn't know it was important...",
+    "description": "Script: Q08.csb (#256/261) | Prev: 韩菱纱：你！你这傻瓜！大傻瓜！那种东西也能随便乱烧吗？！ | Next: 韩菱纱：还敢说！真要被你气死！可恶可恶可恶！"
+  },
+  "D08019": {
+    "message": "Han Lingsha: How dare you say that! I'm really angry! Damn it, damn it, damn it!",
+    "description": "Script: Q08.csb (#257/261) | Prev: 云天河：话是这么说没错，但是……那个时候，我又不知道它很重要…… | Next: 云天河：……对、对不起……"
+  },
+  "D08020": {
+    "message": "Yun Tianhe: ... S-sorry...",
+    "description": "Script: Q08.csb (#258/261) | Prev: 韩菱纱：还敢说！真要被你气死！可恶可恶可恶！ | Next: 慕容紫英：天河既然没什么印象，是不是真的烧了，也未可知，总之<colour red=255 green=187"
+  },
+  "D08021": {
+    "message": "Murong Ziying: Since Tianhe has no real memory of it, whether it was truly burned or not remains unknown. In any case,<colour red=255 green=187 blue=0 alpha=255> let's first go to Qingluan Peak to check</colour><dc0>.</dc0>",
+    "description": "Script: Q08.csb (#259/261) | Prev: 云天河：……对、对不起…… | Next: 云天河：对对对！看看再说、看看再说……说不定还在呢…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D08022": {
+    "message": "Yun Tianhe: Yes, yes! Let's check first... maybe it's still there...",
+    "description": "Script: Q08.csb (#260/261) | Prev: 慕容紫英：天河既然没什么印象，是不是真的烧了，也未可知，总之<colour red=255 green=187 | Next: 韩菱纱：…………哼，走啦，猪头……真拿你没办法……"
+  },
+  "D08023": {
+    "message": "Han Lingsha: ......Hmph, let's go, dummy... I really can't do anything with you...",
+    "description": "Script: Q08.csb (#261/261) | Prev: 云天河：对对对！看看再说、看看再说……说不定还在呢……"
+  }
+}

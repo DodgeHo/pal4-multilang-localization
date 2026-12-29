@@ -1,0 +1,210 @@
+{
+  "D01802": {
+    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> We need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
+    "description": "Script: M12.csb (#1/52) | Next: 云天河：现在不能去琼华派…… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01803": {
+    "message": "Yun Tianhe: Can't go to Qionghua Sect now...",
+    "description": "Script: M12.csb (#2/52) | Prev: 云天河：菱纱说<colour red=255 green=187 blue=0 alpha=255>要在封神陵 | Next: 云天河：<colour red=255 green=187 blue=0 alpha=255>琼华派</col"
+  },
+  "D01804": {
+    "message": "Yun Tianhe:<colour red=255 green=187 blue=0 alpha=255> Qionghua Sect</colour><dc0> has already ascended into the sky. To get there, you must</dc0><colour red=255 green=187 blue=0 alpha=255> fly by sword</colour><dc0>.</dc0>",
+    "description": "Script: M12.csb (#3/52) | Prev: 云天河：现在不能去琼华派…… | Next: 玄霄：夙玉，你果然在此。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01805": {
+    "message": "Xuanxiao: Suyu, you are indeed here.",
+    "description": "Script: M12.csb (#4/52) | Prev: 云天河：<colour red=255 green=187 blue=0 alpha=255>琼华派</col | Next: 夙玉：玄霄师兄……"
+  },
+  "D01806": {
+    "message": "Suyu: Martial Brother Xuanxiao...",
+    "description": "Script: M12.csb (#5/52) | Prev: 玄霄：夙玉，你果然在此。 | Next: 玄霄：你刚才唱的，那是什么歌？"
+  },
+  "D01807": {
+    "message": "Xuanxiao: The song you were just singing, what is it?",
+    "description": "Script: M12.csb (#6/52) | Prev: 夙玉：玄霄师兄…… | Next: 夙玉：咦？师兄对音律也有兴趣？"
+  },
+  "D01808": {
+    "message": "Suyu: Oh? Martial Brother is interested in music too?",
+    "description": "Script: M12.csb (#7/52) | Prev: 玄霄：你刚才唱的，那是什么歌？ | Next: 玄霄：我不懂音律，只不过那歌中透着无尽怅然，令我略感好奇罢了。"
+  },
+  "D01809": {
+    "message": "Xuanxiao: I don't understand music, but that song carries endless melancholy, which made me somewhat curious.",
+    "description": "Script: M12.csb (#8/52) | Prev: 夙玉：咦？师兄对音律也有兴趣？ | Next: 夙玉：……那首歌自然是很哀伤的……"
+  },
+  "D01810": {
+    "message": "Suyu: ...That song is naturally very sorrowful...",
+    "description": "Script: M12.csb (#9/52) | Prev: 玄霄：我不懂音律，只不过那歌中透着无尽怅然，令我略感好奇罢了。 | Next: 夙玉：杳杳灵凤，绵绵长归。悠悠我思，永与愿违。万劫无期，何时来飞？"
+  },
+  "D01811": {
+    "message": "Suyu: Dim phoenix, far away you roam, Endless longing, never home. Against my wish, my thoughts still stray- Countless kalpas, no coming day. When will you fly back here to stay?",
+    "description": "Script: M12.csb (#10/52) | Prev: 夙玉：……那首歌自然是很哀伤的…… | Next: 玄霄：……万劫无期，何时来飞？"
+  },
+  "D01812": {
+    "message": "Xuanxiao: ... Countless kalpas, no coming day. When will you fly back here to stay?",
+    "description": "Script: M12.csb (#11/52) | Prev: 夙玉：杳杳灵凤，绵绵长归。悠悠我思，永与愿违。万劫无期，何时来飞？ | Next: 玄霄：同门两年，我却不知夙玉你也擅诗赋。"
+  },
+  "D01813": {
+    "message": "Xuanxiao: Two years as fellow disciples, yet I didn't know you, Suyu, were also skilled in poetry.",
+    "description": "Script: M12.csb (#12/52) | Prev: 玄霄：……万劫无期，何时来飞？ | Next: 夙玉：夙玉哪里会，这不过是源自书中的一个故事，倒让师兄你见笑了。"
+  },
+  "D01814": {
+    "message": "Suyu: Suyu wouldn't skill in it. This is just a story from a book, making you laugh, Martial Brother.",
+    "description": "Script: M12.csb (#13/52) | Prev: 玄霄：同门两年，我却不知夙玉你也擅诗赋。 | Next: 玄霄：哦？是怎样的故事，竟会如此伤情？"
+  },
+  "D01815": {
+    "message": "Xuanxiao: Oh? What kind of story is it, to be so sorrowful?",
+    "description": "Script: M12.csb (#14/52) | Prev: 夙玉：夙玉哪里会，这不过是源自书中的一个故事，倒让师兄你见笑了。 | Next: 夙玉：……道经有云，西方卫罗国蓄有一只灵凤，能化人形。王有长女，字曰配瑛，十分怜爱这只凤凰。"
+  },
+  "D01816": {
+    "message": "Suyu: ... The Taoist scriptures say, in the Western Wei Luo Kingdom, there was a spiritual phoenix that could take human form. The king's eldest daughter, named Peiying, dearly loved this phoenix.",
+    "description": "Script: M12.csb (#15/52) | Prev: 玄霄：哦？是怎样的故事，竟会如此伤情？ | Next: 夙玉：数年之后，王女忽而有胎，王觉得古怪，怒而斩下凤头，埋于长林丘中。"
+  },
+  "D01817": {
+    "message": "Suyu: Several years later, the princess suddenly became pregnant. The king found it strange, angrily cut off the phoenix's head, and buried it in Changlin Hill.",
+    "description": "Script: M12.csb (#16/52) | Prev: 夙玉：……道经有云，西方卫罗国蓄有一只灵凤，能化人形。王有长女，字曰配瑛，十分怜爱这只凤凰。 | Next: 夙玉：王女伤心不已，不久之后，诞下一名女婴，女婴落地能言，反而很得王的喜爱。"
+  },
+  "D01818": {
+    "message": "Suyu: The princess was heartbroken, and not long after, she gave birth to a baby girl. The infant could speak as soon as she was born, which instead made her beloved by the king.",
+    "description": "Script: M12.csb (#17/52) | Prev: 夙玉：数年之后，王女忽而有胎，王觉得古怪，怒而斩下凤头，埋于长林丘中。 | Next: 夙玉：那以后许多年，王女一直郁郁寡欢，某日天降大雪，王女因为思忆灵凤，来到长林丘中，唱起歌来，或许是歌声太过悲"
+  },
+  "D01819": {
+    "message": "Suyu: For many years after that, the princess remained deeply melancholy. One day, heavy snow fell, and the princess, missing the Spirit Phoenix, went to Changlin Hill and began to sing. Perhaps her song was too sorrowful, moving heaven and earth, for the Spirit Phoenix revived from death and carried the princess into the clouds...",
+    "description": "Script: M12.csb (#18/52) | Prev: 夙玉：王女伤心不已，不久之后，诞下一名女婴，女婴落地能言，反而很得王的喜爱。 | Next: 夙玉：好在这个故事总算善始善终，也不负这对有情人了。"
+  },
+  "D01820": {
+    "message": "Suyu: Fortunately, this story has a good beginning and end, not letting down this pair of lovers.",
+    "description": "Script: M12.csb (#19/52) | Prev: 夙玉：那以后许多年，王女一直郁郁寡欢，某日天降大雪，王女因为思忆灵凤，来到长林丘中，唱起歌来，或许是歌声太过悲 | Next: 玄霄：……莫非，在夙玉的心中，也是思念着谁？"
+  },
+  "D01821": {
+    "message": "Xuanxiao: ... Could it be that, in your heart, there is someone being longed for?",
+    "description": "Script: M12.csb (#20/52) | Prev: 夙玉：好在这个故事总算善始善终，也不负这对有情人了。 | Next: 夙玉：……！"
+  },
+  "D01822": {
+    "message": "Suyu: ...!",
+    "description": "Script: M12.csb (#21/52) | Prev: 玄霄：……莫非，在夙玉的心中，也是思念着谁？ | Next: 夙玉：哪里……我不过是见这些凤凰花开得绚丽，便想到了那个关于凤凰的传说。"
+  },
+  "D01823": {
+    "message": "Suyu: Not really... I just saw these phoenix flowers blooming so brilliantly and thought of that legend about the phoenix.",
+    "description": "Script: M12.csb (#22/52) | Prev: 夙玉：……！ | Next: 夙玉：平日若是练功累了，我就来这儿看看花，总觉得心中会平静许多，只可惜不能常来……"
+  },
+  "D01824": {
+    "message": "Suyu: When I get tired from training, I come here to look at the flowers. It always calms my heart, though it's a pity I can't come often...",
+    "description": "Script: M12.csb (#23/52) | Prev: 夙玉：哪里……我不过是见这些凤凰花开得绚丽，便想到了那个关于凤凰的传说。 | Next: 玄霄：为何不能常来？你不必过于顾忌与我修炼双剑之事，虽然眼下我的进境暂时比你快上一些，但是你不可急功躁进，反会"
+  },
+  "D01825": {
+    "message": "Xuanxiao: Why can't you come often? Don't worry too much about our dual sword cultivation. Although my progress is slightly faster for now, you must not rush; haste makes waste.",
+    "description": "Script: M12.csb (#24/52) | Prev: 夙玉：平日若是练功累了，我就来这儿看看花，总觉得心中会平静许多，只可惜不能常来…… | Next: 玄霄：你若是喜欢，日后我也可以陪你一同来赏花……"
+  },
+  "D01826": {
+    "message": "Xuanxiao: If you like, in the future I can accompany you to admire the flowers...",
+    "description": "Script: M12.csb (#25/52) | Prev: 玄霄：为何不能常来？你不必过于顾忌与我修炼双剑之事，虽然眼下我的进境暂时比你快上一些，但是你不可急功躁进，反会 | Next: 夙玉：真的吗，师兄？你愿意和我一起来看凤凰花？"
+  },
+  "D01827": {
+    "message": "Suyu: Really, Martial Brother? You're willing to come see the phoenix flowers with me?",
+    "description": "Script: M12.csb (#26/52) | Prev: 玄霄：你若是喜欢，日后我也可以陪你一同来赏花…… | Next: 夙玉：我还以为……师兄除去练功之外，唯一喜爱的便是夜观星空。"
+  },
+  "D01828": {
+    "message": "Suyu: I thought... besides training, the only thing Martial Brother liked was stargazing at night.",
+    "description": "Script: M12.csb (#27/52) | Prev: 夙玉：真的吗，师兄？你愿意和我一起来看凤凰花？ | Next: 玄霄：天悬银河、繁星灿烂，自然令人望之胸中开阔，不过此地风光秀丽，我也十分喜爱，我们便约好了，闲暇时若有兴致，"
+  },
+  "D01829": {
+    "message": "Xuanxiao: The Milky Way hanging in the sky, stars shining brightly, naturally makes one's heart feel open. But this place is also beautifully scenic, and I quite like it. Let's agree: if we're in the mood during leisure time, we'll come here to admire the flowers.",
+    "description": "Script: M12.csb (#28/52) | Prev: 夙玉：我还以为……师兄除去练功之外，唯一喜爱的便是夜观星空。 | Next: 夙玉：……嗯，师兄，说好了，一言为定。"
+  },
+  "D01830": {
+    "message": "Suyu: ... Mm, Martial Brother, it's agreed, a promise is a promise.",
+    "description": "Script: M12.csb (#29/52) | Prev: 玄霄：天悬银河、繁星灿烂，自然令人望之胸中开阔，不过此地风光秀丽，我也十分喜爱，我们便约好了，闲暇时若有兴致， | Next: 玄霄：一言为定。"
+  },
+  "D01831": {
+    "message": "Xuanxiao: It's a deal.",
+    "description": "Script: M12.csb (#30/52) | Prev: 夙玉：……嗯，师兄，说好了，一言为定。 | Next: 云天河：大哥说的凤凰花，就是这个吧？仔细瞧瞧，还真是挺好看的～"
+  },
+  "D01832": {
+    "message": "Yun Tianhe: Big brother's phoenix flower, is this it? Looking closely, it really is quite pretty~",
+    "description": "Script: M12.csb (#31/52) | Prev: 玄霄：一言为定。 | Next: 沐风：……少年人，你是来赏花的吗？"
+  },
+  "D01833": {
+    "message": "Mu Feng: ...Young man, have you come to admire the flowers?",
+    "description": "Script: M12.csb (#32/52) | Prev: 云天河：大哥说的凤凰花，就是这个吧？仔细瞧瞧，还真是挺好看的～ | Next: 云天河：我……我是来替人摘花的，你是谁？这些花是你的，要钱买？"
+  },
+  "D01834": {
+    "message": "Yun Tianhe: I... I'm here to pick flowers for someone, who are you? Are these flowers yours, do I need to pay?",
+    "description": "Script: M12.csb (#33/52) | Prev: 沐风：……少年人，你是来赏花的吗？ | Next: 沐风：我是这棵凤凰树的花仙……已经许多年没有人来赏花了，更不会有人称赞这些花好看……"
+  },
+  "D01835": {
+    "message": "Mu Feng: I am the flower fairy of this phoenix tree... For many years, no one has come to admire the flowers, let alone praise their beauty...",
+    "description": "Script: M12.csb (#34/52) | Prev: 云天河：我……我是来替人摘花的，你是谁？这些花是你的，要钱买？ | Next: 云天河：这么说起来，你也和我大哥一样，很久没和人讲过话了？"
+  },
+  "D01836": {
+    "message": "Yun Tianhe: So that means, like my big brother, you haven't talked to anyone in a long time either?",
+    "description": "Script: M12.csb (#35/52) | Prev: 沐风：我是这棵凤凰树的花仙……已经许多年没有人来赏花了，更不会有人称赞这些花好看…… | Next: 沐风：……少年人，除了你之外，我还从来没有在凡人面前现身过。"
+  },
+  "D01837": {
+    "message": "Mu Feng: ...Young man, aside from you, I've never revealed myself to a mortal before.",
+    "description": "Script: M12.csb (#36/52) | Prev: 云天河：这么说起来，你也和我大哥一样，很久没和人讲过话了？ | Next: 沐风：……即使……是在许多年前，我也没有勇气和他说上一句话……"
+  },
+  "D01838": {
+    "message": "Mu Feng: ...Even... many years ago, I didn't have the courage to speak a single word to him...",
+    "description": "Script: M12.csb (#37/52) | Prev: 沐风：……少年人，除了你之外，我还从来没有在凡人面前现身过。 | Next: 云天河：“他”……又是谁啊？"
+  },
+  "D01839": {
+    "message": "Yun Tianhe: Him... who is that?",
+    "description": "Script: M12.csb (#38/52) | Prev: 沐风：……即使……是在许多年前，我也没有勇气和他说上一句话…… | Next: 沐风：我不知道……我连他叫什么名字都不清楚……那个时候，他和他的师妹常常来这儿赏花，我总是远远地、静静地看着…"
+  },
+  "D01840": {
+    "message": "Mu Feng: I don't know... I don't even know his name... Back then, he and his Martial Sister often came here to admire the flowers. I always watched from afar, quietly...",
+    "description": "Script: M12.csb (#39/52) | Prev: 云天河：“他”……又是谁啊？ | Next: 沐风：他虽是凡人，修为却意外地和我这个地仙相差无几，我不敢……不敢让他察觉我的气息……"
+  },
+  "D01841": {
+    "message": "Mu Feng: Though he is mortal, his cultivation unexpectedly rivals mine as an earth immortal. I dare not... dare not let him sense my presence...",
+    "description": "Script: M12.csb (#40/52) | Prev: 沐风：我不知道……我连他叫什么名字都不清楚……那个时候，他和他的师妹常常来这儿赏花，我总是远远地、静静地看着… | Next: 云天河：我不懂……要是你很想和那个人说话，干嘛不让他看见你呢？"
+  },
+  "D01842": {
+    "message": "Yun Tianhe: I don't get it... if you really want to talk to that person, why not let he see you?",
+    "description": "Script: M12.csb (#41/52) | Prev: 沐风：他虽是凡人，修为却意外地和我这个地仙相差无几，我不敢……不敢让他察觉我的气息…… | Next: 沐风：……近君情怯，无以能言……何况，即便他看见我，又能如何？他的眼中只有自己的师妹，只有目光投向她时，神情才"
+  },
+  "D01843": {
+    "message": "Mu Feng: ...Nervous near the beloved, unable to speak... Besides, even if he saw me, what then? His eyes are only for his Martial Sister; only when looking at her does his expression become so gentle...",
+    "description": "Script: M12.csb (#42/52) | Prev: 云天河：我不懂……要是你很想和那个人说话，干嘛不让他看见你呢？ | Next: 沐风：或许……这便是凡人所说的恋慕之情，我还是未能明白，也永远没有机会明白了……"
+  },
+  "D01844": {
+    "message": "Mu Feng: Perhaps... this is what mortals call love and longing. I still don't understand it, and I'll never have the chance to understand...",
+    "description": "Script: M12.csb (#43/52) | Prev: 沐风：……近君情怯，无以能言……何况，即便他看见我，又能如何？他的眼中只有自己的师妹，只有目光投向她时，神情才 | Next: 云天河：啊？什么意思？"
+  },
+  "D01845": {
+    "message": "Yun Tianhe: Huh? What do you mean?",
+    "description": "Script: M12.csb (#44/52) | Prev: 沐风：或许……这便是凡人所说的恋慕之情，我还是未能明白，也永远没有机会明白了…… | Next: 沐风：五百年的修行功德圆满，我明日便要离开此地，往九重天上而去，位列天女，从此怎敢再有情思牵挂？"
+  },
+  "D01846": {
+    "message": "Mu Feng: Five hundred years of cultivation merit is complete. Tomorrow I will leave this place for the Ninth Heaven to become a celestial maiden. How dare I harbor any lingering attachments?",
+    "description": "Script: M12.csb (#45/52) | Prev: 云天河：啊？什么意思？ | Next: 云天河：你说的……我还是有些懂、有些不懂……"
+  },
+  "D01847": {
+    "message": "Yun Tianhe: What you said... I still understand some of it, but not all...",
+    "description": "Script: M12.csb (#46/52) | Prev: 沐风：五百年的修行功德圆满，我明日便要离开此地，往九重天上而去，位列天女，从此怎敢再有情思牵挂？ | Next: 沐风：少年人，很谢谢你愿意陪我说说话，既然你是来替人摘花，这截凤凰花枝便送给你。"
+  },
+  "D01848": {
+    "message": "Mu Feng: Young man, thank you for being willing to talk with me. Since you came to pick flowers for someone, I'll give you this phoenix flower branch.",
+    "description": "Script: M12.csb (#47/52) | Prev: 云天河：你说的……我还是有些懂、有些不懂…… | Next: 云天河：送我？真的吗？……我也没帮你做什么啊？"
+  },
+  "D01849": {
+    "message": "Yun Tianhe: For me? Really? ...But I haven't done much to help you?",
+    "description": "Script: M12.csb (#48/52) | Prev: 沐风：少年人，很谢谢你愿意陪我说说话，既然你是来替人摘花，这截凤凰花枝便送给你。 | Next: 沐风：你尚有赤子之心，未曾经历世间劫难，我愿你就这样开心到老，姻缘美满。"
+  },
+  "D01850": {
+    "message": "Mu Feng: You still possess a childlike innocence, untouched by the world's hardships. I wish you a life of joy and a happy marriage.",
+    "description": "Script: M12.csb (#49/52) | Prev: 云天河：送我？真的吗？……我也没帮你做什么啊？ | Next: 沐风：就此别过——"
+  },
+  "D01851": {
+    "message": "Mu Feng: We part here-",
+    "description": "Script: M12.csb (#50/52) | Prev: 沐风：你尚有赤子之心，未曾经历世间劫难，我愿你就这样开心到老，姻缘美满。 | Next: 云天河：（这个人……不知为什么，和大哥有点像……虽然偶尔也会笑，可是好像过得不快活，让人有点替她难过……）"
+  },
+  "D01852": {
+    "message": "Yun Tianhe: (This person... somehow reminds me of Big Brother... Even though she smiles sometimes, she doesn't seem happy. It makes me feel a bit sad for her...)",
+    "description": "Script: M12.csb (#51/52) | Prev: 沐风：就此别过—— | Next: 云天河：哎，不想了，<colour red=255 green=187 blue=0 alpha=255>快点"
+  },
+  "D01853": {
+    "message": "Yun Tianhe: Ah, never mind,<colour red=255 green=187 blue=0 alpha=255> Let's hurry back to find Big Brother~</colour><dc0> He'll be very happy to see this flower, hehe.</dc0>",
+    "description": "Script: M12.csb (#52/52) | Prev: 云天河：（这个人……不知为什么，和大哥有点像……虽然偶尔也会笑，可是好像过得不快活，让人有点替她难过……） | Tags: preserve all <...> markup tags exactly"
+  }
+}

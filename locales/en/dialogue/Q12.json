@@ -1,0 +1,310 @@
+{
+  "D08792": {
+    "message": "Han Lingsha: ... This boatman is so strange-he doesn't say a word but is willing to help us. He must be Rengui's friend, right?",
+    "description": "Script: Q12.csb (#1/77) | Next: 云天河：不知道……"
+  },
+  "D08793": {
+    "message": "Yun Tianhe: I don't know...",
+    "description": "Script: Q12.csb (#2/77) | Prev: 韩菱纱：……这个划船的人好奇怪，一句话都不说，却愿意帮我们，应该是壬癸的朋友吧？ | Next: 慕容紫英：……"
+  },
+  "D08794": {
+    "message": "Murong Ziying: ...",
+    "description": "Script: Q12.csb (#3/77) | Prev: 云天河：不知道…… | Next: 云天河：紫英，你在想什么？是不是……很在意梦璃是妖？"
+  },
+  "D08795": {
+    "message": "Yun Tianhe: Ziying, what are you thinking? Is it... that you mind Mengli being a yaoguai?",
+    "description": "Script: Q12.csb (#4/77) | Prev: 慕容紫英：…… | Next: 韩菱纱：（天呐！笨死了，哪壶不开提哪壶！）"
+  },
+  "D08796": {
+    "message": "Han Lingsha: (Heavens! So stupid-bringing up the sorest point!)",
+    "description": "Script: Q12.csb (#5/77) | Prev: 云天河：紫英，你在想什么？是不是……很在意梦璃是妖？ | Next: 慕容紫英：……想不到……我竟与一个妖相处了这么久，而且毫无所觉……"
+  },
+  "D08797": {
+    "message": "Murong Ziying: ... I never thought... I've been with a yaoguai for so long, completely unaware...",
+    "description": "Script: Q12.csb (#6/77) | Prev: 韩菱纱：（天呐！笨死了，哪壶不开提哪壶！） | Next: 云天河：可是，在意这种事根本没啥用吧？我爹说的话，你不也听到了？"
+  },
+  "D08798": {
+    "message": "Yun Tianhe: But, what's the point of minding about such things? Didn't you hear what my father said?",
+    "description": "Script: Q12.csb (#7/77) | Prev: 慕容紫英：……想不到……我竟与一个妖相处了这么久，而且毫无所觉…… | Next: 慕容紫英：……我不知道……该怎么做才是对的，就像那个时候向掌门要水灵珠，似乎是我错了，但究竟错在哪里，却一点都"
+  },
+  "D08799": {
+    "message": "Murong Ziying: ... I don't know... what's the right thing to do? Like when I asked Sect Leader for the Water Spirit Pearl, it seems I was wrong, but I don't understand at all where exactly I went wrong...",
+    "description": "Script: Q12.csb (#8/77) | Prev: 云天河：可是，在意这种事根本没啥用吧？我爹说的话，你不也听到了？ | Next: 云天河：不一样，那个时候根本是小气掌门的错吧！"
+  },
+  "D08800": {
+    "message": "Yun Tianhe: It's different, that time it was clearly the petty Sect Leader's fault!",
+    "description": "Script: Q12.csb (#9/77) | Prev: 慕容紫英：……我不知道……该怎么做才是对的，就像那个时候向掌门要水灵珠，似乎是我错了，但究竟错在哪里，却一点都 | Next: 云天河：我觉得……要是你不知道该怎么办，干脆先什么都别想了，一切等我们找到梦璃再说。"
+  },
+  "D08801": {
+    "message": "Yun Tianhe: I think... if you don't know what to do, maybe just stop thinking for now. Wait till we find Mengli to decide anything.",
+    "description": "Script: Q12.csb (#10/77) | Prev: 云天河：不一样，那个时候根本是小气掌门的错吧！ | Next: 慕容紫英：嗯……"
+  },
+  "D08802": {
+    "message": "Murong Ziying: Hmm...",
+    "description": "Script: Q12.csb (#11/77) | Prev: 云天河：我觉得……要是你不知道该怎么办，干脆先什么都别想了，一切等我们找到梦璃再说。 | Next: 韩菱纱：你们看！那边有亮光，是不是快到人间了？"
+  },
+  "D08803": {
+    "message": "Han Lingsha: Look! There's light over there, are we almost to the mortal realm?",
+    "description": "Script: Q12.csb (#12/77) | Prev: 慕容紫英：嗯…… | Next: 韩菱纱：（咦？这个人……）"
+  },
+  "D08804": {
+    "message": "Han Lingsha: (Huh? This person...)",
+    "description": "Script: Q12.csb (#13/77) | Prev: 韩菱纱：你们看！那边有亮光，是不是快到人间了？ | Next: 慕容紫英：多谢相助，我等感激不尽，能否告知尊驾姓名？"
+  },
+  "D08805": {
+    "message": "Murong Ziying: Thank you for your assistance. We are most grateful. May we know your name?",
+    "description": "Script: Q12.csb (#14/77) | Prev: 韩菱纱：（咦？这个人……） | Next: 划船人：……"
+  },
+  "D08806": {
+    "message": "Boatman: ...",
+    "description": "Script: Q12.csb (#15/77) | Prev: 慕容紫英：多谢相助，我等感激不尽，能否告知尊驾姓名？ | Next: 慕容紫英：……如此，是我冒昧了。"
+  },
+  "D08807": {
+    "message": "Murong Ziying: ... In that case, it was my presumption.",
+    "description": "Script: Q12.csb (#16/77) | Prev: 划船人：…… | Next: 云天河：他不愿意说就算了吧，大不了我们也帮他多烧点那个什么纸钱。"
+  },
+  "D08808": {
+    "message": "Yun Tianhe: If he doesn't want to say it, forget it. At most, we'll just help him burn more of that paper money or whatever.",
+    "description": "Script: Q12.csb (#17/77) | Prev: 慕容紫英：……如此，是我冒昧了。 | Next: 韩菱纱：你……把头抬起来，让我看一看好吗？"
+  },
+  "D08809": {
+    "message": "Han Lingsha: You... Lift your head-let me take a look, okay?",
+    "description": "Script: Q12.csb (#18/77) | Prev: 云天河：他不愿意说就算了吧，大不了我们也帮他多烧点那个什么纸钱。 | Next: 慕容紫英：菱纱？"
+  },
+  "D08810": {
+    "message": "Murong Ziying: Lingsha?",
+    "description": "Script: Q12.csb (#19/77) | Prev: 韩菱纱：你……把头抬起来，让我看一看好吗？ | Next: 韩菱纱：你、你不敢吗？！你到底是谁？"
+  },
+  "D08811": {
+    "message": "Han Lingsha: You... you don't dare?! Who are you, really?",
+    "description": "Script: Q12.csb (#20/77) | Prev: 慕容紫英：菱纱？ | Next: 划船人：…………"
+  },
+  "D08812": {
+    "message": "Boatman: ......",
+    "description": "Script: Q12.csb (#21/77) | Prev: 韩菱纱：你、你不敢吗？！你到底是谁？ | Next: 韩菱纱：……"
+  },
+  "D08813": {
+    "message": "Han Lingsha: ...",
+    "description": "Script: Q12.csb (#22/77) | Prev: 划船人：………… | Next: 划船人：……唉，丫头，你还是这么精灵，真拿你没办法……"
+  },
+  "D08814": {
+    "message": "Boatman: ... Sigh, girl, still so clever, really don't know what to do with you...",
+    "description": "Script: Q12.csb (#23/77) | Prev: 韩菱纱：…… | Next: 韩菱纱：伯父，真的是你？！怎么可能？！"
+  },
+  "D08815": {
+    "message": "Han Lingsha: Uncle, is it really you?! How is that possible?!",
+    "description": "Script: Q12.csb (#24/77) | Prev: 划船人：……唉，丫头，你还是这么精灵，真拿你没办法…… | Next: 慕容紫英：……！"
+  },
+  "D08816": {
+    "message": "Murong Ziying: ...!",
+    "description": "Script: Q12.csb (#25/77) | Prev: 韩菱纱：伯父，真的是你？！怎么可能？！ | Next: 韩菱纱：伯父，为什么你会在这里？为什么你要装作不认识我？要不是、要不是我认出你的轮廓……"
+  },
+  "D08817": {
+    "message": "Han Lingsha: Uncle, why are you here? Why are you pretending not to know me? If it weren't... if it weren't for me recognizing your silhouette...",
+    "description": "Script: Q12.csb (#26/77) | Prev: 慕容紫英：……！ | Next: 韩北旷：丫头，你就当作没看见伯父好不好？"
+  },
+  "D08818": {
+    "message": "Han Beikuang: Girl, just pretend you didn't see your uncle, okay?",
+    "description": "Script: Q12.csb (#27/77) | Prev: 韩菱纱：伯父，为什么你会在这里？为什么你要装作不认识我？要不是、要不是我认出你的轮廓…… | Next: 韩菱纱：不好！我明明看见了！你都不知道，我有多想你，在转轮镜台的时候，我以为你已经转世去了，所以才不出现……"
+  },
+  "D08819": {
+    "message": "Han Lingsha: No! I saw it clearly! You have no idea how much I missed you. At the Wheel Mirror Terrace, I thought you had already reincarnated, that's why you didn't appear...",
+    "description": "Script: Q12.csb (#28/77) | Prev: 韩北旷：丫头，你就当作没看见伯父好不好？ | Next: 韩北旷：傻丫头，我要是转世，今天不就救不了你了？"
+  },
+  "D08820": {
+    "message": "Han Beikuang: Silly girl, if I had reincarnated, wouldn't I have been unable to save you today?",
+    "description": "Script: Q12.csb (#29/77) | Prev: 韩菱纱：不好！我明明看见了！你都不知道，我有多想你，在转轮镜台的时候，我以为你已经转世去了，所以才不出现…… | Next: 韩菱纱：……伯父，你说什么救不了我？为什么你会在这里划船？"
+  },
+  "D08821": {
+    "message": "Han Lingsha: ... Uncle, what do you mean you can't save me? Why are you rowing a boat here?",
+    "description": "Script: Q12.csb (#30/77) | Prev: 韩北旷：傻丫头，我要是转世，今天不就救不了你了？ | Next: 韩北旷：……不止是我……几乎所有韩家人，死后都会在鬼界做苦役……我便是负责摆渡这青竹船，必要时往来人鬼两界……"
+  },
+  "D08822": {
+    "message": "Han Beikuang: ...Not just me... almost all Han family members end up doing hard labor in the ghost realm after death... I ferry this bamboo boat, traveling between the human and ghost realms when needed...",
+    "description": "Script: Q12.csb (#31/77) | Prev: 韩菱纱：……伯父，你说什么救不了我？为什么你会在这里划船？ | Next: 韩菱纱：苦役？那是什么？他们怎么能让你做这种事呢？！"
+  },
+  "D08823": {
+    "message": "Han Lingsha: Hard labor? What's that? How could they make you do such a thing?!",
+    "description": "Script: Q12.csb (#32/77) | Prev: 韩北旷：……不止是我……几乎所有韩家人，死后都会在鬼界做苦役……我便是负责摆渡这青竹船，必要时往来人鬼两界…… | Next: 韩北旷：…………"
+  },
+  "D08824": {
+    "message": "Han Beikuang: ............",
+    "description": "Script: Q12.csb (#33/77) | Prev: 韩菱纱：苦役？那是什么？他们怎么能让你做这种事呢？！ | Next: 韩菱纱：伯父，你说嘛！告诉我好不好？"
+  },
+  "D08825": {
+    "message": "Han Lingsha: Uncle, tell me! Please tell me!",
+    "description": "Script: Q12.csb (#34/77) | Prev: 韩北旷：………… | Next: 韩北旷：丫头，我刚才不想与你相认，就是在犹豫要不要告诉你一些事，对你来讲，现在就知道这些，未免过于沉重了……"
+  },
+  "D08826": {
+    "message": "Han Beikuang: Girl, I hesitated to acknowledge you earlier because I was unsure whether to tell you certain things. For you to learn them now would be far too heavy a burden...",
+    "description": "Script: Q12.csb (#35/77) | Prev: 韩菱纱：伯父，你说嘛！告诉我好不好？ | Next: 韩菱纱：伯父，到底是怎么回事？！我要知道！"
+  },
+  "D08827": {
+    "message": "Han Lingsha: Uncle, what exactly happened?! I need to know!",
+    "description": "Script: Q12.csb (#36/77) | Prev: 韩北旷：丫头，我刚才不想与你相认，就是在犹豫要不要告诉你一些事，对你来讲，现在就知道这些，未免过于沉重了…… | Next: 韩北旷：唉……韩氏世代盗墓，总以为人已入土，墓中器皿当可拿来救助活人，但如今你来了鬼界，应该知晓，鬼也如活人一"
+  },
+  "D08828": {
+    "message": "Han Beikuang: Alas... The Han family has been tomb raiding for generations, always thinking that once a person is buried, the artifacts in the tomb can be taken to help the living. But now that you've come to the ghost realm, you should know that ghosts, like the living, have their own emotions and longings...",
+    "description": "Script: Q12.csb (#37/77) | Prev: 韩菱纱：伯父，到底是怎么回事？！我要知道！ | Next: 韩北旷：我们一族惊扰死者，不仅生死薄上阳寿短暂，很多都只活到二三十岁，即便死后，也一样要做苦役来赎罪，待到罪孽"
+  },
+  "D08829": {
+    "message": "Han Beikuang: Our clan disturbs the dead, not only do we have short lifespans on the Book of Life and Death, many only live to their twenties or thirties, but even after death, we must also perform hard labor to atone for our sins. Only after our sins are fully redeemed can we re-enter the cycle of reincarnation...",
+    "description": "Script: Q12.csb (#38/77) | Prev: 韩北旷：唉……韩氏世代盗墓，总以为人已入土，墓中器皿当可拿来救助活人，但如今你来了鬼界，应该知晓，鬼也如活人一 | Next: 韩菱纱：竟然、竟然这样……"
+  },
+  "D08830": {
+    "message": "Han Lingsha: How could, how could this be...",
+    "description": "Script: Q12.csb (#39/77) | Prev: 韩北旷：我们一族惊扰死者，不仅生死薄上阳寿短暂，很多都只活到二三十岁，即便死后，也一样要做苦役来赎罪，待到罪孽 | Next: 韩菱纱：也就是说……我一直在找的长生之法，根本没有用？不管我怎么努力，也不能让族人活得更长久一些……"
+  },
+  "D08831": {
+    "message": "Han Lingsha: So... the longevity art I've sought is useless? No matter how hard I try, I can't make our clan live longer...",
+    "description": "Script: Q12.csb (#40/77) | Prev: 韩菱纱：竟然、竟然这样…… | Next: 韩北旷：丫头，我知道你很努力了，但是有些东西，冥冥之中自有安排，不是你一个人能够争得过……"
+  },
+  "D08832": {
+    "message": "Han Beikuang: Girl, I know you've tried very hard, but some things are fated by destiny, not something one person can fight against...",
+    "description": "Script: Q12.csb (#41/77) | Prev: 韩菱纱：也就是说……我一直在找的长生之法，根本没有用？不管我怎么努力，也不能让族人活得更长久一些…… | Next: 韩菱纱：那，爹和娘呢？他们在哪？"
+  },
+  "D08833": {
+    "message": "Han Lingsha: Then, what about dad and mom? Where are they?",
+    "description": "Script: Q12.csb (#42/77) | Prev: 韩北旷：丫头，我知道你很努力了，但是有些东西，冥冥之中自有安排，不是你一个人能够争得过…… | Next: 韩北旷：……自然也在鬼界的其他地方赎罪。"
+  },
+  "D08834": {
+    "message": "Han Beikuang: ...Naturally, also atoning in other places in the ghost realm.",
+    "description": "Script: Q12.csb (#43/77) | Prev: 韩菱纱：那，爹和娘呢？他们在哪？ | Next: 韩北旷：丫头，你老实告诉我，你是不是一直很气自己爹娘？觉得他们待你不好？"
+  },
+  "D08835": {
+    "message": "Han Beikuang: Girl, tell me honestly-have you always resented your parents? Felt they treated you poorly?",
+    "description": "Script: Q12.csb (#44/77) | Prev: 韩北旷：……自然也在鬼界的其他地方赎罪。 | Next: 韩菱纱：我……"
+  },
+  "D08836": {
+    "message": "Han Lingsha: I...",
+    "description": "Script: Q12.csb (#45/77) | Prev: 韩北旷：丫头，你老实告诉我，你是不是一直很气自己爹娘？觉得他们待你不好？ | Next: 韩北旷：唉，他们啊，知道自己多半命不长久，所以才故意对你冷淡，就是怕你依赖惯了，万一双亲离世，会太伤心，这世上"
+  },
+  "D08837": {
+    "message": "Han Beikuang: Ah, they knew their time was short, so they acted cold, fearing you'd rely on them and grieve too much when they passed. What kind of parents don't love their child?",
+    "description": "Script: Q12.csb (#46/77) | Prev: 韩菱纱：我…… | Next: 韩菱纱：伯父，你说的、都是真的吗？！"
+  },
+  "D08838": {
+    "message": "Han Lingsha: Uncle, what you said... is it true?!",
+    "description": "Script: Q12.csb (#47/77) | Prev: 韩北旷：唉，他们啊，知道自己多半命不长久，所以才故意对你冷淡，就是怕你依赖惯了，万一双亲离世，会太伤心，这世上 | Next: 韩北旷：当然是真的！记得你还小的时候，你爹每天晚上非要在床边看你睡着了，他才肯睡，他就是有股傻劲，总觉得不多看"
+  },
+  "D08839": {
+    "message": "Han Beikuang: Of course it's true! When you were little, your father wouldn't sleep until he'd watched you fall asleep each night. He had this silly stubbornness, fearing if he didn't look a few more times or call your name, he'd miss his chance...",
+    "description": "Script: Q12.csb (#48/77) | Prev: 韩菱纱：伯父，你说的、都是真的吗？！ | Next: 韩菱纱：……真是个傻爹爹，还有娘，也好笨！"
+  },
+  "D08840": {
+    "message": "Han Lingsha: ... Such a silly father, and Mother too-so foolish!",
+    "description": "Script: Q12.csb (#49/77) | Prev: 韩北旷：当然是真的！记得你还小的时候，你爹每天晚上非要在床边看你睡着了，他才肯睡，他就是有股傻劲，总觉得不多看 | Next: 韩菱纱：人活一辈子，本来就够短暂了，他们还要在意这在意那，害我伤心了好多年……"
+  },
+  "D08841": {
+    "message": "Han Lingsha: A human life is already short enough. They still have to worry about this and that, making me sad for so many years...",
+    "description": "Script: Q12.csb (#50/77) | Prev: 韩菱纱：……真是个傻爹爹，还有娘，也好笨！ | Next: 韩北旷：……丫头……你真的长大了，看事情有自己的想法了……"
+  },
+  "D08842": {
+    "message": "Han Beikuang: ...Girl... you've really grown up, you have your own thoughts about things now...",
+    "description": "Script: Q12.csb (#51/77) | Prev: 韩菱纱：人活一辈子，本来就够短暂了，他们还要在意这在意那，害我伤心了好多年…… | Next: 韩北旷：……似乎、也结识了很好的朋友……旁边这两位都是吧？"
+  },
+  "D08843": {
+    "message": "Han Beikuang: ...It seems... you've also made good friends... these two beside you, they are your friends, right?",
+    "description": "Script: Q12.csb (#52/77) | Prev: 韩北旷：……丫头……你真的长大了，看事情有自己的想法了…… | Next: 云天河：对啊，我和菱纱是很要好的朋友，呵呵。"
+  },
+  "D08844": {
+    "message": "Yun Tianhe: Right, Lingsha and I are very good friends, hehe.",
+    "description": "Script: Q12.csb (#53/77) | Prev: 韩北旷：……似乎、也结识了很好的朋友……旁边这两位都是吧？ | Next: 慕容紫英：晚辈慕容紫英，刚才多有失礼了。"
+  },
+  "D08845": {
+    "message": "Murong Ziying: I, Murong Ziying, apologize for my rudeness earlier.",
+    "description": "Script: Q12.csb (#54/77) | Prev: 云天河：对啊，我和菱纱是很要好的朋友，呵呵。 | Next: 韩北旷：慕容？难道是大燕国的遗族？"
+  },
+  "D08846": {
+    "message": "Han Beikuang: Murong? Could you be descendants of the Great Yan Kingdom?",
+    "description": "Script: Q12.csb (#55/77) | Prev: 慕容紫英：晚辈慕容紫英，刚才多有失礼了。 | Next: 慕容紫英：……！前辈如何得知？"
+  },
+  "D08847": {
+    "message": "Murong Ziying: ...! How did you know, senior?",
+    "description": "Script: Q12.csb (#56/77) | Prev: 韩北旷：慕容？难道是大燕国的遗族？ | Next: 韩北旷：唉，我也是脑中灵光一闪而过，想到很久以前有一对夫妇，前去轮回井投胎……眉目间和你很有几分神似……而且慕"
+  },
+  "D08848": {
+    "message": "Han Beikuang: Ah, a flash of insight struck me. Long ago, a couple went to the Reincarnation Well to be reborn... their features bore a strong resemblance to yours. And the surname Murong is rare-once a great clan of the Yan kingdom...",
+    "description": "Script: Q12.csb (#57/77) | Prev: 慕容紫英：……！前辈如何得知？ | Next: 韩北旷：你爹……是不是叫慕容承？"
+  },
+  "D08849": {
+    "message": "Han Beikuang: Your father... is his name Murong Cheng?",
+    "description": "Script: Q12.csb (#58/77) | Prev: 韩北旷：唉，我也是脑中灵光一闪而过，想到很久以前有一对夫妇，前去轮回井投胎……眉目间和你很有几分神似……而且慕 | Next: 慕容紫英：……正是家父。"
+  },
+  "D08850": {
+    "message": "Murong Ziying: ... That is my father.",
+    "description": "Script: Q12.csb (#59/77) | Prev: 韩北旷：你爹……是不是叫慕容承？ | Next: 韩北旷：那就没错了。"
+  },
+  "D08851": {
+    "message": "Han Beikuang: Then it's correct.",
+    "description": "Script: Q12.csb (#60/77) | Prev: 慕容紫英：……正是家父。 | Next: 慕容紫英：…………原来……原来爹和娘都已经过世……这么久了……"
+  },
+  "D08852": {
+    "message": "Murong Ziying: ...... So... so Father and Mother have already passed away... It's been so long...",
+    "description": "Script: Q12.csb (#61/77) | Prev: 韩北旷：那就没错了。 | Next: 韩北旷：你也不用太过伤心，你爹和你娘神色平和，生前应该是过得很安泰。"
+  },
+  "D08853": {
+    "message": "Han Beikuang: You don't need to be too heartbroken. Your father and mother looked peaceful; they probably lived very content lives.",
+    "description": "Script: Q12.csb (#62/77) | Prev: 慕容紫英：…………原来……原来爹和娘都已经过世……这么久了…… | Next: 韩北旷：只是他们似乎有些遗憾，没能在死之前再见自己的小儿子一面，说是因为那孩子年幼时体弱，家里不但请来道士替他"
+  },
+  "D08854": {
+    "message": "Han Beikuang: But they seemed to have some regret, not being able to see their youngest son one last time before death. They said because the child was frail in youth, the family not only had a Taoist divine his fate and name him, but also sent him to an immortal mountain to cultivate, hoping he would live a long life.",
+    "description": "Script: Q12.csb (#63/77) | Prev: 韩北旷：你也不用太过伤心，你爹和你娘神色平和，生前应该是过得很安泰。 | Next: 慕容紫英：……爹、娘…………"
+  },
+  "D08855": {
+    "message": "Murong Ziying: ... Father, Mother...",
+    "description": "Script: Q12.csb (#64/77) | Prev: 韩北旷：只是他们似乎有些遗憾，没能在死之前再见自己的小儿子一面，说是因为那孩子年幼时体弱，家里不但请来道士替他 | Next: 韩菱纱：（紫英……）"
+  },
+  "D08856": {
+    "message": "Han Lingsha: (Ziying...)",
+    "description": "Script: Q12.csb (#65/77) | Prev: 慕容紫英：……爹、娘………… | Next: 韩北旷：鬼界有种说法，叫作生前种种隔世抛，与其一直挂念，不如在心里希望过世的亲人朋友，投胎以后能够一生顺遂……"
+  },
+  "D08857": {
+    "message": "Han Beikuang: In the ghost realm, there's a saying: 'Leave past lives behind in the cycle of rebirth'. Rather than clinging to memories, it's better to wish departed loved ones a smooth life after reincarnation...",
+    "description": "Script: Q12.csb (#66/77) | Prev: 韩菱纱：（紫英……） | Next: 慕容紫英：……多谢前辈指点，晚辈……晚辈都明白……"
+  },
+  "D08858": {
+    "message": "Murong Ziying: ... Thank you for your guidance, senior... I... I understand...",
+    "description": "Script: Q12.csb (#67/77) | Prev: 韩北旷：鬼界有种说法，叫作生前种种隔世抛，与其一直挂念，不如在心里希望过世的亲人朋友，投胎以后能够一生顺遂…… | Next: 韩菱纱：（哪有那么容易看透，紫英你又在逞强了……不然为什么要露出那种悲伤的神情……）"
+  },
+  "D08859": {
+    "message": "Han Lingsha: (It's not that easy to see through. Ziying, you're being stubborn again... otherwise why show that sorrowful expression...)",
+    "description": "Script: Q12.csb (#68/77) | Prev: 慕容紫英：……多谢前辈指点，晚辈……晚辈都明白…… | Next: 韩北旷：唉，是我该谢谢你们，一直照顾我家丫头。"
+  },
+  "D08860": {
+    "message": "Han Beikuang: Ah, it's I who should thank you, for always looking after my girl.",
+    "description": "Script: Q12.csb (#69/77) | Prev: 韩菱纱：（哪有那么容易看透，紫英你又在逞强了……不然为什么要露出那种悲伤的神情……） | Next: 韩菱纱：伯父，你说什么呢……旁边这个倒也罢了，后面的那个啊，可是我一直在照顾他呀！"
+  },
+  "D08861": {
+    "message": "Han Lingsha: Uncle, what are you saying... The one beside me is one thing, but the one behind, I've been taking care of him all along!",
+    "description": "Script: Q12.csb (#70/77) | Prev: 韩北旷：唉，是我该谢谢你们，一直照顾我家丫头。 | Next: 韩北旷：哈哈，不管怎样，伯父今天能见到你，觉得很高兴……"
+  },
+  "D08862": {
+    "message": "Han Beikuang: Haha, no matter what, I am very happy to see you today...",
+    "description": "Script: Q12.csb (#71/77) | Prev: 韩菱纱：伯父，你说什么呢……旁边这个倒也罢了，后面的那个啊，可是我一直在照顾他呀！ | Next: 韩菱纱：我也是……伯父，你先别走，再多和我说些话好不好？"
+  },
+  "D08863": {
+    "message": "Han Lingsha: Me too... Uncle, please don't leave yet, could you talk with me a little longer?",
+    "description": "Script: Q12.csb (#72/77) | Prev: 韩北旷：哈哈，不管怎样，伯父今天能见到你，觉得很高兴…… | Next: 韩北旷：……时候差不多，你们该回阳间了。"
+  },
+  "D08864": {
+    "message": "Han Beikuang: ...It's about time, you should return to the mortal world.",
+    "description": "Script: Q12.csb (#73/77) | Prev: 韩菱纱：我也是……伯父，你先别走，再多和我说些话好不好？ | Next: 韩菱纱：伯父，我会告诉族人，让他们别再去惊扰死者了……不过有机会的话，我还是要去找长生之法。"
+  },
+  "D08865": {
+    "message": "Han Lingsha: Uncle, I'll tell my clansmen not to disturb the deceased anymore... But if I get the chance, I still want to search for longevity art.",
+    "description": "Script: Q12.csb (#74/77) | Prev: 韩北旷：……时候差不多，你们该回阳间了。 | Next: 韩北旷：丫头，别总那样辛苦，多为自己想想吧。"
+  },
+  "D08866": {
+    "message": "Han Beikuang: Girl, don't always work so hard. Think more about yourself.",
+    "description": "Script: Q12.csb (#75/77) | Prev: 韩菱纱：伯父，我会告诉族人，让他们别再去惊扰死者了……不过有机会的话，我还是要去找长生之法。 | Next: 韩北旷：你出落得这么漂亮，记得找个好相公嫁了！我看你身后两个都不错啊！哈哈！"
+  },
+  "D08867": {
+    "message": "Han Beikuang: You've grown so beautiful; remember to find a good husband to marry! I think the two behind you are quite good! Haha!",
+    "description": "Script: Q12.csb (#76/77) | Prev: 韩北旷：丫头，别总那样辛苦，多为自己想想吧。 | Next: 韩菱纱：伯父！"
+  },
+  "D08868": {
+    "message": "Han Lingsha: Uncle!",
+    "description": "Script: Q12.csb (#77/77) | Prev: 韩北旷：你出落得这么漂亮，记得找个好相公嫁了！我看你身后两个都不错啊！哈哈！"
+  }
+}

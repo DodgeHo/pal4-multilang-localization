@@ -1,0 +1,8313 @@
+[
+  {
+    "key": "UI_0018",
+    "first_id": "0018",
+    "text": "上一页",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      77,
+      49,
+      228,
+      64
+    ],
+    "areas": [
+      [
+        77,
+        49,
+        228,
+        64
+      ]
+    ],
+    "windows": [
+      "PictureViewWindow"
+    ],
+    "layouts": [
+      "layouts/PictureViewWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0018",
+        "state": "常态",
+        "resource_key": "biaoti0|galleryHD_shangyiye1",
+        "ref": "02 中文参考/0018.png",
+        "box": [
+          469,
+          2778,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0019",
+        "state": "高亮",
+        "resource_key": "biaoti0|galleryHD_shangyiye2",
+        "ref": "02 中文参考/0019.png",
+        "box": [
+          3194,
+          2022,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0020",
+        "state": "按下",
+        "resource_key": "biaoti0|galleryHD_shangyiye3",
+        "ref": "02 中文参考/0020.png",
+        "box": [
+          3194,
+          2188,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0021",
+        "state": "禁用",
+        "resource_key": "biaoti0|galleryHD_shangyiyeno",
+        "ref": "02 中文参考/0021.png",
+        "box": [
+          2662,
+          2246,
+          382,
+          162
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0022",
+    "first_id": "0022",
+    "text": "下一页",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      77,
+      49,
+      228,
+      64
+    ],
+    "areas": [
+      [
+        77,
+        49,
+        228,
+        64
+      ]
+    ],
+    "windows": [
+      "PictureViewWindow"
+    ],
+    "layouts": [
+      "layouts/PictureViewWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0022",
+        "state": "常态",
+        "resource_key": "biaoti0|galleryHD_xiayiye1",
+        "ref": "02 中文参考/0022.png",
+        "box": [
+          3048,
+          2354,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0023",
+        "state": "高亮",
+        "resource_key": "biaoti0|galleryHD_xiayiye2",
+        "ref": "02 中文参考/0023.png",
+        "box": [
+          2662,
+          2412,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0024",
+        "state": "按下",
+        "resource_key": "biaoti0|galleryHD_xiayiye3",
+        "ref": "02 中文参考/0024.png",
+        "box": [
+          2130,
+          2466,
+          382,
+          162
+        ]
+      },
+      {
+        "id": "0025",
+        "state": "禁用",
+        "resource_key": "biaoti0|galleryHD_xiayiyeno",
+        "ref": "02 中文参考/0025.png",
+        "box": [
+          2130,
+          2632,
+          382,
+          162
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0026",
+    "first_id": "0026",
+    "text": "丹青绘卷",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0026",
+        "state": "常态",
+        "resource_key": "biaoti20|danqinhuijuan1",
+        "ref": "02 中文参考/0026.png",
+        "box": [
+          1598,
+          2262,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0027",
+        "state": "高亮",
+        "resource_key": "biaoti20|danqinhuijuan2",
+        "ref": "02 中文参考/0027.png",
+        "box": [
+          1066,
+          2262,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0028",
+        "state": "按下",
+        "resource_key": "biaoti20|danqinhuijuan3",
+        "ref": "02 中文参考/0028.png",
+        "box": [
+          2130,
+          2295,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0026",
+      "resource_key": "biaoti20|danqinhuijuan1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        132,
+        608,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0029",
+    "first_id": "0029",
+    "text": "旧的回忆",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0029",
+        "state": "常态",
+        "resource_key": "biaoti20|jiudehuiyi1",
+        "ref": "02 中文参考/0029.png",
+        "box": [
+          2,
+          1982,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0030",
+        "state": "高亮",
+        "resource_key": "biaoti20|jiudehuiyi2",
+        "ref": "02 中文参考/0030.png",
+        "box": [
+          534,
+          2038,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0031",
+        "state": "按下",
+        "resource_key": "biaoti20|jiudehuiyi3",
+        "ref": "02 中文参考/0031.png",
+        "box": [
+          1066,
+          2038,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0029",
+      "resource_key": "biaoti20|jiudehuiyi1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        892,
+        516,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0032",
+    "first_id": "0032",
+    "text": "离开游戏",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0032",
+        "state": "常态",
+        "resource_key": "biaoti20|likaiyouxi1",
+        "ref": "02 中文参考/0032.png",
+        "box": [
+          1598,
+          1814,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0033",
+        "state": "高亮",
+        "resource_key": "biaoti20|likaiyouxi2",
+        "ref": "02 中文参考/0033.png",
+        "box": [
+          1598,
+          2038,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0034",
+        "state": "按下",
+        "resource_key": "biaoti20|likaiyouxi3",
+        "ref": "02 中文参考/0034.png",
+        "box": [
+          2662,
+          1847,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0032",
+      "resource_key": "biaoti20|likaiyouxi1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        496,
+        498,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0035",
+    "first_id": "0035",
+    "text": "前尘忆梦",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0035",
+        "state": "常态",
+        "resource_key": "biaoti20|qianchengyimeng1",
+        "ref": "02 中文参考/0035.png",
+        "box": [
+          1109,
+          1366,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0036",
+        "state": "高亮",
+        "resource_key": "biaoti20|qianchengyimeng2",
+        "ref": "02 中文参考/0036.png",
+        "box": [
+          1641,
+          1366,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0037",
+        "state": "按下",
+        "resource_key": "biaoti20|qianchengyimeng3",
+        "ref": "02 中文参考/0037.png",
+        "box": [
+          2662,
+          2071,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0035",
+      "resource_key": "biaoti20|qianchengyimeng1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        627,
+        287,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0038",
+    "first_id": "0038",
+    "text": "仙剑探密",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0038",
+        "state": "常态",
+        "resource_key": "biaoti20|xianjiantanmi1",
+        "ref": "02 中文参考/0038.png",
+        "box": [
+          1066,
+          1590,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0039",
+        "state": "高亮",
+        "resource_key": "biaoti20|xianjiantanmi2",
+        "ref": "02 中文参考/0039.png",
+        "box": [
+          2130,
+          1847,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0040",
+        "state": "按下",
+        "resource_key": "biaoti20|xianjiantanmi3",
+        "ref": "02 中文参考/0040.png",
+        "box": [
+          1598,
+          1590,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0038",
+      "resource_key": "biaoti20|xianjiantanmi1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        628,
+        443,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0041",
+    "first_id": "0041",
+    "text": "仙剑问答",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0041",
+        "state": "常态",
+        "resource_key": "biaoti20|xianjianwenda1",
+        "ref": "02 中文参考/0041.png",
+        "box": [
+          2,
+          2206,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0042",
+        "state": "高亮",
+        "resource_key": "biaoti20|xianjianwenda2",
+        "ref": "02 中文参考/0042.png",
+        "box": [
+          534,
+          2262,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0043",
+        "state": "按下",
+        "resource_key": "biaoti20|xianjianwenda3",
+        "ref": "02 中文参考/0043.png",
+        "box": [
+          2130,
+          2071,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0041",
+      "resource_key": "biaoti20|xianjianwenda1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        660,
+        571,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0044",
+    "first_id": "0044",
+    "text": "新的开始",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0044",
+        "state": "常态",
+        "resource_key": "biaoti20|xindekaishi1",
+        "ref": "02 中文参考/0044.png",
+        "box": [
+          2,
+          1758,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0045",
+        "state": "高亮",
+        "resource_key": "biaoti20|xindekaishi2",
+        "ref": "02 中文参考/0045.png",
+        "box": [
+          534,
+          1814,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0046",
+        "state": "按下",
+        "resource_key": "biaoti20|xindekaishi3",
+        "ref": "02 中文参考/0046.png",
+        "box": [
+          1066,
+          1814,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0044",
+      "resource_key": "biaoti20|xindekaishi1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        892,
+        461,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0047",
+    "first_id": "0047",
+    "text": "游戏讯息",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      70,
+      57,
+      389,
+      99
+    ],
+    "areas": [
+      [
+        70,
+        57,
+        389,
+        99
+      ]
+    ],
+    "windows": [
+      "MainWindow"
+    ],
+    "layouts": [
+      "layouts/MainWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0047",
+        "state": "常态",
+        "resource_key": "biaoti20|youxixunxi1",
+        "ref": "02 中文参考/0047.png",
+        "box": [
+          534,
+          1590,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0048",
+        "state": "高亮",
+        "resource_key": "biaoti20|youxixunxi2",
+        "ref": "02 中文参考/0048.png",
+        "box": [
+          577,
+          1366,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0049",
+        "state": "按下",
+        "resource_key": "biaoti20|youxixunxi3",
+        "ref": "02 中文参考/0049.png",
+        "box": [
+          2,
+          1534,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0047",
+      "resource_key": "biaoti20|youxixunxi1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        496,
+        443,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0054",
+    "first_id": "0054",
+    "text": "古剑秘藏",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      81,
+      64,
+      375,
+      95
+    ],
+    "areas": [
+      [
+        81,
+        64,
+        375,
+        95
+      ]
+    ],
+    "windows": [
+      "IntroductionWindow"
+    ],
+    "layouts": [
+      "layouts/IntroductionWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0054",
+        "state": "常态",
+        "resource_key": "biaoti0|gujianmicang1",
+        "ref": "02 中文参考/0054.png",
+        "box": [
+          1066,
+          2022,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0055",
+        "state": "高亮",
+        "resource_key": "biaoti0|gujianmicang2",
+        "ref": "02 中文参考/0055.png",
+        "box": [
+          1066,
+          2246,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0056",
+        "state": "按下",
+        "resource_key": "biaoti0|gujianmicang3",
+        "ref": "02 中文参考/0056.png",
+        "box": [
+          1066,
+          2470,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0054",
+      "resource_key": "biaoti0|gujianmicang1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        766,
+        744,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0058",
+    "first_id": "0058",
+    "text": "相关网站",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      81,
+      64,
+      375,
+      95
+    ],
+    "areas": [
+      [
+        81,
+        64,
+        375,
+        95
+      ]
+    ],
+    "windows": [
+      "CastWindow"
+    ],
+    "layouts": [
+      "layouts/CastWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0058",
+        "state": "常态",
+        "resource_key": "biaoti0|xiangguangwangzhan1",
+        "ref": "02 中文参考/0058.png",
+        "box": [
+          1598,
+          2246,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0059",
+        "state": "高亮",
+        "resource_key": "biaoti0|xiangguangwangzhan2",
+        "ref": "02 中文参考/0059.png",
+        "box": [
+          2130,
+          2242,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0060",
+        "state": "按下",
+        "resource_key": "biaoti0|xiangguangwangzhan3",
+        "ref": "02 中文参考/0060.png",
+        "box": [
+          2662,
+          2022,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0058",
+      "resource_key": "biaoti0|xiangguangwangzhan1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        660,
+        898,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0061",
+    "first_id": "0061",
+    "text": "仙剑故事",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      81,
+      64,
+      375,
+      95
+    ],
+    "areas": [
+      [
+        81,
+        64,
+        375,
+        95
+      ]
+    ],
+    "windows": [
+      "IntroductionWindow",
+      "PalTestWindow"
+    ],
+    "layouts": [
+      "layouts/IntroductionWindow.xml",
+      "layouts/PalTestWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0061",
+        "state": "常态",
+        "resource_key": "biaoti0|xianjiangushi1",
+        "ref": "02 中文参考/0061.png",
+        "box": [
+          1066,
+          2694,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0062",
+        "state": "高亮",
+        "resource_key": "biaoti0|xianjiangushi2",
+        "ref": "02 中文参考/0062.png",
+        "box": [
+          1598,
+          2470,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0063",
+        "state": "按下",
+        "resource_key": "biaoti0|xianjiangushi3",
+        "ref": "02 中文参考/0063.png",
+        "box": [
+          2985,
+          1798,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0061",
+      "resource_key": "biaoti0|xianjiangushi1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        0,
+        879,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0064",
+    "first_id": "0064",
+    "text": "仙剑历史",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      81,
+      64,
+      375,
+      95
+    ],
+    "areas": [
+      [
+        81,
+        64,
+        375,
+        95
+      ]
+    ],
+    "windows": [
+      "IntroductionWindow",
+      "PalTestWindow"
+    ],
+    "layouts": [
+      "layouts/IntroductionWindow.xml",
+      "layouts/PalTestWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0064",
+        "state": "常态",
+        "resource_key": "biaoti0|xianjianlishi1",
+        "ref": "02 中文参考/0064.png",
+        "box": [
+          1598,
+          2694,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0065",
+        "state": "高亮",
+        "resource_key": "biaoti0|xianjianlishi2",
+        "ref": "02 中文参考/0065.png",
+        "box": [
+          1598,
+          2022,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0066",
+        "state": "按下",
+        "resource_key": "biaoti0|xianjianlishi3",
+        "ref": "02 中文参考/0066.png",
+        "box": [
+          2130,
+          2018,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0064",
+      "resource_key": "biaoti0|xianjianlishi1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        0,
+        934,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0067",
+    "first_id": "0067",
+    "text": "仙剑世界",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      81,
+      64,
+      375,
+      95
+    ],
+    "areas": [
+      [
+        81,
+        64,
+        375,
+        95
+      ]
+    ],
+    "windows": [
+      "IntroductionWindow",
+      "PalTestWindow"
+    ],
+    "layouts": [
+      "layouts/IntroductionWindow.xml",
+      "layouts/PalTestWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0067",
+        "state": "常态",
+        "resource_key": "biaoti0|xianjianshijie1",
+        "ref": "02 中文参考/0067.png",
+        "box": [
+          2,
+          2106,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0068",
+        "state": "高亮",
+        "resource_key": "biaoti0|xianjianshijie2",
+        "ref": "02 中文参考/0068.png",
+        "box": [
+          2,
+          2330,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0069",
+        "state": "按下",
+        "resource_key": "biaoti0|xianjianshijie3",
+        "ref": "02 中文参考/0069.png",
+        "box": [
+          2,
+          2554,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0067",
+      "resource_key": "biaoti0|xianjianshijie1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        788,
+        579,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0073",
+    "first_id": "0073",
+    "text": "制作人员",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti0.png",
+    "rect": [
+      112,
+      64,
+      340,
+      95
+    ],
+    "areas": [
+      [
+        112,
+        64,
+        340,
+        95
+      ]
+    ],
+    "windows": [
+      "CastWindow"
+    ],
+    "layouts": [
+      "layouts/CastWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0073",
+        "state": "常态",
+        "resource_key": "biaoti0|zhizuorenyuan1",
+        "ref": "02 中文参考/0073.png",
+        "box": [
+          534,
+          2106,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0074",
+        "state": "高亮",
+        "resource_key": "biaoti0|zhizuorenyuan2",
+        "ref": "02 中文参考/0074.png",
+        "box": [
+          534,
+          2330,
+          528,
+          220
+        ]
+      },
+      {
+        "id": "0075",
+        "state": "按下",
+        "resource_key": "biaoti0|zhizuorenyuan3",
+        "ref": "02 中文参考/0075.png",
+        "box": [
+          534,
+          2554,
+          528,
+          220
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0073",
+      "resource_key": "biaoti0|zhizuorenyuan1",
+      "en_rel_png": "ui/imagesets/biaoti0.png",
+      "crop_box": [
+        706,
+        689,
+        132,
+        55
+      ]
+    }
+  },
+  {
+    "key": "UI_0082",
+    "first_id": "0082",
+    "text": "上一页",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      21,
+      13,
+      64,
+      19
+    ],
+    "areas": [
+      [
+        21,
+        13,
+        64,
+        19
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0082",
+        "state": "常态",
+        "resource_key": "biaoti20|shangyiye1",
+        "ref": "02 中文参考/0082.png",
+        "box": [
+          3206,
+          100,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0083",
+        "state": "高亮",
+        "resource_key": "biaoti20|shangyiye2",
+        "ref": "02 中文参考/0083.png",
+        "box": [
+          3206,
+          2,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0084",
+        "state": "按下",
+        "resource_key": "biaoti20|shangyiye3",
+        "ref": "02 中文参考/0084.png",
+        "box": [
+          3206,
+          51,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0085",
+        "state": "禁用",
+        "resource_key": "biaoti20|shangyiyeno",
+        "ref": "02 中文参考/0085.png",
+        "box": [
+          3206,
+          247,
+          106,
+          45
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0082",
+      "resource_key": "biaoti20|shangyiye1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        916,
+        377,
+        106,
+        45
+      ]
+    }
+  },
+  {
+    "key": "UI_0086",
+    "first_id": "0086",
+    "text": "下一页",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      21,
+      13,
+      64,
+      19
+    ],
+    "areas": [
+      [
+        21,
+        13,
+        64,
+        19
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0086",
+        "state": "常态",
+        "resource_key": "biaoti20|xiayiye1",
+        "ref": "02 中文参考/0086.png",
+        "box": [
+          3206,
+          198,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0087",
+        "state": "高亮",
+        "resource_key": "biaoti20|xiayiye2",
+        "ref": "02 中文参考/0087.png",
+        "box": [
+          492,
+          458,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0088",
+        "state": "按下",
+        "resource_key": "biaoti20|xiayiye3",
+        "ref": "02 中文参考/0088.png",
+        "box": [
+          3206,
+          149,
+          106,
+          45
+        ]
+      },
+      {
+        "id": "0089",
+        "state": "禁用",
+        "resource_key": "biaoti20|xiayiyeno",
+        "ref": "02 中文参考/0089.png",
+        "box": [
+          3206,
+          296,
+          106,
+          45
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0086",
+      "resource_key": "biaoti20|xiayiye1",
+      "en_rel_png": "ui/imagesets/biaoti20.png",
+      "crop_box": [
+        502,
+        608,
+        106,
+        45
+      ]
+    }
+  },
+  {
+    "key": "UI_0102",
+    "first_id": "0102",
+    "text": "确定",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      121,
+      21,
+      166,
+      49
+    ],
+    "areas": [
+      [
+        121,
+        21,
+        166,
+        49
+      ]
+    ],
+    "windows": [
+      "PalTestWindow",
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/PalTestWindow.xml",
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0102",
+        "state": "常态",
+        "resource_key": "biaoti20|quizHD_anniu1",
+        "ref": "02 中文参考/0102.png",
+        "box": [
+          414,
+          2486,
+          408,
+          89
+        ]
+      },
+      {
+        "id": "0103",
+        "state": "高亮",
+        "resource_key": "biaoti20|quizHD_anniu2",
+        "ref": "02 中文参考/0103.png",
+        "box": [
+          2,
+          2430,
+          408,
+          89
+        ]
+      },
+      {
+        "id": "0104",
+        "state": "按下",
+        "resource_key": "biaoti20|quizHD_anniu3",
+        "ref": "02 中文参考/0104.png",
+        "box": [
+          826,
+          2486,
+          408,
+          89
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0105",
+    "first_id": "0105",
+    "text": "确定",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti20.png",
+    "rect": [
+      121,
+      21,
+      166,
+      49
+    ],
+    "areas": [
+      [
+        121,
+        21,
+        166,
+        49
+      ]
+    ],
+    "windows": [
+      "TutorialWindow",
+      "xinshoujiaoxue"
+    ],
+    "layouts": [
+      "layouts/TutorialWindow.xml",
+      "layouts/xinshoujiaoxue.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0105",
+        "state": "常态",
+        "resource_key": "biaoti20|quizHD_anniunew1",
+        "ref": "02 中文参考/0105.png",
+        "box": [
+          1650,
+          2486,
+          408,
+          89
+        ]
+      },
+      {
+        "id": "0106",
+        "state": "高亮",
+        "resource_key": "biaoti20|quizHD_anniunew2",
+        "ref": "02 中文参考/0106.png",
+        "box": [
+          1238,
+          2486,
+          408,
+          89
+        ]
+      },
+      {
+        "id": "0107",
+        "state": "按下",
+        "resource_key": "biaoti20|quizHD_anniunew3",
+        "ref": "02 中文参考/0107.png",
+        "box": [
+          2062,
+          2519,
+          408,
+          89
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0147",
+    "first_id": "0147",
+    "text": "取消",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      30,
+      22,
+      181,
+      60
+    ],
+    "areas": [
+      [
+        30,
+        22,
+        181,
+        60
+      ]
+    ],
+    "windows": [
+      "CommonDialog",
+      "CommonDialog2"
+    ],
+    "layouts": [
+      "layouts/CommonDialog.xml",
+      "layouts/CommonDialog2.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0147",
+        "state": "常态",
+        "resource_key": "duihuakuang0|cha",
+        "ref": "02 中文参考/0147.png",
+        "box": [
+          0,
+          1740,
+          240,
+          104
+        ]
+      },
+      {
+        "id": "0148",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|cha1",
+        "ref": "02 中文参考/0148.png",
+        "box": [
+          960,
+          1740,
+          240,
+          104
+        ]
+      },
+      {
+        "id": "0149",
+        "state": "按下",
+        "resource_key": "duihuakuang0|cha2",
+        "ref": "02 中文参考/0149.png",
+        "box": [
+          3844,
+          1700,
+          240,
+          104
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0147",
+      "resource_key": "duihuakuang0|cha",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        0,
+        435,
+        60,
+        26
+      ]
+    }
+  },
+  {
+    "key": "UI_0153",
+    "first_id": "0153",
+    "text": "储存游戏",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0153",
+        "state": "资源 0",
+        "resource_key": "duihuakuang0|cucunyouxi0",
+        "ref": "02 中文参考/0153.png",
+        "box": [
+          704,
+          972,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0153",
+      "resource_key": "duihuakuang0|cucunyouxi0",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        176,
+        243,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0154",
+    "first_id": "0154",
+    "text": "储存游戏",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0154",
+        "state": "资源 1",
+        "resource_key": "duihuakuang0|cucunyouxi1",
+        "ref": "02 中文参考/0154.png",
+        "box": [
+          496,
+          972,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0155",
+        "state": "资源 2",
+        "resource_key": "duihuakuang0|cucunyouxi2",
+        "ref": "02 中文参考/0155.png",
+        "box": [
+          2284,
+          1028,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0156",
+        "state": "资源 3",
+        "resource_key": "duihuakuang0|cucunyouxi3",
+        "ref": "02 中文参考/0156.png",
+        "box": [
+          2492,
+          1028,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0157",
+        "state": "资源 4",
+        "resource_key": "duihuakuang0|cucunyouxi4",
+        "ref": "02 中文参考/0157.png",
+        "box": [
+          2700,
+          1028,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0154",
+      "resource_key": "duihuakuang0|cucunyouxi1",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        124,
+        243,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0161",
+    "first_id": "0161",
+    "text": "读取游戏",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0161",
+        "state": "资源 0",
+        "resource_key": "duihuakuang0|duqujindu0",
+        "ref": "02 中文参考/0161.png",
+        "box": [
+          1748,
+          908,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0161",
+      "resource_key": "duihuakuang0|duqujindu0",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        437,
+        227,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0162",
+    "first_id": "0162",
+    "text": "读取游戏",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0162",
+        "state": "资源 1",
+        "resource_key": "duihuakuang0|duqujindu1",
+        "ref": "02 中文参考/0162.png",
+        "box": [
+          3804,
+          808,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0163",
+        "state": "资源 2",
+        "resource_key": "duihuakuang0|duqujindu2",
+        "ref": "02 中文参考/0163.png",
+        "box": [
+          2908,
+          1028,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0164",
+        "state": "资源 3",
+        "resource_key": "duihuakuang0|duqujindu3",
+        "ref": "02 中文参考/0164.png",
+        "box": [
+          3116,
+          1028,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0162",
+      "resource_key": "duihuakuang0|duqujindu1",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        951,
+        202,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0165",
+    "first_id": "0165",
+    "text": "确定",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      30,
+      22,
+      181,
+      60
+    ],
+    "areas": [
+      [
+        30,
+        22,
+        181,
+        60
+      ]
+    ],
+    "windows": [
+      "CommonDialog",
+      "CommonDialog2"
+    ],
+    "layouts": [
+      "layouts/CommonDialog.xml",
+      "layouts/CommonDialog2.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0165",
+        "state": "常态",
+        "resource_key": "duihuakuang0|gou",
+        "ref": "02 中文参考/0165.png",
+        "box": [
+          720,
+          1740,
+          240,
+          104
+        ]
+      },
+      {
+        "id": "0166",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|gou1",
+        "ref": "02 中文参考/0166.png",
+        "box": [
+          480,
+          1740,
+          240,
+          104
+        ]
+      },
+      {
+        "id": "0167",
+        "state": "按下",
+        "resource_key": "duihuakuang0|gou2",
+        "ref": "02 中文参考/0167.png",
+        "box": [
+          240,
+          1740,
+          240,
+          104
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0165",
+      "resource_key": "duihuakuang0|gou",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        180,
+        435,
+        60,
+        26
+      ]
+    }
+  },
+  {
+    "key": "UI_0168",
+    "first_id": "0168",
+    "text": "关",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0168",
+        "state": "常态",
+        "resource_key": "duihuakuang0|guang",
+        "ref": "02 中文参考/0168.png",
+        "box": [
+          1512,
+          1244,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0169",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|guang2",
+        "ref": "02 中文参考/0169.png",
+        "box": [
+          316,
+          1272,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0170",
+        "state": "按下",
+        "resource_key": "duihuakuang0|guang3",
+        "ref": "02 中文参考/0170.png",
+        "box": [
+          0,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0171",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|guang4",
+        "ref": "02 中文参考/0171.png",
+        "box": [
+          3716,
+          1572,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0168",
+      "resource_key": "duihuakuang0|guang",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        378,
+        311,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_0172",
+    "first_id": "0172",
+    "text": "近",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0172",
+        "state": "常态",
+        "resource_key": "duihuakuang0|jing",
+        "ref": "02 中文参考/0172.png",
+        "box": [
+          632,
+          1368,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0173",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|jing2",
+        "ref": "02 中文参考/0173.png",
+        "box": [
+          948,
+          1368,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0174",
+        "state": "按下",
+        "resource_key": "duihuakuang0|jing3",
+        "ref": "02 中文参考/0174.png",
+        "box": [
+          1560,
+          1116,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0175",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|jing4",
+        "ref": "02 中文参考/0175.png",
+        "box": [
+          2768,
+          1492,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0172",
+      "resource_key": "duihuakuang0|jing",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        158,
+        342,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_0176",
+    "first_id": "0176",
+    "text": "开",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0176",
+        "state": "常态",
+        "resource_key": "duihuakuang0|kai",
+        "ref": "02 中文参考/0176.png",
+        "box": [
+          2284,
+          1328,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0177",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|kai2",
+        "ref": "02 中文参考/0177.png",
+        "box": [
+          1196,
+          1240,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0178",
+        "state": "按下",
+        "resource_key": "duihuakuang0|kai3",
+        "ref": "02 中文参考/0178.png",
+        "box": [
+          316,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0179",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|kai4",
+        "ref": "02 中文参考/0179.png",
+        "box": [
+          3084,
+          1572,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0176",
+      "resource_key": "duihuakuang0|kai",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        571,
+        332,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_0180",
+    "first_id": "0180",
+    "text": "离开游戏",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      41,
+      43,
+      134,
+      130
+    ],
+    "areas": [
+      [
+        41,
+        43,
+        134,
+        130
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0180",
+        "state": "资源 1",
+        "resource_key": "duihuakuang0|likaiyouxi1",
+        "ref": "02 中文参考/0180.png",
+        "box": [
+          1252,
+          700,
+          216,
+          216
+        ]
+      },
+      {
+        "id": "0181",
+        "state": "资源 2",
+        "resource_key": "duihuakuang0|likaiyouxi2",
+        "ref": "02 中文参考/0181.png",
+        "box": [
+          3564,
+          808,
+          216,
+          216
+        ]
+      },
+      {
+        "id": "0182",
+        "state": "资源 3",
+        "resource_key": "duihuakuang0|likaiyouxi3",
+        "ref": "02 中文参考/0182.png",
+        "box": [
+          1492,
+          700,
+          216,
+          216
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0180",
+      "resource_key": "duihuakuang0|likaiyouxi1",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        313,
+        175,
+        60,
+        60
+      ]
+    }
+  },
+  {
+    "key": "UI_0184",
+    "first_id": "0184",
+    "text": "系统设定",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0184",
+        "state": "资源 0",
+        "resource_key": "duihuakuang0|xitongsheding0",
+        "ref": "02 中文参考/0184.png",
+        "box": [
+          1732,
+          700,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0184",
+      "resource_key": "duihuakuang0|xitongsheding0",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        433,
+        175,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0185",
+    "first_id": "0185",
+    "text": "系统设定",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      36,
+      37,
+      116,
+      112
+    ],
+    "areas": [
+      [
+        36,
+        37,
+        116,
+        112
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0185",
+        "state": "资源 1",
+        "resource_key": "duihuakuang0|xitongsheding1",
+        "ref": "02 中文参考/0185.png",
+        "box": [
+          912,
+          972,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0186",
+        "state": "资源 2",
+        "resource_key": "duihuakuang0|xitongsheding2",
+        "ref": "02 中文参考/0186.png",
+        "box": [
+          3324,
+          1028,
+          187,
+          187
+        ]
+      },
+      {
+        "id": "0187",
+        "state": "资源 3",
+        "resource_key": "duihuakuang0|xitongsheding3",
+        "ref": "02 中文参考/0187.png",
+        "box": [
+          3804,
+          1016,
+          187,
+          187
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0185",
+      "resource_key": "duihuakuang0|xitongsheding1",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        228,
+        243,
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "key": "UI_0188",
+    "first_id": "0188",
+    "text": "询问",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0188",
+        "state": "常态",
+        "resource_key": "duihuakuang0|xunwen",
+        "ref": "02 中文参考/0188.png",
+        "box": [
+          2212,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0189",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|xunwen2",
+        "ref": "02 中文参考/0189.png",
+        "box": [
+          1580,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0190",
+        "state": "按下",
+        "resource_key": "duihuakuang0|xunwen3",
+        "ref": "02 中文参考/0190.png",
+        "box": [
+          3672,
+          1316,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0191",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|xunwen4",
+        "ref": "02 中文参考/0191.png",
+        "box": [
+          3548,
+          1444,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0188",
+      "resource_key": "duihuakuang0|xunwen",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        553,
+        403,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_0192",
+    "first_id": "0192",
+    "text": "远",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0192",
+        "state": "常态",
+        "resource_key": "duihuakuang0|yuan",
+        "ref": "02 中文参考/0192.png",
+        "box": [
+          3160,
+          1700,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0193",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|yuan2",
+        "ref": "02 中文参考/0193.png",
+        "box": [
+          0,
+          1272,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0194",
+        "state": "按下",
+        "resource_key": "duihuakuang0|yuan3",
+        "ref": "02 中文参考/0194.png",
+        "box": [
+          2844,
+          1700,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "0195",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|yuan4",
+        "ref": "02 中文参考/0195.png",
+        "box": [
+          3356,
+          1316,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0192",
+      "resource_key": "duihuakuang0|yuan",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        790,
+        425,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_0299",
+    "first_id": "0299",
+    "text": "北",
+    "group": "地图",
+    "atlas": "imagesets/biaoti30.png",
+    "rect": [
+      23,
+      0,
+      39,
+      26
+    ],
+    "areas": [
+      [
+        23,
+        0,
+        39,
+        26
+      ]
+    ],
+    "windows": [
+      "minimap"
+    ],
+    "layouts": [
+      "layouts/minimap.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0299",
+        "state": "资源 1",
+        "resource_key": "biaoti30|storyHD_dituanniu1",
+        "ref": "02 中文参考/0299.png",
+        "box": [
+          48,
+          924,
+          85,
+          97
+        ]
+      },
+      {
+        "id": "0300",
+        "state": "资源 2",
+        "resource_key": "biaoti30|storyHD_dituanniu2",
+        "ref": "02 中文参考/0300.png",
+        "box": [
+          142,
+          924,
+          85,
+          97
+        ]
+      },
+      {
+        "id": "0301",
+        "state": "资源 3",
+        "resource_key": "biaoti30|storyHD_dituanniu3",
+        "ref": "02 中文参考/0301.png",
+        "box": [
+          236,
+          924,
+          85,
+          97
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0302",
+    "first_id": "0302",
+    "text": "北",
+    "group": "地图",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      48,
+      0,
+      37,
+      28
+    ],
+    "areas": [
+      [
+        48,
+        0,
+        37,
+        28
+      ]
+    ],
+    "windows": [
+      "minimap"
+    ],
+    "layouts": [
+      "layouts/minimap.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0302",
+        "state": "底框",
+        "resource_key": "maimai0|aitherMinimapPlaque",
+        "ref": "02 中文参考/0302.png",
+        "box": [
+          2986,
+          678,
+          458,
+          118
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_0307",
+    "first_id": "0307",
+    "text": "北",
+    "group": "地图",
+    "atlas": "imagesets/zhujiemian0.png",
+    "rect": [
+      42,
+      0,
+      37,
+      28
+    ],
+    "areas": [
+      [
+        42,
+        0,
+        37,
+        28
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0307",
+        "state": "底框",
+        "resource_key": "zhujiemian0|dikuang",
+        "ref": "02 中文参考/0307.png",
+        "box": [
+          1247,
+          749,
+          412,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "missing_en_png:ui/imagesets/zhujiemian0.png"
+    }
+  },
+  {
+    "key": "UI_0308",
+    "first_id": "0308",
+    "text": "北",
+    "group": "地图",
+    "atlas": "imagesets/zhujiemian0.png",
+    "rect": [
+      23,
+      0,
+      39,
+      26
+    ],
+    "areas": [
+      [
+        23,
+        0,
+        39,
+        26
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0308",
+        "state": "资源 1",
+        "resource_key": "zhujiemian0|dituanniu1",
+        "ref": "02 中文参考/0308.png",
+        "box": [
+          2344,
+          601,
+          85,
+          97
+        ]
+      },
+      {
+        "id": "0309",
+        "state": "资源 2",
+        "resource_key": "zhujiemian0|dituanniu2",
+        "ref": "02 中文参考/0309.png",
+        "box": [
+          2211,
+          2017,
+          85,
+          97
+        ]
+      },
+      {
+        "id": "0310",
+        "state": "资源 3",
+        "resource_key": "zhujiemian0|dituanniu3",
+        "ref": "02 中文参考/0310.png",
+        "box": [
+          2344,
+          500,
+          85,
+          97
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "missing_en_png:ui/imagesets/zhujiemian0.png"
+    }
+  },
+  {
+    "key": "UI_0749",
+    "first_id": "0749",
+    "text": "确定",
+    "group": "按钮",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      90,
+      16,
+      123,
+      36
+    ],
+    "areas": [
+      [
+        90,
+        16,
+        123,
+        36
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0749",
+        "state": "常态",
+        "resource_key": "maimai0|anniu1",
+        "ref": "02 中文参考/0749.png",
+        "box": [
+          2986,
+          940,
+          302,
+          66
+        ]
+      },
+      {
+        "id": "0750",
+        "state": "高亮",
+        "resource_key": "maimai0|anniu2",
+        "ref": "02 中文参考/0750.png",
+        "box": [
+          1798,
+          922,
+          302,
+          66
+        ]
+      },
+      {
+        "id": "0751",
+        "state": "按下",
+        "resource_key": "maimai0|anniu3",
+        "ref": "02 中文参考/0751.png",
+        "box": [
+          1492,
+          922,
+          302,
+          66
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0749",
+      "resource_key": "maimai0|anniu1",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        302,
+        799,
+        151,
+        33
+      ]
+    }
+  },
+  {
+    "key": "UI_0752",
+    "first_id": "0752",
+    "text": "取消",
+    "group": "按钮",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      90,
+      16,
+      122,
+      35
+    ],
+    "areas": [
+      [
+        90,
+        16,
+        122,
+        35
+      ]
+    ],
+    "windows": [
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0752",
+        "state": "常态",
+        "resource_key": "maimai0|anniu21",
+        "ref": "02 中文参考/0752.png",
+        "box": [
+          2422,
+          502,
+          302,
+          66
+        ]
+      },
+      {
+        "id": "0753",
+        "state": "按下",
+        "resource_key": "maimai0|anniu22",
+        "ref": "02 中文参考/0753.png",
+        "box": [
+          2422,
+          432,
+          302,
+          66
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0752",
+      "resource_key": "maimai0|anniu21",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        755,
+        827,
+        151,
+        33
+      ]
+    }
+  },
+  {
+    "key": "UI_0754",
+    "first_id": "0754",
+    "text": "确定",
+    "group": "按钮",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      90,
+      16,
+      123,
+      36
+    ],
+    "areas": [
+      [
+        90,
+        16,
+        123,
+        36
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0754",
+        "state": "常态",
+        "resource_key": "maimai0|anniunew1",
+        "ref": "02 中文参考/0754.png",
+        "box": [
+          1492,
+          992,
+          302,
+          66
+        ]
+      },
+      {
+        "id": "0755",
+        "state": "高亮",
+        "resource_key": "maimai0|anniunew2",
+        "ref": "02 中文参考/0755.png",
+        "box": [
+          2986,
+          870,
+          302,
+          66
+        ]
+      },
+      {
+        "id": "0756",
+        "state": "按下",
+        "resource_key": "maimai0|anniunew3",
+        "ref": "02 中文参考/0756.png",
+        "box": [
+          2986,
+          800,
+          302,
+          66
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0754",
+      "resource_key": "maimai0|anniunew1",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        802,
+        794,
+        151,
+        33
+      ]
+    }
+  },
+  {
+    "key": "UI_0757",
+    "first_id": "0757",
+    "text": "取消",
+    "group": "按钮",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      90,
+      16,
+      122,
+      35
+    ],
+    "areas": [
+      [
+        90,
+        16,
+        122,
+        35
+      ]
+    ],
+    "windows": [
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0757",
+        "state": "高亮",
+        "resource_key": "maimai0|anniut",
+        "ref": "02 中文参考/0757.png",
+        "box": [
+          2422,
+          362,
+          302,
+          66
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0757",
+      "resource_key": "maimai0|anniut",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        453,
+        799,
+        151,
+        33
+      ]
+    }
+  },
+  {
+    "key": "UI_0763",
+    "first_id": "0763",
+    "text": "行动序列 / 可视距离 / 自动战斗 / 新手教学",
+    "group": "配套面板",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      35,
+      18,
+      1141,
+      133
+    ],
+    "areas": [
+      [
+        35,
+        18,
+        440,
+        50
+      ],
+      [
+        741,
+        18,
+        435,
+        50
+      ],
+      [
+        35,
+        101,
+        440,
+        50
+      ],
+      [
+        741,
+        101,
+        435,
+        50
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0763",
+        "state": "设置面板",
+        "resource_key": "maimai0|kuang20",
+        "ref": "02 中文参考/0763.png",
+        "box": [
+          2,
+          84,
+          1280,
+          190
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0763",
+      "resource_key": "maimai0|kuang20",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        0,
+        178,
+        640,
+        95
+      ]
+    }
+  },
+  {
+    "key": "UI_0765",
+    "first_id": "0765",
+    "text": "买",
+    "group": "商店与设置",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      75,
+      52,
+      134,
+      137
+    ],
+    "areas": [
+      [
+        75,
+        52,
+        134,
+        137
+      ]
+    ],
+    "windows": [
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0765",
+        "state": "默认",
+        "resource_key": "maimai0|mai",
+        "ref": "02 中文参考/0765.png",
+        "box": [
+          1030,
+          893,
+          212,
+          236
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0765",
+      "resource_key": "maimai0|mai",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        338,
+        642,
+        106,
+        118
+      ]
+    }
+  },
+  {
+    "key": "UI_0766",
+    "first_id": "0766",
+    "text": "卖",
+    "group": "商店与设置",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      75,
+      52,
+      134,
+      137
+    ],
+    "areas": [
+      [
+        75,
+        52,
+        134,
+        137
+      ]
+    ],
+    "windows": [
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0766",
+        "state": "默认",
+        "resource_key": "maimai0|mai2",
+        "ref": "02 中文参考/0766.png",
+        "box": [
+          1030,
+          653,
+          212,
+          236
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0766",
+      "resource_key": "maimai0|mai2",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        232,
+        642,
+        106,
+        118
+      ]
+    }
+  },
+  {
+    "key": "UI_0769",
+    "first_id": "0769",
+    "text": "音乐 / 音效",
+    "group": "商店与设置",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      18,
+      20,
+      86,
+      112
+    ],
+    "areas": [
+      [
+        18,
+        20,
+        86,
+        38
+      ],
+      [
+        18,
+        94,
+        86,
+        38
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0769",
+        "state": "默认",
+        "resource_key": "maimai0|yinyue",
+        "ref": "02 中文参考/0769.png",
+        "box": [
+          1964,
+          992,
+          122,
+          150
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0769",
+      "resource_key": "maimai0|yinyue",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        953,
+        794,
+        61,
+        75
+      ]
+    }
+  },
+  {
+    "key": "UI_0791",
+    "first_id": "0791",
+    "text": "旧的回忆",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0791",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_huiyi",
+        "ref": "02 中文参考/0791.png",
+        "box": [
+          2686,
+          786,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0791",
+      "resource_key": "maimai0|bt_huiyi",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        780,
+        632,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0792",
+    "first_id": "0792",
+    "text": "新的开始",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0792",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_kaishi",
+        "ref": "02 中文参考/0792.png",
+        "box": [
+          1798,
+          1026,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0792",
+      "resource_key": "maimai0|bt_kaishi",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        822,
+        632,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0793",
+    "first_id": "0793",
+    "text": "离开游戏",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0793",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_likai",
+        "ref": "02 中文参考/0793.png",
+        "box": [
+          2642,
+          926,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0793",
+      "resource_key": "maimai0|bt_likai",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        780,
+        647,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0794",
+    "first_id": "0794",
+    "text": "前尘忆梦",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0794",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_qianchen",
+        "ref": "02 中文参考/0794.png",
+        "box": [
+          2642,
+          960,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0794",
+      "resource_key": "maimai0|bt_qianchen",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        822,
+        647,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0795",
+    "first_id": "0795",
+    "text": "仙剑探密",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0795",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_tanmi",
+        "ref": "02 中文参考/0795.png",
+        "box": [
+          2422,
+          964,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0795",
+      "resource_key": "maimai0|bt_tanmi",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        755,
+        799,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0796",
+    "first_id": "0796",
+    "text": "仙剑问答",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0796",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_wenda",
+        "ref": "02 中文参考/0796.png",
+        "box": [
+          1176,
+          1133,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0796",
+      "resource_key": "maimai0|bt_wenda",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        650,
+        614,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0797",
+    "first_id": "0797",
+    "text": "游戏讯息",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      13,
+      6,
+      57,
+      18
+    ],
+    "areas": [
+      [
+        13,
+        6,
+        57,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0797",
+        "state": "教学图示",
+        "resource_key": "maimai0|bt_xunxi",
+        "ref": "02 中文参考/0797.png",
+        "box": [
+          2686,
+          752,
+          84,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0797",
+      "resource_key": "maimai0|bt_xunxi",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        692,
+        614,
+        42,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0798",
+    "first_id": "0798",
+    "text": "防",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0798",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_fang",
+        "ref": "02 中文参考/0798.png",
+        "box": [
+          2588,
+          964,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0798",
+      "resource_key": "maimai0|co_fang",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        105,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0799",
+    "first_id": "0799",
+    "text": "换人",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      9,
+      5,
+      38,
+      16
+    ],
+    "areas": [
+      [
+        9,
+        5,
+        38,
+        16
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0799",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_huanren",
+        "ref": "02 中文参考/0799.png",
+        "box": [
+          1798,
+          1060,
+          56,
+          26
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0799",
+      "resource_key": "maimai0|co_huanren",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        71,
+        458,
+        28,
+        13
+      ]
+    }
+  },
+  {
+    "key": "UI_0800",
+    "first_id": "0800",
+    "text": "击",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0800",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_ji",
+        "ref": "02 中文参考/0800.png",
+        "box": [
+          2728,
+          362,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0800",
+      "resource_key": "maimai0|co_ji",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        120,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0801",
+    "first_id": "0801",
+    "text": "术",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0801",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_shu",
+        "ref": "02 中文参考/0801.png",
+        "box": [
+          2728,
+          396,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0801",
+      "resource_key": "maimai0|co_shu",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        135,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0802",
+    "first_id": "0802",
+    "text": "逃",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0802",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_tao",
+        "ref": "02 中文参考/0802.png",
+        "box": [
+          2728,
+          430,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0802",
+      "resource_key": "maimai0|co_tao",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        150,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0803",
+    "first_id": "0803",
+    "text": "技",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0803",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_teji",
+        "ref": "02 中文参考/0803.png",
+        "box": [
+          2728,
+          464,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0803",
+      "resource_key": "maimai0|co_teji",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        165,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0804",
+    "first_id": "0804",
+    "text": "物",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      5,
+      6,
+      23,
+      18
+    ],
+    "areas": [
+      [
+        5,
+        6,
+        23,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0804",
+        "state": "教学图示",
+        "resource_key": "maimai0|co_wu",
+        "ref": "02 中文参考/0804.png",
+        "box": [
+          2728,
+          498,
+          34,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0804",
+      "resource_key": "maimai0|co_wu",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        1002,
+        180,
+        17,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0831",
+    "first_id": "0831",
+    "text": "使用",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      23,
+      6,
+      97,
+      18
+    ],
+    "areas": [
+      [
+        23,
+        6,
+        97,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0831",
+        "state": "教学图示",
+        "resource_key": "maimai0|mg_shiyong",
+        "ref": "02 中文参考/0831.png",
+        "box": [
+          1030,
+          1133,
+          142,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0831",
+      "resource_key": "maimai0|mg_shiyong",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        0,
+        458,
+        71,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0832",
+    "first_id": "0832",
+    "text": "学习(6)",
+    "group": "教学",
+    "atlas": "imagesets/maimai0.png",
+    "rect": [
+      20,
+      6,
+      84,
+      18
+    ],
+    "areas": [
+      [
+        20,
+        6,
+        84,
+        18
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "0832",
+        "state": "教学图示",
+        "resource_key": "maimai0|mg_xuexi",
+        "ref": "02 中文参考/0832.png",
+        "box": [
+          1798,
+          992,
+          124,
+          30
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0832",
+      "resource_key": "maimai0|mg_xuexi",
+      "en_rel_png": "ui/imagesets/maimai0.png",
+      "crop_box": [
+        650,
+        599,
+        62,
+        15
+      ]
+    }
+  },
+  {
+    "key": "UI_0840",
+    "first_id": "0840",
+    "text": "武 / 防 / 速 / 运 / 灵 / 级",
+    "group": "配套面板",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      81,
+      7,
+      66,
+      190
+    ],
+    "areas": [
+      [
+        81,
+        7,
+        40,
+        27
+      ],
+      [
+        81,
+        37,
+        40,
+        27
+      ],
+      [
+        81,
+        67,
+        40,
+        27
+      ],
+      [
+        81,
+        97,
+        40,
+        27
+      ],
+      [
+        81,
+        127,
+        40,
+        27
+      ],
+      [
+        100,
+        168,
+        47,
+        29
+      ]
+    ],
+    "windows": [
+      "TradeWindow"
+    ],
+    "layouts": [
+      "layouts/TradeWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0840",
+        "state": "默认",
+        "resource_key": "gy0|he",
+        "ref": "02 中文参考/0840.png",
+        "box": [
+          702,
+          2604,
+          173,
+          205
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0840",
+      "resource_key": "gy0|he",
+      "en_rel_png": "ui/imagesets/gy0.png",
+      "crop_box": [
+        714,
+        660,
+        96,
+        114
+      ]
+    }
+  },
+  {
+    "key": "UI_0862",
+    "first_id": "0862",
+    "text": "术",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      25,
+      32,
+      54,
+      42
+    ],
+    "areas": [
+      [
+        25,
+        32,
+        54,
+        42
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0862",
+        "state": "独立指令",
+        "resource_key": "zuoxia0|shua",
+        "ref": "02 中文参考/0862.png",
+        "box": [
+          708,
+          3006,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0862",
+      "resource_key": "zuoxia0|shua",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        0,
+        228,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0863",
+    "first_id": "0863",
+    "text": "技",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      25,
+      32,
+      54,
+      42
+    ],
+    "areas": [
+      [
+        25,
+        32,
+        54,
+        42
+      ]
+    ],
+    "windows": [
+      "CombatStuntSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatStuntSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0863",
+        "state": "独立指令",
+        "resource_key": "zuoxia0|tejia",
+        "ref": "02 中文参考/0863.png",
+        "box": [
+          816,
+          3006,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0863",
+      "resource_key": "zuoxia0|tejia",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        116,
+        228,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0864",
+    "first_id": "0864",
+    "text": "物",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      25,
+      32,
+      54,
+      42
+    ],
+    "areas": [
+      [
+        25,
+        32,
+        54,
+        42
+      ]
+    ],
+    "windows": [
+      "CombatPropertySelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatPropertySelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0864",
+        "state": "独立指令",
+        "resource_key": "zuoxia0|wupina",
+        "ref": "02 中文参考/0864.png",
+        "box": [
+          708,
+          3116,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0864",
+      "resource_key": "zuoxia0|wupina",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        58,
+        228,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0865",
+    "first_id": "0865",
+    "text": "风",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0865",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-feng1",
+        "ref": "02 中文参考/0865.png",
+        "box": [
+          976,
+          3098,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0866",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-feng2",
+        "ref": "02 中文参考/0866.png",
+        "box": [
+          1056,
+          3044,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0867",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-feng3",
+        "ref": "02 中文参考/0867.png",
+        "box": [
+          976,
+          3006,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0868",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-feng4",
+        "ref": "02 中文参考/0868.png",
+        "box": [
+          708,
+          3226,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0865",
+      "resource_key": "zuoxia0|zhangdouanniu-feng1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        804,
+        294,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0869",
+    "first_id": "0869",
+    "text": "辅助",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatPropertySelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatPropertySelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0869",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-fuzhu1",
+        "ref": "02 中文参考/0869.png",
+        "box": [
+          1061,
+          2860,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0870",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-fuzhu2",
+        "ref": "02 中文参考/0870.png",
+        "box": [
+          1061,
+          2032,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0871",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-fuzhu3",
+        "ref": "02 中文参考/0871.png",
+        "box": [
+          1061,
+          1940,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0872",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-fuzhu4",
+        "ref": "02 中文参考/0872.png",
+        "box": [
+          1068,
+          928,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0869",
+      "resource_key": "zuoxia0|zhangdouanniu-fuzhu1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        510,
+        294,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0873",
+    "first_id": "0873",
+    "text": "攻击",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatPropertySelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatPropertySelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0873",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-gongji1",
+        "ref": "02 中文参考/0873.png",
+        "box": [
+          1061,
+          1848,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0874",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-gongji2",
+        "ref": "02 中文参考/0874.png",
+        "box": [
+          1061,
+          1756,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0875",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-gongji3",
+        "ref": "02 中文参考/0875.png",
+        "box": [
+          1061,
+          1664,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0876",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-gongji4",
+        "ref": "02 中文参考/0876.png",
+        "box": [
+          1068,
+          1020,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0873",
+      "resource_key": "zuoxia0|zhangdouanniu-gongji1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        216,
+        277,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0877",
+    "first_id": "0877",
+    "text": "恢复",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatPropertySelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatPropertySelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0877",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-huifu1",
+        "ref": "02 中文参考/0877.png",
+        "box": [
+          1061,
+          1572,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0878",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-huifu2",
+        "ref": "02 中文参考/0878.png",
+        "box": [
+          1061,
+          1480,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0879",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-huifu3",
+        "ref": "02 中文参考/0879.png",
+        "box": [
+          1061,
+          1388,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0880",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-huifu4",
+        "ref": "02 中文参考/0880.png",
+        "box": [
+          1068,
+          836,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0877",
+      "resource_key": "zuoxia0|zhangdouanniu-huifu1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        426,
+        228,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0881",
+    "first_id": "0881",
+    "text": "火",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0881",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-huo1",
+        "ref": "02 中文参考/0881.png",
+        "box": [
+          896,
+          3116,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0882",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-huo2",
+        "ref": "02 中文参考/0882.png",
+        "box": [
+          868,
+          3208,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0883",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-huo3",
+        "ref": "02 中文参考/0883.png",
+        "box": [
+          816,
+          3116,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0884",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-huo4",
+        "ref": "02 中文参考/0884.png",
+        "box": [
+          788,
+          3226,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0881",
+      "resource_key": "zuoxia0|zhangdouanniu-huo1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        678,
+        294,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0885",
+    "first_id": "0885",
+    "text": "雷",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0885",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-lei1",
+        "ref": "02 中文参考/0885.png",
+        "box": [
+          1061,
+          2952,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0886",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-lei2",
+        "ref": "02 中文参考/0886.png",
+        "box": [
+          1061,
+          2124,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0887",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-lei3",
+        "ref": "02 中文参考/0887.png",
+        "box": [
+          1061,
+          2768,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0888",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-lei4",
+        "ref": "02 中文参考/0888.png",
+        "box": [
+          1068,
+          1112,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0885",
+      "resource_key": "zuoxia0|zhangdouanniu-lei1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        552,
+        294,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0889",
+    "first_id": "0889",
+    "text": "水",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0889",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-shui1",
+        "ref": "02 中文参考/0889.png",
+        "box": [
+          1061,
+          2676,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0890",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-shui2",
+        "ref": "02 中文参考/0890.png",
+        "box": [
+          1061,
+          2584,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0891",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-shui3",
+        "ref": "02 中文参考/0891.png",
+        "box": [
+          1061,
+          2492,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0892",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-shui4",
+        "ref": "02 中文参考/0892.png",
+        "box": [
+          1061,
+          1204,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0889",
+      "resource_key": "zuoxia0|zhangdouanniu-shui1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        126,
+        287,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0893",
+    "first_id": "0893",
+    "text": "土",
+    "group": "战斗",
+    "atlas": "imagesets/zuoxia0.png",
+    "rect": [
+      9,
+      40,
+      58,
+      34
+    ],
+    "areas": [
+      [
+        9,
+        40,
+        58,
+        34
+      ]
+    ],
+    "windows": [
+      "CombatMagicSelectWindow"
+    ],
+    "layouts": [
+      "layouts/CombatMagicSelectWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0893",
+        "state": "常态",
+        "resource_key": "zuoxia0|zhangdouanniu-tu1",
+        "ref": "02 中文参考/0893.png",
+        "box": [
+          1061,
+          2400,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0894",
+        "state": "高亮",
+        "resource_key": "zuoxia0|zhangdouanniu-tu2",
+        "ref": "02 中文参考/0894.png",
+        "box": [
+          1061,
+          2308,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0895",
+        "state": "按下",
+        "resource_key": "zuoxia0|zhangdouanniu-tu3",
+        "ref": "02 中文参考/0895.png",
+        "box": [
+          1061,
+          2216,
+          76,
+          88
+        ]
+      },
+      {
+        "id": "0896",
+        "state": "禁用",
+        "resource_key": "zuoxia0|zhangdouanniu-tu4",
+        "ref": "02 中文参考/0896.png",
+        "box": [
+          1061,
+          1296,
+          76,
+          88
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0893",
+      "resource_key": "zuoxia0|zhangdouanniu-tu1",
+      "en_rel_png": "ui/imagesets/zuoxia0.png",
+      "crop_box": [
+        0,
+        287,
+        42,
+        49
+      ]
+    }
+  },
+  {
+    "key": "UI_0897",
+    "first_id": "0897",
+    "text": "防",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0897",
+        "state": "常态",
+        "resource_key": "jingquedianji0|fanyu1",
+        "ref": "02 中文参考/0897.png",
+        "box": [
+          1938,
+          1281,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0898",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|fanyu2",
+        "ref": "02 中文参考/0898.png",
+        "box": [
+          1938,
+          1391,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0899",
+        "state": "按下",
+        "resource_key": "jingquedianji0|fanyu3",
+        "ref": "02 中文参考/0899.png",
+        "box": [
+          1938,
+          1501,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0900",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|fanyu4",
+        "ref": "02 中文参考/0900.png",
+        "box": [
+          1805,
+          1523,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0897",
+      "resource_key": "jingquedianji0|fanyu1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        963,
+        0,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0901",
+    "first_id": "0901",
+    "text": "技",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0901",
+        "state": "常态",
+        "resource_key": "jingquedianji0|jineng1",
+        "ref": "02 中文参考/0901.png",
+        "box": [
+          1913,
+          1611,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0902",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|jineng2",
+        "ref": "02 中文参考/0902.png",
+        "box": [
+          1559,
+          1721,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0903",
+        "state": "按下",
+        "resource_key": "jingquedianji0|jineng3",
+        "ref": "02 中文参考/0903.png",
+        "box": [
+          1667,
+          1555,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0904",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|jineng4",
+        "ref": "02 中文参考/0904.png",
+        "box": [
+          1559,
+          1555,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0901",
+      "resource_key": "jingquedianji0|jineng1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        441,
+        520,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0905",
+    "first_id": "0905",
+    "text": "术",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0905",
+        "state": "常态",
+        "resource_key": "jingquedianji0|shuanniu1",
+        "ref": "02 中文参考/0905.png",
+        "box": [
+          1775,
+          1633,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0906",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|shuanniu2",
+        "ref": "02 中文参考/0906.png",
+        "box": [
+          1667,
+          1665,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0907",
+        "state": "按下",
+        "resource_key": "jingquedianji0|shuanniu3",
+        "ref": "02 中文参考/0907.png",
+        "box": [
+          1883,
+          1721,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0908",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|shuanniu4",
+        "ref": "02 中文参考/0908.png",
+        "box": [
+          1775,
+          1743,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0905",
+      "resource_key": "jingquedianji0|shuanniu1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        673,
+        520,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0909",
+    "first_id": "0909",
+    "text": "逃",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0909",
+        "state": "常态",
+        "resource_key": "jingquedianji0|taopao1",
+        "ref": "02 中文参考/0909.png",
+        "box": [
+          1667,
+          1775,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0910",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|taopao2",
+        "ref": "02 中文参考/0910.png",
+        "box": [
+          1883,
+          1831,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0911",
+        "state": "按下",
+        "resource_key": "jingquedianji0|taopao3",
+        "ref": "02 中文参考/0911.png",
+        "box": [
+          1775,
+          1853,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0912",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|taopao4",
+        "ref": "02 中文参考/0912.png",
+        "box": [
+          1883,
+          1941,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0909",
+      "resource_key": "jingquedianji0|taopao1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        905,
+        520,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0913",
+    "first_id": "0913",
+    "text": "物",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0913",
+        "state": "常态",
+        "resource_key": "jingquedianji0|wupinanniu1",
+        "ref": "02 中文参考/0913.png",
+        "box": [
+          1563,
+          1885,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0914",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|wupinanniu2",
+        "ref": "02 中文参考/0914.png",
+        "box": [
+          1671,
+          1963,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0915",
+        "state": "按下",
+        "resource_key": "jingquedianji0|wupinanniu3",
+        "ref": "02 中文参考/0915.png",
+        "box": [
+          1563,
+          1995,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0916",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|wupinanniu4",
+        "ref": "02 中文参考/0916.png",
+        "box": [
+          1454,
+          2007,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0913",
+      "resource_key": "jingquedianji0|wupinanniu1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        325,
+        579,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0917",
+    "first_id": "0917",
+    "text": "击",
+    "group": "战斗",
+    "atlas": "imagesets/jingquedianji0.png",
+    "rect": [
+      22,
+      30,
+      60,
+      46
+    ],
+    "areas": [
+      [
+        22,
+        30,
+        60,
+        46
+      ]
+    ],
+    "windows": [
+      "CombatActionConsoleWindow"
+    ],
+    "layouts": [
+      "layouts/CombatActionConsoleWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0917",
+        "state": "常态",
+        "resource_key": "jingquedianji0|zhangdou1",
+        "ref": "02 中文参考/0917.png",
+        "box": [
+          1454,
+          2117,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0918",
+        "state": "高亮",
+        "resource_key": "jingquedianji0|zhangdou2",
+        "ref": "02 中文参考/0918.png",
+        "box": [
+          1562,
+          2105,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0919",
+        "state": "按下",
+        "resource_key": "jingquedianji0|zhangdou3",
+        "ref": "02 中文参考/0919.png",
+        "box": [
+          1670,
+          2105,
+          104,
+          106
+        ]
+      },
+      {
+        "id": "0920",
+        "state": "禁用",
+        "resource_key": "jingquedianji0|zhangdou4",
+        "ref": "02 中文参考/0920.png",
+        "box": [
+          1778,
+          2073,
+          104,
+          106
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0917",
+      "resource_key": "jingquedianji0|zhangdou1",
+      "en_rel_png": "ui/imagesets/jingquedianji0.png",
+      "crop_box": [
+        557,
+        579,
+        58,
+        59
+      ]
+    }
+  },
+  {
+    "key": "UI_0922",
+    "first_id": "0922",
+    "text": "换人",
+    "group": "战斗",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      10,
+      7,
+      59,
+      22
+    ],
+    "areas": [
+      [
+        10,
+        7,
+        59,
+        22
+      ]
+    ],
+    "windows": [
+      "CombatRoleState"
+    ],
+    "layouts": [
+      "layouts/CombatRoleState.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0922",
+        "state": "高亮",
+        "resource_key": "gy0|hkab",
+        "ref": "02 中文参考/0922.png",
+        "box": [
+          2557,
+          1837,
+          79,
+          36
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0922",
+      "resource_key": "gy0|hkab",
+      "en_rel_png": "ui/imagesets/gy0.png",
+      "crop_box": [
+        263,
+        930,
+        44,
+        20
+      ]
+    }
+  },
+  {
+    "key": "UI_0923",
+    "first_id": "0923",
+    "text": "换人",
+    "group": "战斗",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      10,
+      7,
+      59,
+      22
+    ],
+    "areas": [
+      [
+        10,
+        7,
+        59,
+        22
+      ]
+    ],
+    "windows": [
+      "CombatRoleState"
+    ],
+    "layouts": [
+      "layouts/CombatRoleState.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0923",
+        "state": "常态",
+        "resource_key": "gy0|hkb",
+        "ref": "02 中文参考/0923.png",
+        "box": [
+          1970,
+          1926,
+          79,
+          36
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0923",
+      "resource_key": "gy0|hkb",
+      "en_rel_png": "ui/imagesets/gy0.png",
+      "crop_box": [
+        721,
+        256,
+        44,
+        20
+      ]
+    }
+  },
+  {
+    "key": "UI_0924",
+    "first_id": "0924",
+    "text": "换人",
+    "group": "战斗",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      10,
+      7,
+      59,
+      22
+    ],
+    "areas": [
+      [
+        10,
+        7,
+        59,
+        22
+      ]
+    ],
+    "windows": [
+      "CombatRoleState"
+    ],
+    "layouts": [
+      "layouts/CombatRoleState.xml"
+    ],
+    "tiles": [
+      {
+        "id": "0924",
+        "state": "按下",
+        "resource_key": "gy0|hklb",
+        "ref": "02 中文参考/0924.png",
+        "box": [
+          1063,
+          1356,
+          79,
+          36
+        ]
+      },
+      {
+        "id": "0925",
+        "state": "禁用",
+        "resource_key": "gy0|hklb4",
+        "ref": "02 中文参考/0925.png",
+        "box": [
+          1833,
+          2064,
+          79,
+          36
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "0924",
+      "resource_key": "gy0|hklb",
+      "en_rel_png": "ui/imagesets/gy0.png",
+      "crop_box": [
+        968,
+        851,
+        44,
+        20
+      ]
+    }
+  },
+  {
+    "key": "UI_1077",
+    "first_id": "1077",
+    "text": "显示敌方",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1077",
+        "state": "常态",
+        "resource_key": "duihuakuang0|xianshidifang",
+        "ref": "02 中文参考/1077.png",
+        "box": [
+          948,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1078",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|xianshidifang2",
+        "ref": "02 中文参考/1078.png",
+        "box": [
+          632,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1079",
+        "state": "按下",
+        "resource_key": "duihuakuang0|xianshidifang3",
+        "ref": "02 中文参考/1079.png",
+        "box": [
+          2724,
+          1236,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1080",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|xianshidifang4",
+        "ref": "02 中文参考/1080.png",
+        "box": [
+          3232,
+          1444,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1077",
+      "resource_key": "duihuakuang0|xianshidifang",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        237,
+        403,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_1081",
+    "first_id": "1081",
+    "text": "显示全部",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1081",
+        "state": "常态",
+        "resource_key": "duihuakuang0|xianshiquanbu",
+        "ref": "02 中文参考/1081.png",
+        "box": [
+          1896,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1082",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|xianshiquanbu2",
+        "ref": "02 中文参考/1082.png",
+        "box": [
+          1264,
+          1612,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1083",
+        "state": "按下",
+        "resource_key": "duihuakuang0|xianshiquanbu3",
+        "ref": "02 中文参考/1083.png",
+        "box": [
+          3040,
+          1236,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1084",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|xianshiquanbu4",
+        "ref": "02 中文参考/1084.png",
+        "box": [
+          2600,
+          1364,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1081",
+      "resource_key": "duihuakuang0|xianshiquanbu",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        474,
+        403,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_1085",
+    "first_id": "1085",
+    "text": "显示我方",
+    "group": "按钮",
+    "atlas": "imagesets/duihuakuang0.png",
+    "rect": [
+      44,
+      39,
+      228,
+      51
+    ],
+    "areas": [
+      [
+        44,
+        39,
+        228,
+        51
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1085",
+        "state": "常态",
+        "resource_key": "duihuakuang0|xianshiwofang",
+        "ref": "02 中文参考/1085.png",
+        "box": [
+          2528,
+          1620,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1086",
+        "state": "高亮",
+        "resource_key": "duihuakuang0|xianshiwofang2",
+        "ref": "02 中文参考/1086.png",
+        "box": [
+          3400,
+          1572,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1087",
+        "state": "按下",
+        "resource_key": "duihuakuang0|xianshiwofang3",
+        "ref": "02 中文参考/1087.png",
+        "box": [
+          880,
+          1240,
+          316,
+          128
+        ]
+      },
+      {
+        "id": "1088",
+        "state": "已勾选",
+        "resource_key": "duihuakuang0|xianshiwofang4",
+        "ref": "02 中文参考/1088.png",
+        "box": [
+          2916,
+          1364,
+          316,
+          128
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1085",
+      "resource_key": "duihuakuang0|xianshiwofang",
+      "en_rel_png": "ui/imagesets/duihuakuang0.png",
+      "crop_box": [
+        632,
+        405,
+        79,
+        32
+      ]
+    }
+  },
+  {
+    "key": "UI_1168",
+    "first_id": "1168",
+    "text": "储存游戏",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [
+      "SystemSetting"
+    ],
+    "layouts": [
+      "layouts/SystemSetting.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1168",
+        "state": "竖题",
+        "resource_key": "zi0|chucunyouxi",
+        "ref": "02 中文参考/1168.png",
+        "box": [
+          1668,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1168",
+      "resource_key": "zi0|chucunyouxi",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        890,
+        236,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1169",
+    "first_id": "1169",
+    "text": "锻冶",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [
+      "SmithWindow"
+    ],
+    "layouts": [
+      "layouts/SmithWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1169",
+        "state": "竖题",
+        "resource_key": "zi0|duanye",
+        "ref": "02 中文参考/1169.png",
+        "box": [
+          1204,
+          1572,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1169",
+      "resource_key": "zi0|duanye",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        0,
+        466,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1170",
+    "first_id": "1170",
+    "text": "队伍",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [
+      "RoleStateWindow"
+    ],
+    "layouts": [
+      "layouts/RoleStateWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1170",
+        "state": "竖题",
+        "resource_key": "zi0|duilie",
+        "ref": "02 中文参考/1170.png",
+        "box": [
+          2232,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1170",
+      "resource_key": "zi0|duilie",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        559,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1171",
+    "first_id": "1171",
+    "text": "读取游戏",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1171",
+        "state": "竖题",
+        "resource_key": "zi0|duquyouxi",
+        "ref": "02 中文参考/1171.png",
+        "box": [
+          2232,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1171",
+      "resource_key": "zi0|duquyouxi",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        51,
+        466,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1172",
+    "first_id": "1172",
+    "text": "剧情概述",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1172",
+        "state": "竖题",
+        "resource_key": "zi0|juqinggaishu",
+        "ref": "02 中文参考/1172.png",
+        "box": [
+          1310,
+          1572,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1172",
+      "resource_key": "zi0|juqinggaishu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        153,
+        466,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1173",
+    "first_id": "1173",
+    "text": "佩戴",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1173",
+        "state": "竖题",
+        "resource_key": "zi0|peidai",
+        "ref": "02 中文参考/1173.png",
+        "box": [
+          1856,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1173",
+      "resource_key": "zi0|peidai",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        704,
+        264,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1174",
+    "first_id": "1174",
+    "text": "任务",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      25,
+      30,
+      42,
+      170
+    ],
+    "areas": [
+      [
+        25,
+        30,
+        42,
+        170
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1174",
+        "state": "竖题",
+        "resource_key": "zi0|renwu",
+        "ref": "02 中文参考/1174.png",
+        "box": [
+          748,
+          1680,
+          92,
+          425
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1174",
+      "resource_key": "zi0|renwu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        457,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1175",
+    "first_id": "1175",
+    "text": "任务提示",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [
+      "MissionWindow"
+    ],
+    "layouts": [
+      "layouts/MissionWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1175",
+        "state": "竖题",
+        "resource_key": "zi0|renwutishia",
+        "ref": "02 中文参考/1175.png",
+        "box": [
+          2,
+          1680,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1175",
+      "resource_key": "zi0|renwutishia",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        204,
+        466,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1176",
+    "first_id": "1176",
+    "text": "熔铸",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1176",
+        "state": "竖题",
+        "resource_key": "zi0|rongzhu",
+        "ref": "02 中文参考/1176.png",
+        "box": [
+          214,
+          1680,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1176",
+      "resource_key": "zi0|rongzhu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        908,
+        472,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1177",
+    "first_id": "1177",
+    "text": "身体",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1177",
+        "state": "竖题",
+        "resource_key": "zi0|shenti",
+        "ref": "02 中文参考/1177.png",
+        "box": [
+          2796,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1177",
+      "resource_key": "zi0|shenti",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        763,
+        500,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1178",
+    "first_id": "1178",
+    "text": "特技",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1178",
+        "state": "竖题",
+        "resource_key": "zi0|teji",
+        "ref": "02 中文参考/1178.png",
+        "box": [
+          108,
+          1680,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1178",
+      "resource_key": "zi0|teji",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        857,
+        472,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1179",
+    "first_id": "1179",
+    "text": "头部",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1179",
+        "state": "竖题",
+        "resource_key": "zi0|toubu",
+        "ref": "02 中文参考/1179.png",
+        "box": [
+          2608,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1179",
+      "resource_key": "zi0|toubu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        610,
+        500,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1180",
+    "first_id": "1180",
+    "text": "物品",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1180",
+        "state": "竖题",
+        "resource_key": "zi0|wupin",
+        "ref": "02 中文参考/1180.png",
+        "box": [
+          2420,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1180",
+      "resource_key": "zi0|wupin",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        959,
+        472,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1181",
+    "first_id": "1181",
+    "text": "武器",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1181",
+        "state": "竖题",
+        "resource_key": "zi0|wuqi",
+        "ref": "02 中文参考/1181.png",
+        "box": [
+          2608,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1181",
+      "resource_key": "zi0|wuqi",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        712,
+        500,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1182",
+    "first_id": "1182",
+    "text": "仙术",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [
+      "magicWindow"
+    ],
+    "layouts": [
+      "layouts/magicWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1182",
+        "state": "竖题",
+        "resource_key": "zi0|xianshu",
+        "ref": "02 中文参考/1182.png",
+        "box": [
+          320,
+          1680,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1182",
+      "resource_key": "zi0|xianshu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        661,
+        500,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1183",
+    "first_id": "1183",
+    "text": "仙术特技",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      25,
+      30,
+      42,
+      170
+    ],
+    "areas": [
+      [
+        25,
+        30,
+        42,
+        170
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1183",
+        "state": "竖题",
+        "resource_key": "zi0|xianshuteji",
+        "ref": "02 中文参考/1183.png",
+        "box": [
+          652,
+          1680,
+          92,
+          425
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1183",
+      "resource_key": "zi0|xianshuteji",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        406,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1184",
+    "first_id": "1184",
+    "text": "新增",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1184",
+        "state": "竖题",
+        "resource_key": "zi0|xinzeng",
+        "ref": "02 中文参考/1184.png",
+        "box": [
+          2984,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1184",
+      "resource_key": "zi0|xinzeng",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        306,
+        548,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1185",
+    "first_id": "1185",
+    "text": "系统",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      25,
+      30,
+      42,
+      170
+    ],
+    "areas": [
+      [
+        25,
+        30,
+        42,
+        170
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1185",
+        "state": "竖题",
+        "resource_key": "zi0|xitong",
+        "ref": "02 中文参考/1185.png",
+        "box": [
+          556,
+          1680,
+          92,
+          425
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1185",
+      "resource_key": "zi0|xitong",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        355,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1186",
+    "first_id": "1186",
+    "text": "系统设定",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1186",
+        "state": "竖题",
+        "resource_key": "zi0|xitongsheding",
+        "ref": "02 中文参考/1186.png",
+        "box": [
+          2796,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1186",
+      "resource_key": "zi0|xitongsheding",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        255,
+        548,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1187",
+    "first_id": "1187",
+    "text": "装备",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1187",
+        "state": "竖题",
+        "resource_key": "zi0|zhuangbei",
+        "ref": "02 中文参考/1187.png",
+        "box": [
+          2044,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1187",
+      "resource_key": "zi0|zhuangbei",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        304,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1188",
+    "first_id": "1188",
+    "text": "足部",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1188",
+        "state": "竖题",
+        "resource_key": "zi0|zhubu",
+        "ref": "02 中文参考/1188.png",
+        "box": [
+          1480,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1188",
+      "resource_key": "zi0|zhubu",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        941,
+        0,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1189",
+    "first_id": "1189",
+    "text": "注灵",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      28,
+      33,
+      47,
+      189
+    ],
+    "areas": [
+      [
+        28,
+        33,
+        47,
+        189
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1189",
+        "state": "竖题",
+        "resource_key": "zi0|zhuling",
+        "ref": "02 中文参考/1189.png",
+        "box": [
+          1098,
+          1572,
+          102,
+          472
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1189",
+      "resource_key": "zi0|zhuling",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        941,
+        236,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1190",
+    "first_id": "1190",
+    "text": "铸造",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      25,
+      30,
+      42,
+      170
+    ],
+    "areas": [
+      [
+        25,
+        30,
+        42,
+        170
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1190",
+        "state": "竖题",
+        "resource_key": "zi0|zhuzao",
+        "ref": "02 中文参考/1190.png",
+        "box": [
+          844,
+          1680,
+          92,
+          425
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1190",
+      "resource_key": "zi0|zhuzao",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        508,
+        312,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1191",
+    "first_id": "1191",
+    "text": "恢复",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [
+      "EquipmentWindow",
+      "PropertyWindow"
+    ],
+    "layouts": [
+      "layouts/EquipmentWindow.xml",
+      "layouts/PropertyWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1191",
+        "state": "竖题",
+        "resource_key": "zi0|zi",
+        "ref": "02 中文参考/1191.png",
+        "box": [
+          1480,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1191",
+      "resource_key": "zi0|zi",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        890,
+        0,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1192",
+    "first_id": "1192",
+    "text": "攻击",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1192",
+        "state": "竖题",
+        "resource_key": "zi0|zi1",
+        "ref": "02 中文参考/1192.png",
+        "box": [
+          2420,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1192",
+      "resource_key": "zi0|zi1",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        102,
+        466,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1193",
+    "first_id": "1193",
+    "text": "辅助",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1193",
+        "state": "竖题",
+        "resource_key": "zi0|zi2",
+        "ref": "02 中文参考/1193.png",
+        "box": [
+          2044,
+          2,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1193",
+      "resource_key": "zi0|zi2",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        806,
+        264,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1194",
+    "first_id": "1194",
+    "text": "材料",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1194",
+        "state": "竖题",
+        "resource_key": "zi0|zi3",
+        "ref": "02 中文参考/1194.png",
+        "box": [
+          1856,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1194",
+      "resource_key": "zi0|zi3",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        755,
+        264,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1195",
+    "first_id": "1195",
+    "text": "剧情",
+    "group": "竖排标题",
+    "atlas": "imagesets/zi0.png",
+    "rect": [
+      50,
+      60,
+      85,
+      340
+    ],
+    "areas": [
+      [
+        50,
+        60,
+        85,
+        340
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1195",
+        "state": "竖题",
+        "resource_key": "zi0|zi4",
+        "ref": "02 中文参考/1195.png",
+        "box": [
+          1668,
+          856,
+          184,
+          850
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1195",
+      "resource_key": "zi0|zi4",
+      "en_rel_png": "ui/imagesets/zi0.png",
+      "crop_box": [
+        653,
+        264,
+        51,
+        236
+      ]
+    }
+  },
+  {
+    "key": "UI_1758",
+    "first_id": "1758",
+    "text": "制作群",
+    "group": "按钮",
+    "atlas": "imagesets/biaoti30.png",
+    "rect": [
+      70,
+      73,
+      108,
+      26
+    ],
+    "areas": [
+      [
+        70,
+        73,
+        108,
+        26
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1758",
+        "state": "过场缩略图",
+        "resource_key": "biaoti30|12",
+        "ref": "02 中文参考/1758.png",
+        "box": [
+          506,
+          746,
+          248,
+          173
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "missing_en_png:ui/imagesets/biaoti30.png"
+    }
+  },
+  {
+    "key": "UI_1799",
+    "first_id": "1799",
+    "text": "云天河",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [
+      "RoleStateWindow"
+    ],
+    "layouts": [
+      "layouts/RoleStateWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1799",
+        "state": "绿",
+        "resource_key": "kuang0|renwuanniu1",
+        "ref": "02 中文参考/1799.png",
+        "box": [
+          2,
+          1983,
+          479,
+          65
+        ]
+      },
+      {
+        "id": "1800",
+        "state": "金",
+        "resource_key": "kuang0|renwuanniu2",
+        "ref": "02 中文参考/1800.png",
+        "box": [
+          1487,
+          1926,
+          479,
+          65
+        ]
+      },
+      {
+        "id": "1804",
+        "state": "蓝",
+        "resource_key": "kuang0|renwuanniu3",
+        "ref": "02 中文参考/1804.png",
+        "box": [
+          2,
+          2052,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1799",
+      "resource_key": "kuang0|renwuanniu1",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        732,
+        634,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1801",
+    "first_id": "1801",
+    "text": "韩菱纱",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1801",
+        "state": "金",
+        "resource_key": "kuang0|renwuanniu2b2",
+        "ref": "02 中文参考/1801.png",
+        "box": [
+          1970,
+          1966,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1801",
+      "resource_key": "kuang0|renwuanniu2b2",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        732,
+        670,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1802",
+    "first_id": "1802",
+    "text": "柳梦璃",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1802",
+        "state": "金",
+        "resource_key": "kuang0|renwuanniu2c2",
+        "ref": "02 中文参考/1802.png",
+        "box": [
+          986,
+          1995,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1802",
+      "resource_key": "kuang0|renwuanniu2c2",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        732,
+        688,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1803",
+    "first_id": "1803",
+    "text": "慕容紫英",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1803",
+        "state": "金",
+        "resource_key": "kuang0|renwuanniu2d2",
+        "ref": "02 中文参考/1803.png",
+        "box": [
+          485,
+          2018,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1803",
+      "resource_key": "kuang0|renwuanniu2d2",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        412,
+        706,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1805",
+    "first_id": "1805",
+    "text": "韩菱纱",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1805",
+        "state": "蓝",
+        "resource_key": "kuang0|renwuanniu3b3",
+        "ref": "02 中文参考/1805.png",
+        "box": [
+          1004,
+          1926,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1805",
+      "resource_key": "kuang0|renwuanniu3b3",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        761,
+        598,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1806",
+    "first_id": "1806",
+    "text": "柳梦璃",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1806",
+        "state": "蓝",
+        "resource_key": "kuang0|renwuanniu3c3",
+        "ref": "02 中文参考/1806.png",
+        "box": [
+          1469,
+          1995,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1806",
+      "resource_key": "kuang0|renwuanniu3c3",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        412,
+        724,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1807",
+    "first_id": "1807",
+    "text": "慕容紫英",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [],
+    "layouts": [],
+    "tiles": [
+      {
+        "id": "1807",
+        "state": "蓝",
+        "resource_key": "kuang0|renwuanniu3d3",
+        "ref": "02 中文参考/1807.png",
+        "box": [
+          1952,
+          2035,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1807",
+      "resource_key": "kuang0|renwuanniu3d3",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        0,
+        728,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1808",
+    "first_id": "1808",
+    "text": "韩菱纱",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [
+      "RoleStateWindow"
+    ],
+    "layouts": [
+      "layouts/RoleStateWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1808",
+        "state": "绿",
+        "resource_key": "kuang0|renwuanniub",
+        "ref": "02 中文参考/1808.png",
+        "box": [
+          2435,
+          2083,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1808",
+      "resource_key": "kuang0|renwuanniub",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        412,
+        742,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1809",
+    "first_id": "1809",
+    "text": "柳梦璃",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [
+      "RoleStateWindow"
+    ],
+    "layouts": [
+      "layouts/RoleStateWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1809",
+        "state": "绿",
+        "resource_key": "kuang0|renwuanniuc",
+        "ref": "02 中文参考/1809.png",
+        "box": [
+          968,
+          2064,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1809",
+      "resource_key": "kuang0|renwuanniuc",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        0,
+        746,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_1810",
+    "first_id": "1810",
+    "text": "慕容紫英",
+    "group": "按钮",
+    "atlas": "imagesets/gy0.png",
+    "rect": [
+      100,
+      7,
+      279,
+      51
+    ],
+    "areas": [
+      [
+        100,
+        7,
+        279,
+        51
+      ]
+    ],
+    "windows": [
+      "RoleStateWindow"
+    ],
+    "layouts": [
+      "layouts/RoleStateWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "1810",
+        "state": "绿",
+        "resource_key": "kuang0|renwuanniud",
+        "ref": "02 中文参考/1810.png",
+        "box": [
+          503,
+          1949,
+          479,
+          65
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": true,
+      "source_tile": "1810",
+      "resource_key": "kuang0|renwuanniud",
+      "en_rel_png": "ui/imagesets/kuang0.png",
+      "crop_box": [
+        761,
+        616,
+        133,
+        18
+      ]
+    }
+  },
+  {
+    "key": "UI_2153",
+    "first_id": "2153",
+    "text": "游戏讯息",
+    "group": "页面题签",
+    "atlas": "imagesets/ACastWindow.png",
+    "rect": [
+      714,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        714,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "CastWindow"
+    ],
+    "layouts": [
+      "layouts/CastWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2153",
+        "state": "右上角",
+        "resource_key": "ACastWindow|Sample04TR",
+        "ref": "02 中文参考/2153.png",
+        "box": [
+          2,
+          327,
+          1200,
+          318
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_2159",
+    "first_id": "2159",
+    "text": "仙剑问答",
+    "group": "页面题签",
+    "atlas": "imagesets/APalTestWindow.png",
+    "rect": [
+      675,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        675,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "PalTestWindow"
+    ],
+    "layouts": [
+      "layouts/PalTestWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2159",
+        "state": "右上角",
+        "resource_key": "APalTestWindow|Sample06TR",
+        "ref": "02 中文参考/2159.png",
+        "box": [
+          2,
+          316,
+          1161,
+          318
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_2186",
+    "first_id": "2186",
+    "text": "仙剑探密",
+    "group": "页面题签",
+    "atlas": "imagesets/AlntroductionWindow.png",
+    "rect": [
+      672,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        672,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "IntroductionWindow"
+    ],
+    "layouts": [
+      "layouts/IntroductionWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2186",
+        "state": "右上角",
+        "resource_key": "AlntroductionWindow|Sample05TR",
+        "ref": "02 中文参考/2186.png",
+        "box": [
+          2,
+          316,
+          1158,
+          318
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_2192",
+    "first_id": "2192",
+    "text": "旧的回忆",
+    "group": "页面题签",
+    "atlas": "imagesets/AloadWindow.png",
+    "rect": [
+      714,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        714,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "loadWindow"
+    ],
+    "layouts": [
+      "layouts/loadWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2192",
+        "state": "右上角",
+        "resource_key": "AloadWindow|Sample02TR",
+        "ref": "02 中文参考/2192.png",
+        "box": [
+          2,
+          2,
+          1200,
+          318
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_2198",
+    "first_id": "2198",
+    "text": "前尘忆梦",
+    "group": "页面题签",
+    "atlas": "imagesets/AmoviePreviewWindow.png",
+    "rect": [
+      714,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        714,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "moviePreviewWindow"
+    ],
+    "layouts": [
+      "layouts/moviePreviewWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2198",
+        "state": "右上角",
+        "resource_key": "AmoviePreviewWindow|Sample03TR",
+        "ref": "02 中文参考/2198.png",
+        "box": [
+          2,
+          2,
+          1200,
+          312
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  },
+  {
+    "key": "UI_2204",
+    "first_id": "2204",
+    "text": "丹青绘卷",
+    "group": "页面题签",
+    "atlas": "imagesets/ApicturePreviewWindow.png",
+    "rect": [
+      714,
+      57,
+      430,
+      90
+    ],
+    "areas": [
+      [
+        714,
+        57,
+        430,
+        90
+      ]
+    ],
+    "windows": [
+      "PictureViewWindow",
+      "picturePreviewWindow"
+    ],
+    "layouts": [
+      "layouts/PictureViewWindow.xml",
+      "layouts/picturePreviewWindow.xml"
+    ],
+    "tiles": [
+      {
+        "id": "2204",
+        "state": "右上角",
+        "resource_key": "ApicturePreviewWindow|Sample08TR",
+        "ref": "02 中文参考/2204.png",
+        "box": [
+          2,
+          2,
+          1200,
+          318
+        ]
+      }
+    ],
+    "en_match": {
+      "matched": false,
+      "reason": "not_in_sd_imageset"
+    }
+  }
+]

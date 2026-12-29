@@ -1,0 +1,402 @@
+{
+  "D00708": {
+    "message": "Yun Tianhe: Ah, ah-choo!!",
+    "description": "Script: M04.csb (#1/100) | Next: 韩菱纱：小心！尽量少吸气！这雾有古怪。"
+  },
+  "D00709": {
+    "message": "Han Lingsha: Careful! Try to breathe less! This fog is strange.",
+    "description": "Script: M04.csb (#2/100) | Prev: 云天河：啊、啊嚏——！！ | Next: 韩菱纱：我来的时候就觉得这柳府不一般，果然——"
+  },
+  "D00710": {
+    "message": "Han Lingsha: When I came, I felt this Liu Mansion was unusual, indeed-",
+    "description": "Script: M04.csb (#3/100) | Prev: 韩菱纱：小心！尽量少吸气！这雾有古怪。 | Next: 韩菱纱：呀——！你做什么？都说了少吸气，你还深呼吸？！"
+  },
+  "D00711": {
+    "message": "Han Lingsha: Yaa-! What are you doing? I told you to breathe less, and you're taking deep breaths?!",
+    "description": "Script: M04.csb (#4/100) | Prev: 韩菱纱：我来的时候就觉得这柳府不一般，果然—— | Next: 云天河：呵呵，香香的，好闻，就是鼻子痒……"
+  },
+  "D00712": {
+    "message": "Yun Tianhe: Hehe, smells nice, good scent, just makes my nose itch...",
+    "description": "Script: M04.csb (#5/100) | Prev: 韩菱纱：呀——！你做什么？都说了少吸气，你还深呼吸？！ | Next: 云天河：啊嚏！啊嚏！！"
+  },
+  "D00713": {
+    "message": "Yun Tianhe: Achoo! Achoo!!",
+    "description": "Script: M04.csb (#6/100) | Prev: 云天河：呵呵，香香的，好闻，就是鼻子痒…… | Next: 韩菱纱：……自作自受，又不是出门踏青，野人还闻什么花香……听好了，这地方不太对劲，和之前的山野树林不一样，别大"
+  },
+  "D00714": {
+    "message": "Han Lingsha: Serves you right, this isn't an outing, what's with a barbarian smelling flowers... Listen up, this place feels off, different from the previous mountain forests, don't be careless!",
+    "description": "Script: M04.csb (#7/100) | Prev: 云天河：啊嚏！啊嚏！！ | Next: 云天河：咦？<colour red=255 green=187 blue=0 alpha=255>那边有个发光"
+  },
+  "D00715": {
+    "message": "Yun Tianhe: Huh?<colour red=255 green=187 blue=0 alpha=255>There's something glowing over there, let's go take a look~</colour>",
+    "description": "Script: M04.csb (#8/100) | Prev: 韩菱纱：……自作自受，又不是出门踏青，野人还闻什么花香……听好了，这地方不太对劲，和之前的山野树林不一样，别大 | Next: 韩菱纱：………… | Tags: preserve all <...> markup tags exactly"
+  },
+  "D00716": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: M04.csb (#9/100) | Prev: 云天河：咦？<colour red=255 green=187 blue=0 alpha=255>那边有个发光 | Next: 韩菱纱：（可恨！根本没在听……时机不对，我忍！！）"
+  },
+  "D00717": {
+    "message": "Han Lingsha: (Damn it! He's not even listening... Bad timing, I'll hold back!!)",
+    "description": "Script: M04.csb (#10/100) | Prev: 韩菱纱：………… | Next: 云天河：这什么声音？……很好听……"
+  },
+  "D00718": {
+    "message": "Yun Tianhe: What's that sound?... Very pleasant...",
+    "description": "Script: M04.csb (#11/100) | Prev: 韩菱纱：（可恨！根本没在听……时机不对，我忍！！） | Next: 韩菱纱：噤声！那边好像有人！别打草惊蛇！"
+  },
+  "D00719": {
+    "message": "Han Lingsha: Quiet! Seems like someone's over there! Don't alert them!",
+    "description": "Script: M04.csb (#12/100) | Prev: 云天河：这什么声音？……很好听…… | Next: 云天河：喂～～～前面的人～～～"
+  },
+  "D00720": {
+    "message": "Yun Tianhe: Heyyy~~~Hey, person up ahead~~~",
+    "description": "Script: M04.csb (#13/100) | Prev: 韩菱纱：噤声！那边好像有人！别打草惊蛇！ | Next: 云天河：这么大的雾，我们好像迷路了～你知不知道出口在哪？"
+  },
+  "D00721": {
+    "message": "Yun Tianhe: Such thick fog, we seem lost~ Do you know where the exit is?",
+    "description": "Script: M04.csb (#14/100) | Prev: 云天河：喂～～～前面的人～～～ | Next: 韩菱纱：你白痴啊！！我不是说要谨慎行事？哪有这样直接打招呼的，万一是陷阱怎么办？！"
+  },
+  "D00722": {
+    "message": "Han Lingsha: You idiot!! Didn't I say to be cautious? Who greets someone directly like that, what if it's a trap?!",
+    "description": "Script: M04.csb (#15/100) | Prev: 云天河：这么大的雾，我们好像迷路了～你知不知道出口在哪？ | Next: 云天河：呵呵，不会～她不是坏人。"
+  },
+  "D00723": {
+    "message": "Yun Tianhe: Hehe, no~ she's not a bad person.",
+    "description": "Script: M04.csb (#16/100) | Prev: 韩菱纱：你白痴啊！！我不是说要谨慎行事？哪有这样直接打招呼的，万一是陷阱怎么办？！ | Next: 韩菱纱：哼，你又知道了。"
+  },
+  "D00724": {
+    "message": "Han Lingsha: Hmph, you think you know everything.",
+    "description": "Script: M04.csb (#17/100) | Prev: 云天河：呵呵，不会～她不是坏人。 | Next: 云天河：因为没有杀气啊～"
+  },
+  "D00725": {
+    "message": "Yun Tianhe: Because there's no killing intent~",
+    "description": "Script: M04.csb (#18/100) | Prev: 韩菱纱：哼，你又知道了。 | Next: ？？：梦影雾花，尽是虚空，因心想杂乱，方随逐诸尘——"
+  },
+  "D00726": {
+    "message": "??: Dream shadows, misty flowers-all are emptiness.; because thoughts are chaotic, they chase after worldly dust-",
+    "description": "Script: M04.csb (#19/100) | Prev: 云天河：因为没有杀气啊～ | Next: ？？：不如～万～般～皆～散！"
+  },
+  "D00727": {
+    "message": "???: Why not~ let~ all~ scatter!",
+    "description": "Script: M04.csb (#20/100) | Prev: ？？：梦影雾花，尽是虚空，因心想杂乱，方随逐诸尘—— | Next: ？？：这“千华灵幻之阵”对人无害的，没想到你们用了这么久才出阵——"
+  },
+  "D00728": {
+    "message": "???: This 'Thousand Blossoms Illusion Array' is harmless to humans. I'm surprised it took you so long to break free-",
+    "description": "Script: M04.csb (#21/100) | Prev: ？？：不如～万～般～皆～散！ | Next: 云天河：你……"
+  },
+  "D00729": {
+    "message": "Yun Tianhe: You...",
+    "description": "Script: M04.csb (#22/100) | Prev: ？？：这“千华灵幻之阵”对人无害的，没想到你们用了这么久才出阵—— | Next: 韩菱纱：哼，你谁啊？凭什么把人当猴耍？还说无害，那些臭女人、臭灯笼打在我身上还不是一样痛！"
+  },
+  "D00730": {
+    "message": "Han Lingsha: Hmph, who are you? What right do you have to treat people like monkeys? And saying it's harmless-those nasty women and lanterns hitting me still hurt just the same!",
+    "description": "Script: M04.csb (#23/100) | Prev: 云天河：你…… | Next: 韩菱纱：喂，我说的对不对？"
+  },
+  "D00731": {
+    "message": "Han Lingsha: Hey, am I right or not?",
+    "description": "Script: M04.csb (#24/100) | Prev: 韩菱纱：哼，你谁啊？凭什么把人当猴耍？还说无害，那些臭女人、臭灯笼打在我身上还不是一样痛！ | Next: 云天河：……"
+  },
+  "D00732": {
+    "message": "Yun Tianhe: ...",
+    "description": "Script: M04.csb (#25/100) | Prev: 韩菱纱：喂，我说的对不对？ | Next: 韩菱纱：喂！！"
+  },
+  "D00733": {
+    "message": "Han Lingsha: Hey!!",
+    "description": "Script: M04.csb (#26/100) | Prev: 云天河：…… | Next: 云天河：…………"
+  },
+  "D00734": {
+    "message": "Yun Tianhe: ......",
+    "description": "Script: M04.csb (#27/100) | Prev: 韩菱纱：喂！！ | Next: 韩菱纱：看的眼珠都快掉出来了！有这么好看吗？"
+  },
+  "D00735": {
+    "message": "Han Lingsha: Staring so hard your eyeballs might pop out! Is she really that good-looking?",
+    "description": "Script: M04.csb (#28/100) | Prev: 云天河：………… | Next: 云天河：啊？！"
+  },
+  "D00736": {
+    "message": "Yun Tianhe: Huh?!",
+    "description": "Script: M04.csb (#29/100) | Prev: 韩菱纱：看的眼珠都快掉出来了！有这么好看吗？ | Next: 云天河：没……没…………好看……"
+  },
+  "D00737": {
+    "message": "Yun Tianhe: No... no...... good...looking...",
+    "description": "Script: M04.csb (#30/100) | Prev: 云天河：啊？！ | Next: 韩菱纱：哼，你少瞧不起人，我旁边这家伙虽然看起来傻乎乎，内功却深不可测，一拳能打死三头熊。"
+  },
+  "D00738": {
+    "message": "Han Lingsha: Hmph, don't look down on people. This guy next to me might look silly, but his internal energy is unfathomable; he can kill three bears with one punch.",
+    "description": "Script: M04.csb (#31/100) | Prev: 云天河：没……没…………好看…… | Next: 云天河：呃，菱纱……"
+  },
+  "D00739": {
+    "message": "Yun Tianhe: Uh, Lingsha...",
+    "description": "Script: M04.csb (#32/100) | Prev: 韩菱纱：哼，你少瞧不起人，我旁边这家伙虽然看起来傻乎乎，内功却深不可测，一拳能打死三头熊。 | Next: 韩菱纱：至于我嘛，更是纵横江湖多年的侠女，手下败将无数，刚才只不过疏忽大意了，要不然……哼哼～～"
+  },
+  "D00740": {
+    "message": "Han Lingsha: As for me, I'm a seasoned heroine who's roamed the martial world for years, with countless defeated foes. I was just careless earlier, otherwise... hmph!",
+    "description": "Script: M04.csb (#33/100) | Prev: 云天河：呃，菱纱…… | Next: 云天河：菱纱，不可能只用拳头就打死熊吧……山猪还可以试试……"
+  },
+  "D00741": {
+    "message": "Yun Tianhe: Lingsha, it's impossible to kill a bear with just fists... maybe a wild boar, but...",
+    "description": "Script: M04.csb (#34/100) | Prev: 韩菱纱：至于我嘛，更是纵横江湖多年的侠女，手下败将无数，刚才只不过疏忽大意了，要不然……哼哼～～ | Next: ？？：云公子，你爹，他还好吗？"
+  },
+  "D00742": {
+    "message": "??: Yun, your father, is he well?",
+    "description": "Script: M04.csb (#35/100) | Prev: 云天河：菱纱，不可能只用拳头就打死熊吧……山猪还可以试试…… | Next: 云天河：你也认识我爹？……我不知道他现在好不好，他病死很久了。"
+  },
+  "D00743": {
+    "message": "Yun Tianhe: You knew my father too? ...I don't know how he's doing now, he died of illness long ago.",
+    "description": "Script: M04.csb (#36/100) | Prev: ？？：云公子，你爹，他还好吗？ | Next: ？？：云叔过世了？！"
+  },
+  "D00744": {
+    "message": "??: Uncle Yun passed away?!",
+    "description": "Script: M04.csb (#37/100) | Prev: 云天河：你也认识我爹？……我不知道他现在好不好，他病死很久了。 | Next: ？？：……怎么会这样……当年他在祸乱中救我一命，我一直想再找到他、报答他。"
+  },
+  "D00745": {
+    "message": "???: ...How could this be... Back then, he saved my life during the chaos. I've always wanted to find him again and repay him.",
+    "description": "Script: M04.csb (#38/100) | Prev: ？？：云叔过世了？！ | Next: 云天河：你是柳波波的女儿？"
+  },
+  "D00746": {
+    "message": "Yun Tianhe: You're Ankle Liu's daughter?",
+    "description": "Script: M04.csb (#39/100) | Prev: ？？：……怎么会这样……当年他在祸乱中救我一命，我一直想再找到他、报答他。 | Next: ？？：我叫柳梦璃。"
+  },
+  "D00747": {
+    "message": "???: I'm Liu Mengli.",
+    "description": "Script: M04.csb (#40/100) | Prev: 云天河：你是柳波波的女儿？ | Next: 韩菱纱：啊，明白了！原来你就是那个半老徐娘？！"
+  },
+  "D00748": {
+    "message": "Han Lingsha: Ah, I see! So you're that woman past her prime?!",
+    "description": "Script: M04.csb (#41/100) | Prev: ？？：我叫柳梦璃。 | Next: 韩菱纱：不不不，我是说大小姐，既然也算故人，你又何必设下迷障为难我们呢？"
+  },
+  "D00749": {
+    "message": "Han Lingsha: No, no, I mean, Miss, since we're also old acquaintances, why set up illusions to trouble us?",
+    "description": "Script: M04.csb (#42/100) | Prev: 韩菱纱：啊，明白了！原来你就是那个半老徐娘？！ | Next: 柳梦璃：对不起，我听说他是云叔的儿子，就想试试他的功力，而且我想问他云叔现在过得好不好。因为爹什么也不肯告诉我"
+  },
+  "D00750": {
+    "message": "Liu Mengli: I'm sorry. I heard he was Uncle Yun's son, so I wanted to test his skills, and I wanted to ask how Uncle Yun is doing now. Because Father refuses to tell me anything, saying we'll talk tomorrow...",
+    "description": "Script: M04.csb (#43/100) | Prev: 韩菱纱：不不不，我是说大小姐，既然也算故人，你又何必设下迷障为难我们呢？ | Next: 韩菱纱：那个……你被救的时候年纪应该很小，居然记得是谁救你？"
+  },
+  "D00751": {
+    "message": "Han Lingsha: That... you were very young when rescued. Do you really remember who saved you?",
+    "description": "Script: M04.csb (#44/100) | Prev: 柳梦璃：对不起，我听说他是云叔的儿子，就想试试他的功力，而且我想问他云叔现在过得好不好。因为爹什么也不肯告诉我 | Next: 柳梦璃：嗯……万物生而具备五灵，就算是幼儿，也有他们自己的方法感知外界，只是凡人懵憧，成年后反而自闭视听，变得"
+  },
+  "D00752": {
+    "message": "Liu Mengli: Mm... All living things are born with the Five Elements. Even infants have their own way of perceiving the world. It's just that ordinary people are ignorant; as adults, they close off their senses, becoming unfeeling and unaware.",
+    "description": "Script: M04.csb (#45/100) | Prev: 韩菱纱：那个……你被救的时候年纪应该很小，居然记得是谁救你？ | Next: 云天河：……不太明白，好难懂……"
+  },
+  "D00753": {
+    "message": "Yun Tianhe: ... Not really clear, it's so hard to understand...",
+    "description": "Script: M04.csb (#46/100) | Prev: 柳梦璃：嗯……万物生而具备五灵，就算是幼儿，也有他们自己的方法感知外界，只是凡人懵憧，成年后反而自闭视听，变得 | Next: 云天河：菱纱，你听懂了吗？"
+  },
+  "D00754": {
+    "message": "Yun Tianhe: Lingsha, did you understand?",
+    "description": "Script: M04.csb (#47/100) | Prev: 云天河：……不太明白，好难懂…… | Next: 柳世封：贤侄呐～"
+  },
+  "D00755": {
+    "message": "Liu Shifeng: Nephew~",
+    "description": "Script: M04.csb (#48/100) | Prev: 云天河：菱纱，你听懂了吗？ | Next: 柳世封：贤侄，我去找你，本想秉烛夜谈，你怎么跑到璃儿这边来了？"
+  },
+  "D00756": {
+    "message": "Liu Shifeng: Nephew, I came looking for you, hoping for a night-long chat. Why did you run over to Lili's side?",
+    "description": "Script: M04.csb (#49/100) | Prev: 柳世封：贤侄呐～ | Next: 柳世封：莫非、莫非你和小女，你们已经私订终身？！"
+  },
+  "D00757": {
+    "message": "Liu Shifeng: Could it be... could it be that you and my daughter have secretly pledged yourselves?!",
+    "description": "Script: M04.csb (#50/100) | Prev: 柳世封：贤侄，我去找你，本想秉烛夜谈，你怎么跑到璃儿这边来了？ | Next: 柳梦璃：爹，您别胡思乱想，我看云家公子和这位姑娘都无意在府上久留，不如打点打点，让他们随意离去吧。"
+  },
+  "D00758": {
+    "message": "Liu Mengli: Father, don't overthink. I see Yun and this lady have no intention of staying long. Perhaps we should prepare and let them leave freely.",
+    "description": "Script: M04.csb (#51/100) | Prev: 柳世封：莫非、莫非你和小女，你们已经私订终身？！ | Next: 柳世封：我说女儿啊，那怎么行！"
+  },
+  "D00759": {
+    "message": "Liu Shifeng: I say, daughter, how can that be!",
+    "description": "Script: M04.csb (#52/100) | Prev: 柳梦璃：爹，您别胡思乱想，我看云家公子和这位姑娘都无意在府上久留，不如打点打点，让他们随意离去吧。 | Next: 柳世封：天河是爹千挑万选才帮你看中的夫婿，他可是你云叔叔的儿子——"
+  },
+  "D00760": {
+    "message": "Liu Shifeng: Tianhe is the husband I carefully chose for you. He's your Uncle Yun's son-",
+    "description": "Script: M04.csb (#53/100) | Prev: 柳世封：我说女儿啊，那怎么行！ | Next: 柳梦璃：爹，既然您知道云叔是我心中的大英雄、大恩人，那又怎么可能有人比得上他。"
+  },
+  "D00761": {
+    "message": "Liu Mengli: Father, since you know Uncle Yun is my great hero and benefactor, how could anyone possibly compare to him?",
+    "description": "Script: M04.csb (#54/100) | Prev: 柳世封：天河是爹千挑万选才帮你看中的夫婿，他可是你云叔叔的儿子—— | Next: 柳梦璃：更何况仰慕之意不同儿女之情，终身大事，女儿想要自己作主……"
+  },
+  "D00762": {
+    "message": "Liu Mengli: Moreover, admiration is different from romantic love. For a lifelong matter, I want to decide for myself...",
+    "description": "Script: M04.csb (#55/100) | Prev: 柳梦璃：爹，既然您知道云叔是我心中的大英雄、大恩人，那又怎么可能有人比得上他。 | Next: 柳世封：这……好好好～爹都依你，哈哈，璃儿高兴就好。"
+  },
+  "D00763": {
+    "message": "Liu Shifeng: This... Alright, alright~ Dad will agree to anything, haha, as long as Lili is happy.",
+    "description": "Script: M04.csb (#56/100) | Prev: 柳梦璃：更何况仰慕之意不同儿女之情，终身大事，女儿想要自己作主…… | Next: 韩菱纱：嘻嘻，见过怕老婆的，还没见过怕女儿的呢～"
+  },
+  "D00764": {
+    "message": "Han Lingsha: Hehe, I've seen men afraid of their wives, but never one afraid of his daughter~",
+    "description": "Script: M04.csb (#57/100) | Prev: 柳世封：这……好好好～爹都依你，哈哈，璃儿高兴就好。 | Next: 柳世封：这位姑娘是……？三更半夜怎会出现在柳府？"
+  },
+  "D00765": {
+    "message": "Liu Shifeng: And this young lady is...? Why would you appear at Liu Mansion in the middle of the night?",
+    "description": "Script: M04.csb (#58/100) | Prev: 韩菱纱：嘻嘻，见过怕老婆的，还没见过怕女儿的呢～ | Next: 云天河：柳波波，我和菱纱要走了，以后再来找你玩～"
+  },
+  "D00766": {
+    "message": "Yun Tianhe: Ankle Liu, Lingsha and I are leaving, we'll come play with you again later~",
+    "description": "Script: M04.csb (#59/100) | Prev: 柳世封：这位姑娘是……？三更半夜怎会出现在柳府？ | Next: 柳世封：她、她便是那个女贼？！如此说来，带罪之身岂能四处乱跑！这位姑娘理应回到衙门，听候发落。"
+  },
+  "D00767": {
+    "message": "Liu Shifeng: She... she is that female thief?! In that case, how can someone with a criminal status run around freely! This young lady should return to the yamen and await judgment.",
+    "description": "Script: M04.csb (#60/100) | Prev: 云天河：柳波波，我和菱纱要走了，以后再来找你玩～ | Next: 韩菱纱：什么“贼”！我可是堂堂正正的“大盗”，听清楚哦，是大～盗～！！"
+  },
+  "D00768": {
+    "message": "Han Lingsha: What 'thief'! I'm an honest-to-goodness 'great bandit', Get it right! Great~bandit~!!",
+    "description": "Script: M04.csb (#61/100) | Prev: 柳世封：她、她便是那个女贼？！如此说来，带罪之身岂能四处乱跑！这位姑娘理应回到衙门，听候发落。 | Next: 韩菱纱：再说我不偷不抢活人的东西，死人都已经入土了，那些陪葬的瓶瓶罐罐根本用不上，把它们拿来帮助更需要的人，又"
+  },
+  "D00769": {
+    "message": "Han Lingsha: Besides, I don't steal or rob from the living. The dead are already buried, and those burial jars and pots are of no use to them. Taking them to help those more in need, what's wrong with that?!",
+    "description": "Script: M04.csb (#62/100) | Prev: 韩菱纱：什么“贼”！我可是堂堂正正的“大盗”，听清楚哦，是大～盗～！！ | Next: 柳世封：这、这……全是歪理、全是歪理呐！"
+  },
+  "D00770": {
+    "message": "Liu Shifeng: This, this... all nonsense, all nonsense!",
+    "description": "Script: M04.csb (#63/100) | Prev: 韩菱纱：再说我不偷不抢活人的东西，死人都已经入土了，那些陪葬的瓶瓶罐罐根本用不上，把它们拿来帮助更需要的人，又 | Next: 云天河：柳波波，到底为什么？你不让菱纱走，我们就不能一起去修仙了。"
+  },
+  "D00771": {
+    "message": "Yun Tianhe: Ankle Liu, why exactly? If you don't let Lingsha go, we can't go cultivate immortality together.",
+    "description": "Script: M04.csb (#64/100) | Prev: 柳世封：这、这……全是歪理、全是歪理呐！ | Next: 柳世封：贤侄，你不明白……"
+  },
+  "D00772": {
+    "message": "Liu Shifeng: Nephew, you don't understand...",
+    "description": "Script: M04.csb (#65/100) | Prev: 云天河：柳波波，到底为什么？你不让菱纱走，我们就不能一起去修仙了。 | Next: 柳世封：唉！这叫我如何是好！"
+  },
+  "D00773": {
+    "message": "Liu Shifeng: Sigh! What am I to do about this!",
+    "description": "Script: M04.csb (#66/100) | Prev: 柳世封：贤侄，你不明白…… | Next: 柳梦璃：唔……爹，女儿倒有一个办法。"
+  },
+  "D00774": {
+    "message": "Liu Mengli: Um... Father, your daughter has an idea.",
+    "description": "Script: M04.csb (#67/100) | Prev: 柳世封：唉！这叫我如何是好！ | Next: 柳世封：哦？快说来听听！"
+  },
+  "D00775": {
+    "message": "Liu Shifeng: Oh? Tell me quickly!",
+    "description": "Script: M04.csb (#68/100) | Prev: 柳梦璃：唔……爹，女儿倒有一个办法。 | Next: 柳梦璃：我今早刚听说……近来寿阳附近的女萝岩时有妖怪出没，您十分伤神，不如让韩姑娘他们和我一同去探查此事，若是"
+  },
+  "D00776": {
+    "message": "Liu Mengli: I just heard this morning... there have been frequent yaoguai sightings near Shouyang at Nvluo Rock lately, and you've been quite troubled by it. Why not let Miss Han and the others accompany me to investigate this matter? If it's resolved, Miss Han will have done a great service for the region, and letting her go would be justifiable.",
+    "description": "Script: M04.csb (#69/100) | Prev: 柳世封：哦？快说来听听！ | Next: 韩菱纱：成交！就这么说定了！"
+  },
+  "D00777": {
+    "message": "Han Lingsha: Deal! It's settled then!",
+    "description": "Script: M04.csb (#70/100) | Prev: 柳梦璃：我今早刚听说……近来寿阳附近的女萝岩时有妖怪出没，您十分伤神，不如让韩姑娘他们和我一同去探查此事，若是 | Next: 柳世封：不行！万万不可！这一着太过凶险，你们几个年纪还小，怎能、怎能担此重任？"
+  },
+  "D00778": {
+    "message": "Liu Shifeng: No! Absolutely not! This is far too dangerous. You're all still young; how could you possibly bear such a heavy responsibility?",
+    "description": "Script: M04.csb (#71/100) | Prev: 韩菱纱：成交！就这么说定了！ | Next: 柳梦璃：爹，您不用担心，女儿自有分寸。何况云公子和韩姑娘也都是身怀绝技之人，大家小心一点，不至于有什么闪失。"
+  },
+  "D00779": {
+    "message": "Liu Mengli: Father, don't worry, I know my limits. Besides, Yun and Miss Han are both highly skilled. If we're careful, nothing should go wrong.",
+    "description": "Script: M04.csb (#72/100) | Prev: 柳世封：不行！万万不可！这一着太过凶险，你们几个年纪还小，怎能、怎能担此重任？ | Next: 柳世封：但是……"
+  },
+  "D00780": {
+    "message": "Liu Shifeng: But...",
+    "description": "Script: M04.csb (#73/100) | Prev: 柳梦璃：爹，您不用担心，女儿自有分寸。何况云公子和韩姑娘也都是身怀绝技之人，大家小心一点，不至于有什么闪失。 | Next: 柳梦璃：爹，您不相信女儿吗？"
+  },
+  "D00781": {
+    "message": "Liu Mengli: Father, don't you trust your daughter?",
+    "description": "Script: M04.csb (#74/100) | Prev: 柳世封：但是…… | Next: 柳世封：这……"
+  },
+  "D00782": {
+    "message": "Liu Shifeng: This...",
+    "description": "Script: M04.csb (#75/100) | Prev: 柳梦璃：爹，您不相信女儿吗？ | Next: 柳世封：唉，就按璃儿所说吧，你们务必要谨慎行事。璃儿你虽然天生具有灵力，也不可疏忽大意呐。"
+  },
+  "D00783": {
+    "message": "Liu Shifeng: Sigh, let's do as Lili says. You must act cautiously. Lili, although you have innate spiritual power, you must not be careless.",
+    "description": "Script: M04.csb (#76/100) | Prev: 柳世封：这…… | Next: 韩菱纱：（……可怜的老爹……连反对都这么软弱无力，真是孝儿呀……孝、顺、女、儿……）"
+  },
+  "D00784": {
+    "message": "Han Lingsha: (...Poor dad... even his objections are so weak and powerless. What a filial son... filial, obedient, daughter...)",
+    "description": "Script: M04.csb (#77/100) | Prev: 柳世封：唉，就按璃儿所说吧，你们务必要谨慎行事。璃儿你虽然天生具有灵力，也不可疏忽大意呐。 | Next: 云天河：要去打妖怪？好啊好啊～上回输给那些家伙，这次可不会再输了！"
+  },
+  "D00785": {
+    "message": "Yun Tianhe: Going to fight yaoguais? Great, great~ Last time we lost to those guys, but we won't lose this time!",
+    "description": "Script: M04.csb (#78/100) | Prev: 韩菱纱：（……可怜的老爹……连反对都这么软弱无力，真是孝儿呀……孝、顺、女、儿……） | Next: 韩菱纱：笨蛋！你高兴个什么劲？天底下的妖怪又不是只有一种。"
+  },
+  "D00786": {
+    "message": "Han Lingsha: Fool! What are you so happy about? There's more than one kind of yaoguais in the world.",
+    "description": "Script: M04.csb (#79/100) | Prev: 云天河：要去打妖怪？好啊好啊～上回输给那些家伙，这次可不会再输了！ | Next: 柳梦璃：…………"
+  },
+  "D00787": {
+    "message": "Liu Mengli: ......",
+    "description": "Script: M04.csb (#80/100) | Prev: 韩菱纱：笨蛋！你高兴个什么劲？天底下的妖怪又不是只有一种。 | Next: 柳世封：哈哈，贤侄有此斗志，实在难得！"
+  },
+  "D00788": {
+    "message": "Liu Shifeng: Haha, nephew, such fighting spirit is truly rare!",
+    "description": "Script: M04.csb (#81/100) | Prev: 柳梦璃：………… | Next: 柳世封：我这就去吩咐下人把别间客房收拾收拾，让韩姑娘歇息。"
+  },
+  "D00789": {
+    "message": "Liu Shifeng: I'll go instruct the servants to tidy up another guest room for Miss Han to rest.",
+    "description": "Script: M04.csb (#82/100) | Prev: 柳世封：哈哈，贤侄有此斗志，实在难得！ | Next: 柳梦璃：我也回房了，两位请自便。"
+  },
+  "D00790": {
+    "message": "Liu Mengli: I'm returning to my room too, please make yourselves at home.",
+    "description": "Script: M04.csb (#83/100) | Prev: 柳世封：我这就去吩咐下人把别间客房收拾收拾，让韩姑娘歇息。 | Next: 韩菱纱：哎～等等。"
+  },
+  "D00791": {
+    "message": "Han Lingsha: Hey~ wait.",
+    "description": "Script: M04.csb (#84/100) | Prev: 柳梦璃：我也回房了，两位请自便。 | Next: 韩菱纱：不管怎么说，谢谢你替我解围，我可不想再回那个破烂牢房。"
+  },
+  "D00792": {
+    "message": "Han Lingsha: Anyway, thank you for getting me out of that tight spot. I really don't want to go back to that shabby jail cell.",
+    "description": "Script: M04.csb (#85/100) | Prev: 韩菱纱：哎～等等。 | Next: 柳梦璃：你太客气了，以你的身手就算要逃，我爹又有什么办法呢？你顺水推舟，愿意帮忙，是我要感谢这份善心。"
+  },
+  "D00793": {
+    "message": "Liu Mengli: You're too polite. With your skills, even if you wanted to escape, what could my father do? You went along with it willingly and offered help-I should thank you for this kindness.",
+    "description": "Script: M04.csb (#86/100) | Prev: 韩菱纱：不管怎么说，谢谢你替我解围，我可不想再回那个破烂牢房。 | Next: 韩菱纱：……哈、哈哈，这柳府果然有意思，一个呆呆的老爹，加上一个神神秘秘的女儿，倒是和山顶野人挺相称的～"
+  },
+  "D00794": {
+    "message": "Han Lingsha: ... Ha, haha, this Liu Mansion is truly interesting-a dull old father plus a mysterious daughter, quite fitting for a mountain barbarian~",
+    "description": "Script: M04.csb (#87/100) | Prev: 柳梦璃：你太客气了，以你的身手就算要逃，我爹又有什么办法呢？你顺水推舟，愿意帮忙，是我要感谢这份善心。 | Next: 韩菱纱：咦？天河？"
+  },
+  "D00795": {
+    "message": "Han Lingsha: Huh? Tianhe?",
+    "description": "Script: M04.csb (#88/100) | Prev: 韩菱纱：……哈、哈哈，这柳府果然有意思，一个呆呆的老爹，加上一个神神秘秘的女儿，倒是和山顶野人挺相称的～ | Next: 韩菱纱：回～神～啦～～人都走光了。"
+  },
+  "D00796": {
+    "message": "Han Lingsha: Snap out of it~~ Everyone's already left.",
+    "description": "Script: M04.csb (#89/100) | Prev: 韩菱纱：咦？天河？ | Next: 云天河：啊？"
+  },
+  "D00797": {
+    "message": "Yun Tianhe: Huh?",
+    "description": "Script: M04.csb (#90/100) | Prev: 韩菱纱：回～神～啦～～人都走光了。 | Next: 韩菱纱：哼，在想什么呢？"
+  },
+  "D00798": {
+    "message": "Han Lingsha: Hmph, what are you thinking about?",
+    "description": "Script: M04.csb (#91/100) | Prev: 云天河：啊？ | Next: 云天河：我……我跟你说～这里的饭菜好吃得不得了！我们多住几天，又能多吃几天咧～～"
+  },
+  "D00799": {
+    "message": "Yun Tianhe: I... Let me tell you~ the food here is incredibly delicious! If we stay a few more days, we can eat a few more days' worth~~",
+    "description": "Script: M04.csb (#92/100) | Prev: 韩菱纱：哼，在想什么呢？ | Next: 韩菱纱：……你刚才……一直不说话……都在想这些？"
+  },
+  "D00800": {
+    "message": "Han Lingsha: ... Just now... you were silent... were you thinking about all this?",
+    "description": "Script: M04.csb (#93/100) | Prev: 云天河：我……我跟你说～这里的饭菜好吃得不得了！我们多住几天，又能多吃几天咧～～ | Next: 云天河：对啊，你说要离开柳家的时候，我真有点难过。"
+  },
+  "D00801": {
+    "message": "Yun Tianhe: Right, when you said you were leaving the Liu family, I was a bit sad.",
+    "description": "Script: M04.csb (#94/100) | Prev: 韩菱纱：……你刚才……一直不说话……都在想这些？ | Next: 云天河：那么好吃的饭菜，以后要是吃不到了可怎么办？……"
+  },
+  "D00802": {
+    "message": "Yun Tianhe: Such delicious food, what if I can't eat it again in the future?...",
+    "description": "Script: M04.csb (#95/100) | Prev: 云天河：对啊，你说要离开柳家的时候，我真有点难过。 | Next: 云天河：真的好好吃啊～～～"
+  },
+  "D00803": {
+    "message": "Yun Tianhe: It's really so delicious~~~",
+    "description": "Script: M04.csb (#96/100) | Prev: 云天河：那么好吃的饭菜，以后要是吃不到了可怎么办？…… | Next: 韩菱纱：……我、我一定是哪里不小心得罪了老天爷，才会遇到这家伙，这都是报应……"
+  },
+  "D00804": {
+    "message": "Han Lingsha: ... I... I must have somehow offended the heavens to run into this guy. It's retribution...",
+    "description": "Script: M04.csb (#97/100) | Prev: 云天河：真的好好吃啊～～～ | Next: 云天河：菱纱，你怎么了？干嘛自己和自己说话？"
+  },
+  "D00805": {
+    "message": "Yun Tianhe: Lingsha, what's wrong with you? Why are you talking to yourself?",
+    "description": "Script: M04.csb (#98/100) | Prev: 韩菱纱：……我、我一定是哪里不小心得罪了老天爷，才会遇到这家伙，这都是报应…… | Next: 韩菱纱：你走开啦！我不要认识脑袋里只装食物的人！我要跟你拆伙！"
+  },
+  "D00806": {
+    "message": "Han Lingsha: Go away! I don't want to know someone whose head is only filled with food! I want to split up with you!",
+    "description": "Script: M04.csb (#99/100) | Prev: 云天河：菱纱，你怎么了？干嘛自己和自己说话？ | Next: 云天河：喂～～～你不是要我走开吗？为什么变成你走开啊啊啊？"
+  },
+  "D00807": {
+    "message": "Yun Tianhe: Heyyy~~~ Didn't you tell me to go away? Why is it you who's leaving now, ah ah ah?",
+    "description": "Script: M04.csb (#100/100) | Prev: 韩菱纱：你走开啦！我不要认识脑袋里只装食物的人！我要跟你拆伙！"
+  }
+}

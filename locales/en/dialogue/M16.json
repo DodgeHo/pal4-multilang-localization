@@ -1,0 +1,138 @@
+{
+  "D02478": {
+    "message": "Rengui: You're finally here!",
+    "description": "Script: M16.csb (#1/34) | Next: 壬癸：快点快点，<colour red=255 green=187 blue=0 alpha=255>穿过放逐"
+  },
+  "D02479": {
+    "message": "Rengui: Hurry, hurry,<colour red=255 green=187 blue=0 alpha=255> crossing the Exile Abyss leads to the River Styx, where bamboo boats often travel between the realms of yin and yang,</colour><dc0> once you get there, board a boat by the river and ride it all the way back to the mortal world!</dc0>",
+    "description": "Script: M16.csb (#2/34) | Prev: 壬癸：你们可算来了！ | Next: 慕容紫英：谢谢……可是，你为何会帮我们？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D02480": {
+    "message": "Murong Ziying: Thank you... but, why are you helping us?",
+    "description": "Script: M16.csb (#3/34) | Prev: 壬癸：快点快点，<colour red=255 green=187 blue=0 alpha=255>穿过放逐 | Next: 壬癸：哈哈，这也算好人有好报吧，你们还记不记得即墨的夏元辰？"
+  },
+  "D02481": {
+    "message": "Rengui: Haha, I guess good deeds bring good rewards. Do you remember Xia Yuanchen from Jimo?",
+    "description": "Script: M16.csb (#4/34) | Prev: 慕容紫英：谢谢……可是，你为何会帮我们？ | Next: 韩菱纱：咦？你是夏书生的朋友？"
+  },
+  "D02482": {
+    "message": "Han Lingsha: Huh? You're a friend of Scholar Xia?",
+    "description": "Script: M16.csb (#5/34) | Prev: 壬癸：哈哈，这也算好人有好报吧，你们还记不记得即墨的夏元辰？ | Next: 壬癸：非也，我只是刚巧认识他的养女。"
+  },
+  "D02483": {
+    "message": "Rengui: Not exactly, I just happen to know his adopted daughter.",
+    "description": "Script: M16.csb (#6/34) | Prev: 韩菱纱：咦？你是夏书生的朋友？ | Next: 韩菱纱：莲宝？！"
+  },
+  "D02484": {
+    "message": "Han Lingsha: Lianbao?!",
+    "description": "Script: M16.csb (#7/34) | Prev: 壬癸：非也，我只是刚巧认识他的养女。 | Next: 壬癸：没错、没错！"
+  },
+  "D02485": {
+    "message": "Rengui: That's right, that's right!",
+    "description": "Script: M16.csb (#8/34) | Prev: 韩菱纱：莲宝？！ | Next: 壬癸：说起来，我和那女人，对了，她这一世叫作“莲宝”，也已经有六世的交情了！"
+  },
+  "D02486": {
+    "message": "Rengui: Speaking of which, that woman and I-oh right, in this life she's called 'Lianbao'-have already shared six lifetimes of acquaintance!",
+    "description": "Script: M16.csb (#9/34) | Prev: 壬癸：没错、没错！ | Next: 韩菱纱：哎？六世？"
+  },
+  "D02487": {
+    "message": "Han Lingsha: Huh? Six lifetimes?",
+    "description": "Script: M16.csb (#10/34) | Prev: 壬癸：说起来，我和那女人，对了，她这一世叫作“莲宝”，也已经有六世的交情了！ | Next: 壬癸：她前前后后死了六次，都是我去勾她的魂啊，后来我发觉那女人呆呆笨笨的，就不由得关照起她来了。"
+  },
+  "D02488": {
+    "message": "Rengui: She died six times in total, and each time I went to collect her soul. Later, I noticed the woman was a bit simple-minded, so I couldn't help but look out for her.",
+    "description": "Script: M16.csb (#11/34) | Prev: 韩菱纱：哎？六世？ | Next: 壬癸：她可真是个傻女人，明明和前世的恋人缘分都已经尽了，偏偏还不死心，转世六次，都要陪在他身边，有时是树、有时"
+  },
+  "D02489": {
+    "message": "Rengui: She's truly a foolish woman. Her karmic bond with her lover from past lives had long ended, yet she refused to let go. Reincarnating six times, she always stayed by his side-sometimes as a tree, sometimes as a bird, never once as a human. This lifetime, she finally became human, only to be born with an intellectual disability... Alas!",
+    "description": "Script: M16.csb (#12/34) | Prev: 壬癸：她前前后后死了六次，都是我去勾她的魂啊，后来我发觉那女人呆呆笨笨的，就不由得关照起她来了。 | Next: 韩菱纱：慢慢慢慢——慢！你说、你说前世的恋人，难道莲宝就是静兰？！是夏书生的恋人转世？！"
+  },
+  "D02490": {
+    "message": "Han Lingsha: Wait, Wait, Wait! You said, you said her lover from past lives? Could it be that Lianbao is Jinglan?! Is she the reincarnation of Scholar Xia's lover?!",
+    "description": "Script: M16.csb (#13/34) | Prev: 壬癸：她可真是个傻女人，明明和前世的恋人缘分都已经尽了，偏偏还不死心，转世六次，都要陪在他身边，有时是树、有时 | Next: 壬癸：没错、没错！小姑娘你真聪明，一点就通！"
+  },
+  "D02491": {
+    "message": "Rengui: That's right, that's right! Little girl, you're really smart, catch on quick!",
+    "description": "Script: M16.csb (#14/34) | Prev: 韩菱纱：慢慢慢慢——慢！你说、你说前世的恋人，难道莲宝就是静兰？！是夏书生的恋人转世？！ | Next: 壬癸：我啊，就是放不开她，时常去看她，虽然她不做鬼时，也不记得我……"
+  },
+  "D02492": {
+    "message": "Rengui: Me? I just can't let her go. I often go to see her, though whenever she wasn't a ghost, she didn't remember me...",
+    "description": "Script: M16.csb (#15/34) | Prev: 壬癸：没错、没错！小姑娘你真聪明，一点就通！ | Next: 壬癸：上回我见你们救了她，这一次才会帮你们！"
+  },
+  "D02493": {
+    "message": "Rengui: Last time I saw you save her, that's why I'm helping you this time!",
+    "description": "Script: M16.csb (#16/34) | Prev: 壬癸：我啊，就是放不开她，时常去看她，虽然她不做鬼时，也不记得我…… | Next: 韩菱纱：……她……肯定很痛苦吧，夏书生也不再认得她了，为什么……还要纠缠生生世世……"
+  },
+  "D02494": {
+    "message": "Han Lingsha: ... She... must be in great pain. Scholar Xia doesn't recognize her anymore either. Why... still cling to life after life...",
+    "description": "Script: M16.csb (#17/34) | Prev: 壬癸：上回我见你们救了她，这一次才会帮你们！ | Next: 壬癸：唉，你问我，我又怎么知道，做鬼太久，早忘记做人时的感觉了。"
+  },
+  "D02495": {
+    "message": "Rengui: Sigh, you ask me, but how would I know? Been a ghost too long, long forgotten what it feels like to be human.",
+    "description": "Script: M16.csb (#18/34) | Prev: 韩菱纱：……她……肯定很痛苦吧，夏书生也不再认得她了，为什么……还要纠缠生生世世…… | Next: 壬癸：你们人的情爱本来就没什么道理可言，明知不可为，偏要去做的事，恐怕比天上的星星还多！"
+  },
+  "D02496": {
+    "message": "Rengui: Human love has never made sense. Things you know you shouldn't do but do anyway, probably more than stars in the sky!",
+    "description": "Script: M16.csb (#19/34) | Prev: 壬癸：唉，你问我，我又怎么知道，做鬼太久，早忘记做人时的感觉了。 | Next: 韩菱纱：…………"
+  },
+  "D02497": {
+    "message": "Han Lingsha: ......",
+    "description": "Script: M16.csb (#20/34) | Prev: 壬癸：你们人的情爱本来就没什么道理可言，明知不可为，偏要去做的事，恐怕比天上的星星还多！ | Next: 壬癸：不说这个了，你们快走吧，我帮得了一时，帮不了一世啊！"
+  },
+  "D02498": {
+    "message": "Rengui: Enough of that. You should go quickly. I can help for a while, but not forever!",
+    "description": "Script: M16.csb (#21/34) | Prev: 韩菱纱：………… | Next: 慕容紫英：多谢，今日的恩情无以为报——"
+  },
+  "D02499": {
+    "message": "Murong Ziying: Thank you, today's kindness is beyond repayment-",
+    "description": "Script: M16.csb (#22/34) | Prev: 壬癸：不说这个了，你们快走吧，我帮得了一时，帮不了一世啊！ | Next: 壬癸：不用不用～小事一桩，有什么可报的！"
+  },
+  "D02500": {
+    "message": "Rengui: No need, no need~ a small matter, nothing to repay!",
+    "description": "Script: M16.csb (#23/34) | Prev: 慕容紫英：多谢，今日的恩情无以为报—— | Next: 壬癸：不过嘛，你们要是方便，记得去了阳间多烧些纸钱给我！鬼差的俸禄也太少了，大家都是叫苦连天。"
+  },
+  "D02501": {
+    "message": "Rengui: But, if it's convenient for you, remember to burn more paper money for me when you're back in the mortal realm! A ghost officer's salary is too meager; everyone's complaining bitterly.",
+    "description": "Script: M16.csb (#24/34) | Prev: 壬癸：不用不用～小事一桩，有什么可报的！ | Next: 壬癸：还有那三只鸟，他们叫风雅颂，是鬼界里最爱管闲事的鬼了，可惜运气不好，从来没正经差事派给他们。"
+  },
+  "D02502": {
+    "message": "Rengui: And those three birds, they're called Feng, Ya, and Song. They're the most meddlesome ghosts in the ghost realm. Unfortunately, they're unlucky and never get any proper assignments.",
+    "description": "Script: M16.csb (#25/34) | Prev: 壬癸：不过嘛，你们要是方便，记得去了阳间多烧些纸钱给我！鬼差的俸禄也太少了，大家都是叫苦连天。 | Next: 云天河：纸钱……？啥东西？"
+  },
+  "D02503": {
+    "message": "Yun Tianhe: Paper money...? What's that?",
+    "description": "Script: M16.csb (#26/34) | Prev: 壬癸：还有那三只鸟，他们叫风雅颂，是鬼界里最爱管闲事的鬼了，可惜运气不好，从来没正经差事派给他们。 | Next: 慕容紫英：有机会再说给你听，我们先离开这里吧！"
+  },
+  "D02504": {
+    "message": "Murong Ziying: I'll tell you when there's a chance. Let's leave this place first!",
+    "description": "Script: M16.csb (#27/34) | Prev: 云天河：纸钱……？啥东西？ | Next: 韩菱纱：那边！真的有船哎！"
+  },
+  "D02505": {
+    "message": "Han Lingsha: Over there! There really is a boat!",
+    "description": "Script: M16.csb (#28/34) | Prev: 慕容紫英：有机会再说给你听，我们先离开这里吧！ | Next: 慕容紫英：我们上船。"
+  },
+  "D02506": {
+    "message": "Murong Ziying: Let's board the boat.",
+    "description": "Script: M16.csb (#29/34) | Prev: 韩菱纱：那边！真的有船哎！ | Next: 云天河：好！"
+  },
+  "D02507": {
+    "message": "Yun Tianhe: Okay!",
+    "description": "Script: M16.csb (#30/34) | Prev: 慕容紫英：我们上船。 | Next: 阿月：哎呀～我是不是眼花啦，怎么如今的鬼都是男的俊、女的俏，让我们这些老鬼多没面子……"
+  },
+  "D02508": {
+    "message": "A Yue: Oh my~ Am I seeing things? Why are ghosts nowadays so handsome and pretty? It makes us old ghosts lose face...",
+    "description": "Script: M16.csb (#31/34) | Prev: 云天河：好！ | Next: 小古：你们也是来玩的吗？只要一敲墓碑，就会有人陪你玩游戏哦～我最喜欢来这里了～"
+  },
+  "D02509": {
+    "message": "Xiao Gu: Are you here to play too? Just knock on the tombstone, and someone will play games with you~ I love coming here the most~",
+    "description": "Script: M16.csb (#32/34) | Prev: 阿月：哎呀～我是不是眼花啦，怎么如今的鬼都是男的俊、女的俏，让我们这些老鬼多没面子…… | Next: 郝大刚：放逐渊游荡的都是孤魂野鬼，再往东边就是冥河了，你们几个新鬼怎么会跑来？！哈哈，我知道了，你们是不是想来"
+  },
+  "D02510": {
+    "message": "Hao Dagang: The Exile Abyss is haunted by wandering lonely ghosts and wild spirits. Further east is the River Styx. How did you few new ghosts end up here?! Haha, I know-you must be here to fill my belly, right?!",
+    "description": "Script: M16.csb (#33/34) | Prev: 小古：你们也是来玩的吗？只要一敲墓碑，就会有人陪你玩游戏哦～我最喜欢来这里了～ | Next: 金夫人：夫君他念旧情，经常烧纸钱给我，我但愿他能再娶一个贤惠女子，好好过日子，却又舍不下他，不想去投胎……"
+  },
+  "D02511": {
+    "message": "Madam Jin: My husband is sentimental and often burns paper money for me. I wish he would remarry a virtuous woman and live well, yet I can't bear to leave him, not wanting to reincarnate...",
+    "description": "Script: M16.csb (#34/34) | Prev: 郝大刚：放逐渊游荡的都是孤魂野鬼，再往东边就是冥河了，你们几个新鬼怎么会跑来？！哈哈，我知道了，你们是不是想来"
+  }
+}

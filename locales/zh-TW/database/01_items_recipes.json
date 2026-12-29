@@ -1,0 +1,5030 @@
+{
+  "B00063": {
+    "message": "配方類型",
+    "description": "Table: PrescriptionType | Field: [表说明]"
+  },
+  "B00064": {
+    "message": "熔鑄圖譜",
+    "description": "Table: PrescriptionType | Field: [条目#0]"
+  },
+  "B00065": {
+    "message": "鍛造圖譜",
+    "description": "Table: PrescriptionType | Field: [条目#1]"
+  },
+  "B00066": {
+    "message": "注靈圖譜",
+    "description": "Table: PrescriptionType | Field: [条目#2]"
+  },
+  "B00067": {
+    "message": "道具大類",
+    "description": "Table: PropertyClass | Field: [表说明]"
+  },
+  "B00068": {
+    "message": "恢復",
+    "description": "Table: PropertyClass | Field: [条目#0]"
+  },
+  "B00069": {
+    "message": "攻擊",
+    "description": "Table: PropertyClass | Field: [条目#1]"
+  },
+  "B00070": {
+    "message": "輔助",
+    "description": "Table: PropertyClass | Field: [条目#2]"
+  },
+  "B00071": {
+    "message": "材料",
+    "description": "Table: PropertyClass | Field: [条目#3]"
+  },
+  "B00072": {
+    "message": "劇情",
+    "description": "Table: PropertyClass | Field: [条目#4]"
+  },
+  "B00073": {
+    "message": "無",
+    "description": "Table: PropertyLevel | Field: [条目#0]"
+  },
+  "B00074": {
+    "message": "四級回復道具",
+    "description": "Table: PropertyLevel | Field: [条目#1]"
+  },
+  "B00075": {
+    "message": "三級回復道具",
+    "description": "Table: PropertyLevel | Field: [条目#2]"
+  },
+  "B00076": {
+    "message": "二級回復道具",
+    "description": "Table: PropertyLevel | Field: [条目#3]"
+  },
+  "B00077": {
+    "message": "一級回復道具",
+    "description": "Table: PropertyLevel | Field: [条目#4]"
+  },
+  "B00078": {
+    "message": "高級鍛造材料",
+    "description": "Table: PropertyLevel | Field: [条目#5]"
+  },
+  "B00079": {
+    "message": "低級鍛造材料",
+    "description": "Table: PropertyLevel | Field: [条目#6]"
+  },
+  "B00257": {
+    "message": "戰鬥評分隨即獎勵屬性表",
+    "description": "Table: DropProperty | Field: [表说明]"
+  },
+  "B00258": {
+    "message": "物品ID",
+    "description": "Table: DropProperty | Field: [列名]ITEM_ID"
+  },
+  "B01778": {
+    "message": "配方ID",
+    "description": "Table: Prescription | Field: [列名]ID"
+  },
+  "B01779": {
+    "message": "配方名稱",
+    "description": "Table: Prescription | Field: [列名]PRA_NAME"
+  },
+  "B01780": {
+    "message": "配方說明",
+    "description": "Table: Prescription | Field: [列名]PRA_DESCRIPTION"
+  },
+  "B01781": {
+    "message": "配方屬性說明",
+    "description": "Table: Prescription | Field: [列名]PRA_PROPERTY"
+  },
+  "B01782": {
+    "message": "配方類型",
+    "description": "Table: Prescription | Field: [列名]TYPE"
+  },
+  "B01783": {
+    "message": "可使用在劍類武器",
+    "description": "Table: Prescription | Field: [列名]EET_SWORD"
+  },
+  "B01784": {
+    "message": "可使用在雙劍類武器",
+    "description": "Table: Prescription | Field: [列名]EET_DSWORD"
+  },
+  "B01785": {
+    "message": "可使用在樂器類武器",
+    "description": "Table: Prescription | Field: [列名]EET_INSTRUMENT"
+  },
+  "B01786": {
+    "message": "可使用在頭部防具",
+    "description": "Table: Prescription | Field: [列名]EET_HELMET"
+  },
+  "B01787": {
+    "message": "可使用在身體防具",
+    "description": "Table: Prescription | Field: [列名]EET_CORSELET"
+  },
+  "B01788": {
+    "message": "可使用在足部防具",
+    "description": "Table: Prescription | Field: [列名]EET_LEGHARNESS"
+  },
+  "B01789": {
+    "message": "可使用在飾品",
+    "description": "Table: Prescription | Field: [列名]EET_ORNAMENT"
+  },
+  "B01790": {
+    "message": "合成物品ID",
+    "description": "Table: Prescription | Field: [列名]PRA_PRODUCT_ID"
+  },
+  "B01791": {
+    "message": "潛力需求量",
+    "description": "Table: Prescription | Field: [列名]PRA_NEED_POTENTIAL"
+  },
+  "B01792": {
+    "message": "靈容量需求量",
+    "description": "Table: Prescription | Field: [列名]PRA_NEED_MAGIC"
+  },
+  "B01793": {
+    "message": "技能ID",
+    "description": "Table: Prescription | Field: [列名]PRA_SKILL_ID"
+  },
+  "B01794": {
+    "message": "價格",
+    "description": "Table: Prescription | Field: [列名]PRA_PRICE"
+  },
+  "B01795": {
+    "message": "材料1_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_1"
+  },
+  "B01796": {
+    "message": "材料1數量",
+    "description": "Table: Prescription | Field: [列名]P_MAT_1_NUMBER"
+  },
+  "B01797": {
+    "message": "材料2_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_2"
+  },
+  "B01798": {
+    "message": "材料2數量",
+    "description": "Table: Prescription | Field: [列名]P_MAT_2_NUMBER"
+  },
+  "B01799": {
+    "message": "材料3_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_3"
+  },
+  "B01800": {
+    "message": "材料3數量",
+    "description": "Table: Prescription | Field: [列名]P_MAT_3_NUMBER"
+  },
+  "B01801": {
+    "message": "材料4_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_4"
+  },
+  "B01802": {
+    "message": "材料4數量",
+    "description": "Table: Prescription | Field: [列名]P_MAT_4_NUMBER"
+  },
+  "B01803": {
+    "message": "精最大值",
+    "description": "Table: Prescription | Field: [列名]PRI_MAX_HP"
+  },
+  "B01804": {
+    "message": "氣增加量",
+    "description": "Table: Prescription | Field: [列名]PRI_ADDED_RAGE"
+  },
+  "B01805": {
+    "message": "神最大值",
+    "description": "Table: Prescription | Field: [列名]PRI_MAX_MP"
+  },
+  "B01806": {
+    "message": "武",
+    "description": "Table: Prescription | Field: [列名]PRI_WU"
+  },
+  "B01807": {
+    "message": "防",
+    "description": "Table: Prescription | Field: [列名]PRI_DEFENCE"
+  },
+  "B01808": {
+    "message": "速",
+    "description": "Table: Prescription | Field: [列名]PRI_SPEED"
+  },
+  "B01809": {
+    "message": "運",
+    "description": "Table: Prescription | Field: [列名]PRI_LUCKY"
+  },
+  "B01810": {
+    "message": "靈",
+    "description": "Table: Prescription | Field: [列名]PRI_MAGIC_ATTACK"
+  },
+  "B01811": {
+    "message": "水",
+    "description": "Table: Prescription | Field: [列名]EFE_WATER"
+  },
+  "B01812": {
+    "message": "火",
+    "description": "Table: Prescription | Field: [列名]EFE_FIRE"
+  },
+  "B01813": {
+    "message": "雷",
+    "description": "Table: Prescription | Field: [列名]EFE_THUNDER"
+  },
+  "B01814": {
+    "message": "風",
+    "description": "Table: Prescription | Field: [列名]EFE_AIR"
+  },
+  "B01815": {
+    "message": "土",
+    "description": "Table: Prescription | Field: [列名]EFE_EARTH"
+  },
+  "B01816": {
+    "message": "物理傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_ADD"
+  },
+  "B01817": {
+    "message": "水屬性傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_ADD"
+  },
+  "B01818": {
+    "message": "火屬性傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_ADD"
+  },
+  "B01819": {
+    "message": "雷屬性傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_ADD"
+  },
+  "B01820": {
+    "message": "風屬性傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_ADD"
+  },
+  "B01821": {
+    "message": "土屬性傷害追加",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_ADD"
+  },
+  "B01822": {
+    "message": "精吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_EXTRACT"
+  },
+  "B01823": {
+    "message": "水屬性傷害吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_EXTRACT"
+  },
+  "B01824": {
+    "message": "火屬性傷害吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_EXTRACT"
+  },
+  "B01825": {
+    "message": "雷屬性傷害吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_EXTRACT"
+  },
+  "B01826": {
+    "message": "風屬性傷害吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_EXTRACT"
+  },
+  "B01827": {
+    "message": "土屬性傷害吸收",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_EXTRACT"
+  },
+  "B01828": {
+    "message": "物理傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_REACT"
+  },
+  "B01829": {
+    "message": "水屬性傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_REACT"
+  },
+  "B01830": {
+    "message": "火屬性傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_REACT"
+  },
+  "B01831": {
+    "message": "雷屬性傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_REACT"
+  },
+  "B01832": {
+    "message": "風屬性傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_REACT"
+  },
+  "B01833": {
+    "message": "土屬性傷害反彈",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_REACT"
+  },
+  "B01834": {
+    "message": "爆擊率追加",
+    "description": "Table: Prescription | Field: [列名]PSA_ADDED_CRITICAL"
+  },
+  "B01835": {
+    "message": "格擋率",
+    "description": "Table: Prescription | Field: [列名]PSA_FEND_OFF"
+  },
+  "B01836": {
+    "message": "命中率追加",
+    "description": "Table: Prescription | Field: [列名]PSA_ADDED_HITTING"
+  },
+  "B01837": {
+    "message": "金錢代替傷害",
+    "description": "Table: Prescription | Field: [列名]PSA_PAY_FOR_SPARE"
+  },
+  "B01838": {
+    "message": "數值改變方式",
+    "description": "Table: Prescription | Field: [列名]CALC_TYPE"
+  },
+  "B01839": {
+    "message": "粒子特效劍",
+    "description": "Table: Prescription | Field: [列名]PRA_EF2"
+  },
+  "B01840": {
+    "message": "粒子特效雙劍",
+    "description": "Table: Prescription | Field: [列名]PRA_EF3"
+  },
+  "B01841": {
+    "message": "粒子特效琴",
+    "description": "Table: Prescription | Field: [列名]PRA_EF4"
+  },
+  "B01842": {
+    "message": "習武",
+    "description": "Table: Prescription | Field: PRA_NAME@8000"
+  },
+  "B01843": {
+    "message": "砥礪開刃，使之銳\n需要赤鐵石×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8000 | Newlines: preserve 2 line break(s)"
+  },
+  "B01844": {
+    "message": "物理傷害+20",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8000"
+  },
+  "B01845": {
+    "message": "修武",
+    "description": "Table: Prescription | Field: PRA_NAME@8001"
+  },
+  "B01846": {
+    "message": "砥礪開刃，使之銳\n需要玄武鐵岩×3，岩鐵地魄×3\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8001 | Newlines: preserve 2 line break(s)"
+  },
+  "B01847": {
+    "message": "物理傷害+50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8001"
+  },
+  "B01848": {
+    "message": "精武",
+    "description": "Table: Prescription | Field: PRA_NAME@8002"
+  },
+  "B01849": {
+    "message": "砥礪開刃，使之銳\n需要奇異石×3，銀星晶魄×3\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8002 | Newlines: preserve 2 line break(s)"
+  },
+  "B01850": {
+    "message": "物理傷害+80",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8002"
+  },
+  "B01851": {
+    "message": "心武",
+    "description": "Table: Prescription | Field: PRA_NAME@8003"
+  },
+  "B01852": {
+    "message": "砥礪開刃，使之銳\n需要金紅石×4，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8003 | Newlines: preserve 2 line break(s)"
+  },
+  "B01853": {
+    "message": "物理傷害+110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8003"
+  },
+  "B01854": {
+    "message": "真武",
+    "description": "Table: Prescription | Field: PRA_NAME@8004"
+  },
+  "B01855": {
+    "message": "砥礪開刃，使之銳\n需要昆吾砂×5，軟星×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8004 | Newlines: preserve 2 line break(s)"
+  },
+  "B01856": {
+    "message": "物理傷害+140",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8004"
+  },
+  "B01857": {
+    "message": "破武",
+    "description": "Table: Prescription | Field: PRA_NAME@8005"
+  },
+  "B01858": {
+    "message": "砥礪開刃，使之銳\n需要尖晶石×2，日輝晶魄×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8005 | Newlines: preserve 2 line break(s)"
+  },
+  "B01859": {
+    "message": "物理傷害+15",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8005"
+  },
+  "B01860": {
+    "message": "形護",
+    "description": "Table: Prescription | Field: PRA_NAME@8006"
+  },
+  "B01861": {
+    "message": "刮削琢磨，使之韌\n需要黃銅礦×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8006 | Newlines: preserve 2 line break(s)"
+  },
+  "B01862": {
+    "message": "物理吸收+4%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8006"
+  },
+  "B01863": {
+    "message": "志護",
+    "description": "Table: Prescription | Field: PRA_NAME@8007"
+  },
+  "B01864": {
+    "message": "刮削琢磨，使之韌\n需要輝銅礦×3，岩鐵地魄×3\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8007 | Newlines: preserve 2 line break(s)"
+  },
+  "B01865": {
+    "message": "物理吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8007"
+  },
+  "B01866": {
+    "message": "毅護",
+    "description": "Table: Prescription | Field: PRA_NAME@8008"
+  },
+  "B01867": {
+    "message": "刮削琢磨，使之韌\n需要斑銅礦×3，銀星晶魄×3\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8008 | Newlines: preserve 2 line break(s)"
+  },
+  "B01868": {
+    "message": "物理吸收+16%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8008"
+  },
+  "B01869": {
+    "message": "靈護",
+    "description": "Table: Prescription | Field: PRA_NAME@8009"
+  },
+  "B01870": {
+    "message": "刮削琢磨，使之韌\n需要自然金×4，寒月冰魄×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8009 | Newlines: preserve 2 line break(s)"
+  },
+  "B01871": {
+    "message": "物理吸收+22%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8009"
+  },
+  "B01872": {
+    "message": "心護",
+    "description": "Table: Prescription | Field: PRA_NAME@8010"
+  },
+  "B01873": {
+    "message": "刮削琢磨，使之韌\n需要紫金土×5，軟星×1\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8010 | Newlines: preserve 2 line break(s)"
+  },
+  "B01874": {
+    "message": "物理吸收+28%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8010"
+  },
+  "B01875": {
+    "message": "神護",
+    "description": "Table: Prescription | Field: PRA_NAME@8011"
+  },
+  "B01876": {
+    "message": "刮削琢磨，使之韌\n需要崑崙紫鴉烏×2，日輝晶魄×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8011 | Newlines: preserve 2 line break(s)"
+  },
+  "B01877": {
+    "message": "物理吸收+7%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8011"
+  },
+  "B01878": {
+    "message": "鏡靈",
+    "description": "Table: Prescription | Field: PRA_NAME@8012"
+  },
+  "B01879": {
+    "message": "刮削琢磨，使之韌\n需要金紅石×2，日輝晶魄×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8012 | Newlines: preserve 2 line break(s)"
+  },
+  "B01880": {
+    "message": "物理反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8012"
+  },
+  "B01881": {
+    "message": "迅影",
+    "description": "Table: Prescription | Field: PRA_NAME@8013"
+  },
+  "B01882": {
+    "message": "熔風之魂，使之迅\n需要虎睛石×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8013 | Newlines: preserve 2 line break(s)"
+  },
+  "B01883": {
+    "message": "速+15",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8013"
+  },
+  "B01884": {
+    "message": "疾風",
+    "description": "Table: Prescription | Field: PRA_NAME@8014"
+  },
+  "B01885": {
+    "message": "熔風之魂，使之迅\n需要雲母×3，岩鐵地魄×3\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8014 | Newlines: preserve 2 line break(s)"
+  },
+  "B01886": {
+    "message": "速+35",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8014"
+  },
+  "B01887": {
+    "message": "神行",
+    "description": "Table: Prescription | Field: PRA_NAME@8015"
+  },
+  "B01888": {
+    "message": "熔風之魂，使之迅\n需要虹光琥珀×4，銀星晶魄×3，軟星×1\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8015 | Newlines: preserve 2 line break(s)"
+  },
+  "B01889": {
+    "message": "速+55",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8015"
+  },
+  "B01890": {
+    "message": "吉祥",
+    "description": "Table: Prescription | Field: PRA_NAME@8016"
+  },
+  "B01891": {
+    "message": "集四方之運，使之吉\n需要天青石×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8016 | Newlines: preserve 2 line break(s)"
+  },
+  "B01892": {
+    "message": "運+30",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8016"
+  },
+  "B01893": {
+    "message": "福佑",
+    "description": "Table: Prescription | Field: PRA_NAME@8017"
+  },
+  "B01894": {
+    "message": "集四方之運，使之吉\n需要浩英石×3，岩鐵地魄×3\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8017 | Newlines: preserve 2 line break(s)"
+  },
+  "B01895": {
+    "message": "運+70",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8017"
+  },
+  "B01896": {
+    "message": "鴻運",
+    "description": "Table: Prescription | Field: PRA_NAME@8018"
+  },
+  "B01897": {
+    "message": "集四方之運，使之吉\n需要青琅玕×4，銀星晶魄×3，軟星×1\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8018 | Newlines: preserve 2 line break(s)"
+  },
+  "B01898": {
+    "message": "運+110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8018"
+  },
+  "B01899": {
+    "message": "通靈",
+    "description": "Table: Prescription | Field: PRA_NAME@8019"
+  },
+  "B01900": {
+    "message": "取天地之魄，使之靈\n需要紫晶×2\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8019 | Newlines: preserve 2 line break(s)"
+  },
+  "B01901": {
+    "message": "靈+30",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8019"
+  },
+  "B01902": {
+    "message": "藏魄",
+    "description": "Table: Prescription | Field: PRA_NAME@8020"
+  },
+  "B01903": {
+    "message": "取天地之魄，使之靈\n需要蟠龍瑪瑙×3，岩鐵地魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8020 | Newlines: preserve 2 line break(s)"
+  },
+  "B01904": {
+    "message": "靈+70",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8020"
+  },
+  "B01905": {
+    "message": "蘊神",
+    "description": "Table: Prescription | Field: PRA_NAME@8021"
+  },
+  "B01906": {
+    "message": "取天地之魄，使之靈\n需要黑曜石×4，銀星晶魄×3，軟星×1\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8021 | Newlines: preserve 2 line break(s)"
+  },
+  "B01907": {
+    "message": "靈+110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8021"
+  },
+  "B01908": {
+    "message": "水紋",
+    "description": "Table: Prescription | Field: PRA_NAME@8022"
+  },
+  "B01909": {
+    "message": "紋水上器，水靈昭顯\n需要冰晶石×1，寒月冰魄×1，霜露晶×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8022 | Newlines: preserve 2 line break(s)"
+  },
+  "B01910": {
+    "message": "水+5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8022"
+  },
+  "B01911": {
+    "message": "火紋",
+    "description": "Table: Prescription | Field: PRA_NAME@8023"
+  },
+  "B01912": {
+    "message": "紋火上器，火靈昭顯\n需要緋雲火石×1，烈火岩×1，火紋玉×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8023 | Newlines: preserve 2 line break(s)"
+  },
+  "B01913": {
+    "message": "火+5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8023"
+  },
+  "B01914": {
+    "message": "雷紋",
+    "description": "Table: Prescription | Field: PRA_NAME@8024"
+  },
+  "B01915": {
+    "message": "紋雷上器，雷靈昭顯\n需要雷魄晶×1，雲母×1，浩英石×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8024 | Newlines: preserve 2 line break(s)"
+  },
+  "B01916": {
+    "message": "雷+5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8024"
+  },
+  "B01917": {
+    "message": "風紋",
+    "description": "Table: Prescription | Field: PRA_NAME@8025"
+  },
+  "B01918": {
+    "message": "紋風上器，風靈昭顯\n需要天河石×1，雲晶石×1，蛇紋石×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8025 | Newlines: preserve 2 line break(s)"
+  },
+  "B01919": {
+    "message": "風+5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8025"
+  },
+  "B01920": {
+    "message": "土紋",
+    "description": "Table: Prescription | Field: PRA_NAME@8026"
+  },
+  "B01921": {
+    "message": "紋土上器，土靈昭顯\n需要幽冥魂晶×1，羊脂白玉×1，黝碧石×1\n適用於防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8026 | Newlines: preserve 2 line break(s)"
+  },
+  "B01922": {
+    "message": "土+5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8026"
+  },
+  "B01923": {
+    "message": "水殤",
+    "description": "Table: Prescription | Field: PRA_NAME@8027"
+  },
+  "B01924": {
+    "message": "冰水之殤，在水返傷\n需要冰晶石×3，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8027 | Newlines: preserve 2 line break(s)"
+  },
+  "B01925": {
+    "message": "水反彈+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8027"
+  },
+  "B01926": {
+    "message": "水融",
+    "description": "Table: Prescription | Field: PRA_NAME@8028"
+  },
+  "B01927": {
+    "message": "冰水之融，在水之收\n需要霜露晶×3，寒月冰魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8028 | Newlines: preserve 2 line break(s)"
+  },
+  "B01928": {
+    "message": "水吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8028"
+  },
+  "B01929": {
+    "message": "水禦",
+    "description": "Table: Prescription | Field: PRA_NAME@8029"
+  },
+  "B01930": {
+    "message": "冰水之禦，在水之威\n需要冰晶石×3，霜露晶×3，寒月冰魄×4\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8029 | Newlines: preserve 2 line break(s)"
+  },
+  "B01931": {
+    "message": "水+5、水吸收、水反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8029"
+  },
+  "B01932": {
+    "message": "火殤",
+    "description": "Table: Prescription | Field: PRA_NAME@8030"
+  },
+  "B01933": {
+    "message": "炙炎之殤，在火返傷\n需要緋雲火石×3，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8030 | Newlines: preserve 2 line break(s)"
+  },
+  "B01934": {
+    "message": "火反彈+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8030"
+  },
+  "B01935": {
+    "message": "火融",
+    "description": "Table: Prescription | Field: PRA_NAME@8031"
+  },
+  "B01936": {
+    "message": "炙炎之融，在火之收\n需要烈火岩×3，寒月冰魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8031 | Newlines: preserve 2 line break(s)"
+  },
+  "B01937": {
+    "message": "火吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8031"
+  },
+  "B01938": {
+    "message": "火禦",
+    "description": "Table: Prescription | Field: PRA_NAME@8032"
+  },
+  "B01939": {
+    "message": "炙炎之禦，在火之威\n需要火紋玉×3，寒月冰魄×4\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8032 | Newlines: preserve 2 line break(s)"
+  },
+  "B01940": {
+    "message": "火+5、火吸收、火反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8032"
+  },
+  "B01941": {
+    "message": "雷殤",
+    "description": "Table: Prescription | Field: PRA_NAME@8033"
+  },
+  "B01942": {
+    "message": "紫電之殤，在雷返傷\n需要雷魄晶×3，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8033 | Newlines: preserve 2 line break(s)"
+  },
+  "B01943": {
+    "message": "雷反彈+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8033"
+  },
+  "B01944": {
+    "message": "雷融",
+    "description": "Table: Prescription | Field: PRA_NAME@8034"
+  },
+  "B01945": {
+    "message": "紫電之融，在雷之收\n需要蛇紋石×3，寒月冰魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8034 | Newlines: preserve 2 line break(s)"
+  },
+  "B01946": {
+    "message": "雷吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8034"
+  },
+  "B01947": {
+    "message": "雷禦",
+    "description": "Table: Prescription | Field: PRA_NAME@8035"
+  },
+  "B01948": {
+    "message": "紫電之禦，在雷之威\n需要浩英石×3，寒月冰魄×4\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8035 | Newlines: preserve 2 line break(s)"
+  },
+  "B01949": {
+    "message": "雷+5、雷吸收、雷反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8035"
+  },
+  "B01950": {
+    "message": "風殤",
+    "description": "Table: Prescription | Field: PRA_NAME@8036"
+  },
+  "B01951": {
+    "message": "清風之殤，在風返傷\n需要天河石×3，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8036 | Newlines: preserve 2 line break(s)"
+  },
+  "B01952": {
+    "message": "風反彈+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8036"
+  },
+  "B01953": {
+    "message": "風融",
+    "description": "Table: Prescription | Field: PRA_NAME@8037"
+  },
+  "B01954": {
+    "message": "清風之融，在風之收\n需要雲晶石×3，寒月冰魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8037 | Newlines: preserve 2 line break(s)"
+  },
+  "B01955": {
+    "message": "風吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8037"
+  },
+  "B01956": {
+    "message": "風禦",
+    "description": "Table: Prescription | Field: PRA_NAME@8038"
+  },
+  "B01957": {
+    "message": "清風之禦，在風之威\n需要雲母×3，寒月冰魄×4\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8038 | Newlines: preserve 2 line break(s)"
+  },
+  "B01958": {
+    "message": "風+5、風吸收、風反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8038"
+  },
+  "B01959": {
+    "message": "土殤",
+    "description": "Table: Prescription | Field: PRA_NAME@8039"
+  },
+  "B01960": {
+    "message": "岩石之殤，在土返傷\n需要幽冥魂晶×3，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8039 | Newlines: preserve 2 line break(s)"
+  },
+  "B01961": {
+    "message": "土反彈+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8039"
+  },
+  "B01962": {
+    "message": "土融",
+    "description": "Table: Prescription | Field: PRA_NAME@8040"
+  },
+  "B01963": {
+    "message": "岩石之融，在土之收\n需要羊脂白玉×3，寒月冰魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8040 | Newlines: preserve 2 line break(s)"
+  },
+  "B01964": {
+    "message": "土吸收+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8040"
+  },
+  "B01965": {
+    "message": "土禦",
+    "description": "Table: Prescription | Field: PRA_NAME@8041"
+  },
+  "B01966": {
+    "message": "岩石之禦，在土之威\n需要黝碧石×3，寒月冰魄×4\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8041 | Newlines: preserve 2 line break(s)"
+  },
+  "B01967": {
+    "message": "土+5、土吸收、土反彈+5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8041"
+  },
+  "B01968": {
+    "message": "元精",
+    "description": "Table: Prescription | Field: PRA_NAME@8042"
+  },
+  "B01969": {
+    "message": "合日月精華，使人精力旺盛\n需要浩英石×2，寒月冰魄×1，日輝晶魄×1\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8042 | Newlines: preserve 2 line break(s)"
+  },
+  "B01970": {
+    "message": "精上限+500",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8042"
+  },
+  "B01971": {
+    "message": "凝神",
+    "description": "Table: Prescription | Field: PRA_NAME@8043"
+  },
+  "B01972": {
+    "message": "合日月精華，使人神清氣爽\n需要尖晶石×2，寒月冰魄×1，日輝晶魄×1\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8043 | Newlines: preserve 2 line break(s)"
+  },
+  "B01973": {
+    "message": "神上限+50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8043"
+  },
+  "B01974": {
+    "message": "水毒",
+    "description": "Table: Prescription | Field: PRA_NAME@8051"
+  },
+  "B01975": {
+    "message": "毒液淬刃，使武器帶毒\n需要朱蛤涎×2，岩鐵地魄×3\n適用於劍、雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8051 | Newlines: preserve 2 line break(s)"
+  },
+  "B01976": {
+    "message": "普通攻擊命中後，30%機率使目標中水毒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8051"
+  },
+  "B01977": {
+    "message": "火毒",
+    "description": "Table: Prescription | Field: PRA_NAME@8052"
+  },
+  "B01978": {
+    "message": "毒火淬刃，使武器帶毒\n需要赤蛇涎×2，岩鐵地魄×3\n適用於劍、雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8052 | Newlines: preserve 2 line break(s)"
+  },
+  "B01979": {
+    "message": "普通攻擊命中後，30%機率使目標中火毒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8052"
+  },
+  "B01980": {
+    "message": "雷毒",
+    "description": "Table: Prescription | Field: PRA_NAME@8053"
+  },
+  "B01981": {
+    "message": "毒雷擊刃，使武器帶毒\n需要青蛇涎×2，岩鐵地魄×3\n適用於劍、雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8053 | Newlines: preserve 2 line break(s)"
+  },
+  "B01982": {
+    "message": "普通攻擊命中後，30%機率使目標中雷毒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8053"
+  },
+  "B01983": {
+    "message": "風毒",
+    "description": "Table: Prescription | Field: PRA_NAME@8054"
+  },
+  "B01984": {
+    "message": "毒瘴覆刃，使武器帶毒\n需要毒蛛涎×2，岩鐵地魄×3\n適用於劍、雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8054 | Newlines: preserve 2 line break(s)"
+  },
+  "B01985": {
+    "message": "普通攻擊命中後，30%機率使目標中風毒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8054"
+  },
+  "B01986": {
+    "message": "土毒",
+    "description": "Table: Prescription | Field: PRA_NAME@8055"
+  },
+  "B01987": {
+    "message": "毒沼養刃，使武器帶毒\n需要鉤鐮刺×2，岩鐵地魄×3\n適用於劍、雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8055 | Newlines: preserve 2 line break(s)"
+  },
+  "B01988": {
+    "message": "普通攻擊命中後，30%機率使目標中土毒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8055"
+  },
+  "B01989": {
+    "message": "驚魂",
+    "description": "Table: Prescription | Field: PRA_NAME@8056"
+  },
+  "B01990": {
+    "message": "兵含震懾之力，降敵之武\n需要斷魂散魄牙×2，赤脊骨×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8056 | Newlines: preserve 2 line break(s)"
+  },
+  "B01991": {
+    "message": "普通攻擊命中後，30%機率使目標武降，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8056"
+  },
+  "B01992": {
+    "message": "破甲",
+    "description": "Table: Prescription | Field: PRA_NAME@8057"
+  },
+  "B01993": {
+    "message": "兵含破甲之威，降敵之防\n需要噬金牙×2，靈骨突×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8057 | Newlines: preserve 2 line break(s)"
+  },
+  "B01994": {
+    "message": "普通攻擊命中後，30%機率使目標防降，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8057"
+  },
+  "B01995": {
+    "message": "斷筋",
+    "description": "Table: Prescription | Field: PRA_NAME@8058"
+  },
+  "B01996": {
+    "message": "兵含斷筋裂骨，降敵之速\n需要青幽液×2，冰魂晶×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8058 | Newlines: preserve 2 line break(s)"
+  },
+  "B01997": {
+    "message": "普通攻擊命中後，30%機率使目標速降，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8058"
+  },
+  "B01998": {
+    "message": "厄運",
+    "description": "Table: Prescription | Field: PRA_NAME@8059"
+  },
+  "B01999": {
+    "message": "兵含幽邪之咒，降敵之運\n需要邪靈石×2，殘牛角×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8059 | Newlines: preserve 2 line break(s)"
+  },
+  "B02000": {
+    "message": "普通攻擊命中後，30%機率使目標運降，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8059"
+  },
+  "B02001": {
+    "message": "擾靈",
+    "description": "Table: Prescription | Field: PRA_NAME@8060"
+  },
+  "B02002": {
+    "message": "兵含死魂之污，降敵之靈\n需要暗血凝脂×2，七彩仙羽×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8060 | Newlines: preserve 2 line break(s)"
+  },
+  "B02003": {
+    "message": "普通攻擊命中後，30%機率使目標靈降，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8060"
+  },
+  "B02004": {
+    "message": "冰咒",
+    "description": "Table: Prescription | Field: PRA_NAME@8061"
+  },
+  "B02005": {
+    "message": "水魂所附，冰咒時現\n需要冰魂晶×3，冰晶醉花蕊×3，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8061 | Newlines: preserve 2 line break(s)"
+  },
+  "B02006": {
+    "message": "普通攻擊命中後，30%機率施放冰咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8061"
+  },
+  "B02007": {
+    "message": "火咒",
+    "description": "Table: Prescription | Field: PRA_NAME@8062"
+  },
+  "B02008": {
+    "message": "火魂所附，火咒時現\n需要火雲鱗×5，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8062 | Newlines: preserve 2 line break(s)"
+  },
+  "B02009": {
+    "message": "普通攻擊命中後，30%機率施放火咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8062"
+  },
+  "B02010": {
+    "message": "雷咒",
+    "description": "Table: Prescription | Field: PRA_NAME@8063"
+  },
+  "B02011": {
+    "message": "雷魂所附，雷咒時現\n需要尖韌角×3，殘牛角×3，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8063 | Newlines: preserve 2 line break(s)"
+  },
+  "B02012": {
+    "message": "普通攻擊命中後，30%機率施放雷咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8063"
+  },
+  "B02013": {
+    "message": "風咒",
+    "description": "Table: Prescription | Field: PRA_NAME@8064"
+  },
+  "B02014": {
+    "message": "風魂所附，風咒時現\n需要五色茸×5，法螺×1，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8064 | Newlines: preserve 2 line break(s)"
+  },
+  "B02015": {
+    "message": "普通攻擊命中後，30%機率施放風咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8064"
+  },
+  "B02016": {
+    "message": "土咒",
+    "description": "Table: Prescription | Field: PRA_NAME@8065"
+  },
+  "B02017": {
+    "message": "土魂所附，土咒時現\n需要玄武甲片×1，萬棘針×5，寒月冰魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8065 | Newlines: preserve 2 line break(s)"
+  },
+  "B02018": {
+    "message": "普通攻擊命中後，30%機率施放土咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8065"
+  },
+  "B02019": {
+    "message": "吸魂",
+    "description": "Table: Prescription | Field: PRA_NAME@8066"
+  },
+  "B02020": {
+    "message": "攝魂之靈，可取他人之精為己用\n需要攝魂花×3，吸血針×3，滴血翅×1，日輝晶魄×4\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8066 | Newlines: preserve 2 line break(s)"
+  },
+  "B02021": {
+    "message": "普通攻擊命中後，30%機率吸取目標10％的精",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8066"
+  },
+  "B02022": {
+    "message": "奪魄",
+    "description": "Table: Prescription | Field: PRA_NAME@8067"
+  },
+  "B02023": {
+    "message": "索魂之靈，可取他人之神為己用\n需要索魂綾×3，吸血刺×3，日輝晶魄×3\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8067 | Newlines: preserve 2 line break(s)"
+  },
+  "B02024": {
+    "message": "普通攻擊命中後，30%機率吸取目標30點神",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8067"
+  },
+  "B02025": {
+    "message": "集氣",
+    "description": "Table: Prescription | Field: PRA_NAME@8068"
+  },
+  "B02026": {
+    "message": "異筋甘露，集氣為佳\n需要異精筋×4，晨甘露×3，日輝晶魄×4\n適用於劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8068 | Newlines: preserve 2 line break(s)"
+  },
+  "B02027": {
+    "message": "普通攻擊命中後，30%機率給自己增加10點氣",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8068"
+  },
+  "B02028": {
+    "message": "連擊",
+    "description": "Table: Prescription | Field: PRA_NAME@8070"
+  },
+  "B02029": {
+    "message": "狂暴之氣，時有搶攻\n需要狂暴利爪×2，利刃爪×2，異精筋×4，日輝晶魄×4\n適用於劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8070 | Newlines: preserve 2 line break(s)"
+  },
+  "B02030": {
+    "message": "普通攻擊命中後，30%機率發動連擊",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8070"
+  },
+  "B02031": {
+    "message": "定",
+    "description": "Table: Prescription | Field: PRA_NAME@8071"
+  },
+  "B02032": {
+    "message": "邪焰之靈，有束縛之效\n需要藍焰烈雲帶×1，邪靈石×2，寒月冰魄×3\n適用於劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8071 | Newlines: preserve 2 line break(s)"
+  },
+  "B02033": {
+    "message": "普通攻擊命中後，30%機率使目標定，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8071"
+  },
+  "B02034": {
+    "message": "眠",
+    "description": "Table: Prescription | Field: PRA_NAME@8072"
+  },
+  "B02035": {
+    "message": "毒骨之靈，有催眠之效\n需要綠玉骨×1，毒蛛涎×5，寒月冰魄×3\n適用於劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8072 | Newlines: preserve 2 line break(s)"
+  },
+  "B02036": {
+    "message": "普通攻擊命中後，30%機率使目標眠，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8072"
+  },
+  "B02037": {
+    "message": "狂",
+    "description": "Table: Prescription | Field: PRA_NAME@8073"
+  },
+  "B02038": {
+    "message": "紫瞳毒爪，使敵瘋狂\n需要紫影瞳×5，狂暴利爪×2，寒月冰魄×3\n適用於雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8073 | Newlines: preserve 2 line break(s)"
+  },
+  "B02039": {
+    "message": "普通攻擊命中後，30%機率使目標狂，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8073"
+  },
+  "B02040": {
+    "message": "亂",
+    "description": "Table: Prescription | Field: PRA_NAME@8074"
+  },
+  "B02041": {
+    "message": "斷魂散魄，使敵混亂\n需要鬼骨火×5，斷魂散魄牙×2，寒月冰魄×3\n適用於雙劍",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8074 | Newlines: preserve 2 line break(s)"
+  },
+  "B02042": {
+    "message": "普通攻擊命中後，30%機率使目標亂，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8074"
+  },
+  "B02043": {
+    "message": "禁",
+    "description": "Table: Prescription | Field: PRA_NAME@8075"
+  },
+  "B02044": {
+    "message": "青蛇暗目，有禁忌之效\n需要暗目珠×2，青蛇涎×4，寒月冰魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8075 | Newlines: preserve 2 line break(s)"
+  },
+  "B02045": {
+    "message": "普通攻擊命中後，30%機率使目標禁，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8075"
+  },
+  "B02046": {
+    "message": "封",
+    "description": "Table: Prescription | Field: PRA_NAME@8076"
+  },
+  "B02047": {
+    "message": "冰晶百花，有封咒之效\n需要百花醉仙露×4，冰晶醉花蕊×2，銀星晶魄×3\n適用於琴",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8076 | Newlines: preserve 2 line break(s)"
+  },
+  "B02048": {
+    "message": "普通攻擊命中後，30%機率使目標封，3回合",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8076"
+  },
+  "B02049": {
+    "message": "鎮魂",
+    "description": "Table: Prescription | Field: PRA_NAME@8077"
+  },
+  "B02050": {
+    "message": "佛門聖靈，鬼魄懼之\n需要紫金佛缽×2，法螺×2，日輝晶魄×2\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8077 | Newlines: preserve 2 line break(s)"
+  },
+  "B02051": {
+    "message": "對鬼傷害增加50%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8077"
+  },
+  "B02052": {
+    "message": "格擋",
+    "description": "Table: Prescription | Field: PRA_NAME@8078"
+  },
+  "B02053": {
+    "message": "硬甲之靈，擋金石之器\n需要鱗光甲×3，軟鱗蛻×1，狂獸皮×2，日輝晶魄×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8078 | Newlines: preserve 2 line break(s)"
+  },
+  "B02054": {
+    "message": "格擋+20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8078"
+  },
+  "B02055": {
+    "message": "必中",
+    "description": "Table: Prescription | Field: PRA_NAME@8079"
+  },
+  "B02056": {
+    "message": "利劍之靈，添命中\n需要青霜紫晶穗×2，烏靈刃×1，妖貓邪眼×3，日輝晶魄×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8079 | Newlines: preserve 2 line break(s)"
+  },
+  "B02057": {
+    "message": "命中+20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8079"
+  },
+  "B02058": {
+    "message": "會心",
+    "description": "Table: Prescription | Field: PRA_NAME@8080"
+  },
+  "B02059": {
+    "message": "仙家劍氣，增會心一擊\n需要青玉梭×1，六陽劍柄×1，異精筋×4，日輝晶魄×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8080 | Newlines: preserve 2 line break(s)"
+  },
+  "B02060": {
+    "message": "爆擊+20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8080"
+  },
+  "B02061": {
+    "message": "荊棘",
+    "description": "Table: Prescription | Field: PRA_NAME@8081"
+  },
+  "B02062": {
+    "message": "千針萬棘，使敵俱傷\n需要萬棘針×4，花紋虎皮×1，狂獸皮×1，日輝晶魄×2\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8081 | Newlines: preserve 2 line break(s)"
+  },
+  "B02063": {
+    "message": "反彈敵方物理攻擊30%。",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8081"
+  },
+  "B02064": {
+    "message": "定免",
+    "description": "Table: Prescription | Field: PRA_NAME@8082"
+  },
+  "B02065": {
+    "message": "輕雪之羽，可免定身\n需要雪雲毛×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8082 | Newlines: preserve 2 line break(s)"
+  },
+  "B02066": {
+    "message": "「定」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8082"
+  },
+  "B02067": {
+    "message": "封免",
+    "description": "Table: Prescription | Field: PRA_NAME@8083"
+  },
+  "B02068": {
+    "message": "娥女幽香，可免封咒\n需要娥女香×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8083 | Newlines: preserve 2 line break(s)"
+  },
+  "B02069": {
+    "message": "「封」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8083"
+  },
+  "B02070": {
+    "message": "禁免",
+    "description": "Table: Prescription | Field: PRA_NAME@8084"
+  },
+  "B02071": {
+    "message": "如意之靈，可免禁忌\n需要碎如意×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8084 | Newlines: preserve 2 line break(s)"
+  },
+  "B02072": {
+    "message": "「禁」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8084"
+  },
+  "B02073": {
+    "message": "眠免",
+    "description": "Table: Prescription | Field: PRA_NAME@8085"
+  },
+  "B02074": {
+    "message": "醉仙已在，可免暈眠\n需要百花醉仙露×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8085 | Newlines: preserve 2 line break(s)"
+  },
+  "B02075": {
+    "message": "「眠」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8085"
+  },
+  "B02076": {
+    "message": "狂免",
+    "description": "Table: Prescription | Field: PRA_NAME@8086"
+  },
+  "B02077": {
+    "message": "瓊漿清心，可免狂暴\n需要瓊漿玉露×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8086 | Newlines: preserve 2 line break(s)"
+  },
+  "B02078": {
+    "message": "「狂」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8086"
+  },
+  "B02079": {
+    "message": "亂免",
+    "description": "Table: Prescription | Field: PRA_NAME@8087"
+  },
+  "B02080": {
+    "message": "珍珠寧神，可免混亂\n需要珍珠蚌殼×2，銀星晶魄×3\n適用於頭部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8087 | Newlines: preserve 2 line break(s)"
+  },
+  "B02081": {
+    "message": "「亂」免疫",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8087"
+  },
+  "B02082": {
+    "message": "水之守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8088"
+  },
+  "B02083": {
+    "message": "水魂所在，水咒之護\n需要冰晶醉花蕊×3，青霜紫晶穗×2，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8088 | Newlines: preserve 2 line break(s)"
+  },
+  "B02084": {
+    "message": "被命中後，30%機率對攻擊者施放冰咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8088"
+  },
+  "B02085": {
+    "message": "火之守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8089"
+  },
+  "B02086": {
+    "message": "火魂所在，火咒之護\n需要火雲鱗×4，藍焰烈雲帶×1，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8089 | Newlines: preserve 2 line break(s)"
+  },
+  "B02087": {
+    "message": "被命中後，30%機率對攻擊者施放火咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8089"
+  },
+  "B02088": {
+    "message": "雷之守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8090"
+  },
+  "B02089": {
+    "message": "雷魂所在，雷咒之護\n需要妖貓邪眼×2，殘牛角×2，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8090 | Newlines: preserve 2 line break(s)"
+  },
+  "B02090": {
+    "message": "被命中後，30%機率對攻擊者施放雷咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8090"
+  },
+  "B02091": {
+    "message": "風之守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8091"
+  },
+  "B02092": {
+    "message": "風魂所在，風咒之護\n需要雪雲毛×4，法螺×1，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8091 | Newlines: preserve 2 line break(s)"
+  },
+  "B02093": {
+    "message": "被命中後，30%機率對攻擊者施放風咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8091"
+  },
+  "B02094": {
+    "message": "土之守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8092"
+  },
+  "B02095": {
+    "message": "土魂所在，土咒之護\n需要玄武甲片×3，鱗光甲×2，寒月冰魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8092 | Newlines: preserve 2 line break(s)"
+  },
+  "B02096": {
+    "message": "被命中後，30%機率對攻擊者施放土咒",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8092"
+  },
+  "B02097": {
+    "message": "生命守護",
+    "description": "Table: Prescription | Field: PRA_NAME@8093"
+  },
+  "B02098": {
+    "message": "福壽之靈，養命回精\n需要福壽果×3，瓊漿玉露×3，日輝晶魄×2\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8093 | Newlines: preserve 2 line break(s)"
+  },
+  "B02099": {
+    "message": "被普通攻擊命中，回復10%精",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8093"
+  },
+  "B02100": {
+    "message": "怒氣",
+    "description": "Table: Prescription | Field: PRA_NAME@8095"
+  },
+  "B02101": {
+    "message": "異筋銳齒，聚氣尤佳\n需要異精筋×4，尖銳臼齒×4，寒月冰魄×4\n適用於足部防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8095 | Newlines: preserve 2 line break(s)"
+  },
+  "B02102": {
+    "message": "被普通攻擊命中，氣額外增加3",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8095"
+  },
+  "B02103": {
+    "message": "鋒靈刃",
+    "description": "Table: Prescription | Field: PRA_NAME@8101"
+  },
+  "B02104": {
+    "message": "劍鋒犀利，有青光流溢，冰冷而又帶幾分雅致。（男用）\n需要赤鐵石×3，木炭×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8101 | Newlines: preserve 1 line break(s)"
+  },
+  "B02105": {
+    "message": "蘊華劍",
+    "description": "Table: Prescription | Field: PRA_NAME@8102"
+  },
+  "B02106": {
+    "message": "鑄造時吸收日月之光華，因而威力不俗。（男用）\n需要玄武鐵岩×4，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8102 | Newlines: preserve 1 line break(s)"
+  },
+  "B02107": {
+    "message": "玉柄龍吟劍",
+    "description": "Table: Prescription | Field: PRA_NAME@8103"
+  },
+  "B02108": {
+    "message": "揮劍時伴隨龍吟清嘯，天地之氣為之一盪。（男用）\n需要奇異石×3，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8103 | Newlines: preserve 1 line break(s)"
+  },
+  "B02109": {
+    "message": "刺玨",
+    "description": "Table: Prescription | Field: PRA_NAME@8104"
+  },
+  "B02110": {
+    "message": "劍刃剛勁鋒利，削鐵如泥，即使是玉石這樣堅硬的東西，都能在一揮之間碎裂。（男用）\n需要昆吾砂×3，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8104 | Newlines: preserve 1 line break(s)"
+  },
+  "B02111": {
+    "message": "凝霜",
+    "description": "Table: Prescription | Field: PRA_NAME@8105"
+  },
+  "B02112": {
+    "message": "劍鋒犀利，使用時真氣在劍尖凝聚成霜，因此得名。（男用）\n需要玄武鐵岩×1，尖晶石×3,木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8105 | Newlines: preserve 1 line break(s)"
+  },
+  "B02113": {
+    "message": "玄瞑劍",
+    "description": "Table: Prescription | Field: PRA_NAME@8106"
+  },
+  "B02114": {
+    "message": "據說鑄煉此劍只在夜間進行，劍身吸收星月之氣，寒光逼人。（男用）\n需要尖晶石×4，昆吾砂×1，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8106 | Newlines: preserve 1 line break(s)"
+  },
+  "B02115": {
+    "message": "鬼魁刃",
+    "description": "Table: Prescription | Field: PRA_NAME@8107"
+  },
+  "B02116": {
+    "message": "將金剛石料熔於劍身，再用百毒加以煉製，並用馬血萃取，傷人即死。（男用）\n需要奇異石×3，赤鐵石×2，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8107 | Newlines: preserve 1 line break(s)"
+  },
+  "B02117": {
+    "message": "定魂劍",
+    "description": "Table: Prescription | Field: PRA_NAME@8108"
+  },
+  "B02118": {
+    "message": "能夠吸取惡鬼魂魄，提升自身威力的寶劍。（男用）\n需要崑崙紫鴉烏×2，自然金×3，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8108 | Newlines: preserve 1 line break(s)"
+  },
+  "B02119": {
+    "message": "崩鳴刃",
+    "description": "Table: Prescription | Field: PRA_NAME@8109"
+  },
+  "B02120": {
+    "message": "此劍揮動之時伴有雷鳴，據說指石石崩，因此得名。（男用）\n需要金紅石×2，尖晶石×3，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8109 | Newlines: preserve 1 line break(s)"
+  },
+  "B02121": {
+    "message": "碎痕",
+    "description": "Table: Prescription | Field: PRA_NAME@8110"
+  },
+  "B02122": {
+    "message": "劍身以飛瀑之力養成，劍鋒所到之處無堅不摧，劈水則分開水路，劈山則土石崩壞。（男用）\n需要玄武鐵岩×3，昆吾砂×2，木炭×3",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8110 | Newlines: preserve 1 line break(s)"
+  },
+  "B02123": {
+    "message": "紫宵銀月",
+    "description": "Table: Prescription | Field: PRA_NAME@8111"
+  },
+  "B02124": {
+    "message": "劍刃所至之處裂而無痕、傷不見血，實乃鋒銳無比。（男用）\n需要紫晶×3，寒月冰魄×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8111 | Newlines: preserve 1 line break(s)"
+  },
+  "B02125": {
+    "message": "飛雯煥日",
+    "description": "Table: Prescription | Field: PRA_NAME@8112"
+  },
+  "B02126": {
+    "message": "練實為虛的至高境界，劍出鞘時，如長虹貫日，其景象端麗不可方物。（男用）\n需要黯辰劍×1，奇異石×3，金紅石×3，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8112 | Newlines: preserve 1 line break(s)"
+  },
+  "B02127": {
+    "message": "懾天",
+    "description": "Table: Prescription | Field: PRA_NAME@8113"
+  },
+  "B02128": {
+    "message": "劍身若有若無，出劍能引風聚雷，貫注雷霆之威。持有者若未修行仙術，將遭反噬而亡。（男用）\n需要火煉精×1，金紅石×4，尖晶石×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8113 | Newlines: preserve 1 line break(s)"
+  },
+  "B02129": {
+    "message": "烏金劍",
+    "description": "Table: Prescription | Field: PRA_NAME@8114"
+  },
+  "B02130": {
+    "message": "烏金打造的劍身，短小堅固。（菱紗）\n需要崑崙紫鴉烏×1，自然金×1，木炭×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8114 | Newlines: preserve 1 line break(s)"
+  },
+  "B02131": {
+    "message": "望月",
+    "description": "Table: Prescription | Field: PRA_NAME@8115"
+  },
+  "B02132": {
+    "message": "鋒刃猶如新月，薄而鋒利，舞動起來攻守兼備。（菱紗）\n需要紫金土×2，木炭×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8115 | Newlines: preserve 1 line break(s)"
+  },
+  "B02133": {
+    "message": "太極雙絕",
+    "description": "Table: Prescription | Field: PRA_NAME@8116"
+  },
+  "B02134": {
+    "message": "蘊含太極之力，能調和五行之氣，如以內力催動，則能增加其殺傷力。（菱紗）\n需要耀金石×3，輝銅礦×1，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8116 | Newlines: preserve 1 line break(s)"
+  },
+  "B02135": {
+    "message": "沉淵勾",
+    "description": "Table: Prescription | Field: PRA_NAME@8117"
+  },
+  "B02136": {
+    "message": "通靈之物，自身帶煞，能感應千里之外的殺氣。（菱紗）\n需要崑崙紫鴉烏×4，虹光琥珀×3，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8117 | Newlines: preserve 1 line break(s)"
+  },
+  "B02137": {
+    "message": "寒梅",
+    "description": "Table: Prescription | Field: PRA_NAME@8118"
+  },
+  "B02138": {
+    "message": "銳利而輕盈，拿在手中更覺有絲絲寒氣冒出，絕非凡品。（菱紗）\n需要奇異石×2，寒月冰魄×1，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8118 | Newlines: preserve 1 line break(s)"
+  },
+  "B02139": {
+    "message": "蛇影",
+    "description": "Table: Prescription | Field: PRA_NAME@8119"
+  },
+  "B02140": {
+    "message": "劍身流動，如青蛇遊走，但由於其十分小巧，舞動時只見其影而不見其形。（菱紗）\n需要尖晶石×2，青琅玕×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8119 | Newlines: preserve 1 line break(s)"
+  },
+  "B02141": {
+    "message": "蟠龍爪",
+    "description": "Table: Prescription | Field: PRA_NAME@8120"
+  },
+  "B02142": {
+    "message": "劍如其名，利如龍爪，劍身乃是用精鋼鍛造，無堅不摧。（菱紗）\n需要尖晶石×2，金紅石×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8120 | Newlines: preserve 1 line break(s)"
+  },
+  "B02143": {
+    "message": "流霜月魄刃",
+    "description": "Table: Prescription | Field: PRA_NAME@8121"
+  },
+  "B02144": {
+    "message": "劍刃由月光所化，揮動時能逆轉五行之氣為我所用，故所向披靡。（菱紗）\n需要斑銅礦×3，金紅石×2，霜露晶×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8121 | Newlines: preserve 1 line break(s)"
+  },
+  "B02145": {
+    "message": "羿日含靈刃",
+    "description": "Table: Prescription | Field: PRA_NAME@8122"
+  },
+  "B02146": {
+    "message": "通體虹光四溢，鋒芒更由乾坤利氣所凝，揮動時則天地為之色變，耀目奪魂。（菱紗）\n需要青靈蒼角刃×1，金紅石×2，浩英石×2，木炭×5",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8122 | Newlines: preserve 1 line break(s)"
+  },
+  "B02147": {
+    "message": "寒香楓木琴",
+    "description": "Table: Prescription | Field: PRA_NAME@8123"
+  },
+  "B02148": {
+    "message": "此琴彈奏之時會有清香繚繞，讓人精神為之一振。（夢璃）\n需要楓木×2，黃銅礦×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8123 | Newlines: preserve 1 line break(s)"
+  },
+  "B02149": {
+    "message": "松風臥雲",
+    "description": "Table: Prescription | Field: PRA_NAME@8124"
+  },
+  "B02150": {
+    "message": "奏之如空谷之上松風鳴響，共鳴之音能讓巨石崩裂。（夢璃）\n需要寒月冰魄×2，雲晶石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8124 | Newlines: preserve 1 line break(s)"
+  },
+  "B02151": {
+    "message": "散玉琴",
+    "description": "Table: Prescription | Field: PRA_NAME@8125"
+  },
+  "B02152": {
+    "message": "此琴用天蠶之絲為弦，內力催動樂聲，利可碎玉。（夢璃）\n需要崑崙紫鴉烏×2，虎睛石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8125 | Newlines: preserve 1 line break(s)"
+  },
+  "B02153": {
+    "message": "鶴唳",
+    "description": "Table: Prescription | Field: PRA_NAME@8126"
+  },
+  "B02154": {
+    "message": "弦動之聲有如鶴唳，因而得名。稍有內力之人撫琴，便可激發弦樂傷人，此琴便成為利器。（夢璃）\n需要金紅石×2，鳳首木×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8126 | Newlines: preserve 1 line break(s)"
+  },
+  "B02155": {
+    "message": "赤羽琴",
+    "description": "Table: Prescription | Field: PRA_NAME@8127"
+  },
+  "B02156": {
+    "message": "用神鳥尾羽裝飾琴柱，撫琴之時會有霞光流溢。（夢璃）\n需要楓木×8，輝銅礦×1，紫金土×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8127 | Newlines: preserve 1 line break(s)"
+  },
+  "B02157": {
+    "message": "璞玉琴",
+    "description": "Table: Prescription | Field: PRA_NAME@8128"
+  },
+  "B02158": {
+    "message": "此琴半身皆由稀世古玉打造，晶瑩剔透，琴弦乃冰絲所化，音起則有陣陣涼氣襲人。（夢璃）\n需要琅環碧玉×6，寒月冰魄×1，崑崙紫鴉烏×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8128 | Newlines: preserve 1 line break(s)"
+  },
+  "B02159": {
+    "message": "碧血瑤琴",
+    "description": "Table: Prescription | Field: PRA_NAME@8129"
+  },
+  "B02160": {
+    "message": "此琴又喚「魔琴」，弦絲一動必見血，飲血越多琴身則越發翠綠，故曰碧血。（夢璃）\n需要琅環碧玉×6，金紅石×1，崑崙紫鴉烏×1，寒月冰魄×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8129 | Newlines: preserve 1 line break(s)"
+  },
+  "B02161": {
+    "message": "司幽",
+    "description": "Table: Prescription | Field: PRA_NAME@8130"
+  },
+  "B02162": {
+    "message": "無弦無絲，卻凝結天地之氣。樂聲悠遠綿長，潤萬物於無聲之中。（夢璃）\n需要鳳首木×14，斑銅礦×1，金紅石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8130 | Newlines: preserve 1 line break(s)"
+  },
+  "B02163": {
+    "message": "銀角梳",
+    "description": "Table: Prescription | Field: PRA_NAME@8131"
+  },
+  "B02164": {
+    "message": "半月型的梳子鑲以銀邊，看起來貴重精緻，據說還有避邪的作用。（女用）\n需要耀金石×1，玄武鐵岩×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8131 | Newlines: preserve 1 line break(s)"
+  },
+  "B02165": {
+    "message": "颭風髮帶",
+    "description": "Table: Prescription | Field: PRA_NAME@8132"
+  },
+  "B02166": {
+    "message": "猶如以霞絲織就，無風自動，煞是好看，甚至被誤以為是風神流落人間的寶貝。（女用）\n需要蠶絲×3，絲線×2，日輝晶魄×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8132 | Newlines: preserve 1 line break(s)"
+  },
+  "B02167": {
+    "message": "菱葉縈波梳",
+    "description": "Table: Prescription | Field: PRA_NAME@8133"
+  },
+  "B02168": {
+    "message": "可避水火二氣，每日清晨便幻化出隱隱霞光。（女用）\n需要羊脂白玉×3，輝銅礦×1，尖晶石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8133 | Newlines: preserve 1 line break(s)"
+  },
+  "B02169": {
+    "message": "紫陽冠",
+    "description": "Table: Prescription | Field: PRA_NAME@8134"
+  },
+  "B02170": {
+    "message": "道家常用的頭冠，以元色置於首，有天人合一之意。（男用）\n需要絲線×4，耀金石×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8134 | Newlines: preserve 1 line break(s)"
+  },
+  "B02171": {
+    "message": "赤金攢珠冠",
+    "description": "Table: Prescription | Field: PRA_NAME@8135"
+  },
+  "B02172": {
+    "message": "赤金、珠冠，不懼水火，凡修習道法之人，皆夢寐以求。（男用）\n需要崑崙紫鴉烏×2，自然金×2，浩英石×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8135 | Newlines: preserve 1 line break(s)"
+  },
+  "B02173": {
+    "message": "通天冠",
+    "description": "Table: Prescription | Field: PRA_NAME@8136"
+  },
+  "B02174": {
+    "message": "傳說是天兵神將的頭盔，戴上之人便法力大增，神勇異常。（男用）\n需要耀金石×4，琅環碧玉×1，日輝晶魄×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8136 | Newlines: preserve 1 line break(s)"
+  },
+  "B02175": {
+    "message": "嵌玉披風",
+    "description": "Table: Prescription | Field: PRA_NAME@8137"
+  },
+  "B02176": {
+    "message": "嵌有古玉的披風，由上等錦帛縫製而成，古玉溫潤圓滑，據說可以通靈。（女用）\n需要絲緞披風×1，需要蠶絲×2，絲線×18",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8137 | Newlines: preserve 1 line break(s)"
+  },
+  "B02177": {
+    "message": "鳳紋披風",
+    "description": "Table: Prescription | Field: PRA_NAME@8138"
+  },
+  "B02178": {
+    "message": "繡鳳織錦，光彩奪目。（女用）　　　　 \n需要絲線×15，蠶絲×20，蟠龍瑪瑙×1　　　",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8138 | Newlines: preserve 1 line break(s)"
+  },
+  "B02179": {
+    "message": "沁雪白綾衫",
+    "description": "Table: Prescription | Field: PRA_NAME@8139"
+  },
+  "B02180": {
+    "message": "衣衫上墜有雪絨之花，穿上使人清心寡慾，可提高修行之人的內力。（女用）\n需要絲線×6，蠶絲×2，白綾石榴裙×1，寒月冰魄×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8139 | Newlines: preserve 1 line break(s)"
+  },
+  "B02181": {
+    "message": "霓裳羽衣",
+    "description": "Table: Prescription | Field: PRA_NAME@8140"
+  },
+  "B02182": {
+    "message": "傳說中的舞衣，舞動時虹霓萬丈，舞者輕盈若飛，似幻似仙。（女用）\n需要絲線×2，蠶絲×30，蟠龍瑪瑙×1，緋雲火石×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8140 | Newlines: preserve 1 line break(s)"
+  },
+  "B02183": {
+    "message": "鮫綃",
+    "description": "Table: Prescription | Field: PRA_NAME@8141"
+  },
+  "B02184": {
+    "message": "曾是海底鮫人所織、獻給龍王的貢品，不知緣何製法流落人間。（女用）\n需要絲線×15，蠶絲×15，琅環碧玉×2，黝碧石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8141 | Newlines: preserve 1 line break(s)"
+  },
+  "B02185": {
+    "message": "廣袖流仙裙",
+    "description": "Table: Prescription | Field: PRA_NAME@8142"
+  },
+  "B02186": {
+    "message": "上古宮廷中的至寶，式樣華麗無比，望之心醉，如今在民間已成傳說。（女用）\n需要絲線×36，蠶絲×4，尖晶石×1，黝碧石×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8142 | Newlines: preserve 1 line break(s)"
+  },
+  "B02187": {
+    "message": "避邪披風",
+    "description": "Table: Prescription | Field: PRA_NAME@8143"
+  },
+  "B02188": {
+    "message": "據說被得道之人施過符咒，不僅能夠驅寒，還能抵禦疾病。　（男用）\n需要絲線×20，紫金土×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8143 | Newlines: preserve 1 line break(s)"
+  },
+  "B02189": {
+    "message": "黑貂裘",
+    "description": "Table: Prescription | Field: PRA_NAME@8144"
+  },
+  "B02190": {
+    "message": "珍貴的黑貂皮毛縫製而成，光可鑒人。（男用）\n需要絲線×25，紫金土×2，羊脂白玉×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8144 | Newlines: preserve 1 line break(s)"
+  },
+  "B02191": {
+    "message": "雲紋細鱗甲",
+    "description": "Table: Prescription | Field: PRA_NAME@8145"
+  },
+  "B02192": {
+    "message": "甲冑表面佈滿不同顏色的細鱗，遠看恍如雲紋，隱隱流動。（男用）\n需要自然金×12，獸皮×5，木炭×15",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8145 | Newlines: preserve 1 line break(s)"
+  },
+  "B02193": {
+    "message": "翼雲甲",
+    "description": "Table: Prescription | Field: PRA_NAME@8146"
+  },
+  "B02194": {
+    "message": "此甲柔韌輕薄，穿上則凡俗兵器皆不能傷其身。（男用）\n需要崑崙紫鴉烏×10，自然金×5，木炭×18",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8146 | Newlines: preserve 1 line break(s)"
+  },
+  "B02195": {
+    "message": "太極軟甲",
+    "description": "Table: Prescription | Field: PRA_NAME@8147"
+  },
+  "B02196": {
+    "message": "柔軟處以特殊的手法編製而成，實則異常堅固，暗合太極以柔剋剛之道。（男用）\n需要斑銅礦×10，昆吾砂×8，木炭×20　",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8147 | Newlines: preserve 1 line break(s)"
+  },
+  "B02197": {
+    "message": "玄武戰袍",
+    "description": "Table: Prescription | Field: PRA_NAME@8148"
+  },
+  "B02198": {
+    "message": "取四靈「玄武」之名，乃是冀望此袍之強大靈力可與天地神物相媲美。（男用）\n需要獸皮×30，蠶絲×4，金紅石×2，尖晶石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8148 | Newlines: preserve 1 line break(s)"
+  },
+  "B02199": {
+    "message": "金鏤鞋",
+    "description": "Table: Prescription | Field: PRA_NAME@8149"
+  },
+  "B02200": {
+    "message": "外層包裹著黃金雕刻而成的薄鞋套，精緻漂亮。（女用）\n需要紫金土×3，蠶絲×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8149 | Newlines: preserve 1 line break(s)"
+  },
+  "B02201": {
+    "message": "鱗紋靴",
+    "description": "Table: Prescription | Field: PRA_NAME@8150"
+  },
+  "B02202": {
+    "message": "靴子上的鱗紋反射幽芒，令人望而生寒。（女用）\n需要獸皮×4，蠶絲×2，斑銅礦×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8150 | Newlines: preserve 1 line break(s)"
+  },
+  "B02203": {
+    "message": "淩波拾翠履",
+    "description": "Table: Prescription | Field: PRA_NAME@8151"
+  },
+  "B02204": {
+    "message": "形似玉石雕刻而成的蓮花，穿之立刻身輕若飛，相傳可暢遊天地而無阻。（女用）\n需要絲線×4，蠶絲×4，金紅石×1，日輝晶魄×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8151 | Newlines: preserve 1 line break(s)"
+  },
+  "B02205": {
+    "message": "翔鷹踏",
+    "description": "Table: Prescription | Field: PRA_NAME@8152"
+  },
+  "B02206": {
+    "message": "鞋底有如鷹爪，穿上此鞋，即使攀登懸崖也會如履平地。（男用）\n需要絲線×4，蠶絲×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8152 | Newlines: preserve 1 line break(s)"
+  },
+  "B02207": {
+    "message": "御風履",
+    "description": "Table: Prescription | Field: PRA_NAME@8153"
+  },
+  "B02208": {
+    "message": "常人若想御劍飛行則需著此履。（男用）\n需要絲線×3，蠶絲×3，琅環碧玉×1",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8153 | Newlines: preserve 1 line break(s)"
+  },
+  "B02209": {
+    "message": "望仙鞋",
+    "description": "Table: Prescription | Field: PRA_NAME@8154"
+  },
+  "B02210": {
+    "message": "秦代的宮廷鞋履，據說其製法由眾多方士苦思而得，穿上則具有延年益壽的功效。（男用）\n需要蠶絲×6，獸皮×3，緋雲火石×2",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8154 | Newlines: preserve 1 line break(s)"
+  },
+  "B02211": {
+    "message": "醉仙",
+    "description": "Table: Prescription | Field: PRA_NAME@8155"
+  },
+  "B02212": {
+    "message": "醉夢之姿，或眠或狂\n需要瓊漿玉露×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8155 | Newlines: preserve 2 line break(s)"
+  },
+  "B02213": {
+    "message": "普通攻擊命中後，30%機率使目標「眠」或「狂」",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8155"
+  },
+  "B02214": {
+    "message": "招財",
+    "description": "Table: Prescription | Field: PRA_NAME@8156"
+  },
+  "B02215": {
+    "message": "財神之靈，招財聚寶\n需要招財聚寶珠×1，金芒石×3\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8156 | Newlines: preserve 2 line break(s)"
+  },
+  "B02216": {
+    "message": "普通攻擊命中後，30%機率偷竊",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8156"
+  },
+  "B02217": {
+    "message": "狐仙顯靈",
+    "description": "Table: Prescription | Field: PRA_NAME@8157"
+  },
+  "B02218": {
+    "message": "狐仙之術，不分敵我，難駕馭\n需要九狐尾絨×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8157 | Newlines: preserve 2 line break(s)"
+  },
+  "B02219": {
+    "message": "命中後，30%機率使目標「亂」，武增",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8157"
+  },
+  "B02220": {
+    "message": "炙炎",
+    "description": "Table: Prescription | Field: PRA_NAME@8158"
+  },
+  "B02221": {
+    "message": "炙炎之靈，火傷極烈\n需要煉火珠×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8158 | Newlines: preserve 2 line break(s)"
+  },
+  "B02222": {
+    "message": "火傷害+50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8158"
+  },
+  "B02223": {
+    "message": "幻風",
+    "description": "Table: Prescription | Field: PRA_NAME@8159"
+  },
+  "B02224": {
+    "message": "仙羽之靈，風傷極烈\n需要七彩仙羽×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8159 | Newlines: preserve 2 line break(s)"
+  },
+  "B02225": {
+    "message": "風傷害+50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8159"
+  },
+  "B02226": {
+    "message": "燭龍之護",
+    "description": "Table: Prescription | Field: PRA_NAME@8160"
+  },
+  "B02227": {
+    "message": "燭龍之靈，五靈皆護\n需要燭龍之鱗×1\n適用於身體防具",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8160 | Newlines: preserve 2 line break(s)"
+  },
+  "B02228": {
+    "message": "水、火、雷、風、土吸收+20％",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8160"
+  },
+  "B02229": {
+    "message": "神羽",
+    "description": "Table: Prescription | Field: PRA_NAME@8161"
+  },
+  "B02230": {
+    "message": "神木之羽，益命回精\n需要神木影羽×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8161 | Newlines: preserve 2 line break(s)"
+  },
+  "B02231": {
+    "message": "每回合恢復精10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8161"
+  },
+  "B02232": {
+    "message": "靈夢",
+    "description": "Table: Prescription | Field: PRA_NAME@8162"
+  },
+  "B02233": {
+    "message": "幽夢強靈，仙法極深\n需要幽夢稜晶×1，夜魅靈石×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8162 | Newlines: preserve 2 line break(s)"
+  },
+  "B02234": {
+    "message": "仙術傷害+30%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8162"
+  },
+  "B02235": {
+    "message": "武魂",
+    "description": "Table: Prescription | Field: PRA_NAME@8163"
+  },
+  "B02236": {
+    "message": "護將之力，攻極強\n需要綺夢魔珠×1\n適用於武器",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8163 | Newlines: preserve 2 line break(s)"
+  },
+  "B02237": {
+    "message": "物理傷害+30%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8163"
+  },
+  "B02688": {
+    "message": "物品ID",
+    "description": "Table: Property | Field: [列名]ID"
+  },
+  "B02689": {
+    "message": "物品名稱",
+    "description": "Table: Property | Field: [列名]PA_NAME"
+  },
+  "B02690": {
+    "message": "物品說明",
+    "description": "Table: Property | Field: [列名]PA_DESCRIPTION"
+  },
+  "B02691": {
+    "message": "物品屬性說明",
+    "description": "Table: Property | Field: [列名]PA_PROPERTY"
+  },
+  "B02692": {
+    "message": "二維圖標",
+    "description": "Table: Property | Field: [列名]PA_ICON"
+  },
+  "B02693": {
+    "message": "三維模型編號",
+    "description": "Table: Property | Field: [列名]PA_MODEL"
+  },
+  "B02694": {
+    "message": "三維帖圖編號",
+    "description": "Table: Property | Field: [列名]PA_TEXTURE"
+  },
+  "B02695": {
+    "message": "掛載特效",
+    "description": "Table: Property | Field: [列名]PA_ATTACHED_EFFECT"
+  },
+  "B02696": {
+    "message": "道具類型",
+    "description": "Table: Property | Field: [列名]TYPE"
+  },
+  "B02697": {
+    "message": "道具等級",
+    "description": "Table: Property | Field: [列名]PRIZE_LEVEL"
+  },
+  "B02698": {
+    "message": "目標",
+    "description": "Table: Property | Field: [列名]TARGET"
+  },
+  "B02699": {
+    "message": "天河可用",
+    "description": "Table: Property | Field: [列名]ePT_TIANHE_CAN_USE"
+  },
+  "B02700": {
+    "message": "菱紗可用",
+    "description": "Table: Property | Field: [列名]ePT_LINSHA_CAN_USE"
+  },
+  "B02701": {
+    "message": "夢璃可用",
+    "description": "Table: Property | Field: [列名]ePT_MENGLI_CAN_USE"
+  },
+  "B02702": {
+    "message": "紫英可用",
+    "description": "Table: Property | Field: [列名]ePT_ZIYING_CAN_USE"
+  },
+  "B02703": {
+    "message": "Ai指令類型",
+    "description": "Table: Property | Field: [列名]AI_CMD_TYPE"
+  },
+  "B02704": {
+    "message": "物品金錢價",
+    "description": "Table: Property | Field: [列名]PA_PRICE"
+  },
+  "B02705": {
+    "message": "掛載技能",
+    "description": "Table: Property | Field: [列名]PA_ATTACHED_SKILL"
+  },
+  "B02706": {
+    "message": "可否丟棄出售",
+    "description": "Table: Property | Field: [列名]CANDROP"
+  },
+  "B02707": {
+    "message": "可否在系統使用",
+    "description": "Table: Property | Field: [列名]CANUSE_IN_SYSUI"
+  },
+  "B02708": {
+    "message": "投擲類型",
+    "description": "Table: Property | Field: [列名]PA_ATK_TYPE"
+  },
+  "B02709": {
+    "message": "攻擊傷害計算時間",
+    "description": "Table: Property | Field: [列名]PA_ATK_DELAY"
+  },
+  "B02710": {
+    "message": "止血草",
+    "description": "Table: Property | Field: PA_NAME@3000"
+  },
+  "B02711": {
+    "message": "山野之中常見的草藥，對於治療外傷有不錯的療效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3000"
+  },
+  "B02712": {
+    "message": "我方單體，恢復少量精",
+    "description": "Table: Property | Field: PA_PROPERTY@3000"
+  },
+  "B02713": {
+    "message": "行軍丹",
+    "description": "Table: Property | Field: PA_NAME@3001"
+  },
+  "B02714": {
+    "message": "江湖偏方，食之可使血脈通暢。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3001"
+  },
+  "B02715": {
+    "message": "我方單體，恢復中等精",
+    "description": "Table: Property | Field: PA_PROPERTY@3001"
+  },
+  "B02716": {
+    "message": "護心丹",
+    "description": "Table: Property | Field: PA_NAME@3002"
+  },
+  "B02717": {
+    "message": "方士秘煉的丹藥，可助人迅速恢復體力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3002"
+  },
+  "B02718": {
+    "message": "我方單體，恢復大量精",
+    "description": "Table: Property | Field: PA_PROPERTY@3002"
+  },
+  "B02719": {
+    "message": "紫菁玉蓉膏",
+    "description": "Table: Property | Field: PA_NAME@3003"
+  },
+  "B02720": {
+    "message": "仙人煉製的藥膏，具有白骨生肌的神奇功效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3003"
+  },
+  "B02721": {
+    "message": "我方單體，恢復全部精",
+    "description": "Table: Property | Field: PA_PROPERTY@3003"
+  },
+  "B02722": {
+    "message": "龍膽草",
+    "description": "Table: Property | Field: PA_NAME@3004"
+  },
+  "B02723": {
+    "message": "有補血養精功效的奇草，百姓以為神賜之草，又因其味極苦，故曰「龍膽」。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3004"
+  },
+  "B02724": {
+    "message": "我方全體，恢復中等精",
+    "description": "Table: Property | Field: PA_PROPERTY@3004"
+  },
+  "B02725": {
+    "message": "含靈果",
+    "description": "Table: Property | Field: PA_NAME@3005"
+  },
+  "B02726": {
+    "message": "生於仙山福地之中，蘊含山川靈氣的果實，食之可使人容光煥發，精力大增。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3005"
+  },
+  "B02727": {
+    "message": "我方全體，恢復大量精",
+    "description": "Table: Property | Field: PA_PROPERTY@3005"
+  },
+  "B02728": {
+    "message": "鼠兒果",
+    "description": "Table: Property | Field: PA_NAME@3006"
+  },
+  "B02729": {
+    "message": "山野中常見的一種果實，可以提神醒腦。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3006"
+  },
+  "B02730": {
+    "message": "我方單體，恢復少量神",
+    "description": "Table: Property | Field: PA_PROPERTY@3006"
+  },
+  "B02731": {
+    "message": "還神丹",
+    "description": "Table: Property | Field: PA_NAME@3007"
+  },
+  "B02732": {
+    "message": "由方士精心煉製的丹藥，用以提神。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3007"
+  },
+  "B02733": {
+    "message": "我方單體，恢復中等神",
+    "description": "Table: Property | Field: PA_PROPERTY@3007"
+  },
+  "B02734": {
+    "message": "四合寒香",
+    "description": "Table: Property | Field: PA_NAME@3008"
+  },
+  "B02735": {
+    "message": "奇寒徹骨，奇香陣陣，可瞬間寧人心智。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3008"
+  },
+  "B02736": {
+    "message": "我方單體，恢復大量神",
+    "description": "Table: Property | Field: PA_PROPERTY@3008"
+  },
+  "B02737": {
+    "message": "天仙玉露",
+    "description": "Table: Property | Field: PA_NAME@3009"
+  },
+  "B02738": {
+    "message": "瓶內乃是靈道聖水化成的清氣，嗅一下便精神百倍。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3009"
+  },
+  "B02739": {
+    "message": "我方單體，恢復全部神",
+    "description": "Table: Property | Field: PA_PROPERTY@3009"
+  },
+  "B02740": {
+    "message": "玉真散",
+    "description": "Table: Property | Field: PA_NAME@3010"
+  },
+  "B02741": {
+    "message": "道家仙藥，可調息人體經脈，還神歸元。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3010"
+  },
+  "B02742": {
+    "message": "我方全體，恢復少量神",
+    "description": "Table: Property | Field: PA_PROPERTY@3010"
+  },
+  "B02743": {
+    "message": "脂凝丸",
+    "description": "Table: Property | Field: PA_NAME@3011"
+  },
+  "B02744": {
+    "message": "緋紅的丹丸，除了可調和氣血，還能駐容養顏。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3011"
+  },
+  "B02745": {
+    "message": "我方全體，恢復大量神",
+    "description": "Table: Property | Field: PA_PROPERTY@3011"
+  },
+  "B02746": {
+    "message": "桂花芙蓉糕",
+    "description": "Table: Property | Field: PA_NAME@3012"
+  },
+  "B02747": {
+    "message": "使用糯米粉和桂花製成的糕點，入口香甜鬆軟，桂花香味濃郁。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3012"
+  },
+  "B02748": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3012"
+  },
+  "B02749": {
+    "message": "八公山豆腐",
+    "description": "Table: Property | Field: PA_NAME@3013"
+  },
+  "B02750": {
+    "message": "採用八公山上甘洌清涼的泉水做成的豆腐，白如純玉，細若凝脂，味道清爽。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3013"
+  },
+  "B02751": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3013"
+  },
+  "B02752": {
+    "message": "炸散子",
+    "description": "Table: Property | Field: PA_NAME@3014"
+  },
+  "B02753": {
+    "message": "陳州常見的一種炸麵食，形如盤酥，入口脆香。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3014"
+  },
+  "B02754": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3014"
+  },
+  "B02755": {
+    "message": "手抓飯",
+    "description": "Table: Property | Field: PA_NAME@3015"
+  },
+  "B02756": {
+    "message": "西域特有的手抓飯，油亮生輝，滋味鮮美，香氣四溢。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3015"
+  },
+  "B02757": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3015"
+  },
+  "B02758": {
+    "message": "紅綠八寶飯",
+    "description": "Table: Property | Field: PA_NAME@3016"
+  },
+  "B02759": {
+    "message": "以江米為主料，加入蜜棗、紅綠蜜餞絲等十幾種原料製成，色彩富麗，甜糯油潤。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3016"
+  },
+  "B02760": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3016"
+  },
+  "B02761": {
+    "message": "鬼城麻辣雞",
+    "description": "Table: Property | Field: PA_NAME@3017"
+  },
+  "B02762": {
+    "message": "將調料淋在煮熟的雞肉上，香辣味鮮，是酆都最常見的菜餚。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3017"
+  },
+  "B02763": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3017"
+  },
+  "B02764": {
+    "message": "百棗銀杏粥",
+    "description": "Table: Property | Field: PA_NAME@3018"
+  },
+  "B02765": {
+    "message": "用百合、大棗、銀杏，加入少量冰糖，小火熬製而成的粥，滋陰潤肺，祛除不良症狀。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3018"
+  },
+  "B02766": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3018"
+  },
+  "B02767": {
+    "message": "淮王魚羹",
+    "description": "Table: Property | Field: PA_NAME@3019"
+  },
+  "B02768": {
+    "message": "採用肉質肥厚的淮王魚精心燉製成的魚羹，味道鮮美，口感嫩滑。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3019"
+  },
+  "B02769": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3019"
+  },
+  "B02770": {
+    "message": "醉棗",
+    "description": "Table: Property | Field: PA_NAME@3020"
+  },
+  "B02771": {
+    "message": "將白酒和鮮棗混合後密封發酵一段時間製成，醉棗酒香濃郁，脆甜宜人，對身體有滋補作用。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3020"
+  },
+  "B02772": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3020"
+  },
+  "B02773": {
+    "message": "奶茶",
+    "description": "Table: Property | Field: PA_NAME@3021"
+  },
+  "B02774": {
+    "message": "將磚茶與鮮奶混合燒製而成，奶香濃郁，提神醒腦，是胡人每日必不可少的飲品。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3021"
+  },
+  "B02775": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3021"
+  },
+  "B02776": {
+    "message": "醪酒",
+    "description": "Table: Property | Field: PA_NAME@3022"
+  },
+  "B02777": {
+    "message": "使用獨特的原料和工藝釀造而成，風味別緻，常飲可使人精力充沛。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3022"
+  },
+  "B02778": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3022"
+  },
+  "B02779": {
+    "message": "孟婆粥",
+    "description": "Table: Property | Field: PA_NAME@3023"
+  },
+  "B02780": {
+    "message": "孟婆粥有葷素兩種，葷者鮮美，素者清香，傳說飲下能夠忘卻前塵，但世間所見的孟婆粥只是酆都的出名小吃。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3023"
+  },
+  "B02781": {
+    "message": "我方單體，回復一定比例精、神，不可在戰鬥中使用",
+    "description": "Table: Property | Field: PA_PROPERTY@3023"
+  },
+  "B02782": {
+    "message": "蜂王蜜",
+    "description": "Table: Property | Field: PA_NAME@3024"
+  },
+  "B02783": {
+    "message": "用上等的蜂王漿提煉而成，價格不菲，養身提神。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3024"
+  },
+  "B02784": {
+    "message": "我方單體，恢復少量精、神",
+    "description": "Table: Property | Field: PA_PROPERTY@3024"
+  },
+  "B02785": {
+    "message": "濟生散",
+    "description": "Table: Property | Field: PA_NAME@3025"
+  },
+  "B02786": {
+    "message": "江湖中人常備之物，對內、外傷都有一定療效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3025"
+  },
+  "B02787": {
+    "message": "我方單體，恢復中等精、神",
+    "description": "Table: Property | Field: PA_PROPERTY@3025"
+  },
+  "B02788": {
+    "message": "菩提凝冰露",
+    "description": "Table: Property | Field: PA_NAME@3026"
+  },
+  "B02789": {
+    "message": "相傳是菩提老祖留下來的秘藥，可調息人體氣血經脈。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3026"
+  },
+  "B02790": {
+    "message": "我方單體，恢復大量精、神",
+    "description": "Table: Property | Field: PA_PROPERTY@3026"
+  },
+  "B02791": {
+    "message": "絡靈瑤草",
+    "description": "Table: Property | Field: PA_NAME@3027"
+  },
+  "B02792": {
+    "message": "生於天地靈氣匯集之地的仙草，食之可使人身輕目明，靈力充盈。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3027"
+  },
+  "B02793": {
+    "message": "我方單體，靈大增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3027"
+  },
+  "B02794": {
+    "message": "扶搖仙果",
+    "description": "Table: Property | Field: PA_NAME@3028"
+  },
+  "B02795": {
+    "message": "長於千仞崖上的果子，萬年常青，久食便可長生不老。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3028"
+  },
+  "B02796": {
+    "message": "我方單體，精、神全部恢復",
+    "description": "Table: Property | Field: PA_PROPERTY@3028"
+  },
+  "B02797": {
+    "message": "還魂香",
+    "description": "Table: Property | Field: PA_NAME@3029"
+  },
+  "B02798": {
+    "message": "秘製的奇香，據說能夠起死回生。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3029"
+  },
+  "B02799": {
+    "message": "我方單體，復活，恢復少量精",
+    "description": "Table: Property | Field: PA_PROPERTY@3029"
+  },
+  "B02800": {
+    "message": "回生仙飲",
+    "description": "Table: Property | Field: PA_NAME@3030"
+  },
+  "B02801": {
+    "message": "神女採集瑤草葉片上的香露調配而成，服用可令人絕地逢生。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3030"
+  },
+  "B02802": {
+    "message": "我方單體，復活，恢復大量精",
+    "description": "Table: Property | Field: PA_PROPERTY@3030"
+  },
+  "B02803": {
+    "message": "天香續命露",
+    "description": "Table: Property | Field: PA_NAME@3031"
+  },
+  "B02804": {
+    "message": "仙人留下的至寶聖藥，可使人起死回生。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3031"
+  },
+  "B02805": {
+    "message": "我方單體，復活，恢復全部精",
+    "description": "Table: Property | Field: PA_PROPERTY@3031"
+  },
+  "B02806": {
+    "message": "血凝精",
+    "description": "Table: Property | Field: PA_NAME@3032"
+  },
+  "B02807": {
+    "message": "江湖上常見的良藥，補血生肌，醒腦明目。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3032"
+  },
+  "B02808": {
+    "message": "我方單體，恢復少量精，解眠，狂，亂",
+    "description": "Table: Property | Field: PA_PROPERTY@3032"
+  },
+  "B02809": {
+    "message": "八味檀香散",
+    "description": "Table: Property | Field: PA_NAME@3033"
+  },
+  "B02810": {
+    "message": "含八味珍貴藥材，又加檀香合煉，補血驅邪，百無禁忌。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3033"
+  },
+  "B02811": {
+    "message": "我方單體，恢復大量精，解定，封，禁",
+    "description": "Table: Property | Field: PA_PROPERTY@3033"
+  },
+  "B02812": {
+    "message": "寒蟾露",
+    "description": "Table: Property | Field: PA_NAME@3034"
+  },
+  "B02813": {
+    "message": "清神明目的良藥，只可存放於水晶瓶中，保持其千年寒氣不至於逸散。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3034"
+  },
+  "B02814": {
+    "message": "我方單體，靈略增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3034"
+  },
+  "B02815": {
+    "message": "火焰草",
+    "description": "Table: Property | Field: PA_NAME@3035"
+  },
+  "B02816": {
+    "message": "通體紅豔似火的奇草，生性剋水。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3035"
+  },
+  "B02817": {
+    "message": "我方單體，解水毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3035"
+  },
+  "B02818": {
+    "message": "冰蓮絮",
+    "description": "Table: Property | Field: PA_NAME@3036"
+  },
+  "B02819": {
+    "message": "冰蓮的果實，產於極寒之地，至陰至寒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3036"
+  },
+  "B02820": {
+    "message": "我方單體，解火毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3036"
+  },
+  "B02821": {
+    "message": "月寒石",
+    "description": "Table: Property | Field: PA_NAME@3037"
+  },
+  "B02822": {
+    "message": "瑩潤如玉的石頭，可將月亮的光華吸收為自身靈力，可解雷毒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3037"
+  },
+  "B02823": {
+    "message": "我方單體，解雷毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3037"
+  },
+  "B02824": {
+    "message": "過風籐",
+    "description": "Table: Property | Field: PA_NAME@3038"
+  },
+  "B02825": {
+    "message": "可解風毒的仙籐，生長於千仞絕壁之上。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3038"
+  },
+  "B02826": {
+    "message": "我方單體，解風毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3038"
+  },
+  "B02827": {
+    "message": "土沉葉香",
+    "description": "Table: Property | Field: PA_NAME@3039"
+  },
+  "B02828": {
+    "message": "靈杉木的葉子，通體黃褐色，發出的陣陣芳香，可以避毒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3039"
+  },
+  "B02829": {
+    "message": "我方單體，解土毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3039"
+  },
+  "B02830": {
+    "message": "毒龍膽",
+    "description": "Table: Property | Field: PA_NAME@3040"
+  },
+  "B02831": {
+    "message": "天下至毒之物，沾者即死，但同時也能以毒攻毒，解盡天下奇毒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3040"
+  },
+  "B02832": {
+    "message": "我方單體，解任意毒，若自身未中毒則即死",
+    "description": "Table: Property | Field: PA_PROPERTY@3040"
+  },
+  "B02833": {
+    "message": "大力丸",
+    "description": "Table: Property | Field: PA_NAME@3041"
+  },
+  "B02834": {
+    "message": "用人蔘、龜鱉製成的藥丸，能強身壯體。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3041"
+  },
+  "B02835": {
+    "message": "我方單體，武略增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3041"
+  },
+  "B02836": {
+    "message": "龍穴石髓",
+    "description": "Table: Property | Field: PA_NAME@3042"
+  },
+  "B02837": {
+    "message": "來自龍穴中的石屑，附有神龍的法力，能夠讓人武力增強數倍。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3042"
+  },
+  "B02838": {
+    "message": "我方單體，武大增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3042"
+  },
+  "B02839": {
+    "message": "金蟬蛻",
+    "description": "Table: Property | Field: PA_NAME@3043"
+  },
+  "B02840": {
+    "message": "罕見的靈藥，服用後能瞬間提高自身防禦。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3043"
+  },
+  "B02841": {
+    "message": "我方單體，防略增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3043"
+  },
+  "B02842": {
+    "message": "金剛咒",
+    "description": "Table: Property | Field: PA_NAME@3044"
+  },
+  "B02843": {
+    "message": "得道之士所畫的符，有金剛護體之效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3044"
+  },
+  "B02844": {
+    "message": "我方單體，防大增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3044"
+  },
+  "B02845": {
+    "message": "神行丸",
+    "description": "Table: Property | Field: PA_NAME@3045"
+  },
+  "B02846": {
+    "message": "神奇的藥丸，能讓人身輕如燕。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3045"
+  },
+  "B02847": {
+    "message": "我方單體，速略增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3045"
+  },
+  "B02848": {
+    "message": "疾風符",
+    "description": "Table: Property | Field: PA_NAME@3046"
+  },
+  "B02849": {
+    "message": "得道之士所畫的符，具有讓人腳下生風的法力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3046"
+  },
+  "B02850": {
+    "message": "我方單體，速大增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3046"
+  },
+  "B02851": {
+    "message": "吉祥如意符",
+    "description": "Table: Property | Field: PA_NAME@3047"
+  },
+  "B02852": {
+    "message": "用硃砂在符紙上寫的「吉祥如意」四字，能祈福增運。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3047"
+  },
+  "B02853": {
+    "message": "我方單體，運略增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3047"
+  },
+  "B02854": {
+    "message": "靈運寶令",
+    "description": "Table: Property | Field: PA_NAME@3048"
+  },
+  "B02855": {
+    "message": "一塊靈玉所製的令牌，蘊含著強大的法力，能將人運氣提至極限。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3048"
+  },
+  "B02856": {
+    "message": "我方單體，運大增，5回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3048"
+  },
+  "B02857": {
+    "message": "紫地甘蘿",
+    "description": "Table: Property | Field: PA_NAME@3049"
+  },
+  "B02858": {
+    "message": "在玄冰中凍結千年而不死的仙草，有舒筋活骨之效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3049"
+  },
+  "B02859": {
+    "message": "我方單體，解「定」",
+    "description": "Table: Property | Field: PA_PROPERTY@3049"
+  },
+  "B02860": {
+    "message": "龍鬚金籐",
+    "description": "Table: Property | Field: PA_NAME@3050"
+  },
+  "B02861": {
+    "message": "狀如龍鬚的金黃色籐條，據說可解除封咒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3050"
+  },
+  "B02862": {
+    "message": "我方單體，解「封」",
+    "description": "Table: Property | Field: PA_PROPERTY@3050"
+  },
+  "B02863": {
+    "message": "倚月蓉花",
+    "description": "Table: Property | Field: PA_NAME@3051"
+  },
+  "B02864": {
+    "message": "此花萬年才開一次，嗅其芳香可讓人百無禁忌。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3051"
+  },
+  "B02865": {
+    "message": "我方單體，解「禁」",
+    "description": "Table: Property | Field: PA_PROPERTY@3051"
+  },
+  "B02866": {
+    "message": "天心葵",
+    "description": "Table: Property | Field: PA_NAME@3052"
+  },
+  "B02867": {
+    "message": "蘊含山川靈氣的仙草，散發的芳香可使頭腦立刻清醒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3052"
+  },
+  "B02868": {
+    "message": "我方單體，解「眠」",
+    "description": "Table: Property | Field: PA_PROPERTY@3052"
+  },
+  "B02869": {
+    "message": "通天丸",
+    "description": "Table: Property | Field: PA_NAME@3053"
+  },
+  "B02870": {
+    "message": "修道之人夢寐以求的靈丹，可使人心寧神和。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3053"
+  },
+  "B02871": {
+    "message": "我方單體，解「狂」",
+    "description": "Table: Property | Field: PA_PROPERTY@3053"
+  },
+  "B02872": {
+    "message": "戒冥玉",
+    "description": "Table: Property | Field: PA_NAME@3054"
+  },
+  "B02873": {
+    "message": "避邪之物，上附仙家法力，可抵禦妖術。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3054"
+  },
+  "B02874": {
+    "message": "我方單體，解「亂」",
+    "description": "Table: Property | Field: PA_PROPERTY@3054"
+  },
+  "B02875": {
+    "message": "含光琉璃",
+    "description": "Table: Property | Field: PA_NAME@3055"
+  },
+  "B02876": {
+    "message": "據說是女媧補天時遺落人間的寶石，蘊含無窮神力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3055"
+  },
+  "B02877": {
+    "message": "我方單體，解除所有不良狀態",
+    "description": "Table: Property | Field: PA_PROPERTY@3055"
+  },
+  "B02878": {
+    "message": "捆仙繩",
+    "description": "Table: Property | Field: PA_NAME@3056"
+  },
+  "B02879": {
+    "message": "施有咒術的絲繩，可令妖怪動彈不得。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3056"
+  },
+  "B02880": {
+    "message": "敵方單體，「定」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3056"
+  },
+  "B02881": {
+    "message": "封咒符",
+    "description": "Table: Property | Field: PA_NAME@3057"
+  },
+  "B02882": {
+    "message": "用硃砂在紙上書寫神秘的符號，具有封住敵人法術的效果。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3057"
+  },
+  "B02883": {
+    "message": "敵方單體，「封」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3057"
+  },
+  "B02884": {
+    "message": "鎖靈環",
+    "description": "Table: Property | Field: PA_NAME@3058"
+  },
+  "B02885": {
+    "message": "本為鬼怪索魂之用，附有鬼神的法力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3058"
+  },
+  "B02886": {
+    "message": "敵方單體，「禁」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3058"
+  },
+  "B02887": {
+    "message": "無憂夢鈴",
+    "description": "Table: Property | Field: PA_NAME@3059"
+  },
+  "B02888": {
+    "message": "鈴聲勾魂懾魄，能讓聆聽之人墜入夢境，意識全無。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3059"
+  },
+  "B02889": {
+    "message": "敵方單體，「眠」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3059"
+  },
+  "B02890": {
+    "message": "幽魔散",
+    "description": "Table: Property | Field: PA_NAME@3060"
+  },
+  "B02891": {
+    "message": "蘊含道法仙力，可讓鬼魄妖靈為之迷狂，方寸大亂。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3060"
+  },
+  "B02892": {
+    "message": "敵方單體，「狂」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3060"
+  },
+  "B02893": {
+    "message": "迷魂散",
+    "description": "Table: Property | Field: PA_NAME@3061"
+  },
+  "B02894": {
+    "message": "經由八十一味仙草煉製，可瞬間讓敵人心智大亂。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3061"
+  },
+  "B02895": {
+    "message": "敵方單體，「亂」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3061"
+  },
+  "B02896": {
+    "message": "煙月神鏡",
+    "description": "Table: Property | Field: PA_NAME@3062"
+  },
+  "B02897": {
+    "message": "借助鏡子上附著的神力，可以把敵人的攻擊反射回去。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3062"
+  },
+  "B02898": {
+    "message": "我方單體，「鏡」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3062"
+  },
+  "B02899": {
+    "message": "玄靈碧瑤",
+    "description": "Table: Property | Field: PA_NAME@3063"
+  },
+  "B02900": {
+    "message": "能聚天地靈氣的寶玉，發出的光芒可以護體。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3063"
+  },
+  "B02901": {
+    "message": "我方單體，「壁」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3063"
+  },
+  "B02902": {
+    "message": "幻界水晶",
+    "description": "Table: Property | Field: PA_NAME@3064"
+  },
+  "B02903": {
+    "message": "不屬於六界中任何一界的神秘寶物，使用後在一段時間內能抵禦一切仙術。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3064"
+  },
+  "B02904": {
+    "message": "我方單體，「界」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3064"
+  },
+  "B02905": {
+    "message": "影月神石",
+    "description": "Table: Property | Field: PA_NAME@3065"
+  },
+  "B02906": {
+    "message": "吸收月影的精華所煉成的寶石，使用後可以隱身。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3065"
+  },
+  "B02907": {
+    "message": "我方單體，「隱」，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3065"
+  },
+  "B02908": {
+    "message": "釘耙秘笈",
+    "description": "Table: Property | Field: PA_NAME@3066"
+  },
+  "B02909": {
+    "message": "一本看起來有些破舊的書冊，其中記載著怎樣使用釘耙。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3066"
+  },
+  "B02910": {
+    "message": "土靈珠",
+    "description": "Table: Property | Field: PA_NAME@3067"
+  },
+  "B02911": {
+    "message": "蘊含著無窮法力的土系靈珠。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3067"
+  },
+  "B02912": {
+    "message": "返回迷宮入口",
+    "description": "Table: Property | Field: PA_PROPERTY@3067"
+  },
+  "B02913": {
+    "message": "密雨銀芒",
+    "description": "Table: Property | Field: PA_NAME@3068"
+  },
+  "B02914": {
+    "message": "屬噴射系暗器，使用時空中銀屑紛飛，且含有劇毒，觸之即傷。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3068"
+  },
+  "B02915": {
+    "message": "敵方單體，水毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3068"
+  },
+  "B02916": {
+    "message": "毒蜂巢",
+    "description": "Table: Property | Field: PA_NAME@3069"
+  },
+  "B02917": {
+    "message": "有很多毒蜂棲息的巢穴，一旦不小心碰觸到就會飽受毒蜂蜇咬之苦。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3069"
+  },
+  "B02918": {
+    "message": "敵方單體，火毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3069"
+  },
+  "B02919": {
+    "message": "射影寒砂",
+    "description": "Table: Property | Field: PA_NAME@3070"
+  },
+  "B02920": {
+    "message": "此砂取自寒潭深處，凝結一股寒氣，傷人時無影無形。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3070"
+  },
+  "B02921": {
+    "message": "敵方單體，雷毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3070"
+  },
+  "B02922": {
+    "message": "封喉羽",
+    "description": "Table: Property | Field: PA_NAME@3071"
+  },
+  "B02923": {
+    "message": "刃部極其尖銳，並塗有鴆羽之毒，見血封喉。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3071"
+  },
+  "B02924": {
+    "message": "敵方單體，風毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3071"
+  },
+  "B02925": {
+    "message": "碧磷砂",
+    "description": "Table: Property | Field: PA_NAME@3072"
+  },
+  "B02926": {
+    "message": "用鐵礦砂配以蛇毒煉製而成，在暗處便可見磷光閃爍。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3072"
+  },
+  "B02927": {
+    "message": "敵方單體，土毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3072"
+  },
+  "B02928": {
+    "message": "蠱",
+    "description": "Table: Property | Field: PA_NAME@3073"
+  },
+  "B02929": {
+    "message": "施展蠱咒必需的媒介，也可直接作為暗器使用。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3073"
+  },
+  "B02930": {
+    "message": "敵方單體，中任意毒",
+    "description": "Table: Property | Field: PA_PROPERTY@3073"
+  },
+  "B02931": {
+    "message": "無憂散",
+    "description": "Table: Property | Field: PA_NAME@3074"
+  },
+  "B02932": {
+    "message": "白色無味的細小粉末，能讓人手腳酸軟，昏昏欲睡。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3074"
+  },
+  "B02933": {
+    "message": "敵方單體，武略降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3074"
+  },
+  "B02934": {
+    "message": "凝酥軟香",
+    "description": "Table: Property | Field: PA_NAME@3075"
+  },
+  "B02935": {
+    "message": "從西域傳入的神秘熏香，能在瞬間讓人全身筋骨癱軟，武力全消。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3075"
+  },
+  "B02936": {
+    "message": "敵方單體，武大降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3075"
+  },
+  "B02937": {
+    "message": "軟骨漿",
+    "description": "Table: Property | Field: PA_NAME@3076"
+  },
+  "B02938": {
+    "message": "無色無味的迷藥，能夠在無形中使人瞬時全身無力，任人擺佈。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3076"
+  },
+  "B02939": {
+    "message": "敵方單體，防略降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3076"
+  },
+  "B02940": {
+    "message": "骷髏鼓",
+    "description": "Table: Property | Field: PA_NAME@3077"
+  },
+  "B02941": {
+    "message": "傳說是鬼差所用之鼓，能令人喪魂落魄，神膽俱散。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3077"
+  },
+  "B02942": {
+    "message": "敵方單體，靈大降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3077"
+  },
+  "B02943": {
+    "message": "大破天甲散",
+    "description": "Table: Property | Field: PA_NAME@3078"
+  },
+  "B02944": {
+    "message": "能夠侵蝕盔甲和護體真氣的奇門暗器，可令敵方疲軟，無法招架我方攻擊。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3078"
+  },
+  "B02945": {
+    "message": "敵方單體，防大降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3078"
+  },
+  "B02946": {
+    "message": "南草烏",
+    "description": "Table: Property | Field: PA_NAME@3079"
+  },
+  "B02947": {
+    "message": "產自苗疆的一種毒草，散發出的毒氣能令人全身麻痺，行動緩慢。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3079"
+  },
+  "B02948": {
+    "message": "敵方單體，速略降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3079"
+  },
+  "B02949": {
+    "message": "地縛根",
+    "description": "Table: Property | Field: PA_NAME@3080"
+  },
+  "B02950": {
+    "message": "從地底深處冒出的老根，擁有法力，能將人纏繞使其移動困難。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3080"
+  },
+  "B02951": {
+    "message": "敵方單體，速大降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3080"
+  },
+  "B02952": {
+    "message": "五生牯鈴",
+    "description": "Table: Property | Field: PA_NAME@3081"
+  },
+  "B02953": {
+    "message": "佛家金剛鈴，鈴聲如五雷轟頂。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3081"
+  },
+  "B02954": {
+    "message": "敵方單體，雷傷害",
+    "description": "Table: Property | Field: PA_PROPERTY@3081"
+  },
+  "B02955": {
+    "message": "喪門釘",
+    "description": "Table: Property | Field: PA_NAME@3082"
+  },
+  "B02956": {
+    "message": "名字不祥的暗器，不僅用來傷人，更是給予敵人警示之意。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3082"
+  },
+  "B02957": {
+    "message": "敵方單體，運大降，3回合",
+    "description": "Table: Property | Field: PA_PROPERTY@3082"
+  },
+  "B02958": {
+    "message": "寒鴉羽",
+    "description": "Table: Property | Field: PA_NAME@3083"
+  },
+  "B02959": {
+    "message": "沾染寒氣的烏鴉羽毛，其中的水靈之力隱含煞氣，極易傷人。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3083"
+  },
+  "B02960": {
+    "message": "敵方單體，水傷害",
+    "description": "Table: Property | Field: PA_PROPERTY@3083"
+  },
+  "B02961": {
+    "message": "梅花鏢",
+    "description": "Table: Property | Field: PA_NAME@3084"
+  },
+  "B02962": {
+    "message": "梅花形的飛鏢，邊緣銳利，速度快。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3084"
+  },
+  "B02963": {
+    "message": "敵方單體，減精",
+    "description": "Table: Property | Field: PA_PROPERTY@3084"
+  },
+  "B02964": {
+    "message": "袖箭",
+    "description": "Table: Property | Field: PA_NAME@3085"
+  },
+  "B02965": {
+    "message": "可藏於衣袖中的微型弩箭，射程很遠。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3085"
+  },
+  "B02966": {
+    "message": "敵方單體，減精",
+    "description": "Table: Property | Field: PA_PROPERTY@3085"
+  },
+  "B02967": {
+    "message": "雷火珠",
+    "description": "Table: Property | Field: PA_NAME@3086"
+  },
+  "B02968": {
+    "message": "填充火藥的鐵珠，投擲撞擊後會爆裂傷人。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3086"
+  },
+  "B02969": {
+    "message": "敵方單體，火傷害",
+    "description": "Table: Property | Field: PA_PROPERTY@3086"
+  },
+  "B02970": {
+    "message": "透骨釘",
+    "description": "Table: Property | Field: PA_NAME@3087"
+  },
+  "B02971": {
+    "message": "一種奇門暗器，鋒利透骨，殺傷力很大。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3087"
+  },
+  "B02972": {
+    "message": "敵方全體，減精",
+    "description": "Table: Property | Field: PA_PROPERTY@3087"
+  },
+  "B02973": {
+    "message": "震天雷",
+    "description": "Table: Property | Field: PA_NAME@3088"
+  },
+  "B02974": {
+    "message": "用舊瓷器改造的火器，誰也無法預料使用它的後果。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3088"
+  },
+  "B02975": {
+    "message": "敵方全體，減精",
+    "description": "Table: Property | Field: PA_PROPERTY@3088"
+  },
+  "B02976": {
+    "message": "散花天女",
+    "description": "Table: Property | Field: PA_NAME@3089"
+  },
+  "B02977": {
+    "message": "四川唐門最強的暗器，靠機關發動，神鬼難防。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3089"
+  },
+  "B02978": {
+    "message": "敵方全體，減精",
+    "description": "Table: Property | Field: PA_PROPERTY@3089"
+  },
+  "B02979": {
+    "message": "鳴風石",
+    "description": "Table: Property | Field: PA_NAME@3090"
+  },
+  "B02980": {
+    "message": "帶有風靈之力的暗器，擲出時伴有疾風之聲，能傷人於無形。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3090"
+  },
+  "B02981": {
+    "message": "敵方單體，風傷害",
+    "description": "Table: Property | Field: PA_PROPERTY@3090"
+  },
+  "B02982": {
+    "message": "渙神砂",
+    "description": "Table: Property | Field: PA_NAME@3091"
+  },
+  "B02983": {
+    "message": "從西域傳入的奇砂，本為巫師吸人魂魄時所用之物，作為暗器使用則可使敵人神魂渙散，無藥可解。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3091"
+  },
+  "B02984": {
+    "message": "敵方單體，減神",
+    "description": "Table: Property | Field: PA_PROPERTY@3091"
+  },
+  "B02985": {
+    "message": "噬魂硝",
+    "description": "Table: Property | Field: PA_NAME@3092"
+  },
+  "B02986": {
+    "message": "採百種毒草同硝石合煉，其毒可令敵人元神立時潰散。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3092"
+  },
+  "B02987": {
+    "message": "敵方全體，減神",
+    "description": "Table: Property | Field: PA_PROPERTY@3092"
+  },
+  "B02988": {
+    "message": "墜影含幽",
+    "description": "Table: Property | Field: PA_NAME@3093"
+  },
+  "B02989": {
+    "message": "奇門暗器，石上附有土靈之力，擲出後不見其形，只現其影。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3093"
+  },
+  "B02990": {
+    "message": "敵方單體，土傷害",
+    "description": "Table: Property | Field: PA_PROPERTY@3093"
+  },
+  "B02991": {
+    "message": "鳶尾香",
+    "description": "Table: Property | Field: PA_NAME@3094"
+  },
+  "B02992": {
+    "message": "以散發清雅幽香的鳶尾花製成的奇香，可寧心定氣，十分名貴。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3094"
+  },
+  "B02993": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3094"
+  },
+  "B02994": {
+    "message": "廣藿香",
+    "description": "Table: Property | Field: PA_NAME@3095"
+  },
+  "B02995": {
+    "message": "清凜芬芳，能夠治療風水毒腫，去除惡氣，是中醫不可缺少的良藥。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3095"
+  },
+  "B02996": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3095"
+  },
+  "B02997": {
+    "message": "丁香",
+    "description": "Table: Property | Field: PA_NAME@3096"
+  },
+  "B02998": {
+    "message": "散發出淡而幽遠、馥而不膩的香氣，能夠安神寧氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3096"
+  },
+  "B02999": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3096"
+  },
+  "B03000": {
+    "message": "青木香",
+    "description": "Table: Property | Field: PA_NAME@3097"
+  },
+  "B03001": {
+    "message": "具有奇特的甜蜜清香，能夠使人神清氣爽。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3097"
+  },
+  "B03002": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3097"
+  },
+  "B03003": {
+    "message": "沒藥",
+    "description": "Table: Property | Field: PA_NAME@3098"
+  },
+  "B03004": {
+    "message": "有一種來自樹林深處的木頭味，具有疏筋散骨的奇效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3098"
+  },
+  "B03005": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3098"
+  },
+  "B03006": {
+    "message": "乳香",
+    "description": "Table: Property | Field: PA_NAME@3099"
+  },
+  "B03007": {
+    "message": "散發出一種神秘誘人的香味，能夠祛邪止痛，使人心神安定。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3099"
+  },
+  "B03008": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3099"
+  },
+  "B03009": {
+    "message": "龍腦香",
+    "description": "Table: Property | Field: PA_NAME@3100"
+  },
+  "B03010": {
+    "message": "清新純淨，燻燃時香氣濃郁，而且煙霧甚小，被視為珍品。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3100"
+  },
+  "B03011": {
+    "message": "調和秘香的必備物品",
+    "description": "Table: Property | Field: PA_PROPERTY@3100"
+  },
+  "B03012": {
+    "message": "這是劍",
+    "description": "Table: Property | Field: PA_NAME@3101"
+  },
+  "B03013": {
+    "message": "名字極其古怪的家傳佩劍，使用起來卻是相當稱手。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3101"
+  },
+  "B03014": {
+    "message": "望舒劍",
+    "description": "Table: Property | Field: PA_NAME@3102"
+  },
+  "B03015": {
+    "message": "崑崙瓊華派所煉神劍，以上古月神為名，蘊有極寒之氣，可作為通仙之途。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3102"
+  },
+  "B03016": {
+    "message": "長弓",
+    "description": "Table: Property | Field: PA_NAME@3103"
+  },
+  "B03017": {
+    "message": "結實的硬質長弓，需要較強勁的臂力才能拉開，相對的，用它來打獵也頗顯威力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3103"
+  },
+  "B03018": {
+    "message": "古玉",
+    "description": "Table: Property | Field: PA_NAME@3104"
+  },
+  "B03019": {
+    "message": "晶瑩剔透的古玉，瑩光潤澤，十分罕見，似乎蘊藏著一股神秘的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3104"
+  },
+  "B03020": {
+    "message": "靈光藻玉",
+    "description": "Table: Property | Field: PA_NAME@3105"
+  },
+  "B03021": {
+    "message": "通靈玉石，為開啟崑崙瓊華派後山禁地的秘鑰。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3105"
+  },
+  "B03022": {
+    "message": "玉腰弓",
+    "description": "Table: Property | Field: PA_NAME@3106"
+  },
+  "B03023": {
+    "message": "弓腰處鑲有玉片，不僅作為裝飾之用，更能令拉弓者出手穩健。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3106"
+  },
+  "B03024": {
+    "message": "帝女翡翠",
+    "description": "Table: Property | Field: PA_NAME@3107"
+  },
+  "B03025": {
+    "message": "當年雲天青贈送給柳夢璃的奇石，能夠掩蓋身上的妖氣，即便道法精深的修仙之人，亦無法察覺。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3107"
+  },
+  "B03026": {
+    "message": "梭羅果",
+    "description": "Table: Property | Field: PA_NAME@3109"
+  },
+  "B03027": {
+    "message": "三寒器之一，為梭羅樹的果實。傳說梭羅樹一生只結一顆果實，狀如寶珠，乃至陰至寒之物。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3109"
+  },
+  "B03028": {
+    "message": "鯤鱗",
+    "description": "Table: Property | Field: PA_NAME@3110"
+  },
+  "B03029": {
+    "message": "三寒器之一，為傳說中的大魚「鯤」的鱗片。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3110"
+  },
+  "B03030": {
+    "message": "光紀寒圖",
+    "description": "Table: Property | Field: PA_NAME@3111"
+  },
+  "B03031": {
+    "message": "三寒器之一，此物為冬神所持，傳說可以召喚雨雪風霜，具有無上靈力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3111"
+  },
+  "B03032": {
+    "message": "天河劍",
+    "description": "Table: Property | Field: PA_NAME@3112"
+  },
+  "B03033": {
+    "message": "慕容紫英為雲天河打造的寶劍，以仙家秘法萃取靈力，並以稀世礦石加以鍛造，揮動起來冰冷淩厲，絕非凡品。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3112"
+  },
+  "B03034": {
+    "message": "紅魄",
+    "description": "Table: Property | Field: PA_NAME@3113"
+  },
+  "B03035": {
+    "message": "罕見的紅色玉石，可令體質寒性的人手足皆暖。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3113"
+  },
+  "B03036": {
+    "message": "翳影枝",
+    "description": "Table: Property | Field: PA_NAME@3114"
+  },
+  "B03037": {
+    "message": "僅僅生長在鬼界的一種奇樹，取其枝條佩戴在身上，便可穿越天下大多數結界，暢通無阻。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3114"
+  },
+  "B03038": {
+    "message": "后羿射日弓",
+    "description": "Table: Property | Field: PA_NAME@3115"
+  },
+  "B03039": {
+    "message": "此弓曾為后羿所持，射落了天上太陽，可以想見其威力之強。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3115"
+  },
+  "B03040": {
+    "message": "水靈珠",
+    "description": "Table: Property | Field: PA_NAME@3116"
+  },
+  "B03041": {
+    "message": "蘊含著無窮法力的水系靈珠。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3116"
+  },
+  "B03042": {
+    "message": "炙炎石",
+    "description": "Table: Property | Field: PA_NAME@3117"
+  },
+  "B03043": {
+    "message": "孕育於炎帝神農洞熔岩之中的奇石，熾熱無比。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3117"
+  },
+  "B03044": {
+    "message": "燧石",
+    "description": "Table: Property | Field: PA_NAME@3121"
+  },
+  "B03045": {
+    "message": "能夠通過相互撞擊而產生火星的礦石，是常見的生火工具之一。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3121"
+  },
+  "B03046": {
+    "message": "九眼石",
+    "description": "Table: Property | Field: PA_NAME@3126"
+  },
+  "B03047": {
+    "message": "有著銅錢紋路的石頭，散發著金色的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3126"
+  },
+  "B03048": {
+    "message": "黃銅礦",
+    "description": "Table: Property | Field: PA_NAME@3127"
+  },
+  "B03049": {
+    "message": "黃色的銅礦，到處都可以開採到。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3127"
+  },
+  "B03050": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3127"
+  },
+  "B03051": {
+    "message": "輝銅礦",
+    "description": "Table: Property | Field: PA_NAME@3128"
+  },
+  "B03052": {
+    "message": "含有大量的銅，是提煉銅的重要礦石。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3128"
+  },
+  "B03053": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3128"
+  },
+  "B03054": {
+    "message": "斑銅礦",
+    "description": "Table: Property | Field: PA_NAME@3129"
+  },
+  "B03055": {
+    "message": "棕色礦石，表面有藍色、紫色和紅色的斑紋，因而又稱「孔雀石」。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3129"
+  },
+  "B03056": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3129"
+  },
+  "B03057": {
+    "message": "青琅玕",
+    "description": "Table: Property | Field: PA_NAME@3130"
+  },
+  "B03058": {
+    "message": "綠色花紋石，用來提煉銅，象徵福善與吉祥。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3130"
+  },
+  "B03059": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3130"
+  },
+  "B03060": {
+    "message": "赤鐵石",
+    "description": "Table: Property | Field: PA_NAME@3131"
+  },
+  "B03061": {
+    "message": "赤色的石頭，常用來提煉生鐵，是打造利器的主要礦石。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3131"
+  },
+  "B03062": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3131"
+  },
+  "B03063": {
+    "message": "玄武鐵岩",
+    "description": "Table: Property | Field: PA_NAME@3132"
+  },
+  "B03064": {
+    "message": "異常堅硬的黑色礦石，用來提煉玄鐵，是打造上好兵器所需的材料。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3132"
+  },
+  "B03065": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3132"
+  },
+  "B03066": {
+    "message": "崑崙紫鴉烏",
+    "description": "Table: Property | Field: PA_NAME@3133"
+  },
+  "B03067": {
+    "message": "崑崙山地脈孕育的礦石精華，可令裝備堅固耐久。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3133"
+  },
+  "B03068": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3133"
+  },
+  "B03069": {
+    "message": "昆吾砂",
+    "description": "Table: Property | Field: PA_NAME@3134"
+  },
+  "B03070": {
+    "message": "天下第一堅硬的金剛碎砂，用它打造的兵器，可以輕鬆擊破任何護甲。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3134"
+  },
+  "B03071": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3134"
+  },
+  "B03072": {
+    "message": "耀金石",
+    "description": "Table: Property | Field: PA_NAME@3135"
+  },
+  "B03073": {
+    "message": "金光閃閃的石頭，富含大量的黃金。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3135"
+  },
+  "B03074": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3135"
+  },
+  "B03075": {
+    "message": "自然金",
+    "description": "Table: Property | Field: PA_NAME@3136"
+  },
+  "B03076": {
+    "message": "色澤明亮，具有極強的韌性，能夠提煉黃金，價格昂貴。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3136"
+  },
+  "B03077": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3136"
+  },
+  "B03078": {
+    "message": "金紅石",
+    "description": "Table: Property | Field: PA_NAME@3137"
+  },
+  "B03079": {
+    "message": "顏色交雜的礦石，能夠提煉出特殊的物質，是鑄造兵器的上佳之選。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3137"
+  },
+  "B03080": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3137"
+  },
+  "B03081": {
+    "message": "紫金土",
+    "description": "Table: Property | Field: PA_NAME@3138"
+  },
+  "B03082": {
+    "message": "閃爍著紫金色的砂土，能夠提煉出珍稀的紫金。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3138"
+  },
+  "B03083": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3138"
+  },
+  "B03084": {
+    "message": "蛇紋石",
+    "description": "Table: Property | Field: PA_NAME@3139"
+  },
+  "B03085": {
+    "message": "表面有蛇形紋路的石頭，形狀凹凸，隱含著某種力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3139"
+  },
+  "B03086": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3139"
+  },
+  "B03087": {
+    "message": "天河石",
+    "description": "Table: Property | Field: PA_NAME@3140"
+  },
+  "B03088": {
+    "message": "如翡翠一般碧綠光潤的石頭，用它打造之物擁有疾風迅雷之勢。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3140"
+  },
+  "B03089": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3140"
+  },
+  "B03090": {
+    "message": "天青石",
+    "description": "Table: Property | Field: PA_NAME@3141"
+  },
+  "B03091": {
+    "message": "淺藍色的晶石，散發著淡淡的光芒，據說能給人帶來好運。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3141"
+  },
+  "B03092": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3141"
+  },
+  "B03093": {
+    "message": "紫晶",
+    "description": "Table: Property | Field: PA_NAME@3142"
+  },
+  "B03094": {
+    "message": "發出紫色光芒的水晶，常被用來打造飾品，能使人精神舒爽。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3142"
+  },
+  "B03095": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3142"
+  },
+  "B03096": {
+    "message": "蟠龍瑪瑙",
+    "description": "Table: Property | Field: PA_NAME@3143"
+  },
+  "B03097": {
+    "message": "能夠祛邪、生氣，是瑪瑙中的珍品。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3143"
+  },
+  "B03098": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3143"
+  },
+  "B03099": {
+    "message": "虹光琥珀",
+    "description": "Table: Property | Field: PA_NAME@3144"
+  },
+  "B03100": {
+    "message": "發出七色虹光的琥珀，據說擁有七種不同的靈力，是不可多得的人間至寶。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3144"
+  },
+  "B03101": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3144"
+  },
+  "B03102": {
+    "message": "羊脂白玉",
+    "description": "Table: Property | Field: PA_NAME@3145"
+  },
+  "B03103": {
+    "message": "其色白如凝脂，質地極純極潤，吸收了神秘高原上的大地精華而成。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3145"
+  },
+  "B03104": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3145"
+  },
+  "B03105": {
+    "message": "琅環碧玉",
+    "description": "Table: Property | Field: PA_NAME@3146"
+  },
+  "B03106": {
+    "message": "碧綠的玉石，表面光滑如鏡，觸之有冰涼透心的感覺。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3146"
+  },
+  "B03107": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3146"
+  },
+  "B03108": {
+    "message": "緋雲火石",
+    "description": "Table: Property | Field: PA_NAME@3147"
+  },
+  "B03109": {
+    "message": "天界煉丹爐中掉落的石頭，內部封印著三昧真火，表面摸起來溫暖而不會被灼傷。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3147"
+  },
+  "B03110": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3147"
+  },
+  "B03111": {
+    "message": "雲母",
+    "description": "Table: Property | Field: PA_NAME@3148"
+  },
+  "B03112": {
+    "message": "富有稜角的礦石，具有琉璃般的光澤，隱約可見裡面菱形的晶柱。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3148"
+  },
+  "B03113": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3148"
+  },
+  "B03114": {
+    "message": "奇異石",
+    "description": "Table: Property | Field: PA_NAME@3149"
+  },
+  "B03115": {
+    "message": "粉紅色的礦石，相當罕見，用它打造的兵器極為堅硬。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3149"
+  },
+  "B03116": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3149"
+  },
+  "B03117": {
+    "message": "冰晶石",
+    "description": "Table: Property | Field: PA_NAME@3150"
+  },
+  "B03118": {
+    "message": "透明的水晶石，散發出冷冷的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3150"
+  },
+  "B03119": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3150"
+  },
+  "B03120": {
+    "message": "烈火岩",
+    "description": "Table: Property | Field: PA_NAME@3151"
+  },
+  "B03121": {
+    "message": "其色深紅，經過大火的灼燒而成，能使打造出來的兵器灼熱逼人。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3151"
+  },
+  "B03122": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3151"
+  },
+  "B03123": {
+    "message": "岩鐵地魄",
+    "description": "Table: Property | Field: PA_NAME@3152"
+  },
+  "B03124": {
+    "message": "深黃色的石頭，表面粗糙，雖然看起來毫不起眼，卻是吸取大地精華而成。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3152"
+  },
+  "B03125": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3152"
+  },
+  "B03126": {
+    "message": "雷魄晶",
+    "description": "Table: Property | Field: PA_NAME@3153"
+  },
+  "B03127": {
+    "message": "藍紫色的晶石，蘊含著雷靈之力，偶爾能看見裡面劃過一道閃電般的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3153"
+  },
+  "B03128": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3153"
+  },
+  "B03129": {
+    "message": "霜露晶",
+    "description": "Table: Property | Field: PA_NAME@3154"
+  },
+  "B03130": {
+    "message": "霜之氣、露之神化成的晶石，清純透明，周圍有薄薄的氣流環繞。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3154"
+  },
+  "B03131": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3154"
+  },
+  "B03132": {
+    "message": "月長石",
+    "description": "Table: Property | Field: PA_NAME@3155"
+  },
+  "B03133": {
+    "message": "光滑圓潤，因長久吸取月光的力量而富有靈力，散發著冰魄的寒光。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3155"
+  },
+  "B03134": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3155"
+  },
+  "B03135": {
+    "message": "火紋玉",
+    "description": "Table: Property | Field: PA_NAME@3156"
+  },
+  "B03136": {
+    "message": "其色紅如火，表面有一條條暗紅的花紋，摸上去有熾熱的灼燒感。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3156"
+  },
+  "B03137": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3156"
+  },
+  "B03138": {
+    "message": "寒月冰魄",
+    "description": "Table: Property | Field: PA_NAME@3157"
+  },
+  "B03139": {
+    "message": "猶如冰晶凝成的石頭，散發出凜冽徹骨的氣息，令人不敢觸摸。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3157"
+  },
+  "B03140": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3157"
+  },
+  "B03141": {
+    "message": "黑曜石",
+    "description": "Table: Property | Field: PA_NAME@3158"
+  },
+  "B03142": {
+    "message": "堅硬剛烈，可以貫通靈脈，避邪除穢氣，是非常稀有的寶石。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3158"
+  },
+  "B03143": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3158"
+  },
+  "B03144": {
+    "message": "虎睛石",
+    "description": "Table: Property | Field: PA_NAME@3159"
+  },
+  "B03145": {
+    "message": "淡黃色的石頭，有著老虎眼睛一般的花紋，射出捉摸不定光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3159"
+  },
+  "B03146": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3159"
+  },
+  "B03147": {
+    "message": "雲晶石",
+    "description": "Table: Property | Field: PA_NAME@3160"
+  },
+  "B03148": {
+    "message": "純淨透明的晶石，似有雲紋覆於表面，凝聚著一層氤氳的霧氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3160"
+  },
+  "B03149": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3160"
+  },
+  "B03150": {
+    "message": "浩英石",
+    "description": "Table: Property | Field: PA_NAME@3161"
+  },
+  "B03151": {
+    "message": "一粒粒明亮閃爍的顆粒結合而成，光芒耀眼。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3161"
+  },
+  "B03152": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3161"
+  },
+  "B03153": {
+    "message": "黝碧石",
+    "description": "Table: Property | Field: PA_NAME@3162"
+  },
+  "B03154": {
+    "message": "青蓮色的石頭，碧光幽幽，其中似有鬼火晃動，透出絲絲陰氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3162"
+  },
+  "B03155": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3162"
+  },
+  "B03156": {
+    "message": "尖晶石",
+    "description": "Table: Property | Field: PA_NAME@3163"
+  },
+  "B03157": {
+    "message": "彎月形的寶石，通體烏黑透亮，散發著無窮的寒氣，是打造武器的絕佳之物。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3163"
+  },
+  "B03158": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3163"
+  },
+  "B03159": {
+    "message": "銀星晶魄",
+    "description": "Table: Property | Field: PA_NAME@3164"
+  },
+  "B03160": {
+    "message": "銀色的晶石，如同天上星星般燦爛奪目，在夜晚光芒可以照射到十丈之外。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3164"
+  },
+  "B03161": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3164"
+  },
+  "B03162": {
+    "message": "日輝晶魄",
+    "description": "Table: Property | Field: PA_NAME@3165"
+  },
+  "B03163": {
+    "message": "白色晶亮的寶石，光滑如玉，發出比日光還要耀眼的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3165"
+  },
+  "B03164": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3165"
+  },
+  "B03165": {
+    "message": "幽冥魂晶",
+    "description": "Table: Property | Field: PA_NAME@3166"
+  },
+  "B03166": {
+    "message": "碧綠的晶石，內部暗影浮動，蘊含的鬼力能夠攝人心魄。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3166"
+  },
+  "B03167": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3166"
+  },
+  "B03168": {
+    "message": "九轉聖光石",
+    "description": "Table: Property | Field: PA_NAME@3167"
+  },
+  "B03169": {
+    "message": "散發著聖潔光芒的石頭，是上好的鑄劍之材。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3167"
+  },
+  "B03170": {
+    "message": "軟星",
+    "description": "Table: Property | Field: PA_NAME@3168"
+  },
+  "B03171": {
+    "message": "一顆金色的星星，不知道從何處掉落，擁有神秘的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3168"
+  },
+  "B03172": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3168"
+  },
+  "B03173": {
+    "message": "木炭",
+    "description": "Table: Property | Field: PA_NAME@3169"
+  },
+  "B03174": {
+    "message": "能夠提升寶劍的韌性，是鍛造必備的材料之一。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3169"
+  },
+  "B03175": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3169"
+  },
+  "B03176": {
+    "message": "鳳首木",
+    "description": "Table: Property | Field: PA_NAME@3170"
+  },
+  "B03177": {
+    "message": "高一尺，據說帶有鸞鳳之形，頗似枯槁。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3170"
+  },
+  "B03178": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3170"
+  },
+  "B03179": {
+    "message": "楓木",
+    "description": "Table: Property | Field: PA_NAME@3171"
+  },
+  "B03180": {
+    "message": "楓樹木，紅棕色，有著漂亮的花紋。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3171"
+  },
+  "B03181": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3171"
+  },
+  "B03182": {
+    "message": "絲線",
+    "description": "Table: Property | Field: PA_NAME@3172"
+  },
+  "B03183": {
+    "message": "一般的絲線，常用來縫製衣物。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3172"
+  },
+  "B03184": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3172"
+  },
+  "B03185": {
+    "message": "蠶絲",
+    "description": "Table: Property | Field: PA_NAME@3173"
+  },
+  "B03186": {
+    "message": "蠶繭中抽出的絲線，尚未經過加工，比較粗糙。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3173"
+  },
+  "B03187": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3173"
+  },
+  "B03188": {
+    "message": "獸皮",
+    "description": "Table: Property | Field: PA_NAME@3174"
+  },
+  "B03189": {
+    "message": "動物的皮毛，摸上去柔軟光滑，有彈性。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3174"
+  },
+  "B03190": {
+    "message": "熔鑄、鍛冶的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3174"
+  },
+  "B03191": {
+    "message": "朱蛤涎",
+    "description": "Table: Property | Field: PA_NAME@3175"
+  },
+  "B03192": {
+    "message": "青綠色的劇毒液體，接觸後若不及時醫治會有性命之憂。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3175"
+  },
+  "B03193": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3175"
+  },
+  "B03194": {
+    "message": "赤脊骨",
+    "description": "Table: Property | Field: PA_NAME@3177"
+  },
+  "B03195": {
+    "message": "赤紅色的脊骨，堅硬無比，極其難得之物。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3177"
+  },
+  "B03196": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3177"
+  },
+  "B03197": {
+    "message": "靈骨突",
+    "description": "Table: Property | Field: PA_NAME@3178"
+  },
+  "B03198": {
+    "message": "突起的脊骨，蘊涵巨大的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3178"
+  },
+  "B03199": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3178"
+  },
+  "B03200": {
+    "message": "滴血翅",
+    "description": "Table: Property | Field: PA_NAME@3179"
+  },
+  "B03201": {
+    "message": "帶有血滴的透明薄翅，讓人看著不寒而慄。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3179"
+  },
+  "B03202": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3179"
+  },
+  "B03203": {
+    "message": "七彩仙羽",
+    "description": "Table: Property | Field: PA_NAME@3180"
+  },
+  "B03204": {
+    "message": "色彩斑斕的翅膀，美輪美奐，擁有神奇的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3180"
+  },
+  "B03205": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3180"
+  },
+  "B03206": {
+    "message": "晨甘露",
+    "description": "Table: Property | Field: PA_NAME@3181"
+  },
+  "B03207": {
+    "message": "清晨的露水，因附著在具有靈力的植物上而吸收了靈氣，能夠讓人延年益壽。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3181"
+  },
+  "B03208": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3181"
+  },
+  "B03209": {
+    "message": "元祖星空",
+    "description": "Table: Property | Field: PA_NAME@3182"
+  },
+  "B03210": {
+    "message": "神秘的雪餅，晶瑩可愛，口感香軟，吃過以後會產生不可思議的效果。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3182"
+  },
+  "B03211": {
+    "message": "在迷宮中隨時存檔",
+    "description": "Table: Property | Field: PA_PROPERTY@3182"
+  },
+  "B03212": {
+    "message": "紫影瞳",
+    "description": "Table: Property | Field: PA_NAME@3183"
+  },
+  "B03213": {
+    "message": "深幽的紫色眼球，彷彿要將人吸入一般，讓人著魔，不能自已。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3183"
+  },
+  "B03214": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3183"
+  },
+  "B03215": {
+    "message": "妖貓邪眼",
+    "description": "Table: Property | Field: PA_NAME@3184"
+  },
+  "B03216": {
+    "message": "幽綠的邪惡之眼，激發起人心深處不可估量的狂暴之力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3184"
+  },
+  "B03217": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3184"
+  },
+  "B03218": {
+    "message": "萬棘針",
+    "description": "Table: Property | Field: PA_NAME@3185"
+  },
+  "B03219": {
+    "message": "密密麻麻佈滿尖針的蟲殼，根根一針見血，鋒利無比。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3185"
+  },
+  "B03220": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3185"
+  },
+  "B03221": {
+    "message": "噬金牙",
+    "description": "Table: Property | Field: PA_NAME@3186"
+  },
+  "B03222": {
+    "message": "堅硬利齒，可以輕鬆咬斷金條。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3186"
+  },
+  "B03223": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3186"
+  },
+  "B03224": {
+    "message": "尖銳臼齒",
+    "description": "Table: Property | Field: PA_NAME@3187"
+  },
+  "B03225": {
+    "message": "豺狼虎豹的利齒，能夠將任何盔甲咬得粉碎。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3187"
+  },
+  "B03226": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3187"
+  },
+  "B03227": {
+    "message": "斷魂散魄牙",
+    "description": "Table: Property | Field: PA_NAME@3188"
+  },
+  "B03228": {
+    "message": "能令人魂飛魄散的尖齒，閃爍著妖異的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3188"
+  },
+  "B03229": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3188"
+  },
+  "B03230": {
+    "message": "暗目珠",
+    "description": "Table: Property | Field: PA_NAME@3189"
+  },
+  "B03231": {
+    "message": "深色幽暗的眼珠，望之令人無法壓制內心的狂性。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3189"
+  },
+  "B03232": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3189"
+  },
+  "B03233": {
+    "message": "珍珠蚌殼",
+    "description": "Table: Property | Field: PA_NAME@3190"
+  },
+  "B03234": {
+    "message": "色澤豔麗的蚌殼，裡面有著大粒珍珠，散發出熒螢光彩。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3190"
+  },
+  "B03235": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3190"
+  },
+  "B03236": {
+    "message": "利刃爪",
+    "description": "Table: Property | Field: PA_NAME@3191"
+  },
+  "B03237": {
+    "message": "異常鋒利的爪，可以輕易劃破堅硬的鐵甲。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3191"
+  },
+  "B03238": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3191"
+  },
+  "B03239": {
+    "message": "狂暴利爪",
+    "description": "Table: Property | Field: PA_NAME@3192"
+  },
+  "B03240": {
+    "message": "如金剛般堅硬銳利的獸爪，附有強大的力量，能一下破開山石。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3192"
+  },
+  "B03241": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3192"
+  },
+  "B03242": {
+    "message": "軟鱗蛻",
+    "description": "Table: Property | Field: PA_NAME@3193"
+  },
+  "B03243": {
+    "message": "有著堅硬鱗片卻又很柔軟的蛻，剛柔並濟。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3193"
+  },
+  "B03244": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3193"
+  },
+  "B03245": {
+    "message": "鱗光甲",
+    "description": "Table: Property | Field: PA_NAME@3195"
+  },
+  "B03246": {
+    "message": "巨蟒身上的皮，厚實堅韌，帶有金光閃閃的鱗片。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3195"
+  },
+  "B03247": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3195"
+  },
+  "B03248": {
+    "message": "娥女香",
+    "description": "Table: Property | Field: PA_NAME@3196"
+  },
+  "B03249": {
+    "message": "淚滴凝結而成的水晶，發出淡淡的女人香氣，據說得到它的人能夠永保青春。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3196"
+  },
+  "B03250": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3196"
+  },
+  "B03251": {
+    "message": "百花醉仙露",
+    "description": "Table: Property | Field: PA_NAME@3197"
+  },
+  "B03252": {
+    "message": "天上百花所釀的香露，聞之昏然欲醉，令人陷入無盡的夢境。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3197"
+  },
+  "B03253": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3197"
+  },
+  "B03254": {
+    "message": "冰晶醉花蕊",
+    "description": "Table: Property | Field: PA_NAME@3198"
+  },
+  "B03255": {
+    "message": "散發著淳厚香氣的水晶花蕊，令人飄飄欲仙，進入幻境之中。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3198"
+  },
+  "B03256": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3198"
+  },
+  "B03257": {
+    "message": "冰魂晶",
+    "description": "Table: Property | Field: PA_NAME@3199"
+  },
+  "B03258": {
+    "message": "晶瑩剔透的小冰晶，散發出陣陣寒氣，讓人不寒而慄。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3199"
+  },
+  "B03259": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3199"
+  },
+  "B03260": {
+    "message": "異精筋",
+    "description": "Table: Property | Field: PA_NAME@3200"
+  },
+  "B03261": {
+    "message": "柔軟且堅韌異常的筋，是製作良弓的極品材料，可遇而不可求。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3200"
+  },
+  "B03262": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3200"
+  },
+  "B03263": {
+    "message": "雪雲毛",
+    "description": "Table: Property | Field: PA_NAME@3202"
+  },
+  "B03264": {
+    "message": "純白似雪的狐毛，傳說獲得此物的人能夠得到野獸般強大的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3202"
+  },
+  "B03265": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3202"
+  },
+  "B03266": {
+    "message": "五色茸",
+    "description": "Table: Property | Field: PA_NAME@3203"
+  },
+  "B03267": {
+    "message": "一段長有密集茸毛的犄角，散發出五種色彩的光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3203"
+  },
+  "B03268": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3203"
+  },
+  "B03269": {
+    "message": "索魂綾",
+    "description": "Table: Property | Field: PA_NAME@3204"
+  },
+  "B03270": {
+    "message": "鬼魂用來索取人類性命的絲綾，有著很重的鬼氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3204"
+  },
+  "B03271": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3204"
+  },
+  "B03272": {
+    "message": "攝魂花",
+    "description": "Table: Property | Field: PA_NAME@3205"
+  },
+  "B03273": {
+    "message": "鬼界奇花，能夠攝人心魄，令人走火入魔。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3205"
+  },
+  "B03274": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3205"
+  },
+  "B03275": {
+    "message": "鬼骨火",
+    "description": "Table: Property | Field: PA_NAME@3206"
+  },
+  "B03276": {
+    "message": "殭屍身上掉下的骨頭，陰氣很重。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3206"
+  },
+  "B03277": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3206"
+  },
+  "B03278": {
+    "message": "綠玉骨",
+    "description": "Table: Property | Field: PA_NAME@3207"
+  },
+  "B03279": {
+    "message": "如玉石一般細膩光滑的骨頭，十分沉重，雖然是死物，但仍具有強大的力量。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3207"
+  },
+  "B03280": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3207"
+  },
+  "B03281": {
+    "message": "法螺",
+    "description": "Table: Property | Field: PA_NAME@3208"
+  },
+  "B03282": {
+    "message": "蘊含法力的佛門寶器，能夠令鬼魂煙消雲散。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3208"
+  },
+  "B03283": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3208"
+  },
+  "B03284": {
+    "message": "紫金佛缽",
+    "description": "Table: Property | Field: PA_NAME@3209"
+  },
+  "B03285": {
+    "message": "通體發出紫金之芒，能夠使妖魔頓現原形，無力抵抗。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3209"
+  },
+  "B03286": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3209"
+  },
+  "B03287": {
+    "message": "碎如意",
+    "description": "Table: Property | Field: PA_NAME@3210"
+  },
+  "B03288": {
+    "message": "玉如意的碎片，散發著淡淡的神秘光芒。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3210"
+  },
+  "B03289": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3210"
+  },
+  "B03290": {
+    "message": "福壽果",
+    "description": "Table: Property | Field: PA_NAME@3211"
+  },
+  "B03291": {
+    "message": "仙界用來進貢的果實，有益於仙人的修練，普通人吃到可以在一年中獲得好運。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3211"
+  },
+  "B03292": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3211"
+  },
+  "B03293": {
+    "message": "瓊漿玉露",
+    "description": "Table: Property | Field: PA_NAME@3212"
+  },
+  "B03294": {
+    "message": "仙界上好的美酒，芬芳馥鬱，讓仙人都難以捨杯。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3212"
+  },
+  "B03295": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3212"
+  },
+  "B03296": {
+    "message": "青霜紫晶穗",
+    "description": "Table: Property | Field: PA_NAME@3213"
+  },
+  "B03297": {
+    "message": "散發著青紫色光芒的劍穗，能夠增強靈力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3213"
+  },
+  "B03298": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3213"
+  },
+  "B03299": {
+    "message": "金芒石",
+    "description": "Table: Property | Field: PA_NAME@3214"
+  },
+  "B03300": {
+    "message": "散發著金色光芒的石子，拿在手裡感覺到沉甸甸的。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3214"
+  },
+  "B03301": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3214"
+  },
+  "B03302": {
+    "message": "暗血凝脂",
+    "description": "Table: Property | Field: PA_NAME@3215"
+  },
+  "B03303": {
+    "message": "凝結大量怨氣的妖血，會給人帶來連連厄運。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3215"
+  },
+  "B03304": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3215"
+  },
+  "B03305": {
+    "message": "花紋虎皮",
+    "description": "Table: Property | Field: PA_NAME@3216"
+  },
+  "B03306": {
+    "message": "十分珍貴的花紋虎皮，象徵著至高無上的權力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3216"
+  },
+  "B03307": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3216"
+  },
+  "B03308": {
+    "message": "狂獸皮",
+    "description": "Table: Property | Field: PA_NAME@3217"
+  },
+  "B03309": {
+    "message": "堅韌的獸皮，普通利刃無法將其割破。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3217"
+  },
+  "B03310": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3217"
+  },
+  "B03311": {
+    "message": "玄武甲片",
+    "description": "Table: Property | Field: PA_NAME@3218"
+  },
+  "B03312": {
+    "message": "非常沉重堅硬的龜甲，表面有怪異的紋路，能夠抵擋鋒利之物的刺擊。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3218"
+  },
+  "B03313": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3218"
+  },
+  "B03314": {
+    "message": "煉火珠",
+    "description": "Table: Property | Field: PA_NAME@3219"
+  },
+  "B03315": {
+    "message": "由極熱的岩漿形成，能讓修行之人不懼怕炙熱的火焰。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3219"
+  },
+  "B03316": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3219"
+  },
+  "B03317": {
+    "message": "火雲鱗",
+    "description": "Table: Property | Field: PA_NAME@3220"
+  },
+  "B03318": {
+    "message": "帶有火焰的鱗片，令人炙熱難耐，附著著強大的靈力，是人間罕見之物。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3220"
+  },
+  "B03319": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3220"
+  },
+  "B03320": {
+    "message": "藍焰烈雲帶",
+    "description": "Table: Property | Field: PA_NAME@3221"
+  },
+  "B03321": {
+    "message": "天兵天將服飾上的帶子，蘊含強大的神仙之力，能夠使法力大大增強。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3221"
+  },
+  "B03322": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3221"
+  },
+  "B03323": {
+    "message": "邪靈石",
+    "description": "Table: Property | Field: PA_NAME@3222"
+  },
+  "B03324": {
+    "message": "附著著鬼氣的石塊，擁有陰邪之力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3222"
+  },
+  "B03325": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3222"
+  },
+  "B03326": {
+    "message": "殘牛角",
+    "description": "Table: Property | Field: PA_NAME@3223"
+  },
+  "B03327": {
+    "message": "入手異常沉重的牛角碎塊，透出幾絲仙氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3223"
+  },
+  "B03328": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3223"
+  },
+  "B03329": {
+    "message": "尖韌角",
+    "description": "Table: Property | Field: PA_NAME@3224"
+  },
+  "B03330": {
+    "message": "銳利的尖角，富有韌性，同時帶有強大的法力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3224"
+  },
+  "B03331": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3224"
+  },
+  "B03332": {
+    "message": "烏靈刃",
+    "description": "Table: Property | Field: PA_NAME@3225"
+  },
+  "B03333": {
+    "message": "一截用靈石打造的斷刃，烏黑透亮，鋒利無比，用來斬妖除魔易如反掌。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3225"
+  },
+  "B03334": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3225"
+  },
+  "B03335": {
+    "message": "六陽劍柄",
+    "description": "Table: Property | Field: PA_NAME@3226"
+  },
+  "B03336": {
+    "message": "凝聚著陽氣的劍柄，散發出陣陣紅光，能令妖魔無所遁形。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3226"
+  },
+  "B03337": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3226"
+  },
+  "B03338": {
+    "message": "青玉梭",
+    "description": "Table: Property | Field: PA_NAME@3227"
+  },
+  "B03339": {
+    "message": "一條青龍盤踞的玉梭，蘊含著無窮靈氣。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3227"
+  },
+  "B03340": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3227"
+  },
+  "B03341": {
+    "message": "赤蛇涎",
+    "description": "Table: Property | Field: PA_NAME@3228"
+  },
+  "B03342": {
+    "message": "鮮紅如血的液體，傳說其毒性猛於鶴頂紅。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3228"
+  },
+  "B03343": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3228"
+  },
+  "B03344": {
+    "message": "青蛇涎",
+    "description": "Table: Property | Field: PA_NAME@3229"
+  },
+  "B03345": {
+    "message": "青蛇毒涎，沒有氣味，但卻劇毒無比。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3229"
+  },
+  "B03346": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3229"
+  },
+  "B03347": {
+    "message": "毒蛛涎",
+    "description": "Table: Property | Field: PA_NAME@3230"
+  },
+  "B03348": {
+    "message": "蜘蛛的毒涎，腐肌爛骨。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3230"
+  },
+  "B03349": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3230"
+  },
+  "B03350": {
+    "message": "鉤鐮刺",
+    "description": "Table: Property | Field: PA_NAME@3231"
+  },
+  "B03351": {
+    "message": "帶毒的蠍刺，見血封喉。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3231"
+  },
+  "B03352": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3231"
+  },
+  "B03353": {
+    "message": "青幽液",
+    "description": "Table: Property | Field: PA_NAME@3232"
+  },
+  "B03354": {
+    "message": "黑色的劇毒液體，接觸後若不及時醫治會有性命之憂。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3232"
+  },
+  "B03355": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3232"
+  },
+  "B03356": {
+    "message": "吸血針",
+    "description": "Table: Property | Field: PA_NAME@3233"
+  },
+  "B03357": {
+    "message": "一支極其細長的針刺，因為長期被鮮血浸潤而通體鮮紅。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3233"
+  },
+  "B03358": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3233"
+  },
+  "B03359": {
+    "message": "招財聚寶珠",
+    "description": "Table: Property | Field: PA_NAME@3234"
+  },
+  "B03360": {
+    "message": "財神隨身攜帶的寶珠，有招財聚寶之效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3234"
+  },
+  "B03361": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3234"
+  },
+  "B03362": {
+    "message": "九狐尾絨",
+    "description": "Table: Property | Field: PA_NAME@3235"
+  },
+  "B03363": {
+    "message": "狐仙尾部的毛皮，具有強大的靈力，十分珍貴。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3235"
+  },
+  "B03364": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3235"
+  },
+  "B03365": {
+    "message": "燭龍之鱗",
+    "description": "Table: Property | Field: PA_NAME@3236"
+  },
+  "B03366": {
+    "message": "上古巨龍的鱗片，蘊涵極強的靈力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3236"
+  },
+  "B03367": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3236"
+  },
+  "B03368": {
+    "message": "神木影羽",
+    "description": "Table: Property | Field: PA_NAME@3237"
+  },
+  "B03369": {
+    "message": "句芒掉落的羽毛，蘊涵春神的靈力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3237"
+  },
+  "B03370": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3237"
+  },
+  "B03371": {
+    "message": "幽夢稜晶",
+    "description": "Table: Property | Field: PA_NAME@3238"
+  },
+  "B03372": {
+    "message": "帶有夢幻般色彩的奇異晶石。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3238"
+  },
+  "B03373": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3238"
+  },
+  "B03374": {
+    "message": "夜魅靈石",
+    "description": "Table: Property | Field: PA_NAME@3239"
+  },
+  "B03375": {
+    "message": "在黑暗中發出柔和的光芒，石中潛藏的靈力十分特殊。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3239"
+  },
+  "B03376": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3239"
+  },
+  "B03377": {
+    "message": "綺夢魔珠",
+    "description": "Table: Property | Field: PA_NAME@3240"
+  },
+  "B03378": {
+    "message": "凝聚幻瞑護將靈力的魔石，流光溢彩，如夢如幻。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3240"
+  },
+  "B03379": {
+    "message": "注靈的材料",
+    "description": "Table: Property | Field: PA_PROPERTY@3240"
+  },
+  "B03380": {
+    "message": "不知名的劍",
+    "description": "Table: Property | Field: PA_NAME@3241"
+  },
+  "B03381": {
+    "message": "不知名的長劍，外形相當與眾不同，細而銳利，閃爍著凜凜寒光。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3241"
+  },
+  "B03382": {
+    "message": "鳳凰花枝",
+    "description": "Table: Property | Field: PA_NAME@3243"
+  },
+  "B03383": {
+    "message": "美麗的鳳凰花，取自崑崙瓊華派後山的醉花蔭中。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3243"
+  },
+  "B03384": {
+    "message": "機關箱",
+    "description": "Table: Property | Field: PA_NAME@3244"
+  },
+  "B03385": {
+    "message": "夙莘交代要帶給瓊華派掌門的箱子，不知其中有些什麼。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3244"
+  },
+  "B03386": {
+    "message": "牌位",
+    "description": "Table: Property | Field: PA_NAME@3245"
+  },
+  "B03387": {
+    "message": "雲天河之父「雲天青」的牌位。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3245"
+  },
+  "B03388": {
+    "message": "香爐",
+    "description": "Table: Property | Field: PA_NAME@3246"
+  },
+  "B03389": {
+    "message": "雲天河用以給父親上香的香爐。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3246"
+  },
+  "B03390": {
+    "message": "香囊",
+    "description": "Table: Property | Field: PA_NAME@3247"
+  },
+  "B03391": {
+    "message": "以離香草製成的香囊，據說如果旅人帶上，離故鄉越遠，香氣就會越濃。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3247"
+  },
+  "B03392": {
+    "message": "開元追月弓",
+    "description": "Table: Property | Field: PA_NAME@3249"
+  },
+  "B03393": {
+    "message": "不知以何種材料製成的寶弓，弓身隱有火靈流轉，出箭極猛，相傳可追上夜空中的明月。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3249"
+  },
+  "B03394": {
+    "message": "紅寶珠",
+    "description": "Table: Property | Field: PA_NAME@3250"
+  },
+  "B03395": {
+    "message": "紅色的寶珠蘊涵著神秘而強大的靈力，似乎是上古神陵的某一部分。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3250"
+  },
+  "B03396": {
+    "message": "開啟機關所需物件",
+    "description": "Table: Property | Field: PA_PROPERTY@3250"
+  },
+  "B03397": {
+    "message": "黃寶珠",
+    "description": "Table: Property | Field: PA_NAME@3251"
+  },
+  "B03398": {
+    "message": "黃色的寶珠蘊涵著神秘而強大的靈力，似乎是上古神陵的某一部分。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3251"
+  },
+  "B03399": {
+    "message": "開啟機關所需物件",
+    "description": "Table: Property | Field: PA_PROPERTY@3251"
+  },
+  "B03400": {
+    "message": "藍寶珠",
+    "description": "Table: Property | Field: PA_NAME@3252"
+  },
+  "B03401": {
+    "message": "藍色的寶珠蘊涵著神秘而強大的靈力，似乎是上古神陵的某一部分。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3252"
+  },
+  "B03402": {
+    "message": "開啟機關所需物件",
+    "description": "Table: Property | Field: PA_PROPERTY@3252"
+  },
+  "B03403": {
+    "message": "一口夢千年",
+    "description": "Table: Property | Field: PA_NAME@3253"
+  },
+  "B03404": {
+    "message": "仙界佳釀，傳說酒勁之大，凡人喝一口就能昏睡千年，不過這僅僅是傳說，未有人敢嘗試。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3253"
+  },
+  "B03405": {
+    "message": "紫蘊玄蔘",
+    "description": "Table: Property | Field: PA_NAME@3254"
+  },
+  "B03406": {
+    "message": "被奉為仙靈之藥，傳說食之便可長生，有凝神養氣之功效。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3254"
+  },
+  "B03407": {
+    "message": "點心",
+    "description": "Table: Property | Field: PA_NAME@3255"
+  },
+  "B03408": {
+    "message": "一盤點心，看起來很好吃的樣子。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3255"
+  },
+  "B03409": {
+    "message": "無衣神水",
+    "description": "Table: Property | Field: PA_NAME@3256"
+  },
+  "B03410": {
+    "message": "崑崙聖山之上，水靈充沛之處所取神水，蘊涵無限靈力。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3256"
+  },
+  "B03411": {
+    "message": "紫陌清風",
+    "description": "Table: Property | Field: PA_NAME@3257"
+  },
+  "B03412": {
+    "message": "瓶內乃是靈道聖水化成的清氣，嗅一下便精力充沛。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3257"
+  },
+  "B03413": {
+    "message": "濡潤葉",
+    "description": "Table: Property | Field: PA_NAME@3258"
+  },
+  "B03414": {
+    "message": "蘊涵奇異靈氣的綠葉，可潤萬物於無聲。",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3258"
+  },
+  "B04599": {
+    "message": "貨物種類",
+    "description": "Table: GoodsType | Field: [表说明]"
+  },
+  "B04600": {
+    "message": "裝備",
+    "description": "Table: GoodsType | Field: [条目#0]"
+  },
+  "B04601": {
+    "message": "道具",
+    "description": "Table: GoodsType | Field: [条目#1]"
+  },
+  "B04602": {
+    "message": "配方",
+    "description": "Table: GoodsType | Field: [条目#2]"
+  },
+  "B04603": {
+    "message": "店舖類型",
+    "description": "Table: ShopType | Field: [表说明]"
+  },
+  "B04604": {
+    "message": "鐵匠鋪",
+    "description": "Table: ShopType | Field: [条目#0]"
+  },
+  "B04605": {
+    "message": "雜貨店",
+    "description": "Table: ShopType | Field: [条目#1]"
+  },
+  "B04606": {
+    "message": "藥店",
+    "description": "Table: ShopType | Field: [条目#2]"
+  },
+  "B04607": {
+    "message": "食品店",
+    "description": "Table: ShopType | Field: [条目#3]"
+  },
+  "B04608": {
+    "message": "店舖ID",
+    "description": "Table: ShopProperty | Field: [列名]ID"
+  },
+  "B04609": {
+    "message": "店舖名稱",
+    "description": "Table: ShopProperty | Field: [列名]NAME"
+  },
+  "B04610": {
+    "message": "店舖位置",
+    "description": "Table: ShopProperty | Field: [列名]POSITION"
+  },
+  "B04611": {
+    "message": "店舖類型",
+    "description": "Table: ShopProperty | Field: [列名]TYPE"
+  },
+  "B04612": {
+    "message": "涵草堂",
+    "description": "Table: ShopProperty | Field: NAME@shop001"
+  },
+  "B04613": {
+    "message": "慈濟堂",
+    "description": "Table: ShopProperty | Field: NAME@shop005"
+  },
+  "B04614": {
+    "message": "綺夢幽實",
+    "description": "Table: ShopProperty | Field: NAME@shop009"
+  },
+  "B04615": {
+    "message": "幻境乾坤",
+    "description": "Table: ShopProperty | Field: NAME@shop019"
+  },
+  "B04616": {
+    "message": "如意鋪",
+    "description": "Table: ShopProperty | Field: NAME@shop011"
+  },
+  "B04617": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop015"
+  },
+  "B04618": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop031"
+  },
+  "B04619": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop035"
+  },
+  "B04620": {
+    "message": "鐵澤居",
+    "description": "Table: ShopProperty | Field: NAME@shop021"
+  },
+  "B04621": {
+    "message": "長河鐵鋪",
+    "description": "Table: ShopProperty | Field: NAME@shop025"
+  },
+  "B04622": {
+    "message": "辟邪鐵鋪",
+    "description": "Table: ShopProperty | Field: NAME@shop029"
+  },
+  "B04623": {
+    "message": "承天劍台",
+    "description": "Table: ShopProperty | Field: NAME@shop024"
+  },
+  "B04624": {
+    "message": "大李鐵鋪",
+    "description": "Table: ShopProperty | Field: NAME@shop020"
+  },
+  "B04625": {
+    "message": "灼星鑄魂",
+    "description": "Table: ShopProperty | Field: NAME@shop028"
+  },
+  "B04626": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop034"
+  },
+  "B04627": {
+    "message": "冷焰寮",
+    "description": "Table: ShopProperty | Field: NAME@shop030"
+  },
+  "B04628": {
+    "message": "祥福雜貨",
+    "description": "Table: ShopProperty | Field: NAME@shop018"
+  },
+  "B04629": {
+    "message": "玄珠心鏡",
+    "description": "Table: ShopProperty | Field: NAME@shop014"
+  },
+  "B04630": {
+    "message": "雲記雜貨",
+    "description": "Table: ShopProperty | Field: NAME@shop010"
+  },
+  "B04631": {
+    "message": "龍芽道丹",
+    "description": "Table: ShopProperty | Field: NAME@shop004"
+  },
+  "B04632": {
+    "message": "回春藥棧",
+    "description": "Table: ShopProperty | Field: NAME@shop008"
+  },
+  "B04633": {
+    "message": "瓔珞齋",
+    "description": "Table: ShopProperty | Field: NAME@shop012"
+  },
+  "B04634": {
+    "message": "聚寶盆",
+    "description": "Table: ShopProperty | Field: NAME@shop016"
+  },
+  "B04635": {
+    "message": "懸壺醫館",
+    "description": "Table: ShopProperty | Field: NAME@shop002"
+  },
+  "B04636": {
+    "message": "萬年青",
+    "description": "Table: ShopProperty | Field: NAME@shop006"
+  },
+  "B04637": {
+    "message": "百煉清鋼",
+    "description": "Table: ShopProperty | Field: NAME@shop022"
+  },
+  "B04638": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop026"
+  },
+  "B04639": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop032"
+  },
+  "B04640": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop036"
+  },
+  "B04641": {
+    "message": "水滴",
+    "description": "Table: ShopProperty | Field: NAME@shop037"
+  },
+  "B04642": {
+    "message": "小攤",
+    "description": "Table: ShopProperty | Field: NAME@shop033"
+  },
+  "B04643": {
+    "message": "鐵鉞銅爵",
+    "description": "Table: ShopProperty | Field: NAME@shop027"
+  },
+  "B04644": {
+    "message": "精鐵鑄",
+    "description": "Table: ShopProperty | Field: NAME@shop023"
+  },
+  "B04645": {
+    "message": "八方靈藥",
+    "description": "Table: ShopProperty | Field: NAME@shop003"
+  },
+  "B04646": {
+    "message": "南北奇珍",
+    "description": "Table: ShopProperty | Field: NAME@shop013"
+  },
+  "B04647": {
+    "message": "店舖ID",
+    "description": "Table: Good | Field: [列名]SHOP_ID"
+  },
+  "B04648": {
+    "message": "物品ID",
+    "description": "Table: Good | Field: [列名]GOODS_ID"
+  },
+  "B04649": {
+    "message": "物品種類",
+    "description": "Table: Good | Field: [列名]GOODS_TYPE"
+  }
+}

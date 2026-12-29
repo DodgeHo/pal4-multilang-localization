@@ -1,0 +1,1078 @@
+{
+  "D01854": {
+    "message": "1. Go to Jimo",
+    "description": "Script: M13.csb (#1/269) | Next: 2.御剑飞行"
+  },
+  "D01855": {
+    "message": "2. Sword Flight",
+    "description": "Script: M13.csb (#2/269) | Prev: 1.去即墨 | Next: 3.什么都不做"
+  },
+  "D01856": {
+    "message": "3. Do Nothing",
+    "description": "Script: M13.csb (#3/269) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去即墨</colou"
+  },
+  "D01857": {
+    "message": "Proceed to?",
+    "description": "Script: M13.csb (#4/269) | Prev: 3.什么都不做 | Next: 韩菱纱：那个什么狐仙竟住在这样的好地方，还蛮会享受的嘛！ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01858": {
+    "message": "Han Lingsha: That so-called fox immortal lives in such a nice place-quite the life of luxury!",
+    "description": "Script: M13.csb (#5/269) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去即墨</colou | Next: 夏元辰：莲宝！"
+  },
+  "D01859": {
+    "message": "Xia Yuanchen: Lianbao!",
+    "description": "Script: M13.csb (#6/269) | Prev: 韩菱纱：那个什么狐仙竟住在这样的好地方，还蛮会享受的嘛！ | Next: 夏元辰：我听见莲宝的声音！"
+  },
+  "D01860": {
+    "message": "Xia Yuanchen: I hear Lianbao's voice!",
+    "description": "Script: M13.csb (#7/269) | Prev: 夏元辰：莲宝！ | Next: 柳梦璃：等一下！"
+  },
+  "D01861": {
+    "message": "Liu Mengli: Wait!",
+    "description": "Script: M13.csb (#8/269) | Prev: 夏元辰：我听见莲宝的声音！ | Next: 云天河：咦？山里又没雾，那个人怎么一下就不见了？"
+  },
+  "D01862": {
+    "message": "Yun Tianhe: Huh? There's no fog in the mountains, how did that person disappear in an instant?",
+    "description": "Script: M13.csb (#9/269) | Prev: 柳梦璃：等一下！ | Next: 慕容紫英：那位夏公子怕也不简单，不然又怎会一听“昆仑琼华派”，便知是修仙的……"
+  },
+  "D01863": {
+    "message": "Murong Ziying: That mister Xia must be no ordinary person either. Otherwise, how would he know 'Kunlun Qionghua Sect' means cultivating immortality...",
+    "description": "Script: M13.csb (#10/269) | Prev: 云天河：咦？山里又没雾，那个人怎么一下就不见了？ | Next: 慕容紫英：……这山中不寻常，我们务必要谨慎些！"
+  },
+  "D01864": {
+    "message": "Murong Ziying: This mountain is unusual, we must be cautious!",
+    "description": "Script: M13.csb (#11/269) | Prev: 慕容紫英：那位夏公子怕也不简单，不然又怎会一听“昆仑琼华派”，便知是修仙的…… | Next: 柳梦璃：那孩子……就是莲宝？！"
+  },
+  "D01865": {
+    "message": "Liu Mengli: That child... is Lianbao?!",
+    "description": "Script: M13.csb (#12/269) | Prev: 慕容紫英：……这山中不寻常，我们务必要谨慎些！ | Next: 韩菱纱：夏书生！他怎么了？"
+  },
+  "D01866": {
+    "message": "Han Lingsha: Scholar Xia! What happened to him?",
+    "description": "Script: M13.csb (#13/269) | Prev: 柳梦璃：那孩子……就是莲宝？！ | Next: 狐三太爷：哈哈，没怎么，不过就是昏了～"
+  },
+  "D01867": {
+    "message": "Lord Fox: Haha, nothing much, just fainted~",
+    "description": "Script: M13.csb (#14/269) | Prev: 韩菱纱：夏书生！他怎么了？ | Next: 慕容紫英：你既是仙兽，自当庇护凡人，为何反要伤人？！"
+  },
+  "D01868": {
+    "message": "Murong Ziying: As an immortal beast, you should protect mortals. Why do you harm them instead?!",
+    "description": "Script: M13.csb (#15/269) | Prev: 狐三太爷：哈哈，没怎么，不过就是昏了～ | Next: 狐三太爷：有意思，今天管闲事的人还真不少～"
+  },
+  "D01869": {
+    "message": "Lord Fox: How amusing-quite a few busybodies today~",
+    "description": "Script: M13.csb (#16/269) | Prev: 慕容紫英：你既是仙兽，自当庇护凡人，为何反要伤人？！ | Next: 狐三太爷：你这问题问得也笨，都已经做了仙，要是还不能随心所欲捉弄凡人，那有什么意思～"
+  },
+  "D01870": {
+    "message": "Lord Fox: That's a foolish question. Having become an immortal, if I couldn't freely tease mortals as I please, what fun would there be~",
+    "description": "Script: M13.csb (#17/269) | Prev: 狐三太爷：有意思，今天管闲事的人还真不少～ | Next: 慕容紫英：……！"
+  },
+  "D01871": {
+    "message": "Murong Ziying: ...!",
+    "description": "Script: M13.csb (#18/269) | Prev: 狐三太爷：你这问题问得也笨，都已经做了仙，要是还不能随心所欲捉弄凡人，那有什么意思～ | Next: 慕容紫英：兽类修仙不易，动辄便要上千年，你如此行事，难道不怕遭天谴吗？！"
+  },
+  "D01872": {
+    "message": "Murong Ziying: For beasts, cultivating immortality is difficult, often taking millennia. Acting like this, aren't you afraid of heavenly retribution?!",
+    "description": "Script: M13.csb (#19/269) | Prev: 慕容紫英：……！ | Next: 狐三太爷：天谴？哈哈，可笑！我已是仙，难道还能将我打回兽形？"
+  },
+  "D01873": {
+    "message": "Lord Fox: Divine punishment? Hah, ridiculous! I'm already an immortal-can they really turn me back into a beast?",
+    "description": "Script: M13.csb (#20/269) | Prev: 慕容紫英：兽类修仙不易，动辄便要上千年，你如此行事，难道不怕遭天谴吗？！ | Next: 韩菱纱：哎，说那么多干嘛！直接教训这臭狐狸，把夏书生和他女儿抢回来不就行了！"
+  },
+  "D01874": {
+    "message": "Han Lingsha: Ugh, why talk so much! Let's just teach this stinky fox a lesson and snatch Scholar Xia and his daughter back!",
+    "description": "Script: M13.csb (#21/269) | Prev: 狐三太爷：天谴？哈哈，可笑！我已是仙，难道还能将我打回兽形？ | Next: 狐三太爷：想抢？没那么容易～"
+  },
+  "D01875": {
+    "message": "Lord Fox: Want to snatch it? Not so easy~",
+    "description": "Script: M13.csb (#22/269) | Prev: 韩菱纱：哎，说那么多干嘛！直接教训这臭狐狸，把夏书生和他女儿抢回来不就行了！ | Next: 柳梦璃：幻术？！"
+  },
+  "D01876": {
+    "message": "Liu Mengli: Illusion?!",
+    "description": "Script: M13.csb (#23/269) | Prev: 狐三太爷：想抢？没那么容易～ | Next: 狐三太爷：我正闲着无聊，这下倒好，有人自己送上门来～"
+  },
+  "D01877": {
+    "message": "Lord Fox: I was just bored. Perfect, someone delivered themselves to my door~",
+    "description": "Script: M13.csb (#24/269) | Prev: 柳梦璃：幻术？！ | Next: 狐三太爷：可别说本大爷欺负人，要是你们能从这五个里面认出真的那一个，我就二话不说，放了夏元辰和他女儿！"
+  },
+  "D01878": {
+    "message": "Lord Fox: Don't say I'm bullying you. If you can identify the real one among these five, I'll release Xia Yuanchen and his daughter without another word!",
+    "description": "Script: M13.csb (#25/269) | Prev: 狐三太爷：我正闲着无聊，这下倒好，有人自己送上门来～ | Next: 云天河：要是认错了呢？"
+  },
+  "D01879": {
+    "message": "Yun Tianhe: What if we're mistaken?",
+    "description": "Script: M13.csb (#26/269) | Prev: 狐三太爷：可别说本大爷欺负人，要是你们能从这五个里面认出真的那一个，我就二话不说，放了夏元辰和他女儿！ | Next: 狐三太爷：放心，最多变得和这蠢书生一般下场，被法术吞噬了～"
+  },
+  "D01880": {
+    "message": "Lord Fox: Don't worry, at worst you'll end up like this foolish scholar, devoured by magic~",
+    "description": "Script: M13.csb (#27/269) | Prev: 云天河：要是认错了呢？ | Next: 韩菱纱：可恶的臭狐狸！干脆把他打倒，法术自然破了！"
+  },
+  "D01881": {
+    "message": "Han Lingsha: Damn fox! Let's just knock him out, and the spell will break!",
+    "description": "Script: M13.csb (#28/269) | Prev: 狐三太爷：放心，最多变得和这蠢书生一般下场，被法术吞噬了～ | Next: 柳梦璃：等等……"
+  },
+  "D01882": {
+    "message": "Liu Mengli: Wait...",
+    "description": "Script: M13.csb (#29/269) | Prev: 韩菱纱：可恶的臭狐狸！干脆把他打倒，法术自然破了！ | Next: 柳梦璃：他再怎么说也是一方散仙，我们不知底细，不如……就先按他的规矩来。"
+  },
+  "D01883": {
+    "message": "Liu Mengli: After all, he is a rogue immortal of some renown. We don't know his background, so... let's follow his rules for now.",
+    "description": "Script: M13.csb (#30/269) | Prev: 柳梦璃：等等…… | Next: 云天河：可是……这些人看起来都一模一样……"
+  },
+  "D01884": {
+    "message": "Yun Tianhe: But... They all look exactly the same...",
+    "description": "Script: M13.csb (#31/269) | Prev: 柳梦璃：他再怎么说也是一方散仙，我们不知底细，不如……就先按他的规矩来。 | Next: 狐三太爷：哈哈～还是这小姑娘明事理。"
+  },
+  "D01885": {
+    "message": "Lord Fox: Haha~ This young lady understands things better.",
+    "description": "Script: M13.csb (#32/269) | Prev: 云天河：可是……这些人看起来都一模一样…… | Next: 狐三太爷：我先说好，你们可别想和蠢书生的女儿讲话，这小鬼是个痴儿，笨得一塌糊涂，何况我给她施了定身术，她全身都"
+  },
+  "D01886": {
+    "message": "Lord Fox: Let me be clear, don't even think about talking to the foolish scholar's daughter. This kid is an imbecile, utterly stupid. Besides, I've cast a paralysis spell on her; she can't move a finger~",
+    "description": "Script: M13.csb (#33/269) | Prev: 狐三太爷：哈哈～还是这小姑娘明事理。 | Next: 慕容紫英：……"
+  },
+  "D01887": {
+    "message": "Murong Ziying: ...",
+    "description": "Script: M13.csb (#34/269) | Prev: 狐三太爷：我先说好，你们可别想和蠢书生的女儿讲话，这小鬼是个痴儿，笨得一塌糊涂，何况我给她施了定身术，她全身都 | Next: 韩菱纱：卑鄙！"
+  },
+  "D01888": {
+    "message": "Han Lingsha: Despicable!",
+    "description": "Script: M13.csb (#35/269) | Prev: 慕容紫英：…… | Next: 柳梦璃：狐仙，夏家公子到底和你有什么深仇大恨，你要这样害他？"
+  },
+  "D01889": {
+    "message": "Liu Mengli: Fox Immortal, what deep hatred do you have with Young Master Xia, that you'd harm him like this?",
+    "description": "Script: M13.csb (#36/269) | Prev: 韩菱纱：卑鄙！ | Next: 狐三太爷：此话差矣～我哪里害过他，不过是捉弄几下，谁让他把我们散仙的脸都丢光了！"
+  },
+  "D01890": {
+    "message": "Lord Fox: That's not quite right~ How did I harm him? I merely teased him a bit. Who told him to disgrace us rogue immortals!",
+    "description": "Script: M13.csb (#37/269) | Prev: 柳梦璃：狐仙，夏家公子到底和你有什么深仇大恨，你要这样害他？ | Next: 慕容紫英：散仙？"
+  },
+  "D01891": {
+    "message": "Murong Ziying: Rogue immortals?",
+    "description": "Script: M13.csb (#38/269) | Prev: 狐三太爷：此话差矣～我哪里害过他，不过是捉弄几下，谁让他把我们散仙的脸都丢光了！ | Next: 狐三太爷：你们还不知？也难怪～这蠢书生太没用了，谁能想到他还是个山神～"
+  },
+  "D01892": {
+    "message": "Lord Fox: You still don't know? No wonder~ That foolish scholar is too useless. Who would have thought he was still a mountain god~",
+    "description": "Script: M13.csb (#39/269) | Prev: 慕容紫英：散仙？ | Next: 韩菱纱：什么？！夏书生不是凡人？"
+  },
+  "D01893": {
+    "message": "Han Lingsha: What?! Scholar Xia isn't just mortal?",
+    "description": "Script: M13.csb (#40/269) | Prev: 狐三太爷：你们还不知？也难怪～这蠢书生太没用了，谁能想到他还是个山神～ | Next: 狐三太爷：你看，你也觉得吃惊吧？"
+  },
+  "D01894": {
+    "message": "Lord Fox: See? You're surprised too, aren't you?",
+    "description": "Script: M13.csb (#41/269) | Prev: 韩菱纱：什么？！夏书生不是凡人？ | Next: 狐三太爷：夏元辰明明是个山神，偏要装成凡人，和其他蠢老百姓混在一起，还收养了一个女儿，竟是白痴，岂不成了所有散"
+  },
+  "D01895": {
+    "message": "Lord Fox: Xia Yuanchen is clearly a Mountain God, yet he pretends to be human, mingling with other foolish commoners. He even adopted a daughter, who is an idiot. Hasn't he become a laughingstock among all the rogue immortals?",
+    "description": "Script: M13.csb (#42/269) | Prev: 狐三太爷：你看，你也觉得吃惊吧？ | Next: 柳梦璃：他要如何过，却是他自己的事，和你无关吧！"
+  },
+  "D01896": {
+    "message": "Liu Mengli: How he chooses to live is his own affair and has nothing to do with you!",
+    "description": "Script: M13.csb (#43/269) | Prev: 狐三太爷：夏元辰明明是个山神，偏要装成凡人，和其他蠢老百姓混在一起，还收养了一个女儿，竟是白痴，岂不成了所有散 | Next: 狐三太爷：非也非也～他比我弱，又不自量力，每次都要坏我好事，我要捉弄谁，他偏要去替那人消灾，摆明是和我做对！"
+  },
+  "D01897": {
+    "message": "Lord Fox: Not at all~ He's weaker than me and overestimates himself, always ruining my plans. Whoever I trick, he helps them, clearly opposing me!",
+    "description": "Script: M13.csb (#44/269) | Prev: 柳梦璃：他要如何过，却是他自己的事，和你无关吧！ | Next: 狐三太爷：今天我大寿，更是要教训教训他，才觉得说不出的舒心～"
+  },
+  "D01898": {
+    "message": "Lord Fox: Today is my birthday, and I feel especially pleased to teach him a lesson~",
+    "description": "Script: M13.csb (#45/269) | Prev: 狐三太爷：非也非也～他比我弱，又不自量力，每次都要坏我好事，我要捉弄谁，他偏要去替那人消灾，摆明是和我做对！ | Next: 慕容紫英：山神身为地仙，庇护凡人，本是常理！你怎可如此？"
+  },
+  "D01899": {
+    "message": "Murong Ziying: As a Mountain God and earth immortal, he is naturally supposed to protect mortals! How can you act like this?",
+    "description": "Script: M13.csb (#46/269) | Prev: 狐三太爷：今天我大寿，更是要教训教训他，才觉得说不出的舒心～ | Next: 狐三太爷：少跟大爷我谈什么大道理，反正这书生又蠢又笨，养了个女儿也和他一样白痴，我就是看他不顺眼！"
+  },
+  "D01900": {
+    "message": "Lord Fox: Spare me your grand principles! This scholar is foolish and stupid, his daughter just as idiotic. I simply can't stand him!",
+    "description": "Script: M13.csb (#47/269) | Prev: 慕容紫英：山神身为地仙，庇护凡人，本是常理！你怎可如此？ | Next: 柳梦璃：你才是愚不可及……"
+  },
+  "D01901": {
+    "message": "Liu Mengli: You are the one utterly foolish...",
+    "description": "Script: M13.csb (#48/269) | Prev: 狐三太爷：少跟大爷我谈什么大道理，反正这书生又蠢又笨，养了个女儿也和他一样白痴，我就是看他不顺眼！ | Next: 狐三太爷：……！"
+  },
+  "D01902": {
+    "message": "Lord Fox: ...!",
+    "description": "Script: M13.csb (#49/269) | Prev: 柳梦璃：你才是愚不可及…… | Next: 狐三太爷：不可能！你、你乱猜的？！"
+  },
+  "D01903": {
+    "message": "Lord Fox: Impossible! You, you're just guessing?!",
+    "description": "Script: M13.csb (#50/269) | Prev: 狐三太爷：……！ | Next: 柳梦璃：我自然看不出来，是莲宝自己告诉我的。"
+  },
+  "D01904": {
+    "message": "Liu Mengli: I naturally couldn't tell; it was Lianbao herself who told me.",
+    "description": "Script: M13.csb (#51/269) | Prev: 狐三太爷：不可能！你、你乱猜的？！ | Next: 狐三太爷：这痴儿……她……"
+  },
+  "D01905": {
+    "message": "Lord Fox: This foolish child... she...",
+    "description": "Script: M13.csb (#52/269) | Prev: 柳梦璃：我自然看不出来，是莲宝自己告诉我的。 | Next: 柳梦璃：我引你闲谈，不过是想看看你会不会露出破绽。没料到当你辱骂夏公子时，莲宝的眼里全是愤怒……她或许不如其他"
+  },
+  "D01906": {
+    "message": "Liu Mengli: I engaged you in chat just to see if you'd slip up. I didn't expect Lianbao's eyes to fill with rage when you insulted Xia... She may not be as clever as other children, but her father-daughter bond is no different from any family's!",
+    "description": "Script: M13.csb (#53/269) | Prev: 狐三太爷：这痴儿……她…… | Next: 狐三太爷：你使诈！这不算！"
+  },
+  "D01907": {
+    "message": "Lord Fox: You cheated! This doesn't count!",
+    "description": "Script: M13.csb (#54/269) | Prev: 柳梦璃：我引你闲谈，不过是想看看你会不会露出破绽。没料到当你辱骂夏公子时，莲宝的眼里全是愤怒……她或许不如其他 | Next: 韩菱纱：是你耍赖好不好！还不快把定身术解了！"
+  },
+  "D01908": {
+    "message": "Han Lingsha: You're the one cheating! Hurry up and undo the paralysis spell!",
+    "description": "Script: M13.csb (#55/269) | Prev: 狐三太爷：你使诈！这不算！ | Next: 狐三太爷：休想！看本大爷收拾你们！"
+  },
+  "D01909": {
+    "message": "Lord Fox: Don't even think about it! Watch how this master deals with you!",
+    "description": "Script: M13.csb (#56/269) | Prev: 韩菱纱：是你耍赖好不好！还不快把定身术解了！ | Next: 云天河：你输了！该听我们的话，把人放了吧？"
+  },
+  "D01910": {
+    "message": "Yun Tianhe: You lost! You should listen to us and let the person go, right?",
+    "description": "Script: M13.csb (#57/269) | Prev: 狐三太爷：休想！看本大爷收拾你们！ | Next: 狐三太爷：凭、凭什么？！"
+  },
+  "D01911": {
+    "message": "Lord Fox: Wh-why should I?!",
+    "description": "Script: M13.csb (#58/269) | Prev: 云天河：你输了！该听我们的话，把人放了吧？ | Next: 韩菱纱：嘻～那要不要再过两招？"
+  },
+  "D01912": {
+    "message": "Han Lingsha: Hehe~ want to exchange a few more moves?",
+    "description": "Script: M13.csb (#59/269) | Prev: 狐三太爷：凭、凭什么？！ | Next: 狐三太爷：慢～放就放！君子动口不动手！"
+  },
+  "D01913": {
+    "message": "Lord Fox: Wait~ I'll let go! A gentleman uses his words, not his hands!",
+    "description": "Script: M13.csb (#60/269) | Prev: 韩菱纱：嘻～那要不要再过两招？ | Next: 狐三太爷：没、没我的事，我要走了……"
+  },
+  "D01914": {
+    "message": "Lord Fox: N-none of my business, I'm leaving...",
+    "description": "Script: M13.csb (#61/269) | Prev: 狐三太爷：慢～放就放！君子动口不动手！ | Next: 慕容紫英：……念你乃是仙兽，千年修行不易，今日便放你一马，日后若再为恶，我定会散去你的功力，将你打回原形！"
+  },
+  "D01915": {
+    "message": "Murong Ziying: ...Considering you are an immortal beast, and a thousand years of cultivation is no easy feat, I shall spare you today. But if you ever commit evil again, I will surely disperse your power and revert you to your original form!",
+    "description": "Script: M13.csb (#62/269) | Prev: 狐三太爷：没、没我的事，我要走了…… | Next: 狐三太爷：…………知、知道了……"
+  },
+  "D01916": {
+    "message": "Lord Fox: ...Under... understood...",
+    "description": "Script: M13.csb (#63/269) | Prev: 慕容紫英：……念你乃是仙兽，千年修行不易，今日便放你一马，日后若再为恶，我定会散去你的功力，将你打回原形！ | Next: 韩菱纱：小紫英，你好厉害哦！那只臭狐狸被你吓得浑身发抖呢。"
+  },
+  "D01917": {
+    "message": "Han Lingsha: Little Ziying, you're amazing! That stinky fox was so scared it trembled all over.",
+    "description": "Script: M13.csb (#64/269) | Prev: 狐三太爷：…………知、知道了…… | Next: 慕容紫英：……那不过是危言耸听，以防他再度为恶，其实仙兽纳日月之精华，炼成独一无二的内丹护体，又岂是我等凡人可"
+  },
+  "D01918": {
+    "message": "Murong Ziying: ... That was just alarmist talk to prevent him from doing evil again. In truth, immortal beasts absorb the essence of the sun and moon, refining a unique inner elixir to protect themselves. How could we mortals easily revert them to their original form?",
+    "description": "Script: M13.csb (#65/269) | Prev: 韩菱纱：小紫英，你好厉害哦！那只臭狐狸被你吓得浑身发抖呢。 | Next: 夏元辰：这、这是……"
+  },
+  "D01919": {
+    "message": "Xia Yuanchen: T-this is...",
+    "description": "Script: M13.csb (#66/269) | Prev: 慕容紫英：……那不过是危言耸听，以防他再度为恶，其实仙兽纳日月之精华，炼成独一无二的内丹护体，又岂是我等凡人可 | Next: 莲宝：爹爹……"
+  },
+  "D01920": {
+    "message": "Lianbao: Daddy...",
+    "description": "Script: M13.csb (#67/269) | Prev: 夏元辰：这、这是…… | Next: 夏元辰：莲宝！你让爹担心死了，有没有怎么样啊？"
+  },
+  "D01921": {
+    "message": "Xia Yuanchen: Lianbao! You worried Dad to death, are you alright?",
+    "description": "Script: M13.csb (#68/269) | Prev: 莲宝：爹爹…… | Next: 柳梦璃：你放心，我们已经把狐仙赶跑了，莲宝她没受伤。"
+  },
+  "D01922": {
+    "message": "Liu Mengli: Don't worry, we've driven the fox immortal away. Lianbao wasn't hurt.",
+    "description": "Script: M13.csb (#69/269) | Prev: 夏元辰：莲宝！你让爹担心死了，有没有怎么样啊？ | Next: 夏元辰：你们……太谢谢了！"
+  },
+  "D01923": {
+    "message": "Xia Yuanchen: You... thank you so much!",
+    "description": "Script: M13.csb (#70/269) | Prev: 柳梦璃：你放心，我们已经把狐仙赶跑了，莲宝她没受伤。 | Next: 韩菱纱：嘻～想不到你还是个山神呢，真了不起！"
+  },
+  "D01924": {
+    "message": "Han Lingsha: Hehe~ Never thought you were a mountain god, truly impressive!",
+    "description": "Script: M13.csb (#71/269) | Prev: 夏元辰：你们……太谢谢了！ | Next: 夏元辰：……山神又如何……我连自己的女儿都保护不了……"
+  },
+  "D01925": {
+    "message": "Xia Yuanchen: ...What use is being a mountain god... I couldn't even protect my own daughter...",
+    "description": "Script: M13.csb (#72/269) | Prev: 韩菱纱：嘻～想不到你还是个山神呢，真了不起！ | Next: 韩菱纱：哪有啊，我们都听臭狐狸说了，你就是因为帮过许多人，才会被他怨恨的！"
+  },
+  "D01926": {
+    "message": "Han Lingsha: Not at all! We heard from that stinky fox-you're hated because you've helped many people!",
+    "description": "Script: M13.csb (#73/269) | Prev: 夏元辰：……山神又如何……我连自己的女儿都保护不了…… | Next: 韩菱纱：只可惜……等到真的出事了，那些人都不愿意帮忙……"
+  },
+  "D01927": {
+    "message": "Han Lingsha: It's just a pity... when something really happened, those people weren't willing to help...",
+    "description": "Script: M13.csb (#74/269) | Prev: 韩菱纱：哪有啊，我们都听臭狐狸说了，你就是因为帮过许多人，才会被他怨恨的！ | Next: 夏元辰：……不能怪他们，他们都是善良的好人，只不过人力有穷极之时，又怎能斗得过天地鬼神，会心生畏惧也在情理之中"
+  },
+  "D01928": {
+    "message": "Xia Yuanchen: ...Can't blame them. They're all kind, good people, but human strength has its limits-how can they contend with heaven, earth, and spirits? It's only natural they'd feel fear.",
+    "description": "Script: M13.csb (#75/269) | Prev: 韩菱纱：只可惜……等到真的出事了，那些人都不愿意帮忙…… | Next: 莲宝：爹爹～"
+  },
+  "D01929": {
+    "message": "Lianbao: Daddy~",
+    "description": "Script: M13.csb (#76/269) | Prev: 夏元辰：……不能怪他们，他们都是善良的好人，只不过人力有穷极之时，又怎能斗得过天地鬼神，会心生畏惧也在情理之中 | Next: 柳梦璃：夏公子，你女儿真的很依恋你呢，多亏有她，我们才能看穿狐仙的诡计。"
+  },
+  "D01930": {
+    "message": "Liu Mengli: Xia, your daughter truly adores you. Thanks to her, we saw through the fox immortal's trick.",
+    "description": "Script: M13.csb (#77/269) | Prev: 莲宝：爹爹～ | Next: 夏元辰：…………"
+  },
+  "D01931": {
+    "message": "Xia Yuanchen: ............",
+    "description": "Script: M13.csb (#78/269) | Prev: 柳梦璃：夏公子，你女儿真的很依恋你呢，多亏有她，我们才能看穿狐仙的诡计。 | Next: 夏元辰：……你们也知道了吧，莲宝她和别的孩子不太一样，我只想让她少受些委屈……"
+  },
+  "D01932": {
+    "message": "Xia Yuanchen: ...You already know, Lianbao isn't quite like other children. I just want her to suffer less injustice...",
+    "description": "Script: M13.csb (#79/269) | Prev: 夏元辰：………… | Next: 夏元辰：原本我就打算带她离开即墨，游历五湖四海，但又放不下狐三的事……"
+  },
+  "D01933": {
+    "message": "Xia Yuanchen: Originally, I planned to take her away from Jimo and travel the world, but I couldn't let go of the matter with Lord Fox...",
+    "description": "Script: M13.csb (#80/269) | Prev: 夏元辰：……你们也知道了吧，莲宝她和别的孩子不太一样，我只想让她少受些委屈…… | Next: 夏元辰：如今狐三被你们打跑，我也可以安心离开了。"
+  },
+  "D01934": {
+    "message": "Xia Yuanchen: Now that Lord Fox has been driven off by you, I can leave with peace of mind.",
+    "description": "Script: M13.csb (#81/269) | Prev: 夏元辰：原本我就打算带她离开即墨，游历五湖四海，但又放不下狐三的事…… | Next: 韩菱纱：我看那臭狐狸一副不甘心的样子，万一他再跑回来……"
+  },
+  "D01935": {
+    "message": "Han Lingsha: That stinky fox looked really unwilling to give up. What if he comes back...",
+    "description": "Script: M13.csb (#82/269) | Prev: 夏元辰：如今狐三被你们打跑，我也可以安心离开了。 | Next: 夏元辰：狐三的性格就是欺软怕硬，如今吃了大亏，定会收敛许多。"
+  },
+  "D01936": {
+    "message": "Xia Yuanchen: Lord Fox's nature is to bully the weak and fear the strong, now that he's suffered a big loss, he'll surely rein in a lot.",
+    "description": "Script: M13.csb (#83/269) | Prev: 韩菱纱：我看那臭狐狸一副不甘心的样子，万一他再跑回来…… | Next: 夏元辰：多谢各位相助，我这就带莲宝回去收拾收拾，明天一早动身。"
+  },
+  "D01937": {
+    "message": "Xia Yuanchen: Thank you all for your help. I'll take Lianbao back to pack up, and we'll set off early tomorrow morning.",
+    "description": "Script: M13.csb (#84/269) | Prev: 夏元辰：狐三的性格就是欺软怕硬，如今吃了大亏，定会收敛许多。 | Next: 慕容紫英：请等一下！"
+  },
+  "D01938": {
+    "message": "Murong Ziying: Please wait!",
+    "description": "Script: M13.csb (#85/269) | Prev: 夏元辰：多谢各位相助，我这就带莲宝回去收拾收拾，明天一早动身。 | Next: 慕容紫英：我们有一事请教，请问你是否知道光纪寒图这个东西？"
+  },
+  "D01939": {
+    "message": "Murong Ziying: We have a question. Do you know of an item called the Guangji Cold Map?",
+    "description": "Script: M13.csb (#86/269) | Prev: 慕容紫英：请等一下！ | Next: 夏元辰：……！你们为何要找那样东西？其质阴寒，对人并无益处……"
+  },
+  "D01940": {
+    "message": "Xia Yuanchen: ...! Why are you looking for that thing? Its nature is yin and cold, it's of no benefit to human...",
+    "description": "Script: M13.csb (#87/269) | Prev: 慕容紫英：我们有一事请教，请问你是否知道光纪寒图这个东西？ | Next: 云天河：这个，一时也说不清，反正是要用来救人的～"
+  },
+  "D01941": {
+    "message": "Yun Tianhe: This... hard to explain briefly, anyway we need it to save someone~",
+    "description": "Script: M13.csb (#88/269) | Prev: 夏元辰：……！你们为何要找那样东西？其质阴寒，对人并无益处…… | Next: 夏元辰：……实不相瞒，光纪寒图正在我手中，诸位今日救我和莲宝，大恩大德，无以为报，那东西就送给你们好了。"
+  },
+  "D01942": {
+    "message": "Xia Yuanchen: ...To be honest, the Guangji Cold Map is in my possession. You saved me and Lianbao today; such great kindness, I have no way to repay. This item, I'll give it to you.",
+    "description": "Script: M13.csb (#89/269) | Prev: 云天河：这个，一时也说不清，反正是要用来救人的～ | Next: 韩菱纱：真的吗？！"
+  },
+  "D01943": {
+    "message": "Han Lingsha: Really?!",
+    "description": "Script: M13.csb (#90/269) | Prev: 夏元辰：……实不相瞒，光纪寒图正在我手中，诸位今日救我和莲宝，大恩大德，无以为报，那东西就送给你们好了。 | Next: 夏元辰：当然。"
+  },
+  "D01944": {
+    "message": "Xia Yuanchen: Of course.",
+    "description": "Script: M13.csb (#91/269) | Prev: 韩菱纱：真的吗？！ | Next: 韩菱纱：多谢！嘻嘻，这真是好人有好报～"
+  },
+  "D01945": {
+    "message": "Han Lingsha: Thank you! Hehe, this is truly a case of good deeds bringing good rewards~",
+    "description": "Script: M13.csb (#92/269) | Prev: 夏元辰：当然。 | Next: 夏元辰：<colour red=255 green=187 blue=0 alpha=255>寒舍在即墨狐仙庙"
+  },
+  "D01946": {
+    "message": "Xia Yuanchen:<colour red=255 green=187 blue=0 alpha=255> My humble abode lies southwest of the Jimo Fox Immortal Temple,</colour><dc0> you can reach it via the seaside plank bridge. I await your visit.</dc0>",
+    "description": "Script: M13.csb (#93/269) | Prev: 韩菱纱：多谢！嘻嘻，这真是好人有好报～ | Next: 云天河：好～～ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01947": {
+    "message": "Yun Tianhe: Good~~",
+    "description": "Script: M13.csb (#94/269) | Prev: 夏元辰：<colour red=255 green=187 blue=0 alpha=255>寒舍在即墨狐仙庙 | Next: 柳梦璃：他们父女俩感情真好……"
+  },
+  "D01948": {
+    "message": "Liu Mengli: Their father-daughter bond is really good...",
+    "description": "Script: M13.csb (#95/269) | Prev: 云天河：好～～ | Next: 韩菱纱：柳伯伯、柳伯母跟你不也很好～"
+  },
+  "D01949": {
+    "message": "Han Lingsha: Uncle Liu, Auntie Liu treat you well too~",
+    "description": "Script: M13.csb (#96/269) | Prev: 柳梦璃：他们父女俩感情真好…… | Next: 柳梦璃：是啊，只要感情深笃，任何事情也不能妨碍心意相通。"
+  },
+  "D01950": {
+    "message": "Liu Mengli: Yes, as long as the feelings are deep and sincere, nothing can hinder the connection of hearts.",
+    "description": "Script: M13.csb (#97/269) | Prev: 韩菱纱：柳伯伯、柳伯母跟你不也很好～ | Next: 慕容紫英：我们下山去吧，早一刻拿到光纪寒图，便能早一刻安心。"
+  },
+  "D01951": {
+    "message": "Murong Ziying: Let's go down the mountain, the sooner we get the Guangji Cold Map, the sooner we can rest easy.",
+    "description": "Script: M13.csb (#98/269) | Prev: 柳梦璃：是啊，只要感情深笃，任何事情也不能妨碍心意相通。 | Next: 云天河：好。"
+  },
+  "D01952": {
+    "message": "Yun Tianhe: Okay.",
+    "description": "Script: M13.csb (#99/269) | Prev: 慕容紫英：我们下山去吧，早一刻拿到光纪寒图，便能早一刻安心。 | Next: 道臻：道闰，你竟然还是执迷不悟！今日我便将这女妖投入锁妖塔中，令其魂飞魄散！！"
+  },
+  "D01953": {
+    "message": "Daozhen: Daorun, you're still so deluded! Today, I will cast this she-yao into the Demon-Locking Tower and scatter her soul to the winds!!",
+    "description": "Script: M13.csb (#100/269) | Prev: 云天河：好。 | Next: 道闰：大哥，我求你！道闰这条命是你给的，如今还你，死不足惜！但是求你放过我的妻儿——"
+  },
+  "D01954": {
+    "message": "Daorun: Big Brother, I beg you! This life of Daorun was given by you. Returning it now, death is no regret! But I beg you to spare my wife and child-",
+    "description": "Script: M13.csb (#101/269) | Prev: 道臻：道闰，你竟然还是执迷不悟！今日我便将这女妖投入锁妖塔中，令其魂飞魄散！！ | Next: 道臻：混帐！！死到临头还念着这个妖孽！"
+  },
+  "D01955": {
+    "message": "Daozhen: Bastard!! At death's door and still thinking of this evil creature!",
+    "description": "Script: M13.csb (#102/269) | Prev: 道闰：大哥，我求你！道闰这条命是你给的，如今还你，死不足惜！但是求你放过我的妻儿—— | Next: 道闰：……她是妖也好，是什么也好，都是我的妻子！"
+  },
+  "D01956": {
+    "message": "Daorun: ... Whether she's a yaoguai or whatever, she is my wife!",
+    "description": "Script: M13.csb (#103/269) | Prev: 道臻：混帐！！死到临头还念着这个妖孽！ | Next: 殷芙萝：相公，你不要丢下我和睿儿……合你我二人之力，未必不是他的对手——"
+  },
+  "D01957": {
+    "message": "Yin Fuluo: Husband, don't leave me and Rui'er behind... With our combined strength, we might still stand a chance against him-",
+    "description": "Script: M13.csb (#104/269) | Prev: 道闰：……她是妖也好，是什么也好，都是我的妻子！ | Next: 道闰：芙萝，不许胡言！你记得答应过我什么？！"
+  },
+  "D01958": {
+    "message": "Daorun: Fuluo, no nonsense! Remember what you promised me?!",
+    "description": "Script: M13.csb (#105/269) | Prev: 殷芙萝：相公，你不要丢下我和睿儿……合你我二人之力，未必不是他的对手—— | Next: 殷芙萝：我……"
+  },
+  "D01959": {
+    "message": "Yin Fuluo: I...",
+    "description": "Script: M13.csb (#106/269) | Prev: 道闰：芙萝，不许胡言！你记得答应过我什么？！ | Next: 道闰：即使我死了，你也不可伤害大哥、不可伤害任何蜀山弟子！"
+  },
+  "D01960": {
+    "message": "Daorun: Even if I die, you must not harm my big brother, nor any disciple of Mount Shu!",
+    "description": "Script: M13.csb (#107/269) | Prev: 殷芙萝：我…… | Next: 殷芙萝：相公，你……你为什么要这样傻，你对他们有义，他们却对你无情……"
+  },
+  "D01961": {
+    "message": "Yin Fuluo: Husband, you... why are you so foolish? You showed them loyalty, but they showed you none in return...",
+    "description": "Script: M13.csb (#108/269) | Prev: 道闰：即使我死了，你也不可伤害大哥、不可伤害任何蜀山弟子！ | Next: 道闰：……大哥，我为一己私欲，起意盗取赤雪流珠丹，自知罪无可赦，能死在你手中，道闰并无怨怼，只求你念在昔日手足"
+  },
+  "D01962": {
+    "message": "Daorun: ... Big Brother, for my own selfish desires, I intended to steal the Red-Snow Pearl Pill. I know my crime is unforgivable. Dying by your hand, Daorun has no resentment. I only beg you, remembering our past brotherhood, to spare Fuluo and Rui'er...",
+    "description": "Script: M13.csb (#109/269) | Prev: 殷芙萝：相公，你……你为什么要这样傻，你对他们有义，他们却对你无情…… | Next: 道闰：芙萝虽是花妖，但从未害过人，睿儿尚且年幼，更是何辜……"
+  },
+  "D01963": {
+    "message": "Daorun: Fuluo may be a flower fiend, but she's never harmed anyone. Rui'er is still young-what fault is his...",
+    "description": "Script: M13.csb (#110/269) | Prev: 道闰：……大哥，我为一己私欲，起意盗取赤雪流珠丹，自知罪无可赦，能死在你手中，道闰并无怨怼，只求你念在昔日手足 | Next: 道臻：不争气的东西！你被这女妖迷得神魂颠倒，连孽种都有了，处处信她一面之辞！妖若不害人，那爹娘又是如何死的！"
+  },
+  "D01964": {
+    "message": "Daozhen: Worthless fool! You're so bewitched by this she-yao, you even have an illegitimate child with her, blindly trusting her every word! If yaoguais don't harm people, then how did our parents die?!",
+    "description": "Script: M13.csb (#111/269) | Prev: 道闰：芙萝虽是花妖，但从未害过人，睿儿尚且年幼，更是何辜…… | Next: 道闰：大哥，人有善恶之分，妖也一样，芙萝不是你想的那样！"
+  },
+  "D01965": {
+    "message": "Daorun: Big brother, just as people have good and evil, so do yaoguais. Fuluo is not what you think!",
+    "description": "Script: M13.csb (#112/269) | Prev: 道臻：不争气的东西！你被这女妖迷得神魂颠倒，连孽种都有了，处处信她一面之辞！妖若不害人，那爹娘又是如何死的！ | Next: 道闰：我自幼受师父和你教诲，知道绝不可以不辨是非，芙萝若是心性邪恶，我一定已经亲手将她斩于剑下！盗取丹药也是我"
+  },
+  "D01966": {
+    "message": "Daorun: Raised by Master and you, I know right from wrong. If Fuluo were evil, I'd have slain her myself! Stealing the elixir was my idea alone-all my fault!",
+    "description": "Script: M13.csb (#113/269) | Prev: 道闰：大哥，人有善恶之分，妖也一样，芙萝不是你想的那样！ | Next: 道臻：………………"
+  },
+  "D01967": {
+    "message": "Daozhen: ...............",
+    "description": "Script: M13.csb (#114/269) | Prev: 道闰：我自幼受师父和你教诲，知道绝不可以不辨是非，芙萝若是心性邪恶，我一定已经亲手将她斩于剑下！盗取丹药也是我 | Next: 云天河：等一下！他叫你“大哥”，你们就是兄弟，兄弟怎么能杀来杀去！"
+  },
+  "D01968": {
+    "message": "Yun Tianhe: Wait! He calls you 'Big Brother', you're brothers. How can brothers kill each other!",
+    "description": "Script: M13.csb (#115/269) | Prev: 道臻：……………… | Next: 道臻：是你们……"
+  },
+  "D01969": {
+    "message": "Daozhen: It's you all...",
+    "description": "Script: M13.csb (#116/269) | Prev: 云天河：等一下！他叫你“大哥”，你们就是兄弟，兄弟怎么能杀来杀去！ | Next: 韩菱纱：……其他门派的事，我们本来不该插手，可是……他是你的弟弟啊，难道人的性命还比不过一颗丹药？一定要他以死"
+  },
+  "D01970": {
+    "message": "Han Lingsha: ... We shouldn't interfere with other sects' affairs, but... he's your brother. Is a human life worth less than a pill? Must he die to atone?",
+    "description": "Script: M13.csb (#117/269) | Prev: 道臻：是你们…… | Next: 道臻：…………"
+  },
+  "D01971": {
+    "message": "Daozhen: ............",
+    "description": "Script: M13.csb (#118/269) | Prev: 韩菱纱：……其他门派的事，我们本来不该插手，可是……他是你的弟弟啊，难道人的性命还比不过一颗丹药？一定要他以死 | Next: 韩菱纱：……他和妖相恋，就算不容于世，只要不害到别人，又算什么大恶……"
+  },
+  "D01972": {
+    "message": "Han Lingsha: ...He fell in love with a yaoguai. Even if the world cannot accept it, as long as it doesn't harm others, how can it be considered a great evil...",
+    "description": "Script: M13.csb (#119/269) | Prev: 道臻：………… | Next: 道臻：到此为止！此事不须他人置喙！"
+  },
+  "D01973": {
+    "message": "Daozhen: That's enough! This matter does not require others' opinions!",
+    "description": "Script: M13.csb (#120/269) | Prev: 韩菱纱：……他和妖相恋，就算不容于世，只要不害到别人，又算什么大恶…… | Next: 道臻：……起来。"
+  },
+  "D01974": {
+    "message": "Daozhen: ...Get up.",
+    "description": "Script: M13.csb (#121/269) | Prev: 道臻：到此为止！此事不须他人置喙！ | Next: 道闰：大哥？"
+  },
+  "D01975": {
+    "message": "Daorun: Big Brother?",
+    "description": "Script: M13.csb (#122/269) | Prev: 道臻：……起来。 | Next: 道臻：站起来！你自小脾气倔强，就算受师父的责骂也多半不肯低头，哼，今日竟为了一个女妖屈膝！"
+  },
+  "D01976": {
+    "message": "Daozhen: Stand up! Since childhood, you've been stubborn; even when scolded by the master, you mostly refused to bow your head. Hmph, today you actually kneel for a she-yao!",
+    "description": "Script: M13.csb (#123/269) | Prev: 道闰：大哥？ | Next: 道闰：……"
+  },
+  "D01977": {
+    "message": "Daorun: ...",
+    "description": "Script: M13.csb (#124/269) | Prev: 道臻：站起来！你自小脾气倔强，就算受师父的责骂也多半不肯低头，哼，今日竟为了一个女妖屈膝！ | Next: 道臻：接好！"
+  },
+  "D01978": {
+    "message": "Daozhen: Catch!",
+    "description": "Script: M13.csb (#125/269) | Prev: 道闰：…… | Next: 道闰：这是……"
+  },
+  "D01979": {
+    "message": "Daorun: This is...",
+    "description": "Script: M13.csb (#126/269) | Prev: 道臻：接好！ | Next: 殷芙萝：赤雪流珠丹！！"
+  },
+  "D01980": {
+    "message": "Yin Fuluo: The very Red-Snow Pearl Pill!!",
+    "description": "Script: M13.csb (#127/269) | Prev: 道闰：这是…… | Next: 道臻：你当初胆大包天，想要盗取赤雪流珠丹，不正是因为那个孽种天生带毒，唯此丹药能解？！"
+  },
+  "D01981": {
+    "message": "Daozhen: Back then, you were audacious enough to try stealing the Pill, precisely because that cursed child was born with poison, and only this pill could cure it?!",
+    "description": "Script: M13.csb (#128/269) | Prev: 殷芙萝：赤雪流珠丹！！ | Next: 道臻：你盗丹未成，逃出门派，师父命我下山捉拿，却也给了我一颗赤雪流珠丹。"
+  },
+  "D01982": {
+    "message": "Daozhen: You failed to steal the elixir and fled the sect. Master ordered me down the mountain to capture you, yet also gave me a Red-Snow Pearl Pill.",
+    "description": "Script: M13.csb (#129/269) | Prev: 道臻：你当初胆大包天，想要盗取赤雪流珠丹，不正是因为那个孽种天生带毒，唯此丹药能解？！ | Next: 道臻：他老人家吩咐，你若顽抗，则杀无赦，若是仍有悔心，知道自己错了……毕竟师徒一场，便将丹药给你，但你从此被逐"
+  },
+  "D01983": {
+    "message": "Daozhen: The elder instructed that if you resist stubbornly, you will be killed without mercy. If you still repent and know you were wrong... after all, we were master and disciple, he will give you the elixir, but you are henceforth expelled from the sect, no longer a Shu Mountain disciple!",
+    "description": "Script: M13.csb (#130/269) | Prev: 道臻：你盗丹未成，逃出门派，师父命我下山捉拿，却也给了我一颗赤雪流珠丹。 | Next: 道闰：怎么会……赤雪流珠丹……如此贵重之物，师父他老人家怎能作主？……"
+  },
+  "D01984": {
+    "message": "Daorun: How could it be... the Red-Snow Pearl Pill... such a precious item, how could Master make the decision?...",
+    "description": "Script: M13.csb (#131/269) | Prev: 道臻：他老人家吩咐，你若顽抗，则杀无赦，若是仍有悔心，知道自己错了……毕竟师徒一场，便将丹药给你，但你从此被逐 | Next: 道臻：放肆！师父自是禀明掌门，再交代于我，他为你煞费苦心，你竟心有怀疑！"
+  },
+  "D01985": {
+    "message": "Daozhen: Outrageous! Master naturally informed the sect leader before entrusting me. He went to great pains for you, and you dare doubt him!",
+    "description": "Script: M13.csb (#132/269) | Prev: 道闰：怎么会……赤雪流珠丹……如此贵重之物，师父他老人家怎能作主？…… | Next: 道闰：……不，大哥……我有愧于你和师父，有愧于其他同门，辜负你们对我的期许……"
+  },
+  "D01986": {
+    "message": "Daorun: ... No, Big Brother... I have failed you and Master, failed my fellow disciples, betrayed your expectations of me...",
+    "description": "Script: M13.csb (#133/269) | Prev: 道臻：放肆！师父自是禀明掌门，再交代于我，他为你煞费苦心，你竟心有怀疑！ | Next: 道臻：住口！不许再喊我大哥，我没有你这样的弟弟！日后偶遇，只当不识！"
+  },
+  "D01987": {
+    "message": "Daozhen: Silence! Don't call me big brother anymore. I don't have a brother like you! If we meet in the future, act as strangers!",
+    "description": "Script: M13.csb (#134/269) | Prev: 道闰：……不，大哥……我有愧于你和师父，有愧于其他同门，辜负你们对我的期许…… | Next: 道臻：我今日信你之言，你最好从此隐姓埋名度日，若敢与这女妖有为恶之举，我定会亲手将你们杀了！"
+  },
+  "D01988": {
+    "message": "Daozhen: I believe your words today. You'd best live in obscurity from now on. If you dare commit evil deeds with this she-yao, I will personally kill you both!",
+    "description": "Script: M13.csb (#135/269) | Prev: 道臻：住口！不许再喊我大哥，我没有你这样的弟弟！日后偶遇，只当不识！ | Next: 道闰：……道闰不敢！道闰此生已经愧对太多人，唯有心怀感激、多行善事，才能对得起这番恩赐……"
+  },
+  "D01989": {
+    "message": "Daorun: ... Daorun wouldn't dare! In this life, I have already let down too many people. Only by being grateful and doing more good deeds can I be worthy of this grace...",
+    "description": "Script: M13.csb (#136/269) | Prev: 道臻：我今日信你之言，你最好从此隐姓埋名度日，若敢与这女妖有为恶之举，我定会亲手将你们杀了！ | Next: 道闰：……大哥——！"
+  },
+  "D01990": {
+    "message": "Daorun: ... Big brother-!",
+    "description": "Script: M13.csb (#137/269) | Prev: 道闰：……道闰不敢！道闰此生已经愧对太多人，唯有心怀感激、多行善事，才能对得起这番恩赐…… | Next: 韩菱纱：……想不到……他虽然口口声声说要铲除叛徒，最后却是这样的结果……"
+  },
+  "D01991": {
+    "message": "Han Lingsha: ... Unexpected... Though he kept vowing to eliminate the traitor, it ended like this in the end...",
+    "description": "Script: M13.csb (#138/269) | Prev: 道闰：……大哥——！ | Next: 道闰：……大哥他……从小就很疼我，小时候家中被妖袭击，要不是大哥挡在我面前，自己却受了重伤，我早就没命了……师"
+  },
+  "D01992": {
+    "message": "Daorun: ... Big Brother... he always cherished me since we were little. When our home was attacked by yaoguais as children, if he hadn't shielded me and taken severe injuries himself, I would have died long ago... Master also protected me a lot. Whenever I caused trouble, he always pleaded for leniency before the Sect Leader...",
+    "description": "Script: M13.csb (#139/269) | Prev: 韩菱纱：……想不到……他虽然口口声声说要铲除叛徒，最后却是这样的结果…… | Next: 道闰：是我……是我欠他们太多太多了……"
+  },
+  "D01993": {
+    "message": "Daorun: It's me... I owe them too, too much...",
+    "description": "Script: M13.csb (#140/269) | Prev: 道闰：……大哥他……从小就很疼我，小时候家中被妖袭击，要不是大哥挡在我面前，自己却受了重伤，我早就没命了……师 | Next: 殷芙萝：相公……"
+  },
+  "D01994": {
+    "message": "Yin Fuluo: Husband...",
+    "description": "Script: M13.csb (#141/269) | Prev: 道闰：是我……是我欠他们太多太多了…… | Next: 道闰：……芙萝，我没有后悔，不管受再多的苦，我都不后悔和你在一起的……"
+  },
+  "D01995": {
+    "message": "Daorun: ...Fuluo, I have no regrets. No matter how much suffering I endure, I don't regret being with you...",
+    "description": "Script: M13.csb (#142/269) | Prev: 殷芙萝：相公…… | Next: 韩菱纱：你们……要是愿意的话，可以去巢湖水下的居巢国定居，在那儿人和妖也能共处，不像其他地方，总有那么多的争斗"
+  },
+  "D01996": {
+    "message": "Han Lingsha: You... if you're willing, you could settle in Juchao Kingdom under Chao Lake. There, humans and yaoguais can coexist, unlike other places where there's always so much conflict...",
+    "description": "Script: M13.csb (#143/269) | Prev: 道闰：……芙萝，我没有后悔，不管受再多的苦，我都不后悔和你在一起的…… | Next: 道闰：居巢国吗？……谢谢这位姑娘告知，我和芙萝正是想找一处远离尘世之地，把睿儿抚养长大。"
+  },
+  "D01997": {
+    "message": "Daorun: Juchao Kingdom? ...Thank you for telling me, miss. Fuluo and I are precisely looking for a place far from the mortal world to raise Rui'er.",
+    "description": "Script: M13.csb (#144/269) | Prev: 韩菱纱：你们……要是愿意的话，可以去巢湖水下的居巢国定居，在那儿人和妖也能共处，不像其他地方，总有那么多的争斗 | Next: 欧阳明珠：……相公，我爹和我娘真的是被山贼害死的？为什么……我总觉得这不是真的……"
+  },
+  "D01998": {
+    "message": "Ouyang Mingzhu: ...Husband, were my father and mother truly killed by bandits? Why... I always feel this isn't real...",
+    "description": "Script: M13.csb (#145/269) | Prev: 道闰：居巢国吗？……谢谢这位姑娘告知，我和芙萝正是想找一处远离尘世之地，把睿儿抚养长大。 | Next: 厉江流：明珠，你怎么了？是身体不舒服吗？怎么又在胡思乱想呢？"
+  },
+  "D01999": {
+    "message": "Li Jiangliu: Mingzhu, what's wrong? Are you feeling unwell? Why are you overthinking again?",
+    "description": "Script: M13.csb (#146/269) | Prev: 欧阳明珠：……相公，我爹和我娘真的是被山贼害死的？为什么……我总觉得这不是真的…… | Next: 欧阳明珠：我……我做了一个梦，梦见有个人身上爬满了虫子，那些虫子都在吃他的身体，好可怕……最可怕的是，那个人…"
+  },
+  "D02000": {
+    "message": "Ouyang Mingzhu: I...I had a dream. I dreamed of a person covered in insects, and those insects were eating his body. It was terrifying... The most terrifying part was... that person... he seemed to be my father... though I don't remember seeing his face...",
+    "description": "Script: M13.csb (#147/269) | Prev: 厉江流：明珠，你怎么了？是身体不舒服吗？怎么又在胡思乱想呢？ | Next: 厉江流：明珠，那只是一个梦啊，不要想那么多了……我当初从山贼手中救下你时，你已经惊吓过度，失了记忆，又怎么还会"
+  },
+  "D02001": {
+    "message": "Li Jiangliu: Mingzhu, that was just a dream, don't think about it too much... When I saved you from the bandits back then, you were already so frightened you'd lost your memory, how could you still dream of things from before?",
+    "description": "Script: M13.csb (#148/269) | Prev: 欧阳明珠：我……我做了一个梦，梦见有个人身上爬满了虫子，那些虫子都在吃他的身体，好可怕……最可怕的是，那个人… | Next: 欧阳明珠：我……我真的是欧阳明珠？为什么我每次想回忆一些事情，头就好痛，脾气也变得暴躁起来……"
+  },
+  "D02002": {
+    "message": "Ouyang Mingzhu: I... Am I really Ouyang Mingzhu? Why does my head hurt so much every time I try to recall something, and my temper becomes so irritable...",
+    "description": "Script: M13.csb (#149/269) | Prev: 厉江流：明珠，那只是一个梦啊，不要想那么多了……我当初从山贼手中救下你时，你已经惊吓过度，失了记忆，又怎么还会 | Next: 厉江流：唉，小傻瓜，你胸口的玉佩上不是刻着这个名字吗？就算你不是她，那也只是一个称呼，你永远都是我的妻子，我会"
+  },
+  "D02003": {
+    "message": "Li Jiangliu: Ah, little fool, isn't this name carved on the jade pendant on your chest? Even if you aren't her, it's just a name. You will always be my wife, and I will protect you forever.",
+    "description": "Script: M13.csb (#150/269) | Prev: 欧阳明珠：我……我真的是欧阳明珠？为什么我每次想回忆一些事情，头就好痛，脾气也变得暴躁起来…… | Next: 欧阳明珠：相公……"
+  },
+  "D02004": {
+    "message": "Ouyang Mingzhu: Husband...",
+    "description": "Script: M13.csb (#151/269) | Prev: 厉江流：唉，小傻瓜，你胸口的玉佩上不是刻着这个名字吗？就算你不是她，那也只是一个称呼，你永远都是我的妻子，我会 | Next: 厉江流：什么人？！出来！"
+  },
+  "D02005": {
+    "message": "Li Jiangliu: Who's there?! Come out!",
+    "description": "Script: M13.csb (#152/269) | Prev: 欧阳明珠：相公…… | Next: 柳梦璃：……"
+  },
+  "D02006": {
+    "message": "Liu Mengli: ...",
+    "description": "Script: M13.csb (#153/269) | Prev: 厉江流：什么人？！出来！ | Next: 欧阳明珠：咦？真是难得……相公，我和你隐居在此，还从来没有外人来过呢。"
+  },
+  "D02007": {
+    "message": "Ouyang Mingzhu: Oh? How rare... Husband, since we've lived in seclusion here, we've never had any outsiders visit.",
+    "description": "Script: M13.csb (#154/269) | Prev: 柳梦璃：…… | Next: 厉江流：你是谁？！为何会来这里？"
+  },
+  "D02008": {
+    "message": "Li Jiangliu: Who are you?! Why have you come here?",
+    "description": "Script: M13.csb (#155/269) | Prev: 欧阳明珠：咦？真是难得……相公，我和你隐居在此，还从来没有外人来过呢。 | Next: 欧阳明珠：相公，你不要这么凶嘛，会吓着这位姑娘的……"
+  },
+  "D02009": {
+    "message": "Ouyang Mingzhu: Husband, don't be so harsh. You'll scare this young lady...",
+    "description": "Script: M13.csb (#156/269) | Prev: 厉江流：你是谁？！为何会来这里？ | Next: 柳梦璃：……你，不知道自己在梦里吗？"
+  },
+  "D02010": {
+    "message": "Liu Mengli: ...You, don't you know you're in a dream?",
+    "description": "Script: M13.csb (#157/269) | Prev: 欧阳明珠：相公，你不要这么凶嘛，会吓着这位姑娘的…… | Next: 欧阳明珠：什么？"
+  },
+  "D02011": {
+    "message": "Ouyang Mingzhu: What?",
+    "description": "Script: M13.csb (#158/269) | Prev: 柳梦璃：……你，不知道自己在梦里吗？ | Next: 厉江流：住口！"
+  },
+  "D02012": {
+    "message": "Li Jiangliu: Shut up!",
+    "description": "Script: M13.csb (#159/269) | Prev: 欧阳明珠：什么？ | Next: 厉江流：明珠，天色不早，我们也该回家了。"
+  },
+  "D02013": {
+    "message": "Li Jiangliu: Mingzhu, it's getting late, we should head home.",
+    "description": "Script: M13.csb (#160/269) | Prev: 厉江流：住口！ | Next: 欧阳明珠：可是这位姑娘……"
+  },
+  "D02014": {
+    "message": "Ouyang Mingzhu: But this young lady...",
+    "description": "Script: M13.csb (#161/269) | Prev: 厉江流：明珠，天色不早，我们也该回家了。 | Next: 厉江流：只是一个外人，不必理会。"
+  },
+  "D02015": {
+    "message": "Li Jiangliu: Just an outsider, pay no mind.",
+    "description": "Script: M13.csb (#162/269) | Prev: 欧阳明珠：可是这位姑娘…… | Next: 欧阳明珠：我……"
+  },
+  "D02016": {
+    "message": "Ouyang Mingzhu: I...",
+    "description": "Script: M13.csb (#163/269) | Prev: 厉江流：只是一个外人，不必理会。 | Next: 厉江流：你不听我的话了？"
+  },
+  "D02017": {
+    "message": "Li Jiangliu: You won't listen to me anymore?",
+    "description": "Script: M13.csb (#164/269) | Prev: 欧阳明珠：我…… | Next: 欧阳明珠：好吧，我知道了，相公你做什么事，一向都有道理的。"
+  },
+  "D02018": {
+    "message": "Ouyang Mingzhu: Alright, I understand. Husband, whatever you do, you always have your reasons.",
+    "description": "Script: M13.csb (#165/269) | Prev: 厉江流：你不听我的话了？ | Next: 柳梦璃：等一下——"
+  },
+  "D02019": {
+    "message": "Liu Mengli: Wait a moment-",
+    "description": "Script: M13.csb (#166/269) | Prev: 欧阳明珠：好吧，我知道了，相公你做什么事，一向都有道理的。 | Next: 厉江流：给我退——！！"
+  },
+  "D02020": {
+    "message": "Li Jiangliu: Back off-!!",
+    "description": "Script: M13.csb (#167/269) | Prev: 柳梦璃：等一下—— | Next: 柳梦璃：这个法阵……我记得这种感觉，就是让欧阳小姐坠入沉睡的咒术！"
+  },
+  "D02021": {
+    "message": "Liu Mengli: This magic array... I remember this feeling-it's the curse that put Miss Ouyang into a deep sleep!",
+    "description": "Script: M13.csb (#168/269) | Prev: 厉江流：给我退——！！ | Next: 云天河：……？也就是说，我们把它打烂，那个女的就能醒过来？"
+  },
+  "D02022": {
+    "message": "Yun Tianhe: ...? So you're saying if we smash it, that woman will wake up?",
+    "description": "Script: M13.csb (#169/269) | Prev: 柳梦璃：这个法阵……我记得这种感觉，就是让欧阳小姐坠入沉睡的咒术！ | Next: 柳梦璃：……这竟是极其罕见的“同殇”之阵！连施法之人自身都坠于梦中……做到如此地步，究竟是为了什么……"
+  },
+  "D02023": {
+    "message": "Liu Mengli: ... This is actually the extremely rare 'Shared Sorrow' formation! Even the caster themselves has fallen into the dream... To go to such lengths, what exactly is the purpose...",
+    "description": "Script: M13.csb (#170/269) | Prev: 云天河：……？也就是说，我们把它打烂，那个女的就能醒过来？ | Next: 柳梦璃：云公子，此阵持有霸道咒力，惟有令施术之人露出一丝破绽，方有可能破解。"
+  },
+  "D02024": {
+    "message": "Liu Mengli: Yun, this array holds tyrannical curse power. Only by making the caster reveal a slight flaw is it possible to break it.",
+    "description": "Script: M13.csb (#171/269) | Prev: 柳梦璃：……这竟是极其罕见的“同殇”之阵！连施法之人自身都坠于梦中……做到如此地步，究竟是为了什么…… | Next: 云天河：那，到底要怎么做？"
+  },
+  "D02025": {
+    "message": "Yun Tianhe: Then, what exactly should we do?",
+    "description": "Script: M13.csb (#172/269) | Prev: 柳梦璃：云公子，此阵持有霸道咒力，惟有令施术之人露出一丝破绽，方有可能破解。 | Next: 柳梦璃：待我神体分离，魂魄入此咒术之中，用言语相激施术之人，他若是心有动摇，法阵就会出现些许异状，到那时，你便"
+  },
+  "D02026": {
+    "message": "Liu Mengli: Once my spirit separates and enters this curse, I'll provoke the caster with words. If he wavers, the array will show anomalies. Then, immediately destroy the floating 'curse beads' with your weapon!",
+    "description": "Script: M13.csb (#173/269) | Prev: 云天河：那，到底要怎么做？ | Next: 云天河：咒珠？是说这些圆球吗？好！我记下了。"
+  },
+  "D02027": {
+    "message": "Yun Tianhe: Curse beads? You mean these round balls? Okay! I'll remember that.",
+    "description": "Script: M13.csb (#174/269) | Prev: 柳梦璃：待我神体分离，魂魄入此咒术之中，用言语相激施术之人，他若是心有动摇，法阵就会出现些许异状，到那时，你便 | Next: 柳梦璃：梦影雾花，尽是虚空，因心想念动，方化生幻境，令吾～往～梦～之～中——"
+  },
+  "D02028": {
+    "message": "Liu Mengli: Dream shadows, misty flowers-all are emptiness.. Because the heart thinks and stirs, illusions are born, leading me~ into~ the~ realm~ of~ dreams-",
+    "description": "Script: M13.csb (#175/269) | Prev: 云天河：咒珠？是说这些圆球吗？好！我记下了。 | Next: 厉江流：你，究竟何人？竟一再侵入此地？"
+  },
+  "D02029": {
+    "message": "Li Jiangliu: You, who exactly are you? To repeatedly intrude upon this place?",
+    "description": "Script: M13.csb (#176/269) | Prev: 柳梦璃：梦影雾花，尽是虚空，因心想念动，方化生幻境，令吾～往～梦～之～中—— | Next: 柳梦璃：法阵环绕的凶煞之力与你周身的气如出一辙，是你……将欧阳小姐的魂识禁锢于梦中？"
+  },
+  "D02030": {
+    "message": "Liu Mengli: The fierce, sinister energy surrounding the magic array is identical to the aura around you. Was it you... who imprisoned Miss Ouyang's soul in the dream?",
+    "description": "Script: M13.csb (#177/269) | Prev: 厉江流：你，究竟何人？竟一再侵入此地？ | Next: 柳梦璃：你可知自己施为之术诡异凶险，稍有不慎便会将她的身体一并毁去？！"
+  },
+  "D02031": {
+    "message": "Liu Mengli: Do you realize the spell you're casting is bizarre and perilous? The slightest misstep could destroy her body along with it?!",
+    "description": "Script: M13.csb (#178/269) | Prev: 柳梦璃：法阵环绕的凶煞之力与你周身的气如出一辙，是你……将欧阳小姐的魂识禁锢于梦中？ | Next: 厉江流：不答我所问，是否想尝一尝万蚁噬体之苦？！"
+  },
+  "D02032": {
+    "message": "Li Jiangliu: Not answering my question? Do you wish to taste the agony of thousands of ants devouring your flesh?!",
+    "description": "Script: M13.csb (#179/269) | Prev: 柳梦璃：你可知自己施为之术诡异凶险，稍有不慎便会将她的身体一并毁去？！ | Next: 柳梦璃：……万蚁噬体？欧阳老爷身故，是你所为？！"
+  },
+  "D02033": {
+    "message": "Liu Mengli: ... Thousands of ants devouring the body? Master Ouyang's death-was it your doing?!",
+    "description": "Script: M13.csb (#180/269) | Prev: 厉江流：不答我所问，是否想尝一尝万蚁噬体之苦？！ | Next: 厉江流：……！知道的似乎不少，留你不得！"
+  },
+  "D02034": {
+    "message": "Li Jiangliu: ...! You seem to know quite a bit, I can't let you live!",
+    "description": "Script: M13.csb (#181/269) | Prev: 柳梦璃：……万蚁噬体？欧阳老爷身故，是你所为？！ | Next: 欧阳明珠：相公！住手！"
+  },
+  "D02035": {
+    "message": "Ouyang Mingzhu: Husband! Stop!",
+    "description": "Script: M13.csb (#182/269) | Prev: 厉江流：……！知道的似乎不少，留你不得！ | Next: 厉江流：明珠……"
+  },
+  "D02036": {
+    "message": "Li Jiangliu: Mingzhu...",
+    "description": "Script: M13.csb (#183/269) | Prev: 欧阳明珠：相公！住手！ | Next: 欧阳明珠：相公，你在做什么？是不是、是不是有事瞒我？"
+  },
+  "D02037": {
+    "message": "Ouyang Mingzhu: Husband, what are you doing? Is there... is there something you're hiding from me?",
+    "description": "Script: M13.csb (#184/269) | Prev: 厉江流：明珠…… | Next: 厉江流：明珠，怎么又在胡思乱想了？你近来身体不适，还是多歇息为好。"
+  },
+  "D02038": {
+    "message": "Li Jiangliu: Mingzhu, why are you overthinking again? You haven't been feeling well lately, so it's better to rest more.",
+    "description": "Script: M13.csb (#185/269) | Prev: 欧阳明珠：相公，你在做什么？是不是、是不是有事瞒我？ | Next: 欧阳明珠：不对……我们在这里住了这么久，除了这位姑娘，从来也没有见过外人，这……这未免太不寻常……"
+  },
+  "D02039": {
+    "message": "Ouyang Mingzhu: No... We've lived here so long, and besides this lady, we've never seen outsiders. This... this is truly unusual...",
+    "description": "Script: M13.csb (#186/269) | Prev: 厉江流：明珠，怎么又在胡思乱想了？你近来身体不适，还是多歇息为好。 | Next: 欧阳明珠：还有，她刚才说的欧阳老爷是谁？是我爹爹对吗？！"
+  },
+  "D02040": {
+    "message": "Ouyang Mingzhu: Also, who was the 'Master Ouyang' she mentioned just now? It's my father, right?!",
+    "description": "Script: M13.csb (#187/269) | Prev: 欧阳明珠：不对……我们在这里住了这么久，除了这位姑娘，从来也没有见过外人，这……这未免太不寻常…… | Next: 厉江流：明珠听话，你先回去歇下——"
+  },
+  "D02041": {
+    "message": "Li Jiangliu: Mingzhu, be good, go back and rest first-",
+    "description": "Script: M13.csb (#188/269) | Prev: 欧阳明珠：还有，她刚才说的欧阳老爷是谁？是我爹爹对吗？！ | Next: 欧阳明珠：……我不去，相公，你告诉我，是不是有什么东西……你一直在骗我？"
+  },
+  "D02042": {
+    "message": "Ouyang Mingzhu: ...I won't go. Tell me, husband, is there something... you've been lying to me about all along?",
+    "description": "Script: M13.csb (#189/269) | Prev: 厉江流：明珠听话，你先回去歇下—— | Next: 厉江流：……！！"
+  },
+  "D02043": {
+    "message": "Li Jiangliu: ...!!",
+    "description": "Script: M13.csb (#190/269) | Prev: 欧阳明珠：……我不去，相公，你告诉我，是不是有什么东西……你一直在骗我？ | Next: 厉江流：你——！！指使何人毁我法阵！"
+  },
+  "D02044": {
+    "message": "Li Jiangliu: You-!! Who sent you to destroy my array!",
+    "description": "Script: M13.csb (#191/269) | Prev: 厉江流：……！！ | Next: 欧阳明珠：相公！我——"
+  },
+  "D02045": {
+    "message": "Ouyang Mingzhu: Husband! I-",
+    "description": "Script: M13.csb (#192/269) | Prev: 厉江流：你——！！指使何人毁我法阵！ | Next: 厉江流：可恨！"
+  },
+  "D02046": {
+    "message": "Li Jiangliu: Hateful!",
+    "description": "Script: M13.csb (#193/269) | Prev: 欧阳明珠：相公！我—— | Next: 柳梦璃：好霸道的咒术，咒珠毁了，竟然也只是有损法阵，却并没有将其彻底毁去……"
+  },
+  "D02047": {
+    "message": "Liu Mengli: Such a tyrannical curse technique. Even destroying the curse beads only damaged the array slightly, without completely destroying it...",
+    "description": "Script: M13.csb (#194/269) | Prev: 厉江流：可恨！ | Next: 欧阳明珠：…………这……这是哪里？……相公呢？……"
+  },
+  "D02048": {
+    "message": "Ouyang Mingzhu: This... where is this?... Where is my husband?...",
+    "description": "Script: M13.csb (#195/269) | Prev: 柳梦璃：好霸道的咒术，咒珠毁了，竟然也只是有损法阵，却并没有将其彻底毁去…… | Next: 欧阳明珠：不、不对！你不是……你的脸我见过……"
+  },
+  "D02049": {
+    "message": "Ouyang Mingzhu: No, that's wrong! You're not... I've seen your face...",
+    "description": "Script: M13.csb (#196/269) | Prev: 欧阳明珠：…………这……这是哪里？……相公呢？…… | Next: 厉江流：…………"
+  },
+  "D02050": {
+    "message": "Li Jiangliu: ............",
+    "description": "Script: M13.csb (#197/269) | Prev: 欧阳明珠：不、不对！你不是……你的脸我见过…… | Next: 欧阳明珠：……你……你是那一夜杀死爹爹的人！"
+  },
+  "D02051": {
+    "message": "Ouyang Mingzhu: ...You... You're the one who killed Father that night!",
+    "description": "Script: M13.csb (#198/269) | Prev: 厉江流：………… | Next: 厉江流：明珠，莫要惊惶——"
+  },
+  "D02052": {
+    "message": "Li Jiangliu: Mingzhu, don't be alarmed-",
+    "description": "Script: M13.csb (#199/269) | Prev: 欧阳明珠：……你……你是那一夜杀死爹爹的人！ | Next: 欧阳明珠：你到底是谁？怎可如此唤我？！"
+  },
+  "D02053": {
+    "message": "Ouyang Mingzhu: Who exactly are you? How dare you call me that?!",
+    "description": "Script: M13.csb (#200/269) | Prev: 厉江流：明珠，莫要惊惶—— | Next: 欧阳明珠：……我的头、头好痛……"
+  },
+  "D02054": {
+    "message": "Ouyang Mingzhu: ...My head, my head hurts so much...",
+    "description": "Script: M13.csb (#201/269) | Prev: 欧阳明珠：你到底是谁？怎可如此唤我？！ | Next: 柳梦璃：欧阳小姐，你且定一定心神，过去九年你一直沉眠于梦境之中，如今初醒，神思难免混乱……"
+  },
+  "D02055": {
+    "message": "Liu Mengli: Miss Ouyang, please calm your mind. You've been immersed in a dream for the past nine years. Now that you've just awakened, your thoughts are inevitably confused...",
+    "description": "Script: M13.csb (#202/269) | Prev: 欧阳明珠：……我的头、头好痛…… | Next: 欧阳明珠：……沉眠于梦境？"
+  },
+  "D02056": {
+    "message": "Ouyang Mingzhu: ...Immersed in a dream?",
+    "description": "Script: M13.csb (#203/269) | Prev: 柳梦璃：欧阳小姐，你且定一定心神，过去九年你一直沉眠于梦境之中，如今初醒，神思难免混乱…… | Next: 欧阳明珠：我……见过你，你又是谁？……"
+  },
+  "D02057": {
+    "message": "Ouyang Mingzhu: I... I've seen you before, and who are you? ...",
+    "description": "Script: M13.csb (#204/269) | Prev: 欧阳明珠：……沉眠于梦境？ | Next: 柳梦璃：……是钟伯托付我将你救醒——"
+  },
+  "D02058": {
+    "message": "Liu Mengli: It was Uncle Zhong who entrusted me to wake you-",
+    "description": "Script: M13.csb (#205/269) | Prev: 欧阳明珠：我……见过你，你又是谁？…… | Next: 欧阳明珠：钟伯？……他好吗？还有我娘，我娘怎么样了？"
+  },
+  "D02059": {
+    "message": "Ouyang Mingzhu: Uncle Zhong?... Is he well? And my mother, how is my mother?",
+    "description": "Script: M13.csb (#206/269) | Prev: 柳梦璃：……是钟伯托付我将你救醒—— | Next: 柳梦璃：欧阳老爷过世，你又长眠不醒，令堂伤心过度，已经去了……"
+  },
+  "D02060": {
+    "message": "Liu Mengli: Master Ouyang passed away, and you fell into a deep slumber. Your mother, overwhelmed with grief, has also passed away...",
+    "description": "Script: M13.csb (#207/269) | Prev: 欧阳明珠：钟伯？……他好吗？还有我娘，我娘怎么样了？ | Next: 欧阳明珠：……！娘……"
+  },
+  "D02061": {
+    "message": "Ouyang Mingzhu: ...! Mother...",
+    "description": "Script: M13.csb (#208/269) | Prev: 柳梦璃：欧阳老爷过世，你又长眠不醒，令堂伤心过度，已经去了…… | Next: 欧阳明珠：……这九年之间，我究竟做了什么……为什么、为什么会和杀父仇人在一起……"
+  },
+  "D02062": {
+    "message": "Ouyang Mingzhu: ...What have I been doing these past nine years... Why, why was I with my father's murderer...",
+    "description": "Script: M13.csb (#209/269) | Prev: 欧阳明珠：……！娘…… | Next: 厉江流：明珠，莫要乱了心神，你我如今皆是魂识之态，但你不明法术，切不可六神涣散，也不可步出法阵！"
+  },
+  "D02063": {
+    "message": "Li Jiangliu: Mingzhu, don't lose your focus. We are both in soul form now, but you don't know magic. You must not let your spirit scatter, and do not step out of the array!",
+    "description": "Script: M13.csb (#210/269) | Prev: 欧阳明珠：……这九年之间，我究竟做了什么……为什么、为什么会和杀父仇人在一起…… | Next: 欧阳明珠：你、你是我杀父仇人！我为何要听你的？"
+  },
+  "D02064": {
+    "message": "Ouyang Mingzhu: You, you are my father's murderer! Why should I listen to you?",
+    "description": "Script: M13.csb (#211/269) | Prev: 厉江流：明珠，莫要乱了心神，你我如今皆是魂识之态，但你不明法术，切不可六神涣散，也不可步出法阵！ | Next: 厉江流：……明珠，我杀你父亲是真，与你举案齐眉亦是真，对你情意若有半点虚假，但叫我受万蛊噬心而亡！"
+  },
+  "D02065": {
+    "message": "Li Jiangliu: ...Mingzhu, it's true I killed your father, and it's also true I lived harmoniously with you. If my affection for you has even a hint of falsehood, may I suffer death from thousands of Gu worms devouring my heart!",
+    "description": "Script: M13.csb (#212/269) | Prev: 欧阳明珠：你、你是我杀父仇人！我为何要听你的？ | Next: 欧阳明珠：…………厉江流……我记得在梦中你叫这个名字，你原原本本告诉我……这一切究竟是怎么回事？！为什么……最"
+  },
+  "D02066": {
+    "message": "Ouyang Mingzhu: ............ Li Jiangliu... I remember you were called that in the dream. Tell me plainly... What exactly is going on?! Why... has my most hated enemy become my closest companion by my pillow?!",
+    "description": "Script: M13.csb (#213/269) | Prev: 厉江流：……明珠，我杀你父亲是真，与你举案齐眉亦是真，对你情意若有半点虚假，但叫我受万蛊噬心而亡！ | Next: 厉江流：……明珠，可还记得陈州城外的关帝庙？你曾经在那里帮过一个重伤之人……"
+  },
+  "D02067": {
+    "message": "Li Jiangliu: ...Mingzhu, do you still remember the Guan Yu Temple outside Chenzhou City? You once helped a severely wounded man there...",
+    "description": "Script: M13.csb (#214/269) | Prev: 欧阳明珠：…………厉江流……我记得在梦中你叫这个名字，你原原本本告诉我……这一切究竟是怎么回事？！为什么……最 | Next: 欧阳明珠：我……记不清了……"
+  },
+  "D02068": {
+    "message": "Ouyang Mingzhu: I...I can't remember clearly...",
+    "description": "Script: M13.csb (#215/269) | Prev: 厉江流：……明珠，可还记得陈州城外的关帝庙？你曾经在那里帮过一个重伤之人…… | Next: 厉江流：你自然记不清，那个时候的我蓬头垢面，身上满是脓疮，比最臭的乞丐还要脏。"
+  },
+  "D02069": {
+    "message": "Li Jiangliu: Naturally you don't remember clearly. Back then, I was disheveled, covered in sores, dirtier than the filthiest beggar.",
+    "description": "Script: M13.csb (#216/269) | Prev: 欧阳明珠：我……记不清了…… | Next: 欧阳明珠：……！！"
+  },
+  "D02070": {
+    "message": "Ouyang Mingzhu: ...!!",
+    "description": "Script: M13.csb (#217/269) | Prev: 厉江流：你自然记不清，那个时候的我蓬头垢面，身上满是脓疮，比最臭的乞丐还要脏。 | Next: 厉江流：我从南疆来到中原，不慎被仇家暗算，侥幸逃脱却潦倒落魄，路人只当我快死了，偶尔扔下一些残羹冷炙。"
+  },
+  "D02071": {
+    "message": "Li Jiangliu: I came from Southern Frontier to the Central Plains, was unfortunately ambushed by enemies, and barely escaped, ending up destitute and degraded. Passersby thought I was dying and occasionally tossed me some leftovers.",
+    "description": "Script: M13.csb (#218/269) | Prev: 欧阳明珠：……！！ | Next: 厉江流：哼，我厉江流是人，不是等着施舍的猪狗，“巫祝”的黑巫之术能咒杀活人于千里之外，怎堪受此羞辱？！"
+  },
+  "D02072": {
+    "message": "Li Jiangliu: Hmph, I, Li Jiangliu, am a man, not a pig or dog waiting for alms. The black witchcraft of a 'Shaman' can curse and kill the living from a thousand miles away. How could I endure such humiliation?!",
+    "description": "Script: M13.csb (#219/269) | Prev: 厉江流：我从南疆来到中原，不慎被仇家暗算，侥幸逃脱却潦倒落魄，路人只当我快死了，偶尔扔下一些残羹冷炙。 | Next: 欧阳明珠：难道你……！"
+  },
+  "D02073": {
+    "message": "Ouyang Mingzhu: Could it be you...!",
+    "description": "Script: M13.csb (#220/269) | Prev: 厉江流：哼，我厉江流是人，不是等着施舍的猪狗，“巫祝”的黑巫之术能咒杀活人于千里之外，怎堪受此羞辱？！ | Next: 厉江流：不错，我将那些人全都杀了，一个不留！"
+  },
+  "D02074": {
+    "message": "Li Jiangliu: Correct, I killed all those people, left not a single one!",
+    "description": "Script: M13.csb (#221/269) | Prev: 欧阳明珠：难道你……！ | Next: 柳梦璃：你怎能如此残忍？！他们不过是好心相助，何罪之有！"
+  },
+  "D02075": {
+    "message": "Liu Mengli: How can you be so cruel?! They were only trying to help, what crime have they committed!",
+    "description": "Script: M13.csb (#222/269) | Prev: 厉江流：不错，我将那些人全都杀了，一个不留！ | Next: 厉江流：好心？在我看来，却是伪善，一样任我自生自灭！"
+  },
+  "D02076": {
+    "message": "Li Jiangliu: Trying to help? In my view, it's hypocrisy, equally leaving me to live or die on my own!",
+    "description": "Script: M13.csb (#223/269) | Prev: 柳梦璃：你怎能如此残忍？！他们不过是好心相助，何罪之有！ | Next: 厉江流：……那么多人里，只有一个路过的女孩子，虽是千金小姐打扮，却不计较脏污，替我上药，还说要带我回家疗伤……"
+  },
+  "D02077": {
+    "message": "Li Jiangliu: ... Among all those people, only a passing girl, dressed as a wealthy lady, didn't mind the filth. She tended my wounds and offered to take me home to recover...",
+    "description": "Script: M13.csb (#224/269) | Prev: 厉江流：好心？在我看来，却是伪善，一样任我自生自灭！ | Next: 厉江流：后来，她果然请人驾了马车前来……但我无论如何不想再以那副模样见她，于是藏身树后，心中默默记下这份恩德。"
+  },
+  "D02078": {
+    "message": "Li Jiangliu: Later, she indeed sent a carriage... But I couldn't bear to see her in that state again, so I hid behind a tree, silently vowing to remember this kindness.",
+    "description": "Script: M13.csb (#225/269) | Prev: 厉江流：……那么多人里，只有一个路过的女孩子，虽是千金小姐打扮，却不计较脏污，替我上药，还说要带我回家疗伤…… | Next: 欧阳明珠：……我……想起来了，钟伯驾了马车去关帝庙，你却已经不在了……我没有救到你，不必说什么恩德，但你、你为"
+  },
+  "D02079": {
+    "message": "Ouyang Mingzhu: ...I... remember now. Uncle Zhong drove the carriage to Guan Yu Temple, but you were already gone... I didn't save you, so don't speak of any kindness. But why, why did you kill Father? You destroyed my family!",
+    "description": "Script: M13.csb (#226/269) | Prev: 厉江流：后来，她果然请人驾了马车前来……但我无论如何不想再以那副模样见她，于是藏身树后，心中默默记下这份恩德。 | Next: 厉江流：……我修养半年，伤好了大半，有个中原人请我降蛊杀死他生意场上的对头，对方死得越痛苦，他付的报酬越高。"
+  },
+  "D02080": {
+    "message": "Li Jiangliu: ...After recuperating for half a year, my injuries were mostly healed. A Central Plains man asked me to cast a Gu curse to kill his business rival. The more painful the death, the higher the reward he'd pay.",
+    "description": "Script: M13.csb (#227/269) | Prev: 欧阳明珠：……我……想起来了，钟伯驾了马车去关帝庙，你却已经不在了……我没有救到你，不必说什么恩德，但你、你为 | Next: 欧阳明珠：难道、他要杀的人是爹爹？！"
+  },
+  "D02081": {
+    "message": "Ouyang Mingzhu: Could it be, the person he wants to kill, is Father?!",
+    "description": "Script: M13.csb (#228/269) | Prev: 厉江流：……我修养半年，伤好了大半，有个中原人请我降蛊杀死他生意场上的对头，对方死得越痛苦，他付的报酬越高。 | Next: 厉江流：我对这种仇杀早已司空见惯，蛊毒附于人身，夜半催动，只消片刻便能让对方受尽苦楚而亡。"
+  },
+  "D02082": {
+    "message": "Li Jiangliu: I'm all too familiar with this kind of revenge killing. The Gu poison attaches to a person, activated at midnight, causing the victim to suffer excruciating pain until death in moments.",
+    "description": "Script: M13.csb (#229/269) | Prev: 欧阳明珠：难道、他要杀的人是爹爹？！ | Next: 欧阳明珠：…………"
+  },
+  "D02083": {
+    "message": "Ouyang Mingzhu: ............",
+    "description": "Script: M13.csb (#230/269) | Prev: 厉江流：我对这种仇杀早已司空见惯，蛊毒附于人身，夜半催动，只消片刻便能让对方受尽苦楚而亡。 | Next: 厉江流：只因那次所用之蛊十分珍稀，我才会接近尸体想将之收回，即将功成，你却进到屋内——"
+  },
+  "D02084": {
+    "message": "Li Jiangliu: It was only because the Gu I used that time was extremely rare that I approached the corpse to retrieve it. I was about to succeed when you entered the room-",
+    "description": "Script: M13.csb (#231/269) | Prev: 欧阳明珠：………… | Next: 欧阳明珠：是啊，我看见爹爹死得那样惨……厉江流！你好狠的心肠、好毒辣的手段！"
+  },
+  "D02085": {
+    "message": "Ouyang Mingzhu: Yes, I saw my father die so tragically... Li Jiangliu! You have such a cruel heart, such vicious methods!",
+    "description": "Script: M13.csb (#232/269) | Prev: 厉江流：只因那次所用之蛊十分珍稀，我才会接近尸体想将之收回，即将功成，你却进到屋内—— | Next: 厉江流：……那一刻，我已明白，念念不忘的女孩，永远不会再原谅我，永远都会将我当作她的仇人……"
+  },
+  "D02086": {
+    "message": "Li Jiangliu: ...At that moment, I understood that the girl I could never forget would never forgive me, would always see me as her enemy...",
+    "description": "Script: M13.csb (#233/269) | Prev: 欧阳明珠：是啊，我看见爹爹死得那样惨……厉江流！你好狠的心肠、好毒辣的手段！ | Next: 厉江流：不能真正消去你的记忆，只好将你的魂魄禁于梦中，在梦里做一对恩爱夫妻，岂非胜过这许多仇怨？"
+  },
+  "D02087": {
+    "message": "Li Jiangliu: Since I cannot truly erase your memories, I had to confine your soul to a dream. Being a loving couple in a dream is better than all this hatred, isn't it?",
+    "description": "Script: M13.csb (#234/269) | Prev: 厉江流：……那一刻，我已明白，念念不忘的女孩，永远不会再原谅我，永远都会将我当作她的仇人…… | Next: 欧阳明珠：……恩爱不渝、缱绻情深……不过都是一场骗局，你骗得我好苦！"
+  },
+  "D02088": {
+    "message": "Ouyang Mingzhu: ...Everlasting love, deep affection... it was all a lie. You deceived me so bitterly!",
+    "description": "Script: M13.csb (#235/269) | Prev: 厉江流：不能真正消去你的记忆，只好将你的魂魄禁于梦中，在梦里做一对恩爱夫妻，岂非胜过这许多仇怨？ | Next: 厉江流：明珠，你不必如此看轻自己，我已说过，梦虽是幻，对你情意却绝无虚假。只恨我一时大意，竟让人损及此阵！"
+  },
+  "D02089": {
+    "message": "Li Jiangliu: Mingzhu, you needn't belittle yourself like this. As I've said, though the dream was an illusion, my feelings for you are absolutely real. I only hate that my momentary carelessness allowed someone to damage this array!",
+    "description": "Script: M13.csb (#236/269) | Prev: 欧阳明珠：……恩爱不渝、缱绻情深……不过都是一场骗局，你骗得我好苦！ | Next: 欧阳明珠：你错了！就算梦醒之后再痛苦，我也感激这位姑娘让我不必在自欺中过一辈子！假的永远不可能变成真的！"
+  },
+  "D02090": {
+    "message": "Ouyang Mingzhu: You are wrong! Even if waking from the dream brings pain, I am grateful to this lady for freeing me from a lifetime of self-deception! What is false can never become true!",
+    "description": "Script: M13.csb (#237/269) | Prev: 厉江流：明珠，你不必如此看轻自己，我已说过，梦虽是幻，对你情意却绝无虚假。只恨我一时大意，竟让人损及此阵！ | Next: 厉江流：……明珠，你若恨我，尽管杀了我，但你魂魄骤然被驱离梦中，须得尽快合于身体，否则会性命不保……让我帮你。"
+  },
+  "D02091": {
+    "message": "Li Jiangliu: ... Mingzhu, if you hate me, kill me. But your soul was suddenly forced from the dream-you must quickly reunite with your body, or your life is at risk... Let me help you.",
+    "description": "Script: M13.csb (#238/269) | Prev: 欧阳明珠：你错了！就算梦醒之后再痛苦，我也感激这位姑娘让我不必在自欺中过一辈子！假的永远不可能变成真的！ | Next: 欧阳明珠：……是了，你说过我们都是魂识之态，我不懂法术，千万不要踏出这个法阵，踏出了……又会怎样呢？"
+  },
+  "D02092": {
+    "message": "Ouyang Mingzhu: ...Right, you said we are both in soul form. I don't know any spells, so I must not step out of this array. What would happen if I did...?",
+    "description": "Script: M13.csb (#239/269) | Prev: 厉江流：……明珠，你若恨我，尽管杀了我，但你魂魄骤然被驱离梦中，须得尽快合于身体，否则会性命不保……让我帮你。 | Next: 厉江流：明珠！你想做什么？！"
+  },
+  "D02093": {
+    "message": "Li Jiangliu: Mingzhu! What are you trying to do?!",
+    "description": "Script: M13.csb (#240/269) | Prev: 欧阳明珠：……是了，你说过我们都是魂识之态，我不懂法术，千万不要踏出这个法阵，踏出了……又会怎样呢？ | Next: 欧阳明珠：……厉江流，我虽恨你入骨，但不会杀你。你说自己是巫祝，咒杀别人易如反掌，如今，轮到你也尝一尝那种生不"
+  },
+  "D02094": {
+    "message": "Ouyang Mingzhu: ... Li Jiangliu, though I hate you to the bone, I won't kill you. You said you're a Shaman, cursing others to death is easy as pie. Now, it's your turn to taste the agony of a living hell!",
+    "description": "Script: M13.csb (#241/269) | Prev: 厉江流：明珠！你想做什么？！ | Next: 柳梦璃：……！"
+  },
+  "D02095": {
+    "message": "Liu Mengli: ...!",
+    "description": "Script: M13.csb (#242/269) | Prev: 欧阳明珠：……厉江流，我虽恨你入骨，但不会杀你。你说自己是巫祝，咒杀别人易如反掌，如今，轮到你也尝一尝那种生不 | Next: 欧阳明珠：唔…………"
+  },
+  "D02096": {
+    "message": "Ouyang Mingzhu: Hmm...",
+    "description": "Script: M13.csb (#243/269) | Prev: 柳梦璃：……！ | Next: 厉江流：明珠——！！"
+  },
+  "D02097": {
+    "message": "Li Jiangliu: Mingzhu-!!",
+    "description": "Script: M13.csb (#244/269) | Prev: 欧阳明珠：唔………… | Next: 欧阳明珠：……我的魂……很快就要散了吧……"
+  },
+  "D02098": {
+    "message": "Ouyang Mingzhu: ...My soul... will soon disappear, won't it?...",
+    "description": "Script: M13.csb (#245/269) | Prev: 厉江流：明珠——！！ | Next: 厉江流：你、你为何要这么傻？！"
+  },
+  "D02099": {
+    "message": "Li Jiangliu: Why, why were you so foolish?!",
+    "description": "Script: M13.csb (#246/269) | Prev: 欧阳明珠：……我的魂……很快就要散了吧…… | Next: 欧阳明珠：……这样……岂非比杀了你，更让你痛心百倍千倍！"
+  },
+  "D02100": {
+    "message": "Ouyang Mingzhu: ...This way... wouldn't it hurt you a hundred, a thousand times more than killing you?!",
+    "description": "Script: M13.csb (#247/269) | Prev: 厉江流：你、你为何要这么傻？！ | Next: 厉江流：这是何苦？！你死了，我一样不能独活，我们成亲之时，曾发誓定要同年同月同日死……"
+  },
+  "D02101": {
+    "message": "Li Jiangliu: Why must you do this?! If you die, I cannot live on alone. When we married, we vowed to die on the same day, the same month, the same year...",
+    "description": "Script: M13.csb (#248/269) | Prev: 欧阳明珠：……这样……岂非比杀了你，更让你痛心百倍千倍！ | Next: 欧阳明珠：……那都是梦，如今想来……不觉得可笑吗？"
+  },
+  "D02102": {
+    "message": "Ouyang Mingzhu: ...That was all a dream, thinking of it now... isn't it laughable?",
+    "description": "Script: M13.csb (#249/269) | Prev: 厉江流：这是何苦？！你死了，我一样不能独活，我们成亲之时，曾发誓定要同年同月同日死…… | Next: 厉江流：对我来说，却是真的，我厉江流一生只娶欧阳明珠一人。"
+  },
+  "D02103": {
+    "message": "Li Jiangliu: But to me, it's real. I, Li Jiangliu, will marry only Ouyang Mingzhu in this lifetime.",
+    "description": "Script: M13.csb (#250/269) | Prev: 欧阳明珠：……那都是梦，如今想来……不觉得可笑吗？ | Next: 欧阳明珠：……厉江流……你想得太好了，我……不许你死，我要你活到阳寿尽时……每当想起这一刻，就受心如刀绞之苦…"
+  },
+  "D02104": {
+    "message": "Ouyang Mingzhu: ...Li Jiangliu... You think too well of yourself... I... forbid you to die. I want you to live until your natural lifespan ends... Whenever you remember this moment, may you suffer the agony of a heart being torn apart... This... is my greatest revenge on you...",
+    "description": "Script: M13.csb (#251/269) | Prev: 厉江流：对我来说，却是真的，我厉江流一生只娶欧阳明珠一人。 | Next: 欧阳明珠：……也不许……伤害那位姑娘和她的朋友……你我之事，不用牵扯他人…………"
+  },
+  "D02105": {
+    "message": "Ouyang Mingzhu: ...And you must not... harm that young lady and her friends... Matters between you and me should not involve others...",
+    "description": "Script: M13.csb (#252/269) | Prev: 欧阳明珠：……厉江流……你想得太好了，我……不许你死，我要你活到阳寿尽时……每当想起这一刻，就受心如刀绞之苦… | Next: 厉江流：……好，明珠……我答应你不寻死，也不向别人寻仇，你可满意了？"
+  },
+  "D02106": {
+    "message": "Li Jiangliu: ...Alright, Mingzhu... I promise not to seek death, nor seek revenge on others. Are you satisfied?",
+    "description": "Script: M13.csb (#253/269) | Prev: 欧阳明珠：……也不许……伤害那位姑娘和她的朋友……你我之事，不用牵扯他人………… | Next: 欧阳明珠：我……就要死了，一想到你还留在世间……日夜备受煎熬……我…………"
+  },
+  "D02107": {
+    "message": "Ouyang Mingzhu: I... am about to die. The thought of you remaining in this world... suffering day and night... I...",
+    "description": "Script: M13.csb (#254/269) | Prev: 厉江流：……好，明珠……我答应你不寻死，也不向别人寻仇，你可满意了？ | Next: 厉江流：……明珠，你如此决绝，论及心狠，我比不上你……"
+  },
+  "D02108": {
+    "message": "Li Jiangliu: ...Mingzhu, you are so resolute. In terms of ruthlessness, I am no match for you...",
+    "description": "Script: M13.csb (#255/269) | Prev: 欧阳明珠：我……就要死了，一想到你还留在世间……日夜备受煎熬……我………… | Next: 欧阳明珠：………………相公…………"
+  },
+  "D02109": {
+    "message": "Ouyang Mingzhu: ............ ...Husband...",
+    "description": "Script: M13.csb (#256/269) | Prev: 厉江流：……明珠，你如此决绝，论及心狠，我比不上你…… | Next: 厉江流：……你……叫我什么？！"
+  },
+  "D02110": {
+    "message": "Li Jiangliu: ...You... what did you call me?!",
+    "description": "Script: M13.csb (#257/269) | Prev: 欧阳明珠：………………相公………… | Next: 欧阳明珠：……轮回井边……我会等到你，才去投胎……这一辈子，究竟是恨你多一点、还是爱你多一点……到那个时候……"
+  },
+  "D02111": {
+    "message": "Ouyang Mingzhu: ...By Reincarnation Well... I will wait for you before next life... This lifetime, whether I hated you more or loved you more... by then... I'll... tell you...",
+    "description": "Script: M13.csb (#258/269) | Prev: 厉江流：……你……叫我什么？！ | Next: 柳梦璃：…………"
+  },
+  "D02112": {
+    "message": "Liu Mengli: ......",
+    "description": "Script: M13.csb (#259/269) | Prev: 欧阳明珠：……轮回井边……我会等到你，才去投胎……这一辈子，究竟是恨你多一点、还是爱你多一点……到那个时候…… | Next: 云天河：你想做什么？！"
+  },
+  "D02113": {
+    "message": "Yun Tianhe: What do you want?!",
+    "description": "Script: M13.csb (#260/269) | Prev: 柳梦璃：………… | Next: 厉江流：哼！虽恨不得将你们锉骨扬灰，但答应明珠的事，我一定会做到。"
+  },
+  "D02114": {
+    "message": "Li Jiangliu: Hmph! Though I wish I could grind your bones to dust, I will definitely keep my promise to Mingzhu.",
+    "description": "Script: M13.csb (#261/269) | Prev: 云天河：你想做什么？！ | Next: 厉江流：不过你二人此生若敢涉足南疆半步，休怪我无情！"
+  },
+  "D02115": {
+    "message": "Li Jiangliu: But if either of you dare set foot in Southern Frontier in this lifetime, don't blame me for being ruthless!",
+    "description": "Script: M13.csb (#262/269) | Prev: 厉江流：哼！虽恨不得将你们锉骨扬灰，但答应明珠的事，我一定会做到。 | Next: 云天河：……"
+  },
+  "D02116": {
+    "message": "Yun Tianhe: ...",
+    "description": "Script: M13.csb (#263/269) | Prev: 厉江流：不过你二人此生若敢涉足南疆半步，休怪我无情！ | Next: 柳梦璃：……云公子，这一次我是否……做错了？若是让欧阳小姐继续沉于梦中，眼前这些也就不会发生……"
+  },
+  "D02117": {
+    "message": "Liu Mengli: ... Yun, this time... did I make a mistake? If I had let Miss Ouyang continue sinking in her dream, none of this would have happened...",
+    "description": "Script: M13.csb (#264/269) | Prev: 云天河：…… | Next: 云天河：……梦璃，为什么喜欢一个人，还会恨他……这种事情，我不懂……可是，那个女的不是说要谢谢你吗？"
+  },
+  "D02118": {
+    "message": "Yun Tianhe: ... Mengli, why would anyone loving someone but also hating them... I don't understand such things... But didn't that woman say she wanted to thank you?",
+    "description": "Script: M13.csb (#265/269) | Prev: 柳梦璃：……云公子，这一次我是否……做错了？若是让欧阳小姐继续沉于梦中，眼前这些也就不会发生…… | Next: 柳梦璃：人死不能复生……无论欧阳小姐说了什么，她都不会再活过来了……"
+  },
+  "D02119": {
+    "message": "Liu Mengli: The dead cannot return to life... No matter what Miss Ouyang said, she won't come back to life...",
+    "description": "Script: M13.csb (#266/269) | Prev: 云天河：……梦璃，为什么喜欢一个人，还会恨他……这种事情，我不懂……可是，那个女的不是说要谢谢你吗？ | Next: 云天河：…………"
+  },
+  "D02120": {
+    "message": "Yun Tianhe: ......",
+    "description": "Script: M13.csb (#267/269) | Prev: 柳梦璃：人死不能复生……无论欧阳小姐说了什么，她都不会再活过来了…… | Next: 柳梦璃：云公子，<colour red=255 green=187 blue=0 alpha=255>我想去陈"
+  },
+  "D02121": {
+    "message": "Liu Mengli: Yun,<colour red=255 green=187 blue=0 alpha=255> I'd like to visit Uncle Zhong in Chenzhou,</colour><dc0> with Miss Ouyang's passing, he must be more heartbroken than anyone...</dc0>",
+    "description": "Script: M13.csb (#268/269) | Prev: 云天河：………… | Next: 洞中的传送阵被特殊妖怪控制，杀死它能够重新打开传送阵，返回地面。 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D02122": {
+    "message": "The teleportation array in the cave is controlled by a special yaoguai. Defeating it will reopen the array, allowing a return to the surface.",
+    "description": "Script: M13.csb (#269/269) | Prev: 柳梦璃：云公子，<colour red=255 green=187 blue=0 alpha=255>我想去陈"
+  }
+}

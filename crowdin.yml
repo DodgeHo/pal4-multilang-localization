@@ -1,0 +1,28 @@
+project_id_env: CROWDIN_PROJECT_ID
+api_token_env: CROWDIN_PERSONAL_TOKEN
+base_path: "."
+preserve_hierarchy: true
+
+files:
+  - source: /source/zh-CN/dialogue/*.json
+    translation: /locales/%locale%/dialogue/%original_file_name%
+    type: chrome
+    languages_mapping: &lang_map
+      locale:
+        en: en
+        zh-TW: zh-TW
+        ja: ja
+        it: it
+        es-ES: es
+        ru: ru
+        vi: vi
+        pt-BR: pt-BR
+        ko: ko
+  - source: /source/zh-CN/database/*.json
+    translation: /locales/%locale%/database/%original_file_name%
+    type: chrome
+    languages_mapping: *lang_map
+  - source: /source/zh-CN/ui/ui_labels.json
+    translation: /locales/%locale%/ui/ui_labels.json
+    type: chrome
+    languages_mapping: *lang_map
