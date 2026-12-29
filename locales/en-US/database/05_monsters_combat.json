@@ -1,0 +1,3310 @@
+{
+  "B00001": {
+    "message": "攻击动作类型",
+    "description": "Table: ActType | Field: [表说明]"
+  },
+  "B00002": {
+    "message": "原地攻击",
+    "description": "Table: ActType | Field: [条目#0]"
+  },
+  "B00003": {
+    "message": "移动攻击",
+    "description": "Table: ActType | Field: [条目#1]"
+  },
+  "B00004": {
+    "message": "瞬移",
+    "description": "Table: ActType | Field: [条目#2]"
+  },
+  "B00005": {
+    "message": "Ai指令类型",
+    "description": "Table: AiCommandType | Field: [表说明]"
+  },
+  "B00006": {
+    "message": "攻击",
+    "description": "Table: AiCommandType | Field: [条目#0]"
+  },
+  "B00007": {
+    "message": "辅助",
+    "description": "Table: AiCommandType | Field: [条目#1]"
+  },
+  "B00008": {
+    "message": "恢复",
+    "description": "Table: AiCommandType | Field: [条目#2]"
+  },
+  "B00009": {
+    "message": "被动",
+    "description": "Table: AiCommandType | Field: [条目#3]"
+  },
+  "B00010": {
+    "message": "召唤",
+    "description": "Table: AiCommandType | Field: [条目#4]"
+  },
+  "B00011": {
+    "message": "复活",
+    "description": "Table: AiCommandType | Field: [条目#5]"
+  },
+  "B00012": {
+    "message": "不可用",
+    "description": "Table: AiCommandType | Field: [条目#6]"
+  },
+  "B00013": {
+    "message": "AI类型",
+    "description": "Table: AiType | Field: [表说明]"
+  },
+  "B00014": {
+    "message": "主角型",
+    "description": "Table: AiType | Field: [条目#0]"
+  },
+  "B00015": {
+    "message": "普通型",
+    "description": "Table: AiType | Field: [条目#1]"
+  },
+  "B00016": {
+    "message": "好战型",
+    "description": "Table: AiType | Field: [条目#2]"
+  },
+  "B00017": {
+    "message": "逃跑型",
+    "description": "Table: AiType | Field: [条目#3]"
+  },
+  "B00018": {
+    "message": "回复型",
+    "description": "Table: AiType | Field: [条目#4]"
+  },
+  "B00019": {
+    "message": "老板型",
+    "description": "Table: AiType | Field: [条目#5]"
+  },
+  "B00020": {
+    "message": "符灵",
+    "description": "Table: AiType | Field: [条目#6]"
+  },
+  "B00021": {
+    "message": "钟魁巨汉",
+    "description": "Table: AiType | Field: [条目#7]"
+  },
+  "B00022": {
+    "message": "刘安怨魂",
+    "description": "Table: AiType | Field: [条目#8]"
+  },
+  "B00023": {
+    "message": "财神",
+    "description": "Table: AiType | Field: [条目#9]"
+  },
+  "B00024": {
+    "message": "狐三太爷",
+    "description": "Table: AiType | Field: [条目#10]"
+  },
+  "B00025": {
+    "message": "熔岩兽王",
+    "description": "Table: AiType | Field: [条目#11]"
+  },
+  "B00026": {
+    "message": "句芒",
+    "description": "Table: AiType | Field: [条目#12]"
+  },
+  "B00027": {
+    "message": "玄霄",
+    "description": "Table: AiType | Field: [条目#13]"
+  },
+  "B00028": {
+    "message": "玄霄·变身",
+    "description": "Table: AiType | Field: [条目#14]"
+  },
+  "B00029": {
+    "message": "狐三太爷1",
+    "description": "Table: AiType | Field: [条目#15]"
+  },
+  "B00030": {
+    "message": "赤链蛇",
+    "description": "Table: AiType | Field: [条目#16]"
+  },
+  "B00031": {
+    "message": "其它法术",
+    "description": "Table: AiType | Field: [条目#17]"
+  },
+  "B00032": {
+    "message": "回复法术",
+    "description": "Table: AiType | Field: [条目#18]"
+  },
+  "B00033": {
+    "message": "第几回合",
+    "description": "Table: AiType | Field: [条目#19]"
+  },
+  "B00034": {
+    "message": "每隔几回合",
+    "description": "Table: AiType | Field: [条目#20]"
+  },
+  "B00035": {
+    "message": "魁召甲1",
+    "description": "Table: AiType | Field: [条目#21]"
+  },
+  "B00036": {
+    "message": "魁召甲2",
+    "description": "Table: AiType | Field: [条目#22]"
+  },
+  "B00037": {
+    "message": "夙瑶",
+    "description": "Table: AiType | Field: [条目#23]"
+  },
+  "B00038": {
+    "message": "敌人状态",
+    "description": "Table: EnemyState | Field: [表说明]"
+  },
+  "B00039": {
+    "message": "敌人死亡数量",
+    "description": "Table: EnemyState | Field: [条目#0]"
+  },
+  "B00040": {
+    "message": "敌人精小于指定值",
+    "description": "Table: EnemyState | Field: [条目#1]"
+  },
+  "B00041": {
+    "message": "敌人精在指定值之间",
+    "description": "Table: EnemyState | Field: [条目#2]"
+  },
+  "B00042": {
+    "message": "一般状态",
+    "description": "Table: EnemyState | Field: [条目#3]"
+  },
+  "B00057": {
+    "message": "物理攻击目标",
+    "description": "Table: PhysicalAttackTarget | Field: [表说明]"
+  },
+  "B00058": {
+    "message": "单体",
+    "description": "Table: PhysicalAttackTarget | Field: [条目#0]"
+  },
+  "B00059": {
+    "message": "全体",
+    "description": "Table: PhysicalAttackTarget | Field: [条目#1]"
+  },
+  "B00060": {
+    "message": "物理攻击方式",
+    "description": "Table: PhysicalAttackType | Field: [表说明]"
+  },
+  "B00061": {
+    "message": "近战",
+    "description": "Table: PhysicalAttackType | Field: [条目#0]"
+  },
+  "B00062": {
+    "message": "远程",
+    "description": "Table: PhysicalAttackType | Field: [条目#1]"
+  },
+  "B00080": {
+    "message": "种族类别",
+    "description": "Table: Race | Field: [表说明]"
+  },
+  "B00081": {
+    "message": "人",
+    "description": "Table: Race | Field: [条目#0]"
+  },
+  "B00082": {
+    "message": "妖",
+    "description": "Table: Race | Field: [条目#1]"
+  },
+  "B00083": {
+    "message": "仙",
+    "description": "Table: Race | Field: [条目#2]"
+  },
+  "B00084": {
+    "message": "鬼",
+    "description": "Table: Race | Field: [条目#3]"
+  },
+  "B00085": {
+    "message": "神",
+    "description": "Table: Race | Field: [条目#4]"
+  },
+  "B00086": {
+    "message": "灵",
+    "description": "Table: Race | Field: [条目#5]"
+  },
+  "B00087": {
+    "message": "兽",
+    "description": "Table: Race | Field: [条目#6]"
+  },
+  "B00116": {
+    "message": "队伍状态",
+    "description": "Table: TeamState | Field: [表说明]"
+  },
+  "B00117": {
+    "message": "自己精小于指定值",
+    "description": "Table: TeamState | Field: [条目#0]"
+  },
+  "B00118": {
+    "message": "自己精在指定值之间",
+    "description": "Table: TeamState | Field: [条目#1]"
+  },
+  "B00119": {
+    "message": "同伴死亡数量",
+    "description": "Table: TeamState | Field: [条目#2]"
+  },
+  "B00120": {
+    "message": "同伴精小于指定值",
+    "description": "Table: TeamState | Field: [条目#3]"
+  },
+  "B00121": {
+    "message": "同伴精在指定值之间",
+    "description": "Table: TeamState | Field: [条目#4]"
+  },
+  "B00122": {
+    "message": "一般状态",
+    "description": "Table: TeamState | Field: [条目#5]"
+  },
+  "B00123": {
+    "message": "战斗开始后第几回合",
+    "description": "Table: TeamState | Field: [条目#6]"
+  },
+  "B00124": {
+    "message": "战斗开始后每过几回合",
+    "description": "Table: TeamState | Field: [条目#7]"
+  },
+  "B00136": {
+    "message": "异常状态ID_1",
+    "description": "Table: WeaknessID_1 | Field: [表说明]"
+  },
+  "B00137": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_1 | Field: [条目#0]"
+  },
+  "B00138": {
+    "message": "水毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#1]"
+  },
+  "B00139": {
+    "message": "火毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#2]"
+  },
+  "B00140": {
+    "message": "雷毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#3]"
+  },
+  "B00141": {
+    "message": "风毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#4]"
+  },
+  "B00142": {
+    "message": "土毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#5]"
+  },
+  "B00143": {
+    "message": "任意毒",
+    "description": "Table: WeaknessID_1 | Field: [条目#6]"
+  },
+  "B00144": {
+    "message": "异常状态ID_2",
+    "description": "Table: WeaknessID_2 | Field: [表说明]"
+  },
+  "B00145": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_2 | Field: [条目#0]"
+  },
+  "B00146": {
+    "message": "定",
+    "description": "Table: WeaknessID_2 | Field: [条目#7]"
+  },
+  "B00147": {
+    "message": "封",
+    "description": "Table: WeaknessID_2 | Field: [条目#8]"
+  },
+  "B00148": {
+    "message": "禁",
+    "description": "Table: WeaknessID_2 | Field: [条目#9]"
+  },
+  "B00149": {
+    "message": "眠",
+    "description": "Table: WeaknessID_2 | Field: [条目#10]"
+  },
+  "B00150": {
+    "message": "狂",
+    "description": "Table: WeaknessID_2 | Field: [条目#11]"
+  },
+  "B00151": {
+    "message": "乱",
+    "description": "Table: WeaknessID_2 | Field: [条目#12]"
+  },
+  "B00152": {
+    "message": "异常状态ID_3",
+    "description": "Table: WeaknessID_3 | Field: [表说明]"
+  },
+  "B00153": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_3 | Field: [条目#0]"
+  },
+  "B00154": {
+    "message": "镜",
+    "description": "Table: WeaknessID_3 | Field: [条目#13]"
+  },
+  "B00155": {
+    "message": "壁",
+    "description": "Table: WeaknessID_3 | Field: [条目#14]"
+  },
+  "B00156": {
+    "message": "界",
+    "description": "Table: WeaknessID_3 | Field: [条目#15]"
+  },
+  "B00157": {
+    "message": "隐",
+    "description": "Table: WeaknessID_3 | Field: [条目#16]"
+  },
+  "B00158": {
+    "message": "宁",
+    "description": "Table: WeaknessID_3 | Field: [条目#17]"
+  },
+  "B00159": {
+    "message": "避毒",
+    "description": "Table: WeaknessID_3 | Field: [条目#18]"
+  },
+  "B00160": {
+    "message": "异常状态ID_4",
+    "description": "Table: WeaknessID_4 | Field: [表说明]"
+  },
+  "B00161": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_4 | Field: [条目#0]"
+  },
+  "B00162": {
+    "message": "浮空",
+    "description": "Table: WeaknessID_4 | Field: [条目#19]"
+  },
+  "B00163": {
+    "message": "倒地",
+    "description": "Table: WeaknessID_4 | Field: [条目#20]"
+  },
+  "B00164": {
+    "message": "异常状态ID_5",
+    "description": "Table: WeaknessID_5 | Field: [表说明]"
+  },
+  "B00165": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_5 | Field: [条目#0]"
+  },
+  "B00166": {
+    "message": "虚弱",
+    "description": "Table: WeaknessID_5 | Field: [条目#21]"
+  },
+  "B00167": {
+    "message": "濒死",
+    "description": "Table: WeaknessID_5 | Field: [条目#22]"
+  },
+  "B00168": {
+    "message": "死亡",
+    "description": "Table: WeaknessID_5 | Field: [条目#23]"
+  },
+  "B00169": {
+    "message": "异常状态ID_6",
+    "description": "Table: WeaknessID_6 | Field: [表说明]"
+  },
+  "B00170": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_6 | Field: [条目#0]"
+  },
+  "B00171": {
+    "message": "保命",
+    "description": "Table: WeaknessID_6 | Field: [条目#24]"
+  },
+  "B00172": {
+    "message": "异常状态ID_7",
+    "description": "Table: WeaknessID_7 | Field: [表说明]"
+  },
+  "B00173": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_7 | Field: [条目#0]"
+  },
+  "B00174": {
+    "message": "躲闪",
+    "description": "Table: WeaknessID_7 | Field: [条目#25]"
+  },
+  "B00175": {
+    "message": "格档",
+    "description": "Table: WeaknessID_7 | Field: [条目#26]"
+  },
+  "B00176": {
+    "message": "遭受暴击",
+    "description": "Table: WeaknessID_7 | Field: [条目#27]"
+  },
+  "B00177": {
+    "message": "暴击",
+    "description": "Table: WeaknessID_7 | Field: [条目#28]"
+  },
+  "B00178": {
+    "message": "异常状态ID_8",
+    "description": "Table: WeaknessID_8 | Field: [表说明]"
+  },
+  "B00179": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_8 | Field: [条目#0]"
+  },
+  "B00180": {
+    "message": "防御",
+    "description": "Table: WeaknessID_8 | Field: [条目#29]"
+  },
+  "B00181": {
+    "message": "逃跑失败",
+    "description": "Table: WeaknessID_8 | Field: [条目#30]"
+  },
+  "B00182": {
+    "message": "异常状态ID_9",
+    "description": "Table: WeaknessID_9 | Field: [表说明]"
+  },
+  "B00183": {
+    "message": "无异常",
+    "description": "Table: WeaknessID_9 | Field: [条目#0]"
+  },
+  "B00184": {
+    "message": "招剑一式",
+    "description": "Table: WeaknessID_9 | Field: [条目#31]"
+  },
+  "B00185": {
+    "message": "招剑二式",
+    "description": "Table: WeaknessID_9 | Field: [条目#32]"
+  },
+  "B00186": {
+    "message": "招剑三式",
+    "description": "Table: WeaknessID_9 | Field: [条目#33]"
+  },
+  "B00187": {
+    "message": "招剑四式",
+    "description": "Table: WeaknessID_9 | Field: [条目#34]"
+  },
+  "B00188": {
+    "message": "招剑五式",
+    "description": "Table: WeaknessID_9 | Field: [条目#35]"
+  },
+  "B00222": {
+    "message": "战斗计算参数",
+    "description": "Table: CombatFormulaConfig | Field: [表说明]"
+  },
+  "B00223": {
+    "message": "数值",
+    "description": "Table: CombatFormulaConfig | Field: [列名]VALUE"
+  },
+  "B00224": {
+    "message": "备注",
+    "description": "Table: CombatFormulaConfig | Field: [列名]memo"
+  },
+  "B00225": {
+    "message": "物理伤害参数1",
+    "description": "Table: CombatFormulaConfig | Field: memo@1"
+  },
+  "B00226": {
+    "message": "物理伤害参数2最小值",
+    "description": "Table: CombatFormulaConfig | Field: memo@2"
+  },
+  "B00227": {
+    "message": "物理伤害参数2最大值",
+    "description": "Table: CombatFormulaConfig | Field: memo@3"
+  },
+  "B00228": {
+    "message": "物理伤害参数3",
+    "description": "Table: CombatFormulaConfig | Field: memo@4"
+  },
+  "B00229": {
+    "message": "运差爆击率修正值",
+    "description": "Table: CombatFormulaConfig | Field: memo@5"
+  },
+  "B00230": {
+    "message": "仙术伤害参数1",
+    "description": "Table: CombatFormulaConfig | Field: memo@6"
+  },
+  "B00231": {
+    "message": "仙术伤害参数2最小值",
+    "description": "Table: CombatFormulaConfig | Field: memo@7"
+  },
+  "B00232": {
+    "message": "仙术伤害参数2最大值",
+    "description": "Table: CombatFormulaConfig | Field: memo@8"
+  },
+  "B00233": {
+    "message": "命中率参数",
+    "description": "Table: CombatFormulaConfig | Field: memo@9"
+  },
+  "B00234": {
+    "message": "逃跑成功率参数",
+    "description": "Table: CombatFormulaConfig | Field: memo@10"
+  },
+  "B00235": {
+    "message": "行动时间参数1",
+    "description": "Table: CombatFormulaConfig | Field: memo@11"
+  },
+  "B00236": {
+    "message": "行动时间参数2",
+    "description": "Table: CombatFormulaConfig | Field: memo@12"
+  },
+  "B00237": {
+    "message": "援护参数1",
+    "description": "Table: CombatFormulaConfig | Field: memo@13"
+  },
+  "B00238": {
+    "message": "援护参数2",
+    "description": "Table: CombatFormulaConfig | Field: memo@14"
+  },
+  "B00239": {
+    "message": "援护参数2",
+    "description": "Table: CombatFormulaConfig | Field: memo@15"
+  },
+  "B00240": {
+    "message": "合击产生几率",
+    "description": "Table: CombatFormulaConfig | Field: memo@16"
+  },
+  "B00241": {
+    "message": "需要行动值百分比",
+    "description": "Table: CombatFormulaConfig | Field: memo@17"
+  },
+  "B00242": {
+    "message": "经验增长参数1",
+    "description": "Table: CombatFormulaConfig | Field: memo@18"
+  },
+  "B00243": {
+    "message": "经验增长参数2",
+    "description": "Table: CombatFormulaConfig | Field: memo@19"
+  },
+  "B00244": {
+    "message": "基础命中率",
+    "description": "Table: CombatFormulaConfig | Field: memo@20"
+  },
+  "B00245": {
+    "message": "等级差命中率修正值",
+    "description": "Table: CombatFormulaConfig | Field: memo@21"
+  },
+  "B00246": {
+    "message": "速度差命中率修正值",
+    "description": "Table: CombatFormulaConfig | Field: memo@22"
+  },
+  "B00247": {
+    "message": "基础爆击率",
+    "description": "Table: CombatFormulaConfig | Field: memo@23"
+  },
+  "B00248": {
+    "message": "运差爆击率修正值",
+    "description": "Table: CombatFormulaConfig | Field: memo@24"
+  },
+  "B00249": {
+    "message": "行动条初始位置最小值",
+    "description": "Table: CombatFormulaConfig | Field: memo@25"
+  },
+  "B00250": {
+    "message": "行动条初始位置最大值",
+    "description": "Table: CombatFormulaConfig | Field: memo@26"
+  },
+  "B00251": {
+    "message": "群体技能气回复数值衰减",
+    "description": "Table: CombatFormulaConfig | Field: memo@27"
+  },
+  "B00252": {
+    "message": "战斗评分经验加成",
+    "description": "Table: CombatFormulaConfig | Field: memo@28"
+  },
+  "B00253": {
+    "message": "战斗评分金钱加成",
+    "description": "Table: CombatFormulaConfig | Field: memo@29"
+  },
+  "B00254": {
+    "message": "最后一击经验值加成",
+    "description": "Table: CombatFormulaConfig | Field: memo@30"
+  },
+  "B00255": {
+    "message": "后备人员经验值修正",
+    "description": "Table: CombatFormulaConfig | Field: memo@31"
+  },
+  "B00256": {
+    "message": "快速战斗经验值修正",
+    "description": "Table: CombatFormulaConfig | Field: memo@32"
+  },
+  "B00259": {
+    "message": "类别",
+    "description": "Table: CombatPrize | Field: [列名]KEY"
+  },
+  "B00260": {
+    "message": "援护",
+    "description": "Table: CombatPrize | Field: [列名]EST_PROTECT"
+  },
+  "B00261": {
+    "message": "合击",
+    "description": "Table: CombatPrize | Field: [列名]EST_JOINT_ATK"
+  },
+  "B00262": {
+    "message": "暴击",
+    "description": "Table: CombatPrize | Field: [列名]EST_CRITICAL"
+  },
+  "B00263": {
+    "message": "躲闪",
+    "description": "Table: CombatPrize | Field: [列名]EST_MISSED"
+  },
+  "B00264": {
+    "message": "格档",
+    "description": "Table: CombatPrize | Field: [列名]EST_FEND_OFF"
+  },
+  "B00265": {
+    "message": "反击",
+    "description": "Table: CombatPrize | Field: [列名]EST_REACT_ATK"
+  },
+  "B00266": {
+    "message": "仙术命中",
+    "description": "Table: CombatPrize | Field: [列名]EST_CAST_MAGIC"
+  },
+  "B00267": {
+    "message": "特技命中",
+    "description": "Table: CombatPrize | Field: [列名]EST_STUNT"
+  },
+  "B00268": {
+    "message": "使用道具",
+    "description": "Table: CombatPrize | Field: [列名]EST_USE_PROPERTY"
+  },
+  "B00269": {
+    "message": "复活队友",
+    "description": "Table: CombatPrize | Field: [列名]EST_REVIVE"
+  },
+  "B00270": {
+    "message": "逃跑失败",
+    "description": "Table: CombatPrize | Field: [列名]EST_FLEE_FAIL"
+  },
+  "B00271": {
+    "message": "主角死亡",
+    "description": "Table: CombatPrize | Field: [列名]EST_ROLE_DEAD"
+  },
+  "B00272": {
+    "message": "一人未受攻击",
+    "description": "Table: CombatPrize | Field: [列名]EST_UNATTACKED"
+  },
+  "B00273": {
+    "message": "一人HP全满",
+    "description": "Table: CombatPrize | Field: [列名]EST_HP_IN_MAX"
+  },
+  "B00274": {
+    "message": "战斗开始时一人濒死",
+    "description": "Table: CombatPrize | Field: [列名]EST_HP_IN_DANGER"
+  },
+  "B00275": {
+    "message": "开始行动",
+    "description": "Table: CombatPrize | Field: [列名]EST_TAKE_ACTION"
+  },
+  "B00276": {
+    "message": "敌方行动前杀死所有怪物",
+    "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_DIDNT_ACT"
+  },
+  "B00277": {
+    "message": "怪物逃跑",
+    "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_FLEE"
+  },
+  "B00278": {
+    "message": "怪物死亡",
+    "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_DEAD"
+  },
+  "B00279": {
+    "message": "等级高于怪物",
+    "description": "Table: CombatPrize | Field: [列名]EST_LEVEL_UPPER"
+  },
+  "B00280": {
+    "message": "等级低于怪物",
+    "description": "Table: CombatPrize | Field: [列名]EST_LEVEL_LOWER"
+  },
+  "B00281": {
+    "message": "普通攻击命中",
+    "description": "Table: CombatPrize | Field: [列名]EST_PHYSICAL_ATK"
+  },
+  "B00282": {
+    "message": "击倒怪物",
+    "description": "Table: CombatPrize | Field: [列名]EST_KNOCK_OUT"
+  },
+  "B00283": {
+    "message": "第一回合内击倒所有怪物",
+    "description": "Table: CombatPrize | Field: [列名]EST_WIN_AT_THE_FIRST_BOUT"
+  },
+  "B00284": {
+    "message": "所有怪物被同一主角击倒",
+    "description": "Table: CombatPrize | Field: [列名]EST_KO_BY_ONE_ROLE"
+  },
+  "B00285": {
+    "message": "无人死亡",
+    "description": "Table: CombatPrize | Field: [列名]EST_ALL_SURVIVE"
+  },
+  "B00286": {
+    "message": "基础分",
+    "description": "Table: CombatPrize | Field: [列名]BASE"
+  },
+  "B00287": {
+    "message": "特等分数",
+    "description": "Table: CombatPrize | Field: [列名]PRIZE_S"
+  },
+  "B00288": {
+    "message": "一等分数",
+    "description": "Table: CombatPrize | Field: [列名]PRIZE_1"
+  },
+  "B00289": {
+    "message": "二等分数",
+    "description": "Table: CombatPrize | Field: [列名]PRIZE_2"
+  },
+  "B00290": {
+    "message": "三等分数",
+    "description": "Table: CombatPrize | Field: [列名]PRIZE_3"
+  },
+  "B00329": {
+    "message": "场景",
+    "description": "Table: CombatScene | Field: [列名]WORLD"
+  },
+  "B00330": {
+    "message": "地面",
+    "description": "Table: CombatScene | Field: [列名]FLOOR"
+  },
+  "B00331": {
+    "message": "战斗场景",
+    "description": "Table: CombatScene | Field: [列名]COMBAT_SCENE"
+  },
+  "B00332": {
+    "message": "角色ID",
+    "description": "Table: Role | Field: [列名]ROLE_ID"
+  },
+  "B00333": {
+    "message": "人物名称",
+    "description": "Table: Role | Field: [列名]RA_NAME"
+  },
+  "B00334": {
+    "message": "二维图标",
+    "description": "Table: Role | Field: [列名]RA_ICON"
+  },
+  "B00335": {
+    "message": "三维模型编号",
+    "description": "Table: Role | Field: [列名]RA_MODEL"
+  },
+  "B00336": {
+    "message": "三维帖图编号",
+    "description": "Table: Role | Field: [列名]RA_TEXTURE"
+  },
+  "B00337": {
+    "message": "种族",
+    "description": "Table: Role | Field: [列名]RACE"
+  },
+  "B00338": {
+    "message": "对天河好感度",
+    "description": "Table: Role | Field: [列名]ePT_TIANHE_FAVOR"
+  },
+  "B00339": {
+    "message": "对菱纱好感度",
+    "description": "Table: Role | Field: [列名]ePT_LINSHA_FAVOR"
+  },
+  "B00340": {
+    "message": "对梦璃好感度",
+    "description": "Table: Role | Field: [列名]ePT_MENGLI_FAVOR"
+  },
+  "B00341": {
+    "message": "对紫英好感度",
+    "description": "Table: Role | Field: [列名]ePT_ZIYING_FAVOR"
+  },
+  "B00342": {
+    "message": "精最大值",
+    "description": "Table: Role | Field: [列名]CA_MAX_HP"
+  },
+  "B00343": {
+    "message": "气增加量",
+    "description": "Table: Role | Field: [列名]CA_ADDITIONAL_RAGE"
+  },
+  "B00344": {
+    "message": "神最大值",
+    "description": "Table: Role | Field: [列名]CA_MAX_MP"
+  },
+  "B00345": {
+    "message": "武",
+    "description": "Table: Role | Field: [列名]CA_PHYSICAL"
+  },
+  "B00346": {
+    "message": "防",
+    "description": "Table: Role | Field: [列名]CA_TOUGHNESS"
+  },
+  "B00347": {
+    "message": "速",
+    "description": "Table: Role | Field: [列名]CA_SPEED"
+  },
+  "B00348": {
+    "message": "运",
+    "description": "Table: Role | Field: [列名]CA_LUCKY"
+  },
+  "B00349": {
+    "message": "灵",
+    "description": "Table: Role | Field: [列名]CA_WILL"
+  },
+  "B00350": {
+    "message": "水",
+    "description": "Table: Role | Field: [列名]EFE_WATER"
+  },
+  "B00351": {
+    "message": "火",
+    "description": "Table: Role | Field: [列名]EFE_FIRE"
+  },
+  "B00352": {
+    "message": "雷",
+    "description": "Table: Role | Field: [列名]EFE_THUNDER"
+  },
+  "B00353": {
+    "message": "风",
+    "description": "Table: Role | Field: [列名]EFE_AIR"
+  },
+  "B00354": {
+    "message": "土",
+    "description": "Table: Role | Field: [列名]EFE_EARTH"
+  },
+  "B00355": {
+    "message": "物理伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_PHYSICAL_ADDITIONAL"
+  },
+  "B00356": {
+    "message": "水属性伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_WATER_ADDITIONAL"
+  },
+  "B00357": {
+    "message": "火属性伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_FIRE_ADDITIONAL"
+  },
+  "B00358": {
+    "message": "雷属性伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_THUNDER_ADDITIONAL"
+  },
+  "B00359": {
+    "message": "风属性伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_AIR_ADDITIONAL"
+  },
+  "B00360": {
+    "message": "土属性伤害追加",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_EARTH_ADDITIONAL"
+  },
+  "B00361": {
+    "message": "物理伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_PHYSICAL_EXTRACT"
+  },
+  "B00362": {
+    "message": "水属性伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_WATER_EXTRACT"
+  },
+  "B00363": {
+    "message": "火属性伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_FIRE_EXTRACT"
+  },
+  "B00364": {
+    "message": "雷属性伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_THUNDER_EXTRACT"
+  },
+  "B00365": {
+    "message": "风属性伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_AIR_EXTRACT"
+  },
+  "B00366": {
+    "message": "土属性伤害吸收",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_EARTH_EXTRACT"
+  },
+  "B00367": {
+    "message": "物理伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_PHYSICAL_REACT"
+  },
+  "B00368": {
+    "message": "水属性伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_WATER_REACT"
+  },
+  "B00369": {
+    "message": "火属性伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_FIRE_REACT"
+  },
+  "B00370": {
+    "message": "雷属性伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_THUNDER_REACT"
+  },
+  "B00371": {
+    "message": "风属性伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_AIR_REACT"
+  },
+  "B00372": {
+    "message": "土属性伤害反弹",
+    "description": "Table: Role | Field: [列名]CA_ATTACK_EARTH_REACT"
+  },
+  "B00373": {
+    "message": "爆击率追加",
+    "description": "Table: Role | Field: [列名]CA_ADDITIONAL_CRITICAL"
+  },
+  "B00374": {
+    "message": "格挡率",
+    "description": "Table: Role | Field: [列名]CA_FEND_OFF"
+  },
+  "B00375": {
+    "message": "命中率追加",
+    "description": "Table: Role | Field: [列名]CA_ADDITIONAL_HITTING"
+  },
+  "B00376": {
+    "message": "金钱代替伤害",
+    "description": "Table: Role | Field: [列名]CA_PAY_FOR_SPARE"
+  },
+  "B00377": {
+    "message": "一般攻击目标",
+    "description": "Table: Role | Field: [列名]PHYSICAL_ATK_TARGET"
+  },
+  "B00378": {
+    "message": "一般攻击方式",
+    "description": "Table: Role | Field: [列名]PHYSICAL_ATK_RANGE"
+  },
+  "B00379": {
+    "message": "受伤音效1",
+    "description": "Table: Role | Field: [列名]SOUND_WOUNDED1"
+  },
+  "B00380": {
+    "message": "受伤音效2",
+    "description": "Table: Role | Field: [列名]SOUND_WOUNDED2"
+  },
+  "B00381": {
+    "message": "受伤音效3",
+    "description": "Table: Role | Field: [列名]SOUND_WOUNDED3"
+  },
+  "B00382": {
+    "message": "云天河",
+    "description": "Table: Role | Field: RA_NAME@1001"
+  },
+  "B00383": {
+    "message": "韩菱纱",
+    "description": "Table: Role | Field: RA_NAME@1002"
+  },
+  "B00384": {
+    "message": "柳梦璃",
+    "description": "Table: Role | Field: RA_NAME@1003"
+  },
+  "B00385": {
+    "message": "慕容紫英",
+    "description": "Table: Role | Field: RA_NAME@1004"
+  },
+  "B02238": {
+    "message": "对应人物AI类型",
+    "description": "Table: AiProperty | Field: [列名]AI_TYPE"
+  },
+  "B02239": {
+    "message": "判断条件种类1",
+    "description": "Table: AiProperty | Field: [列名]TEAM_STATE"
+  },
+  "B02240": {
+    "message": "判断条件种类2",
+    "description": "Table: AiProperty | Field: [列名]ENEMY_STATE"
+  },
+  "B02241": {
+    "message": "回复性仙术、物品、特技机率",
+    "description": "Table: AiProperty | Field: [列名]APA_CURE_RATE"
+  },
+  "B02242": {
+    "message": "攻击性仙术、物品、特技机率",
+    "description": "Table: AiProperty | Field: [列名]APA_SPECIAL_ATK_RATE"
+  },
+  "B02243": {
+    "message": "其它仙术、物品、特技机率",
+    "description": "Table: AiProperty | Field: [列名]APA_OTHER_RATE"
+  },
+  "B02244": {
+    "message": "物理攻击",
+    "description": "Table: AiProperty | Field: [列名]APA_NORMAL_ATK_RATE"
+  },
+  "B02245": {
+    "message": "逃跑机率",
+    "description": "Table: AiProperty | Field: [列名]APA_FLEE_RATE"
+  },
+  "B02246": {
+    "message": "发动指定技能",
+    "description": "Table: AiProperty | Field: [列名]APA_ASSIGN_SKILL"
+  },
+  "B02247": {
+    "message": "发动指定技能几率",
+    "description": "Table: AiProperty | Field: [列名]APA_SKILL_RATE"
+  },
+  "B02248": {
+    "message": "使用召唤技能（BOSS专用）",
+    "description": "Table: AiProperty | Field: [列名]APA_SUMMON_RATE"
+  },
+  "B02249": {
+    "message": "复活死亡的同伴（主角专用）",
+    "description": "Table: AiProperty | Field: [列名]APA_REVIVE_RATE"
+  },
+  "B02250": {
+    "message": "对指定目标进行攻击",
+    "description": "Table: AiProperty | Field: [列名]APA_ASSIGN_TARGET"
+  },
+  "B02251": {
+    "message": "对指定目标进行攻击的几率",
+    "description": "Table: AiProperty | Field: [列名]APA_FOR_ASSIGN_TARGET"
+  },
+  "B02252": {
+    "message": "对精百分比最少者使用技能或进行攻击",
+    "description": "Table: AiProperty | Field: [列名]APA_FOR_THE_DANGEROUS"
+  },
+  "B02253": {
+    "message": "对任意人使用技能或进行攻击",
+    "description": "Table: AiProperty | Field: [列名]APA_FOR_RANDOM"
+  },
+  "B03956": {
+    "message": "怪物ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_ID"
+  },
+  "B03957": {
+    "message": "怪物名称",
+    "description": "Table: Monster | Field: [列名]MA_NAME"
+  },
+  "B03958": {
+    "message": "二维图标",
+    "description": "Table: Monster | Field: [列名]MA_ICON"
+  },
+  "B03959": {
+    "message": "三维模型编号",
+    "description": "Table: Monster | Field: [列名]MA_MODEL"
+  },
+  "B03960": {
+    "message": "三维帖图编号",
+    "description": "Table: Monster | Field: [列名]MA_TEXTURE"
+  },
+  "B03961": {
+    "message": "怪物信息描述",
+    "description": "Table: Monster | Field: [列名]MA_DESC"
+  },
+  "B03962": {
+    "message": "种族",
+    "description": "Table: Monster | Field: [列名]RACE"
+  },
+  "B03963": {
+    "message": "是否为Boss",
+    "description": "Table: Monster | Field: [列名]IS_BOSS"
+  },
+  "B03964": {
+    "message": "怪物AI类型",
+    "description": "Table: Monster | Field: [列名]AI_TYPE"
+  },
+  "B03965": {
+    "message": "精最大值",
+    "description": "Table: Monster | Field: [列名]CA_MAX_HP"
+  },
+  "B03966": {
+    "message": "气增加量",
+    "description": "Table: Monster | Field: [列名]CA_ADDITIONAL_RAGE"
+  },
+  "B03967": {
+    "message": "神最大值",
+    "description": "Table: Monster | Field: [列名]CA_MAX_MP"
+  },
+  "B03968": {
+    "message": "武",
+    "description": "Table: Monster | Field: [列名]CA_PHYSICAL"
+  },
+  "B03969": {
+    "message": "防",
+    "description": "Table: Monster | Field: [列名]CA_TOUGHNESS"
+  },
+  "B03970": {
+    "message": "速",
+    "description": "Table: Monster | Field: [列名]CA_SPEED"
+  },
+  "B03971": {
+    "message": "运",
+    "description": "Table: Monster | Field: [列名]CA_LUCKY"
+  },
+  "B03972": {
+    "message": "灵",
+    "description": "Table: Monster | Field: [列名]CA_WILL"
+  },
+  "B03973": {
+    "message": "水",
+    "description": "Table: Monster | Field: [列名]EFE_WATER"
+  },
+  "B03974": {
+    "message": "火",
+    "description": "Table: Monster | Field: [列名]EFE_FIRE"
+  },
+  "B03975": {
+    "message": "雷",
+    "description": "Table: Monster | Field: [列名]EFE_THUNDER"
+  },
+  "B03976": {
+    "message": "风",
+    "description": "Table: Monster | Field: [列名]EFE_AIR"
+  },
+  "B03977": {
+    "message": "土",
+    "description": "Table: Monster | Field: [列名]EFE_EARTH"
+  },
+  "B03978": {
+    "message": "物理伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_PHYSICAL_ADDITIONAL"
+  },
+  "B03979": {
+    "message": "水属性伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_WATER_ADDITIONAL"
+  },
+  "B03980": {
+    "message": "火属性伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_FIRE_ADDITIONAL"
+  },
+  "B03981": {
+    "message": "雷属性伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_THUNDER_ADDITIONAL"
+  },
+  "B03982": {
+    "message": "风属性伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_AIR_ADDITIONAL"
+  },
+  "B03983": {
+    "message": "土属性伤害追加",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_EARTH_ADDITIONAL"
+  },
+  "B03984": {
+    "message": "物理伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_PHYSICAL_EXTRACT"
+  },
+  "B03985": {
+    "message": "水属性伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_WATER_EXTRACT"
+  },
+  "B03986": {
+    "message": "火属性伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_FIRE_EXTRACT"
+  },
+  "B03987": {
+    "message": "雷属性伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_THUNDER_EXTRACT"
+  },
+  "B03988": {
+    "message": "风属性伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_AIR_EXTRACT"
+  },
+  "B03989": {
+    "message": "土属性伤害吸收",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_EARTH_EXTRACT"
+  },
+  "B03990": {
+    "message": "物理伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_PHYSICAL_REACT"
+  },
+  "B03991": {
+    "message": "水属性伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_WATER_REACT"
+  },
+  "B03992": {
+    "message": "火属性伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_FIRE_REACT"
+  },
+  "B03993": {
+    "message": "雷属性伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_THUNDER_REACT"
+  },
+  "B03994": {
+    "message": "风属性伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_AIR_REACT"
+  },
+  "B03995": {
+    "message": "土属性伤害反弹",
+    "description": "Table: Monster | Field: [列名]CA_ATTACK_EARTH_REACT"
+  },
+  "B03996": {
+    "message": "爆击率追加",
+    "description": "Table: Monster | Field: [列名]CA_ADDITIONAL_CRITICAL"
+  },
+  "B03997": {
+    "message": "格挡率",
+    "description": "Table: Monster | Field: [列名]CA_FEND_OFF"
+  },
+  "B03998": {
+    "message": "命中率追加",
+    "description": "Table: Monster | Field: [列名]CA_ADDITIONAL_HITTING"
+  },
+  "B03999": {
+    "message": "反击率追加",
+    "description": "Table: Monster | Field: [列名]CA_COUNTERPUNCH_RATE"
+  },
+  "B04000": {
+    "message": "金钱代替伤害",
+    "description": "Table: Monster | Field: [列名]CA_PAY_FOR_SPARE"
+  },
+  "B04001": {
+    "message": "经验",
+    "description": "Table: Monster | Field: [列名]CA_EXPERIENCE"
+  },
+  "B04002": {
+    "message": "等级",
+    "description": "Table: Monster | Field: [列名]CA_LEVEL"
+  },
+  "B04003": {
+    "message": "一般攻击目标",
+    "description": "Table: Monster | Field: [列名]PHYSICAL_ATK_TARGETT"
+  },
+  "B04004": {
+    "message": "一般攻击方式",
+    "description": "Table: Monster | Field: [列名]PHYSICAL_ATK_RANGE"
+  },
+  "B04005": {
+    "message": "技能1ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_1"
+  },
+  "B04006": {
+    "message": "技能2ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_2"
+  },
+  "B04007": {
+    "message": "技能3ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_3"
+  },
+  "B04008": {
+    "message": "技能4ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_4"
+  },
+  "B04009": {
+    "message": "技能5ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_5"
+  },
+  "B04010": {
+    "message": "技能6ID",
+    "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_6"
+  },
+  "B04011": {
+    "message": "可偷窃物品ID",
+    "description": "Table: Monster | Field: [列名]CA_LOSABLE_PROPERTY"
+  },
+  "B04012": {
+    "message": "可偷窃物品数量",
+    "description": "Table: Monster | Field: [列名]CA_THE_LOSABLE_NUMBER"
+  },
+  "B04013": {
+    "message": "可偷窃金钱数量",
+    "description": "Table: Monster | Field: [列名]CA_LOSABLE_MONEY"
+  },
+  "B04014": {
+    "message": "掉落物品1ID",
+    "description": "Table: Monster | Field: [列名]MDT_1_ID"
+  },
+  "B04015": {
+    "message": "掉落物品1机率",
+    "description": "Table: Monster | Field: [列名]MDT_1_RATE"
+  },
+  "B04016": {
+    "message": "掉落物品2ID",
+    "description": "Table: Monster | Field: [列名]MDT_2_ID"
+  },
+  "B04017": {
+    "message": "掉落物品2机率",
+    "description": "Table: Monster | Field: [列名]MDT_2_RATE"
+  },
+  "B04018": {
+    "message": "掉落物品3ID",
+    "description": "Table: Monster | Field: [列名]MDT_3_ID"
+  },
+  "B04019": {
+    "message": "掉落物品3机率",
+    "description": "Table: Monster | Field: [列名]MDT_3_RATE"
+  },
+  "B04020": {
+    "message": "掉落物品4ID",
+    "description": "Table: Monster | Field: [列名]MDT_4_ID"
+  },
+  "B04021": {
+    "message": "掉落物品4机率",
+    "description": "Table: Monster | Field: [列名]MDT_4_RATE"
+  },
+  "B04022": {
+    "message": "掉落金钱最大值",
+    "description": "Table: Monster | Field: [列名]MA_MAX_DROP_MONEY"
+  },
+  "B04023": {
+    "message": "掉落金钱最小值",
+    "description": "Table: Monster | Field: [列名]MA_MIN_DROP_MONEY"
+  },
+  "B04024": {
+    "message": "我方气增加数值",
+    "description": "Table: Monster | Field: [列名]MA_ATK_ADDED_RAGE"
+  },
+  "B04025": {
+    "message": "气目前值",
+    "description": "Table: Monster | Field: [列名]CA_RAGE"
+  },
+  "B04026": {
+    "message": "受伤音效1",
+    "description": "Table: Monster | Field: [列名]SOUND_WOUNDED1"
+  },
+  "B04027": {
+    "message": "受伤音效2",
+    "description": "Table: Monster | Field: [列名]SOUND_WOUNDED2"
+  },
+  "B04028": {
+    "message": "受伤音效3",
+    "description": "Table: Monster | Field: [列名]SOUND_WOUNDED3"
+  },
+  "B04029": {
+    "message": "受伤音效4",
+    "description": "Table: Monster | Field: [列名]SOUND_WOUNDED4"
+  },
+  "B04030": {
+    "message": "受伤音效5",
+    "description": "Table: Monster | Field: [列名]SOUND_WOUNDED5"
+  },
+  "B04031": {
+    "message": "死亡特效",
+    "description": "Table: Monster | Field: [列名]EFF_FINAL_HIT"
+  },
+  "B04032": {
+    "message": "攻击动作类型",
+    "description": "Table: Monster | Field: [列名]ACTTYPE"
+  },
+  "B04033": {
+    "message": "存盘统计",
+    "description": "Table: Monster | Field: [列名]COUNT"
+  },
+  "B04034": {
+    "message": "定免疫",
+    "description": "Table: Monster | Field: [列名]EASB_BONDAGE_IMMUNITY"
+  },
+  "B04035": {
+    "message": "封免疫",
+    "description": "Table: Monster | Field: [列名]EASB_SEAL_IMMUNITY"
+  },
+  "B04036": {
+    "message": "禁免疫",
+    "description": "Table: Monster | Field: [列名]EASB_FORBIDEN_IMMUNITY"
+  },
+  "B04037": {
+    "message": "眠免疫",
+    "description": "Table: Monster | Field: [列名]EASB_SLEEP_IMMUNITY"
+  },
+  "B04038": {
+    "message": "狂免疫",
+    "description": "Table: Monster | Field: [列名]EASB_MAD_IMMUNITY"
+  },
+  "B04039": {
+    "message": "乱免疫",
+    "description": "Table: Monster | Field: [列名]EASB_DISORDER_IMMUNITY"
+  },
+  "B04040": {
+    "message": "水毒免疫",
+    "description": "Table: Monster | Field: [列名]EASA_WATER_IMMUNITY"
+  },
+  "B04041": {
+    "message": "火毒免疫",
+    "description": "Table: Monster | Field: [列名]EASA_FIRE_IMMUNITY"
+  },
+  "B04042": {
+    "message": "雷毒免疫",
+    "description": "Table: Monster | Field: [列名]EASA_THUNDER_IMMUNITY"
+  },
+  "B04043": {
+    "message": "风毒免疫",
+    "description": "Table: Monster | Field: [列名]EASA_AIR_IMMUNITY"
+  },
+  "B04044": {
+    "message": "土毒免疫",
+    "description": "Table: Monster | Field: [列名]EASA_EARTH_IMMUNITY"
+  },
+  "B04045": {
+    "message": "吸血免疫",
+    "description": "Table: Monster | Field: [列名]ESI_SIPHON"
+  },
+  "B04046": {
+    "message": "必死免疫",
+    "description": "Table: Monster | Field: [列名]ESI_MORTAL"
+  },
+  "B04047": {
+    "message": "翼手",
+    "description": "Table: Monster | Field: MA_NAME@2500"
+  },
+  "B04048": {
+    "message": "翼手\n2级 妖\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2500 | Newlines: preserve 2 line break(s)"
+  },
+  "B04049": {
+    "message": "朱蛤",
+    "description": "Table: Monster | Field: MA_NAME@2501"
+  },
+  "B04050": {
+    "message": "朱蛤\n1级 妖\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2501 | Newlines: preserve 2 line break(s)"
+  },
+  "B04051": {
+    "message": "吸血蚊子",
+    "description": "Table: Monster | Field: MA_NAME@2502"
+  },
+  "B04052": {
+    "message": "吸血蚊子\n5级 妖\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2502 | Newlines: preserve 2 line break(s)"
+  },
+  "B04053": {
+    "message": "雾灵",
+    "description": "Table: Monster | Field: MA_NAME@2503"
+  },
+  "B04054": {
+    "message": "雾灵\n7级 妖\n水属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2503 | Newlines: preserve 2 line break(s)"
+  },
+  "B04055": {
+    "message": "松塔",
+    "description": "Table: Monster | Field: MA_NAME@2504"
+  },
+  "B04056": {
+    "message": "松塔\n4级 妖\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2504 | Newlines: preserve 2 line break(s)"
+  },
+  "B04057": {
+    "message": "野猴",
+    "description": "Table: Monster | Field: MA_NAME@2505"
+  },
+  "B04058": {
+    "message": "野猴\n5级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2505 | Newlines: preserve 2 line break(s)"
+  },
+  "B04059": {
+    "message": "山猪",
+    "description": "Table: Monster | Field: MA_NAME@2506"
+  },
+  "B04060": {
+    "message": "山猪\n6级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2506 | Newlines: preserve 2 line break(s)"
+  },
+  "B04061": {
+    "message": "狼",
+    "description": "Table: Monster | Field: MA_NAME@2507"
+  },
+  "B04062": {
+    "message": "狼\n6级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2507 | Newlines: preserve 2 line break(s)"
+  },
+  "B04063": {
+    "message": "棕熊",
+    "description": "Table: Monster | Field: MA_NAME@2508"
+  },
+  "B04064": {
+    "message": "棕熊\n37级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2508 | Newlines: preserve 2 line break(s)"
+  },
+  "B04065": {
+    "message": "鳄鱼",
+    "description": "Table: Monster | Field: MA_NAME@2509"
+  },
+  "B04066": {
+    "message": "鳄鱼\n8级 兽\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2509 | Newlines: preserve 2 line break(s)"
+  },
+  "B04067": {
+    "message": "赝月",
+    "description": "Table: Monster | Field: MA_NAME@2510"
+  },
+  "B04068": {
+    "message": "赝月\n9级 灵\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2510 | Newlines: preserve 2 line break(s)"
+  },
+  "B04069": {
+    "message": "节节高",
+    "description": "Table: Monster | Field: MA_NAME@2511"
+  },
+  "B04070": {
+    "message": "节节高\n10级 妖\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2511 | Newlines: preserve 2 line break(s)"
+  },
+  "B04071": {
+    "message": "醉月",
+    "description": "Table: Monster | Field: MA_NAME@2512"
+  },
+  "B04072": {
+    "message": "醉月\n10级 妖\n土属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2512 | Newlines: preserve 2 line break(s)"
+  },
+  "B04073": {
+    "message": "豺",
+    "description": "Table: Monster | Field: MA_NAME@2513"
+  },
+  "B04074": {
+    "message": "豺\n12级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2513 | Newlines: preserve 2 line break(s)"
+  },
+  "B04075": {
+    "message": "花斑虎",
+    "description": "Table: Monster | Field: MA_NAME@2514"
+  },
+  "B04076": {
+    "message": "花斑虎\n15级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2514 | Newlines: preserve 2 line break(s)"
+  },
+  "B04077": {
+    "message": "赤链蛇",
+    "description": "Table: Monster | Field: MA_NAME@2515"
+  },
+  "B04078": {
+    "message": "赤链蛇\n14级 兽\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2515 | Newlines: preserve 2 line break(s)"
+  },
+  "B04079": {
+    "message": "毒蜘蛛",
+    "description": "Table: Monster | Field: MA_NAME@2516"
+  },
+  "B04080": {
+    "message": "毒蜘蛛\n14级 兽\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2516 | Newlines: preserve 2 line break(s)"
+  },
+  "B04081": {
+    "message": "钩镰蝎",
+    "description": "Table: Monster | Field: MA_NAME@2517"
+  },
+  "B04082": {
+    "message": "钩镰蝎\n15级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2517 | Newlines: preserve 2 line break(s)"
+  },
+  "B04083": {
+    "message": "红纸马",
+    "description": "Table: Monster | Field: MA_NAME@2518"
+  },
+  "B04084": {
+    "message": "红纸马\n16级 鬼\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2518 | Newlines: preserve 2 line break(s)"
+  },
+  "B04085": {
+    "message": "黑纸马",
+    "description": "Table: Monster | Field: MA_NAME@2519"
+  },
+  "B04086": {
+    "message": "黑纸马\n17级 鬼\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2519 | Newlines: preserve 2 line break(s)"
+  },
+  "B04087": {
+    "message": "尸童",
+    "description": "Table: Monster | Field: MA_NAME@2520"
+  },
+  "B04088": {
+    "message": "尸童\n18级 鬼\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2520 | Newlines: preserve 2 line break(s)"
+  },
+  "B04089": {
+    "message": "腐尸道人",
+    "description": "Table: Monster | Field: MA_NAME@2521"
+  },
+  "B04090": {
+    "message": "腐尸道人\n20级 鬼\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2521 | Newlines: preserve 2 line break(s)"
+  },
+  "B04091": {
+    "message": "执锤僧甲",
+    "description": "Table: Monster | Field: MA_NAME@2522"
+  },
+  "B04092": {
+    "message": "执锤僧甲\n21级 人\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2522 | Newlines: preserve 2 line break(s)"
+  },
+  "B04093": {
+    "message": "执杖僧甲",
+    "description": "Table: Monster | Field: MA_NAME@2523"
+  },
+  "B04094": {
+    "message": "执杖僧甲\n23级 人\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2523 | Newlines: preserve 2 line break(s)"
+  },
+  "B04095": {
+    "message": "腹眼仙将",
+    "description": "Table: Monster | Field: MA_NAME@2524"
+  },
+  "B04096": {
+    "message": "腹眼仙将\n28级 仙\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2524 | Newlines: preserve 2 line break(s)"
+  },
+  "B04097": {
+    "message": "三头幻人",
+    "description": "Table: Monster | Field: MA_NAME@2525"
+  },
+  "B04098": {
+    "message": "三头幻人\n25级 仙\n土属性 土免疫",
+    "description": "Table: Monster | Field: MA_DESC@2525 | Newlines: preserve 2 line break(s)"
+  },
+  "B04099": {
+    "message": "独目居士",
+    "description": "Table: Monster | Field: MA_NAME@2526"
+  },
+  "B04100": {
+    "message": "独目居士\n26级 仙\n雷属性 雷免疫",
+    "description": "Table: Monster | Field: MA_DESC@2526 | Newlines: preserve 2 line break(s)"
+  },
+  "B04101": {
+    "message": "如意婆婆",
+    "description": "Table: Monster | Field: MA_NAME@2527"
+  },
+  "B04102": {
+    "message": "如意婆婆\n26级 仙\n水属性 水免疫",
+    "description": "Table: Monster | Field: MA_DESC@2527 | Newlines: preserve 2 line break(s)"
+  },
+  "B04103": {
+    "message": "金光元宝",
+    "description": "Table: Monster | Field: MA_NAME@2528"
+  },
+  "B04104": {
+    "message": "金光元宝\n29级 仙\n雷属性 雷吸收",
+    "description": "Table: Monster | Field: MA_DESC@2528 | Newlines: preserve 2 line break(s)"
+  },
+  "B04105": {
+    "message": "和合如意",
+    "description": "Table: Monster | Field: MA_NAME@2529"
+  },
+  "B04106": {
+    "message": "和合如意\n30级 仙\n风属性 风免疫",
+    "description": "Table: Monster | Field: MA_DESC@2529 | Newlines: preserve 2 line break(s)"
+  },
+  "B04107": {
+    "message": "千杯不醉",
+    "description": "Table: Monster | Field: MA_NAME@2530"
+  },
+  "B04108": {
+    "message": "千杯不醉\n27级 仙\n水属性 水吸收",
+    "description": "Table: Monster | Field: MA_DESC@2530 | Newlines: preserve 2 line break(s)"
+  },
+  "B04109": {
+    "message": "兽面爵",
+    "description": "Table: Monster | Field: MA_NAME@2531"
+  },
+  "B04110": {
+    "message": "兽面爵\n28级 仙\n水属性 水免疫",
+    "description": "Table: Monster | Field: MA_DESC@2531 | Newlines: preserve 2 line break(s)"
+  },
+  "B04111": {
+    "message": "流萤",
+    "description": "Table: Monster | Field: MA_NAME@2535"
+  },
+  "B04112": {
+    "message": "流萤\n32级 仙\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2535 | Newlines: preserve 2 line break(s)"
+  },
+  "B04113": {
+    "message": "棘刺",
+    "description": "Table: Monster | Field: MA_NAME@2537"
+  },
+  "B04114": {
+    "message": "棘刺\n28级 妖\n土属性 物理反弹",
+    "description": "Table: Monster | Field: MA_DESC@2537 | Newlines: preserve 2 line break(s)"
+  },
+  "B04115": {
+    "message": "啮沙怪",
+    "description": "Table: Monster | Field: MA_NAME@2538"
+  },
+  "B04116": {
+    "message": "啮沙怪\n32级 妖\n土属性 物理反弹",
+    "description": "Table: Monster | Field: MA_DESC@2538 | Newlines: preserve 2 line break(s)"
+  },
+  "B04117": {
+    "message": "卷土",
+    "description": "Table: Monster | Field: MA_NAME@2539"
+  },
+  "B04118": {
+    "message": "卷土\n32级 妖\n风属性 风反弹",
+    "description": "Table: Monster | Field: MA_DESC@2539 | Newlines: preserve 2 line break(s)"
+  },
+  "B04119": {
+    "message": "符灵",
+    "description": "Table: Monster | Field: MA_NAME@2540"
+  },
+  "B04120": {
+    "message": "符灵\n33级 灵\n风属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2540 | Newlines: preserve 2 line break(s)"
+  },
+  "B04121": {
+    "message": "魁召",
+    "description": "Table: Monster | Field: MA_NAME@2541"
+  },
+  "B04122": {
+    "message": "魁召\n34级 灵\n水属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2541 | Newlines: preserve 2 line break(s)"
+  },
+  "B04123": {
+    "message": "沉霜",
+    "description": "Table: Monster | Field: MA_NAME@2542"
+  },
+  "B04124": {
+    "message": "沉霜\n36级 仙\n水属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2542 | Newlines: preserve 2 line break(s)"
+  },
+  "B04125": {
+    "message": "丝萝",
+    "description": "Table: Monster | Field: MA_NAME@2543"
+  },
+  "B04126": {
+    "message": "丝萝\n13级 妖\n土属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2543 | Newlines: preserve 2 line break(s)"
+  },
+  "B04127": {
+    "message": "竹叶青",
+    "description": "Table: Monster | Field: MA_NAME@2544"
+  },
+  "B04128": {
+    "message": "竹叶青\n14级 兽\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2544 | Newlines: preserve 2 line break(s)"
+  },
+  "B04129": {
+    "message": "仙人骑",
+    "description": "Table: Monster | Field: MA_NAME@2545"
+  },
+  "B04130": {
+    "message": "仙人骑\n26级 仙\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2545 | Newlines: preserve 2 line break(s)"
+  },
+  "B04131": {
+    "message": "白狐",
+    "description": "Table: Monster | Field: MA_NAME@2546"
+  },
+  "B04132": {
+    "message": "白狐\n26级 仙\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2546 | Newlines: preserve 2 line break(s)"
+  },
+  "B04133": {
+    "message": "狞狰",
+    "description": "Table: Monster | Field: MA_NAME@2547"
+  },
+  "B04134": {
+    "message": "狞狰\n39级 妖\n火属性 火免疫\n仙术反弹",
+    "description": "Table: Monster | Field: MA_DESC@2547 | Newlines: preserve 3 line break(s)"
+  },
+  "B04135": {
+    "message": "火球怪",
+    "description": "Table: Monster | Field: MA_NAME@2548"
+  },
+  "B04136": {
+    "message": "火球怪\n38级 妖\n火属性 火反弹\n物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2548 | Newlines: preserve 3 line break(s)"
+  },
+  "B04137": {
+    "message": "炎羽",
+    "description": "Table: Monster | Field: MA_NAME@2549"
+  },
+  "B04138": {
+    "message": "炎羽\n37级 妖\n火属性 火反弹",
+    "description": "Table: Monster | Field: MA_DESC@2549 | Newlines: preserve 2 line break(s)"
+  },
+  "B04139": {
+    "message": "烬枝",
+    "description": "Table: Monster | Field: MA_NAME@2550"
+  },
+  "B04140": {
+    "message": "烬枝\n38级 妖\n火属性 火反弹",
+    "description": "Table: Monster | Field: MA_DESC@2550 | Newlines: preserve 2 line break(s)"
+  },
+  "B04141": {
+    "message": "炽岩",
+    "description": "Table: Monster | Field: MA_NAME@2551"
+  },
+  "B04142": {
+    "message": "炽岩\n42级 妖\n火属性 火吸收",
+    "description": "Table: Monster | Field: MA_DESC@2551 | Newlines: preserve 2 line break(s)"
+  },
+  "B04143": {
+    "message": "火魁",
+    "description": "Table: Monster | Field: MA_NAME@2552"
+  },
+  "B04144": {
+    "message": "火魁\n41级 妖\n雷属性 火免疫",
+    "description": "Table: Monster | Field: MA_DESC@2552 | Newlines: preserve 2 line break(s)"
+  },
+  "B04145": {
+    "message": "大狂",
+    "description": "Table: Monster | Field: MA_NAME@2555"
+  },
+  "B04146": {
+    "message": "大狂\n40级 妖\n风属性 风吸收",
+    "description": "Table: Monster | Field: MA_DESC@2555 | Newlines: preserve 2 line break(s)"
+  },
+  "B04147": {
+    "message": "吞月猫妖",
+    "description": "Table: Monster | Field: MA_NAME@2556"
+  },
+  "B04148": {
+    "message": "吞月猫妖\n41级 妖\n雷属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2556 | Newlines: preserve 2 line break(s)"
+  },
+  "B04149": {
+    "message": "风行者",
+    "description": "Table: Monster | Field: MA_NAME@2557"
+  },
+  "B04150": {
+    "message": "风行者\n44级 妖\n风属性 物理免疫\n风反弹",
+    "description": "Table: Monster | Field: MA_DESC@2557 | Newlines: preserve 3 line break(s)"
+  },
+  "B04151": {
+    "message": "食魂",
+    "description": "Table: Monster | Field: MA_NAME@2558"
+  },
+  "B04152": {
+    "message": "食魂\n43级 妖\n雷、土属性 物理免疫\n仙术反弹",
+    "description": "Table: Monster | Field: MA_DESC@2558 | Newlines: preserve 3 line break(s)"
+  },
+  "B04153": {
+    "message": "唤雨",
+    "description": "Table: Monster | Field: MA_NAME@2559"
+  },
+  "B04154": {
+    "message": "唤雨\n46级 妖\n水、雷属性 水吸收\n雷反弹",
+    "description": "Table: Monster | Field: MA_DESC@2559 | Newlines: preserve 3 line break(s)"
+  },
+  "B04155": {
+    "message": "招魂幡",
+    "description": "Table: Monster | Field: MA_NAME@2560"
+  },
+  "B04156": {
+    "message": "招魂幡\n46级 鬼\n水属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2560 | Newlines: preserve 2 line break(s)"
+  },
+  "B04157": {
+    "message": "大头鬼",
+    "description": "Table: Monster | Field: MA_NAME@2561"
+  },
+  "B04158": {
+    "message": "大头鬼\n51级 鬼\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2561 | Newlines: preserve 2 line break(s)"
+  },
+  "B04159": {
+    "message": "饿死鬼",
+    "description": "Table: Monster | Field: MA_NAME@2562"
+  },
+  "B04160": {
+    "message": "饿死鬼\n46级 鬼\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2562 | Newlines: preserve 2 line break(s)"
+  },
+  "B04161": {
+    "message": "鬼卒",
+    "description": "Table: Monster | Field: MA_NAME@2563"
+  },
+  "B04162": {
+    "message": "鬼卒\n47级 鬼\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2563 | Newlines: preserve 2 line break(s)"
+  },
+  "B04163": {
+    "message": "天禄",
+    "description": "Table: Monster | Field: MA_NAME@2564"
+  },
+  "B04164": {
+    "message": "天禄\n50级 仙\n雷属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2564 | Newlines: preserve 2 line break(s)"
+  },
+  "B04165": {
+    "message": "苍角",
+    "description": "Table: Monster | Field: MA_NAME@2565"
+  },
+  "B04166": {
+    "message": "苍角\n51级 仙\n雷属性 雷免疫",
+    "description": "Table: Monster | Field: MA_DESC@2565 | Newlines: preserve 2 line break(s)"
+  },
+  "B04167": {
+    "message": "月羽",
+    "description": "Table: Monster | Field: MA_NAME@2566"
+  },
+  "B04168": {
+    "message": "月羽\n51级 仙\n风属性 风免疫",
+    "description": "Table: Monster | Field: MA_DESC@2566 | Newlines: preserve 2 line break(s)"
+  },
+  "B04169": {
+    "message": "昭命",
+    "description": "Table: Monster | Field: MA_NAME@2567"
+  },
+  "B04170": {
+    "message": "昭命\n52级 仙\n火属性 火免疫",
+    "description": "Table: Monster | Field: MA_DESC@2567 | Newlines: preserve 2 line break(s)"
+  },
+  "B04171": {
+    "message": "玄武幻灵",
+    "description": "Table: Monster | Field: MA_NAME@2568"
+  },
+  "B04172": {
+    "message": "玄武幻灵\n52级 仙\n土属性 土吸收",
+    "description": "Table: Monster | Field: MA_DESC@2568 | Newlines: preserve 2 line break(s)"
+  },
+  "B04173": {
+    "message": "琼华派男入门弟子甲",
+    "description": "Table: Monster | Field: MA_NAME@2569"
+  },
+  "B04174": {
+    "message": "琼华派男入门弟子甲\n53级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2569 | Newlines: preserve 2 line break(s)"
+  },
+  "B04175": {
+    "message": "琼华派男入门弟子乙",
+    "description": "Table: Monster | Field: MA_NAME@2570"
+  },
+  "B04176": {
+    "message": "琼华派男入门弟子乙\n53级 人\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2570 | Newlines: preserve 2 line break(s)"
+  },
+  "B04177": {
+    "message": "琼华派女入门弟子",
+    "description": "Table: Monster | Field: MA_NAME@2571"
+  },
+  "B04178": {
+    "message": "琼华派女入门弟子\n54级 人\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2571 | Newlines: preserve 2 line break(s)"
+  },
+  "B04179": {
+    "message": "琼华派男修行弟子甲",
+    "description": "Table: Monster | Field: MA_NAME@2572"
+  },
+  "B04180": {
+    "message": "琼华派男修行弟子甲\n55级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2572 | Newlines: preserve 2 line break(s)"
+  },
+  "B04181": {
+    "message": "琼华派男修行弟子乙",
+    "description": "Table: Monster | Field: MA_NAME@2573"
+  },
+  "B04182": {
+    "message": "琼华派男修行弟子乙\n55级\n人\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2573 | Newlines: preserve 3 line break(s)"
+  },
+  "B04183": {
+    "message": "琼华派女修行弟子",
+    "description": "Table: Monster | Field: MA_NAME@2574"
+  },
+  "B04184": {
+    "message": "琼华派女修行弟子\n56级 人\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2574 | Newlines: preserve 2 line break(s)"
+  },
+  "B04185": {
+    "message": "陆吾",
+    "description": "Table: Monster | Field: MA_NAME@2575"
+  },
+  "B04186": {
+    "message": "陆吾\n60级 灵\n风属性 风吸收",
+    "description": "Table: Monster | Field: MA_DESC@2575 | Newlines: preserve 2 line break(s)"
+  },
+  "B04187": {
+    "message": "开明兽",
+    "description": "Table: Monster | Field: MA_NAME@2576"
+  },
+  "B04188": {
+    "message": "开明兽\n60级 灵\n无属性 仙术吸收",
+    "description": "Table: Monster | Field: MA_DESC@2576 | Newlines: preserve 2 line break(s)"
+  },
+  "B04189": {
+    "message": "离朱",
+    "description": "Table: Monster | Field: MA_NAME@2577"
+  },
+  "B04190": {
+    "message": "离朱\n60级 灵\n雷属性 雷吸收",
+    "description": "Table: Monster | Field: MA_DESC@2577 | Newlines: preserve 2 line break(s)"
+  },
+  "B04191": {
+    "message": "英招",
+    "description": "Table: Monster | Field: MA_NAME@2578"
+  },
+  "B04192": {
+    "message": "英招\n60级 灵\n水属性 水吸收",
+    "description": "Table: Monster | Field: MA_DESC@2578 | Newlines: preserve 2 line break(s)"
+  },
+  "B04193": {
+    "message": "魁召",
+    "description": "Table: Monster | Field: MA_NAME@2579"
+  },
+  "B04194": {
+    "message": "魁召\n？级 灵\n水属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2579 | Newlines: preserve 2 line break(s)"
+  },
+  "B04195": {
+    "message": "符灵",
+    "description": "Table: Monster | Field: MA_NAME@2580"
+  },
+  "B04196": {
+    "message": "符灵\n3级 灵\n风属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2580 | Newlines: preserve 2 line break(s)"
+  },
+  "B04197": {
+    "message": "钟魁巨汉",
+    "description": "Table: Monster | Field: MA_NAME@2581"
+  },
+  "B04198": {
+    "message": "钟魁巨汉\n5级 人\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2581 | Newlines: preserve 2 line break(s)"
+  },
+  "B04199": {
+    "message": "风邪兽",
+    "description": "Table: Monster | Field: MA_NAME@2582"
+  },
+  "B04200": {
+    "message": "风邪兽\n8级 妖\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2582 | Newlines: preserve 2 line break(s)"
+  },
+  "B04201": {
+    "message": "刘安怨魂",
+    "description": "Table: Monster | Field: MA_NAME@2583"
+  },
+  "B04202": {
+    "message": "刘安怨魂\n20级 鬼\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2583 | Newlines: preserve 2 line break(s)"
+  },
+  "B04203": {
+    "message": "怨魂合体",
+    "description": "Table: Monster | Field: MA_NAME@2584"
+  },
+  "B04204": {
+    "message": "怨魂合体\n20级 鬼\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2584 | Newlines: preserve 2 line break(s)"
+  },
+  "B04205": {
+    "message": "酒仙翁",
+    "description": "Table: Monster | Field: MA_NAME@2585"
+  },
+  "B04206": {
+    "message": "酒仙翁\n27级 仙\n水属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2585 | Newlines: preserve 2 line break(s)"
+  },
+  "B04207": {
+    "message": "财神",
+    "description": "Table: Monster | Field: MA_NAME@2587"
+  },
+  "B04208": {
+    "message": "财神\n29级 仙\n土属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2587 | Newlines: preserve 2 line break(s)"
+  },
+  "B04209": {
+    "message": "狐三太爷",
+    "description": "Table: Monster | Field: MA_NAME@2589"
+  },
+  "B04210": {
+    "message": "狐三太爷\n39级 仙\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2589 | Newlines: preserve 2 line break(s)"
+  },
+  "B04211": {
+    "message": "熔岩兽王",
+    "description": "Table: Monster | Field: MA_NAME@2590"
+  },
+  "B04212": {
+    "message": "熔岩兽王\n42级 妖\n火属性 火反弹",
+    "description": "Table: Monster | Field: MA_DESC@2590 | Newlines: preserve 2 line break(s)"
+  },
+  "B04213": {
+    "message": "朱羽鵰后",
+    "description": "Table: Monster | Field: MA_NAME@2591"
+  },
+  "B04214": {
+    "message": "朱羽鵰后\n45级 妖\n风属性 风吸收",
+    "description": "Table: Monster | Field: MA_DESC@2591 | Newlines: preserve 2 line break(s)"
+  },
+  "B04215": {
+    "message": "衔烛之龙",
+    "description": "Table: Monster | Field: MA_NAME@2592"
+  },
+  "B04216": {
+    "message": "衔烛之龙\n？级 神\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2592 | Newlines: preserve 2 line break(s)"
+  },
+  "B04217": {
+    "message": "句芒",
+    "description": "Table: Monster | Field: MA_NAME@2593"
+  },
+  "B04218": {
+    "message": "句芒\n？级 灵\n风属性 风反弹",
+    "description": "Table: Monster | Field: MA_DESC@2593 | Newlines: preserve 2 line break(s)"
+  },
+  "B04219": {
+    "message": "瞳幽",
+    "description": "Table: Monster | Field: MA_NAME@2594"
+  },
+  "B04220": {
+    "message": "瞳幽\n56级 妖\n雷属性 雷反弹",
+    "description": "Table: Monster | Field: MA_DESC@2594 | Newlines: preserve 2 line break(s)"
+  },
+  "B04221": {
+    "message": "瞳寂",
+    "description": "Table: Monster | Field: MA_NAME@2595"
+  },
+  "B04222": {
+    "message": "瞳寂\n56级 妖\n风属性 风反弹",
+    "description": "Table: Monster | Field: MA_DESC@2595 | Newlines: preserve 2 line break(s)"
+  },
+  "B04223": {
+    "message": "归邪",
+    "description": "Table: Monster | Field: MA_NAME@2596"
+  },
+  "B04224": {
+    "message": "归邪\n56级 妖\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2596 | Newlines: preserve 2 line break(s)"
+  },
+  "B04225": {
+    "message": "夙瑶",
+    "description": "Table: Monster | Field: MA_NAME@2597"
+  },
+  "B04226": {
+    "message": "夙瑶\n59级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2597 | Newlines: preserve 2 line break(s)"
+  },
+  "B04227": {
+    "message": "玄霄",
+    "description": "Table: Monster | Field: MA_NAME@2598"
+  },
+  "B04228": {
+    "message": "玄霄\n60级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2598 | Newlines: preserve 2 line break(s)"
+  },
+  "B04229": {
+    "message": "玄霄·变身",
+    "description": "Table: Monster | Field: MA_NAME@2599"
+  },
+  "B04230": {
+    "message": "玄霄\n60级 人\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2599 | Newlines: preserve 2 line break(s)"
+  },
+  "B04231": {
+    "message": "狐三大爷",
+    "description": "Table: Monster | Field: MA_NAME@2600"
+  },
+  "B04232": {
+    "message": "狐三大爷\n39级 仙\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2600 | Newlines: preserve 2 line break(s)"
+  },
+  "B04233": {
+    "message": "狐三太爷",
+    "description": "Table: Monster | Field: MA_NAME@2601"
+  },
+  "B04234": {
+    "message": "狐三太爷\n39级 仙\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2601 | Newlines: preserve 2 line break(s)"
+  },
+  "B04235": {
+    "message": "魁召",
+    "description": "Table: Monster | Field: MA_NAME@2602"
+  },
+  "B04236": {
+    "message": "魁召\n？级 灵\n水属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2602 | Newlines: preserve 2 line break(s)"
+  },
+  "B04237": {
+    "message": "衔烛之龙",
+    "description": "Table: Monster | Field: MA_NAME@2603"
+  },
+  "B04238": {
+    "message": "衔烛之龙\n？级 神\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2603 | Newlines: preserve 2 line break(s)"
+  },
+  "B04239": {
+    "message": "衔烛之龙",
+    "description": "Table: Monster | Field: MA_NAME@2604"
+  },
+  "B04240": {
+    "message": "衔烛之龙\n？级 神\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2604 | Newlines: preserve 2 line break(s)"
+  },
+  "B04241": {
+    "message": "衔烛之龙",
+    "description": "Table: Monster | Field: MA_NAME@2605"
+  },
+  "B04242": {
+    "message": "衔烛之龙\n？级 神\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2605 | Newlines: preserve 2 line break(s)"
+  },
+  "B04243": {
+    "message": "衔烛之龙",
+    "description": "Table: Monster | Field: MA_NAME@2606"
+  },
+  "B04244": {
+    "message": "衔烛之龙\n？级 神\n？？",
+    "description": "Table: Monster | Field: MA_DESC@2606 | Newlines: preserve 2 line break(s)"
+  },
+  "B04245": {
+    "message": "冰蛤",
+    "description": "Table: Monster | Field: MA_NAME@2701"
+  },
+  "B04246": {
+    "message": "冰蛤\n20级 妖\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2701 | Newlines: preserve 2 line break(s)"
+  },
+  "B04247": {
+    "message": "花脚草蚊",
+    "description": "Table: Monster | Field: MA_NAME@2702"
+  },
+  "B04248": {
+    "message": "花脚草蚊\n12级 妖\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2702 | Newlines: preserve 2 line break(s)"
+  },
+  "B04249": {
+    "message": "褐翼",
+    "description": "Table: Monster | Field: MA_NAME@2703"
+  },
+  "B04250": {
+    "message": "褐翼\n14级 妖\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2703 | Newlines: preserve 2 line break(s)"
+  },
+  "B04251": {
+    "message": "赤蜘蛛",
+    "description": "Table: Monster | Field: MA_NAME@2704"
+  },
+  "B04252": {
+    "message": "赤蜘蛛\n14级 兽\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2704 | Newlines: preserve 2 line break(s)"
+  },
+  "B04253": {
+    "message": "血灵",
+    "description": "Table: Monster | Field: MA_NAME@2705"
+  },
+  "B04254": {
+    "message": "血灵\n17级 鬼\n雷属性 物理免疫",
+    "description": "Table: Monster | Field: MA_DESC@2705 | Newlines: preserve 2 line break(s)"
+  },
+  "B04255": {
+    "message": "执锤僧乙",
+    "description": "Table: Monster | Field: MA_NAME@2706"
+  },
+  "B04256": {
+    "message": "执锤僧乙\n21级 人\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2706 | Newlines: preserve 2 line break(s)"
+  },
+  "B04257": {
+    "message": "执杖僧乙",
+    "description": "Table: Monster | Field: MA_NAME@2707"
+  },
+  "B04258": {
+    "message": "执杖僧乙\n23级 人\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2707 | Newlines: preserve 2 line break(s)"
+  },
+  "B04259": {
+    "message": "无头行者",
+    "description": "Table: Monster | Field: MA_NAME@2708"
+  },
+  "B04260": {
+    "message": "无头行者\n28级 仙\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2708 | Newlines: preserve 2 line break(s)"
+  },
+  "B04261": {
+    "message": "蟾王",
+    "description": "Table: Monster | Field: MA_NAME@2709"
+  },
+  "B04262": {
+    "message": "蟾王\n26级 仙\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2709 | Newlines: preserve 2 line break(s)"
+  },
+  "B04263": {
+    "message": "万盅不倒",
+    "description": "Table: Monster | Field: MA_NAME@2710"
+  },
+  "B04264": {
+    "message": "万盅不倒\n27级 仙\n水属性 水吸收",
+    "description": "Table: Monster | Field: MA_DESC@2710 | Newlines: preserve 2 line break(s)"
+  },
+  "B04265": {
+    "message": "神仙灯",
+    "description": "Table: Monster | Field: MA_NAME@2711"
+  },
+  "B04266": {
+    "message": "神仙灯\n27级 仙\n火属性 火免疫",
+    "description": "Table: Monster | Field: MA_DESC@2711 | Newlines: preserve 2 line break(s)"
+  },
+  "B04267": {
+    "message": "金蟾",
+    "description": "Table: Monster | Field: MA_NAME@2712"
+  },
+  "B04268": {
+    "message": "金蟾\n35级 妖\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2712 | Newlines: preserve 2 line break(s)"
+  },
+  "B04269": {
+    "message": "荆藤",
+    "description": "Table: Monster | Field: MA_NAME@2713"
+  },
+  "B04270": {
+    "message": "荆藤\n32级 仙\n雷属性 物理反弹",
+    "description": "Table: Monster | Field: MA_DESC@2713 | Newlines: preserve 2 line break(s)"
+  },
+  "B04271": {
+    "message": "暗香",
+    "description": "Table: Monster | Field: MA_NAME@2714"
+  },
+  "B04272": {
+    "message": "暗香\n36级 仙\n土属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2714 | Newlines: preserve 2 line break(s)"
+  },
+  "B04273": {
+    "message": "花斑蛇",
+    "description": "Table: Monster | Field: MA_NAME@2716"
+  },
+  "B04274": {
+    "message": "花斑蛇\n34级 兽\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2716 | Newlines: preserve 2 line break(s)"
+  },
+  "B04275": {
+    "message": "火云狐",
+    "description": "Table: Monster | Field: MA_NAME@2717"
+  },
+  "B04276": {
+    "message": "火云狐\n38级 妖\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2717 | Newlines: preserve 2 line break(s)"
+  },
+  "B04277": {
+    "message": "啮岩怪",
+    "description": "Table: Monster | Field: MA_NAME@2718"
+  },
+  "B04278": {
+    "message": "啮岩怪\n38级 妖\n土属性 物理反弹",
+    "description": "Table: Monster | Field: MA_DESC@2718 | Newlines: preserve 2 line break(s)"
+  },
+  "B04279": {
+    "message": "飞鹰",
+    "description": "Table: Monster | Field: MA_NAME@2719"
+  },
+  "B04280": {
+    "message": "飞鹰\n38级 妖\n风属性",
+    "description": "Table: Monster | Field: MA_DESC@2719 | Newlines: preserve 2 line break(s)"
+  },
+  "B04281": {
+    "message": "摄魄",
+    "description": "Table: Monster | Field: MA_NAME@2720"
+  },
+  "B04282": {
+    "message": "摄魄\n44级 妖\n火、土属性 物理免疫　仙术反弹",
+    "description": "Table: Monster | Field: MA_DESC@2720 | Newlines: preserve 2 line break(s)"
+  },
+  "B04283": {
+    "message": "花纹蜘蛛",
+    "description": "Table: Monster | Field: MA_NAME@2721"
+  },
+  "B04284": {
+    "message": "花纹蜘蛛\n41级 妖\n火属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2721 | Newlines: preserve 2 line break(s)"
+  },
+  "B04285": {
+    "message": "噬魂灯",
+    "description": "Table: Monster | Field: MA_NAME@2722"
+  },
+  "B04286": {
+    "message": "噬魂灯\n46级 妖\n火属性 仙术免疫",
+    "description": "Table: Monster | Field: MA_DESC@2722 | Newlines: preserve 2 line break(s)"
+  },
+  "B04287": {
+    "message": "黑蝎王",
+    "description": "Table: Monster | Field: MA_NAME@2723"
+  },
+  "B04288": {
+    "message": "黑蝎王\n32级 兽\n土属性",
+    "description": "Table: Monster | Field: MA_DESC@2723 | Newlines: preserve 2 line break(s)"
+  },
+  "B04289": {
+    "message": "元越",
+    "description": "Table: Monster | Field: MA_NAME@2724"
+  },
+  "B04290": {
+    "message": "元越\n55级 人\n雷属性",
+    "description": "Table: Monster | Field: MA_DESC@2724 | Newlines: preserve 2 line break(s)"
+  },
+  "B04291": {
+    "message": "明召",
+    "description": "Table: Monster | Field: MA_NAME@2725"
+  },
+  "B04292": {
+    "message": "明召\n53级 人\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2725 | Newlines: preserve 2 line break(s)"
+  },
+  "B04293": {
+    "message": "虚凉",
+    "description": "Table: Monster | Field: MA_NAME@2726"
+  },
+  "B04294": {
+    "message": "虚凉\n55级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2726 | Newlines: preserve 2 line break(s)"
+  },
+  "B04295": {
+    "message": "明戍",
+    "description": "Table: Monster | Field: MA_NAME@2727"
+  },
+  "B04296": {
+    "message": "明戍\n53级 人\n火属性",
+    "description": "Table: Monster | Field: MA_DESC@2727 | Newlines: preserve 2 line break(s)"
+  },
+  "B04297": {
+    "message": "明青",
+    "description": "Table: Monster | Field: MA_NAME@2728"
+  },
+  "B04298": {
+    "message": "明青\n53级 人\n水属性",
+    "description": "Table: Monster | Field: MA_DESC@2728 | Newlines: preserve 2 line break(s)"
+  },
+  "B04650": {
+    "message": "英文 ",
+    "description": "Table: CombatTranslation | Field: [列名]English"
+  },
+  "B04651": {
+    "message": "中文 ",
+    "description": "Table: CombatTranslation | Field: [列名]Translation"
+  },
+  "B04652": {
+    "message": "无异常 ",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_NONE"
+  },
+  "B04653": {
+    "message": "定免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_BONDAGE_IMMUNITY"
+  },
+  "B04654": {
+    "message": "鬼族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_GHOST_RACE_ATK"
+  },
+  "B04655": {
+    "message": "异状H",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_H"
+  },
+  "B04656": {
+    "message": "头盔",
+    "description": "Table: CombatTranslation | Field: Translation@EEC_HELMENT"
+  },
+  "B04657": {
+    "message": "AI类型",
+    "description": "Table: CombatTranslation | Field: Translation@AI_TYPE"
+  },
+  "B04658": {
+    "message": "等级",
+    "description": "Table: CombatTranslation | Field: Translation@CA_LEVEL"
+  },
+  "B04659": {
+    "message": "异状D",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_D"
+  },
+  "B04660": {
+    "message": "%s 逃跑成功！！",
+    "description": "Table: CombatTranslation | Field: Translation@%s fleed"
+  },
+  "B04661": {
+    "message": "火系攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_ADDITIONAL"
+  },
+  "B04662": {
+    "message": "老板2型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS2"
+  },
+  "B04663": {
+    "message": "%s 复活！！",
+    "description": "Table: CombatTranslation | Field: Translation@%s is reviving"
+  },
+  "B04664": {
+    "message": "%s 已经死了",
+    "description": "Table: CombatTranslation | Field: Translation@%s become dead"
+  },
+  "B04665": {
+    "message": "老板6型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS6"
+  },
+  "B04666": {
+    "message": "%s 施放仙术 %s 目标   [%s]  ",
+    "description": "Table: CombatTranslation | Field: Translation@%s castMagic %s to %s"
+  },
+  "B04667": {
+    "message": "%s 移除互斥技能 %d",
+    "description": "Table: CombatTranslation | Field: Translation@%s removeMutexSkill %d"
+  },
+  "B04668": {
+    "message": "眠免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_SLEEP_IMMUNITY"
+  },
+  "B04669": {
+    "message": "疯狂的AI",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_MAD"
+  },
+  "B04670": {
+    "message": "被水术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_WATER"
+  },
+  "B04671": {
+    "message": "主角型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_LEADING_ACTOR"
+  },
+  "B04672": {
+    "message": "人物",
+    "description": "Table: CombatTranslation | Field: Translation@PLAYER_TYPE"
+  },
+  "B04673": {
+    "message": "禁",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_FORBIDEN"
+  },
+  "B04674": {
+    "message": "近程",
+    "description": "Table: CombatTranslation | Field: Translation@EPAR_NEAR"
+  },
+  "B04675": {
+    "message": "%s 施放特技  %s  目标   [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s stunt %s to %s"
+  },
+  "B04676": {
+    "message": "钱换命",
+    "description": "Table: CombatTranslation | Field: Translation@CA_PAY_FOR_SPARE"
+  },
+  "B04677": {
+    "message": "老板型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS"
+  },
+  "B04678": {
+    "message": "水毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_WATER"
+  },
+  "B04679": {
+    "message": "物理攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_ADDITIONAL"
+  },
+  "B04680": {
+    "message": "%s 已经活了",
+    "description": "Table: CombatTranslation | Field: Translation@%s become alive"
+  },
+  "B04681": {
+    "message": "序位六",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_SIXTH"
+  },
+  "B04682": {
+    "message": "%s 闪人",
+    "description": "Table: CombatTranslation | Field: Translation@%s flee..."
+  },
+  "B04683": {
+    "message": "武器",
+    "description": "Table: CombatTranslation | Field: Translation@EEC_WEAPON"
+  },
+  "B04684": {
+    "message": "躲避",
+    "description": "Table: CombatTranslation | Field: Translation@EASG_DODGE"
+  },
+  "B04685": {
+    "message": "增加金钱 %d",
+    "description": "Table: CombatTranslation | Field: Translation@Inventory Add Money %d"
+  },
+  "B04686": {
+    "message": "兽族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_BEAST_RACE_ATK"
+  },
+  "B04687": {
+    "message": "好感度-紫英",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_ZIYING_FAVOR"
+  },
+  "B04688": {
+    "message": "风系攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_REACT"
+  },
+  "B04689": {
+    "message": "贱招四式",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL4"
+  },
+  "B04690": {
+    "message": "土系攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_REACT"
+  },
+  "B04691": {
+    "message": "风毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_AIR"
+  },
+  "B04692": {
+    "message": "气增加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_RAGE"
+  },
+  "B04693": {
+    "message": "格挡",
+    "description": "Table: CombatTranslation | Field: Translation@CA_FEND_OFF"
+  },
+  "B04694": {
+    "message": "虚弱",
+    "description": "Table: CombatTranslation | Field: Translation@EASE_WEAK"
+  },
+  "B04695": {
+    "message": "可偷盗物品数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_THE_LOSABLE_NUMBER"
+  },
+  "B04696": {
+    "message": "无异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASG_NONE"
+  },
+  "B04697": {
+    "message": "合击",
+    "description": "Table: CombatTranslation | Field: Translation@EASD_COMBO"
+  },
+  "B04698": {
+    "message": "护腿",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_LEGHARNESS"
+  },
+  "B04699": {
+    "message": "封",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_SEAL"
+  },
+  "B04700": {
+    "message": "乱免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_DISORDER_IMMUNITY"
+  },
+  "B04701": {
+    "message": "饰品1 ",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_ORNAMENT1"
+  },
+  "B04702": {
+    "message": "%s 使用道具 %s，目标  [%s]   ",
+    "description": "Table: CombatTranslation | Field: Translation@%s use property %s to %s"
+  },
+  "B04703": {
+    "message": "%s 攻击  [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s attack %s"
+  },
+  "B04704": {
+    "message": "气",
+    "description": "Table: CombatTranslation | Field: Translation@CA_RAGE"
+  },
+  "B04705": {
+    "message": "好感度-梦璃",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_MENGLI_FAVOR"
+  },
+  "B04706": {
+    "message": "%s 准备行动",
+    "description": "Table: CombatTranslation | Field: Translation@%s is ready to act"
+  },
+  "B04707": {
+    "message": "狂",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_MAD"
+  },
+  "B04708": {
+    "message": "妖族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_DEMON_RACE_ATK"
+  },
+  "B04709": {
+    "message": "可偷盗物品ID",
+    "description": "Table: CombatTranslation | Field: Translation@CA_LOSABLE_PROPERTY"
+  },
+  "B04710": {
+    "message": "纹理",
+    "description": "Table: CombatTranslation | Field: Translation@RA_TEXTURE"
+  },
+  "B04711": {
+    "message": "全体",
+    "description": "Table: CombatTranslation | Field: Translation@EPAT_TEAM"
+  },
+  "B04712": {
+    "message": "乱的AI",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_DISORDER"
+  },
+  "B04713": {
+    "message": "胸甲",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_CORSELET"
+  },
+  "B04714": {
+    "message": "单体",
+    "description": "Table: CombatTranslation | Field: Translation@EPAT_SINGLE"
+  },
+  "B04715": {
+    "message": "灵族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_SPIRIT_RACE_ATK"
+  },
+  "B04716": {
+    "message": "战斗位置 ",
+    "description": "Table: CombatTranslation | Field: Translation@CombatPosition"
+  },
+  "B04717": {
+    "message": "镜",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_REFLECTION"
+  },
+  "B04718": {
+    "message": "逃跑型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_COWARDLY"
+  },
+  "B04719": {
+    "message": "精 回复参数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_HP_REGAIN_PARAM"
+  },
+  "B04720": {
+    "message": "仙术点数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MAGIC_POINT"
+  },
+  "B04721": {
+    "message": "不死",
+    "description": "Table: CombatTranslation | Field: Translation@EASF_ETERNAL"
+  },
+  "B04722": {
+    "message": "远程",
+    "description": "Table: CombatTranslation | Field: Translation@EPAR_FAR"
+  },
+  "B04723": {
+    "message": "%s  <狠狠地>攻击  [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s critical Atk %s"
+  },
+  "B04724": {
+    "message": "%s   身上的技能  %d  已移除",
+    "description": "Table: CombatTranslation | Field: Translation@%s removeSkill %d"
+  },
+  "B04725": {
+    "message": "%s 逃跑失败",
+    "description": "Table: CombatTranslation | Field: Translation@%s flee fail..."
+  },
+  "B04726": {
+    "message": "贱招五式",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL5"
+  },
+  "B04727": {
+    "message": "图标",
+    "description": "Table: CombatTranslation | Field: Translation@RA_ICON"
+  },
+  "B04728": {
+    "message": "调用型",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_USE"
+  },
+  "B04729": {
+    "message": "贱招一式",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL1"
+  },
+  "B04730": {
+    "message": "移动速度",
+    "description": "Table: CombatTranslation | Field: Translation@MoveSpeed"
+  },
+  "B04731": {
+    "message": "名称",
+    "description": "Table: CombatTranslation | Field: Translation@RA_NAME"
+  },
+  "B04732": {
+    "message": "序位三",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_THIRD"
+  },
+  "B04733": {
+    "message": "老板7型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS7"
+  },
+  "B04734": {
+    "message": "神 回复参数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MP_REGAIN_PARAM"
+  },
+  "B04735": {
+    "message": "老板3型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS3"
+  },
+  "B04736": {
+    "message": "雷系攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_REACT"
+  },
+  "B04737": {
+    "message": "%s 免疫 %s, 技能:%d, 施加者 [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s immunity %s, skill:%d, caster: %s"
+  },
+  "B04738": {
+    "message": "新增队员 %s",
+    "description": "Table: CombatTranslation | Field: Translation@add new actor %s"
+  },
+  "B04739": {
+    "message": "无异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_NONE"
+  },
+  "B04740": {
+    "message": "慕容紫英",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_ZIYING"
+  },
+  "B04741": {
+    "message": "雷毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_THUNDER"
+  },
+  "B04742": {
+    "message": "攻击方式",
+    "description": "Table: CombatTranslation | Field: Translation@PHYSICAL_ATK_RANGE"
+  },
+  "B04743": {
+    "message": "物理攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_EXTRACT"
+  },
+  "B04744": {
+    "message": "危险",
+    "description": "Table: CombatTranslation | Field: Translation@EASE_DANGEROUS"
+  },
+  "B04745": {
+    "message": "%s 离开战斗",
+    "description": "Table: CombatTranslation | Field: Translation@%s has leaved stage"
+  },
+  "B04746": {
+    "message": "爆击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_CRITICAL"
+  },
+  "B04747": {
+    "message": "神族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_IMMORTAL_RACE_ATK"
+  },
+  "B04748": {
+    "message": "土",
+    "description": "Table: CombatTranslation | Field: Translation@EFE_EARTH"
+  },
+  "B04749": {
+    "message": "异状I",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_I"
+  },
+  "B04750": {
+    "message": "序位二",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_SECOND"
+  },
+  "B04751": {
+    "message": "防御",
+    "description": "Table: CombatTranslation | Field: Translation@EASH_DEFEND"
+  },
+  "B04752": {
+    "message": "正常",
+    "description": "Table: CombatTranslation | Field: Translation@EASE_NONE"
+  },
+  "B04753": {
+    "message": "%s 加入战斗",
+    "description": "Table: CombatTranslation | Field: Translation@%s has joined stage"
+  },
+  "B04754": {
+    "message": "云天河",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_TIANHE"
+  },
+  "B04755": {
+    "message": "%s 触发 %s 技能 %d, 施加者  [%s], 目标  [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s triger %s Skill %d, caster: %s target: %s"
+  },
+  "B04756": {
+    "message": "异状A",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_A"
+  },
+  "B04757": {
+    "message": "风毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_AIR_IMMUNITY"
+  },
+  "B04758": {
+    "message": "异状E",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_E"
+  },
+  "B04759": {
+    "message": "土系攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_EXTRACT"
+  },
+  "B04760": {
+    "message": "仙术攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MAGIC_ATTACK_PARAM"
+  },
+  "B04761": {
+    "message": "可偷盗金钱",
+    "description": "Table: CombatTranslation | Field: Translation@CA_LOSABLE_MONEY"
+  },
+  "B04762": {
+    "message": "定",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_BONDAGE"
+  },
+  "B04763": {
+    "message": "老板9型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS9"
+  },
+  "B04764": {
+    "message": "%s 调用函数   %d   施加于  [%s],   技能: %d",
+    "description": "Table: CombatTranslation | Field: Translation@%s call fun %d to %s, skill:%d"
+  },
+  "B04765": {
+    "message": "物理攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_REACT"
+  },
+  "B04766": {
+    "message": "老板5型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS5"
+  },
+  "B04767": {
+    "message": "人族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_HUMAN_RACE_ATK"
+  },
+  "B04768": {
+    "message": "风系攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_ADDITIONAL"
+  },
+  "B04769": {
+    "message": "避毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_POISON_PROOF"
+  },
+  "B04770": {
+    "message": "被火术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_FIRE"
+  },
+  "B04771": {
+    "message": "土毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_EARTH"
+  },
+  "B04772": {
+    "message": "火系攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_REACT"
+  },
+  "B04773": {
+    "message": "异状G",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_G"
+  },
+  "B04774": {
+    "message": "AI类型",
+    "description": "Table: CombatTranslation | Field: Translation@AiType"
+  },
+  "B04775": {
+    "message": "反击 机率",
+    "description": "Table: CombatTranslation | Field: Translation@CA_COUNTERPUNCH_RATE"
+  },
+  "B04776": {
+    "message": "异状C",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_C"
+  },
+  "B04777": {
+    "message": "狂免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_MAD_IMMUNITY"
+  },
+  "B04778": {
+    "message": "好感度-凌纱",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_LINSHA_FAVOR"
+  },
+  "B04779": {
+    "message": "序位五",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_FIFTH"
+  },
+  "B04780": {
+    "message": "好斗型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_CRAZY"
+  },
+  "B04781": {
+    "message": "头盔",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_HELMENT"
+  },
+  "B04782": {
+    "message": "速",
+    "description": "Table: CombatTranslation | Field: Translation@CA_SPEED"
+  },
+  "B04783": {
+    "message": "请求召唤的怪物不存在  %d",
+    "description": "Table: CombatTranslation | Field: Translation@SUMMONED MONSTER CAN'T FIND IN DATABASE!! id:%d"
+  },
+  "B04784": {
+    "message": "乱",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_DISORDER"
+  },
+  "B04785": {
+    "message": "回复型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_CARE_HEALTH"
+  },
+  "B04786": {
+    "message": "无异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_NONE"
+  },
+  "B04787": {
+    "message": "无毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_NONE_IMMUNITY"
+  },
+  "B04788": {
+    "message": "最大精",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MAX_HP"
+  },
+  "B04789": {
+    "message": "火毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_FIRE_IMMUNITY"
+  },
+  "B04790": {
+    "message": "柳梦璃",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_MENGLI"
+  },
+  "B04791": {
+    "message": "战场外",
+    "description": "Table: CombatTranslation | Field: Translation@COMBAT_POSITION_MAX"
+  },
+  "B04792": {
+    "message": "饰品2",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_ORNAMENT2"
+  },
+  "B04793": {
+    "message": "防",
+    "description": "Table: CombatTranslation | Field: Translation@CA_TOUGHNESS"
+  },
+  "B04794": {
+    "message": "%s   增加了技能   %d,   施加者  [%s]",
+    "description": "Table: CombatTranslation | Field: Translation@%s addSkill %d, caster: %s"
+  },
+  "B04795": {
+    "message": "被暴",
+    "description": "Table: CombatTranslation | Field: Translation@EASG_HITTED_MORTALLY"
+  },
+  "B04796": {
+    "message": "被土术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_EARTH"
+  },
+  "B04797": {
+    "message": "雷系攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_EXTRACT"
+  },
+  "B04798": {
+    "message": "土系攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_ADDITIONAL"
+  },
+  "B04799": {
+    "message": "普通型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_NORMAL"
+  },
+  "B04800": {
+    "message": "被命中型",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED"
+  },
+  "B04801": {
+    "message": "运",
+    "description": "Table: CombatTranslation | Field: Translation@CA_LUCKY"
+  },
+  "B04802": {
+    "message": "精",
+    "description": "Table: CombatTranslation | Field: Translation@CA_HP"
+  },
+  "B04803": {
+    "message": "贱招三式",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL3"
+  },
+  "B04804": {
+    "message": "无效免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_NONE_IMMUNITY"
+  },
+  "B04805": {
+    "message": "水系攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_WATER_EXTRACT"
+  },
+  "B04806": {
+    "message": "序位四",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_FOURTH"
+  },
+  "B04807": {
+    "message": "化",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_TRANSFORMING"
+  },
+  "B04808": {
+    "message": "水系攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_WATER_ADDITIONAL"
+  },
+  "B04809": {
+    "message": "暴击",
+    "description": "Table: CombatTranslation | Field: Translation@EASG_CRITIEAL"
+  },
+  "B04810": {
+    "message": "无异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASD_NONE"
+  },
+  "B04811": {
+    "message": "武器",
+    "description": "Table: CombatTranslation | Field: Translation@ERES_WEAPON"
+  },
+  "B04812": {
+    "message": "仙族攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@ERR_FAIRY_RACE_ATK"
+  },
+  "B04813": {
+    "message": "增加 %d个 道具[%s]",
+    "description": "Table: CombatTranslation | Field: Translation@Inventory Add %d Prop %s[ %d]"
+  },
+  "B04814": {
+    "message": "水",
+    "description": "Table: CombatTranslation | Field: Translation@EFE_WATER"
+  },
+  "B04815": {
+    "message": "贱招二式",
+    "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL2"
+  },
+  "B04816": {
+    "message": "好感度-天河",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_TIANHE_FAVOR"
+  },
+  "B04817": {
+    "message": "土毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_EARTH_IMMUNITY"
+  },
+  "B04818": {
+    "message": "%s 结束动作",
+    "description": "Table: CombatTranslation | Field: Translation@%s end action"
+  },
+  "B04819": {
+    "message": "火毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_FIRE"
+  },
+  "B04820": {
+    "message": "护腿",
+    "description": "Table: CombatTranslation | Field: Translation@EEC_LEGHARNESS"
+  },
+  "B04821": {
+    "message": "无异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASH_NONE"
+  },
+  "B04822": {
+    "message": "胸甲",
+    "description": "Table: CombatTranslation | Field: Translation@EEC_CORSELET"
+  },
+  "B04823": {
+    "message": "神",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MP"
+  },
+  "B04824": {
+    "message": "雷系攻击追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_ADDITIONAL"
+  },
+  "B04825": {
+    "message": "壁",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_WALL"
+  },
+  "B04826": {
+    "message": "回合型",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_BOUT"
+  },
+  "B04827": {
+    "message": "连击数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MULTI_HIT"
+  },
+  "B04828": {
+    "message": "格挡",
+    "description": "Table: CombatTranslation | Field: Translation@EASG_FENDOF"
+  },
+  "B04829": {
+    "message": "雷毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_THUNDER_IMMUNITY"
+  },
+  "B04830": {
+    "message": "封免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_SEAL_IMMUNITY"
+  },
+  "B04831": {
+    "message": "逃跑失败",
+    "description": "Table: CombatTranslation | Field: Translation@EASH_FLEE_FAIL"
+  },
+  "B04832": {
+    "message": "%s 格档了 [%s]  的野蛮进攻",
+    "description": "Table: CombatTranslation | Field: Translation@%s fend off %s's attacking"
+  },
+  "B04833": {
+    "message": "召唤  %d  个怪物  %s  [%d]",
+    "description": "Table: CombatTranslation | Field: Translation@Summon %d monster %s[%d]"
+  },
+  "B04834": {
+    "message": "序位一",
+    "description": "Table: CombatTranslation | Field: Translation@ECP_FIRST"
+  },
+  "B04835": {
+    "message": "水系攻击反弹",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_WATER_REACT"
+  },
+  "B04836": {
+    "message": "被风术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_AIR"
+  },
+  "B04837": {
+    "message": "饰品",
+    "description": "Table: CombatTranslation | Field: Translation@EEC_ORNAMENT"
+  },
+  "B04838": {
+    "message": "%s 开始动作",
+    "description": "Table: CombatTranslation | Field: Translation@%s start action"
+  },
+  "B04839": {
+    "message": "禁免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_FORBIDEN_IMMUNITY"
+  },
+  "B04840": {
+    "message": "韩菱纱",
+    "description": "Table: CombatTranslation | Field: Translation@ePT_LINSHA"
+  },
+  "B04841": {
+    "message": "经验",
+    "description": "Table: CombatTranslation | Field: Translation@CA_EXPERIENCE"
+  },
+  "B04842": {
+    "message": "被雷术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_THUNDER"
+  },
+  "B04843": {
+    "message": "最大神",
+    "description": "Table: CombatTranslation | Field: Translation@CA_MAX_MP"
+  },
+  "B04844": {
+    "message": "灵",
+    "description": "Table: CombatTranslation | Field: Translation@CA_WILL"
+  },
+  "B04845": {
+    "message": "%s 逃跑失败！！",
+    "description": "Table: CombatTranslation | Field: Translation@%s flee fail"
+  },
+  "B04846": {
+    "message": "战斗评分: %d",
+    "description": "Table: CombatTranslation | Field: Translation@Score: %d"
+  },
+  "B04847": {
+    "message": "异状B",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_B"
+  },
+  "B04848": {
+    "message": "异状F",
+    "description": "Table: CombatTranslation | Field: Translation@EAST_F"
+  },
+  "B04849": {
+    "message": "%s 攻击 [%s] 没有命中",
+    "description": "Table: CombatTranslation | Field: Translation@%s attacking %s is missed"
+  },
+  "B04850": {
+    "message": "死亡",
+    "description": "Table: CombatTranslation | Field: Translation@EASE_DEAD"
+  },
+  "B04851": {
+    "message": "眠",
+    "description": "Table: CombatTranslation | Field: Translation@EASB_SLEEP"
+  },
+  "B04852": {
+    "message": "任意毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_ANY"
+  },
+  "B04853": {
+    "message": "命中追加",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_HITTING"
+  },
+  "B04854": {
+    "message": "火系攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_EXTRACT"
+  },
+  "B04855": {
+    "message": "被仙术命中",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_MAGIC"
+  },
+  "B04856": {
+    "message": "界",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_BOUND"
+  },
+  "B04857": {
+    "message": "命中目标",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_HIT_TARGET"
+  },
+  "B04858": {
+    "message": "不毒",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_NONE"
+  },
+  "B04859": {
+    "message": "攻击类型",
+    "description": "Table: CombatTranslation | Field: Translation@PHYSICAL_ATK_TARGETT"
+  },
+  "B04860": {
+    "message": "请求增加的道具不存在，ID:%d",
+    "description": "Table: CombatTranslation | Field: Translation@ADDED PROP CAN'T FIND IN DATABASE!! id:%d"
+  },
+  "B04861": {
+    "message": "风系攻击吸收",
+    "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_EXTRACT"
+  },
+  "B04862": {
+    "message": "不异常",
+    "description": "Table: CombatTranslation | Field: Translation@EASF_NONE"
+  },
+  "B04863": {
+    "message": "水毒免疫",
+    "description": "Table: CombatTranslation | Field: Translation@EASA_WATER_IMMUNITY"
+  },
+  "B04864": {
+    "message": "老板8型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS8"
+  },
+  "B04865": {
+    "message": "%s 启用防卸状态",
+    "description": "Table: CombatTranslation | Field: Translation@%s defend..."
+  },
+  "B04866": {
+    "message": "武",
+    "description": "Table: CombatTranslation | Field: Translation@CA_PHYSICAL"
+  },
+  "B04867": {
+    "message": "同伴减少",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_TEAMMATE_NUMBER_DECREASE"
+  },
+  "B04868": {
+    "message": "模型",
+    "description": "Table: CombatTranslation | Field: Translation@RA_MODEL"
+  },
+  "B04869": {
+    "message": "物理攻击参数",
+    "description": "Table: CombatTranslation | Field: Translation@CA_PHYSICAL_ATTACK_PARAM"
+  },
+  "B04870": {
+    "message": "火",
+    "description": "Table: CombatTranslation | Field: Translation@EFE_FIRE"
+  },
+  "B04871": {
+    "message": "雷",
+    "description": "Table: CombatTranslation | Field: Translation@EFE_THUNDER"
+  },
+  "B04872": {
+    "message": "老板4型",
+    "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS4"
+  },
+  "B04873": {
+    "message": "风",
+    "description": "Table: CombatTranslation | Field: Translation@EFE_AIR"
+  },
+  "B04874": {
+    "message": "隐",
+    "description": "Table: CombatTranslation | Field: Translation@EASC_CONCEALED"
+  },
+  "B04875": {
+    "message": "持续型",
+    "description": "Table: CombatTranslation | Field: Translation@ESTT_EVER_LASTING"
+  }
+}
