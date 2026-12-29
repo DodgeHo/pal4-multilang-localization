@@ -1,0 +1,102 @@
+{
+  "D01777": {
+    "message": "1.去月牙村",
+    "description": "Script: M11.csb (#1/25) | Next: 2.御剑飞行"
+  },
+  "D01778": {
+    "message": "2.御剑飞行",
+    "description": "Script: M11.csb (#2/25) | Prev: 1.去月牙村 | Next: 3.什么都不做"
+  },
+  "D01779": {
+    "message": "3.什么都不做",
+    "description": "Script: M11.csb (#3/25) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colo"
+  },
+  "D01780": {
+    "message": "准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colour><dc0>还是</dc0><colour red=255 green=102 blue=0 alpha=255>御剑飞行</colour><dc0>？</dc0>",
+    "description": "Script: M11.csb (#4/25) | Prev: 3.什么都不做 | Next: 1.御剑飞行 | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01781": {
+    "message": "1.御剑飞行",
+    "description": "Script: M11.csb (#5/25) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colo | Next: 2.什么都不做"
+  },
+  "D01782": {
+    "message": "2.什么都不做",
+    "description": "Script: M11.csb (#6/25) | Prev: 1.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>御剑飞行</colo"
+  },
+  "D01783": {
+    "message": "准备<colour red=255 green=102 blue=0 alpha=255>御剑飞行</colour><dc0>吗？</dc0>",
+    "description": "Script: M11.csb (#7/25) | Prev: 2.什么都不做 | Next: 云天河：这儿的土怎么和播仙镇的不太一样？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01784": {
+    "message": "云天河：这儿的土怎么和播仙镇的不太一样？",
+    "description": "Script: M11.csb (#8/25) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>御剑飞行</colo | Next: 韩菱纱：哪儿有土？分明全是沙子。"
+  },
+  "D01785": {
+    "message": "韩菱纱：哪儿有土？分明全是沙子。",
+    "description": "Script: M11.csb (#9/25) | Prev: 云天河：这儿的土怎么和播仙镇的不太一样？ | Next: 韩菱纱：看样子这里原本有条河，后来水都干了，才会变这样。"
+  },
+  "D01786": {
+    "message": "韩菱纱：看样子这里原本有条河，后来水都干了，才会变这样。",
+    "description": "Script: M11.csb (#10/25) | Prev: 韩菱纱：哪儿有土？分明全是沙子。 | Next: 柳梦璃：……这，就是沙漠吗？我在书上念到过，大地干涸，树木都会枯死，人也会迁徙离开……"
+  },
+  "D01787": {
+    "message": "柳梦璃：……这，就是沙漠吗？我在书上念到过，大地干涸，树木都会枯死，人也会迁徙离开……",
+    "description": "Script: M11.csb (#11/25) | Prev: 韩菱纱：看样子这里原本有条河，后来水都干了，才会变这样。 | Next: 云天河：沙漠？那沙漠的另一边是什么？"
+  },
+  "D01788": {
+    "message": "云天河：沙漠？那沙漠的另一边是什么？",
+    "description": "Script: M11.csb (#12/25) | Prev: 柳梦璃：……这，就是沙漠吗？我在书上念到过，大地干涸，树木都会枯死，人也会迁徙离开…… | Next: 韩菱纱：不知道，可能是绿洲，也有可能什么都没。"
+  },
+  "D01789": {
+    "message": "韩菱纱：不知道，可能是绿洲，也有可能什么都没。",
+    "description": "Script: M11.csb (#13/25) | Prev: 云天河：沙漠？那沙漠的另一边是什么？ | Next: 云天河：呵呵，那我们过去看看不就知道了？"
+  },
+  "D01790": {
+    "message": "云天河：呵呵，那我们过去看看不就知道了？",
+    "description": "Script: M11.csb (#14/25) | Prev: 韩菱纱：不知道，可能是绿洲，也有可能什么都没。 | Next: 韩菱纱：什么？！哪有人会跑去沙漠里玩？"
+  },
+  "D01791": {
+    "message": "韩菱纱：什么？！哪有人会跑去沙漠里玩？",
+    "description": "Script: M11.csb (#15/25) | Prev: 云天河：呵呵，那我们过去看看不就知道了？ | Next: 云天河：不行吗？"
+  },
+  "D01792": {
+    "message": "云天河：不行吗？",
+    "description": "Script: M11.csb (#16/25) | Prev: 韩菱纱：什么？！哪有人会跑去沙漠里玩？ | Next: 韩菱纱：哎，跟你说不清，反正那里面很没意思，又危险，去了也白去。"
+  },
+  "D01793": {
+    "message": "韩菱纱：哎，跟你说不清，反正那里面很没意思，又危险，去了也白去。",
+    "description": "Script: M11.csb (#17/25) | Prev: 云天河：不行吗？ | Next: 柳梦璃：<colour red=255 green=187 blue=0 alpha=255>其实……进去看看"
+  },
+  "D01794": {
+    "message": "柳梦璃：<colour red=255 green=187 blue=0 alpha=255>其实……进去看看也无妨啊。</colour>",
+    "description": "Script: M11.csb (#18/25) | Prev: 韩菱纱：哎，跟你说不清，反正那里面很没意思，又危险，去了也白去。 | Next: 柳梦璃：我们身上都有水袋……若有危险，也随时都可以御剑离开不是吗？ | Tags: preserve all <...> markup tags exactly"
+  },
+  "D01795": {
+    "message": "柳梦璃：我们身上都有水袋……若有危险，也随时都可以御剑离开不是吗？",
+    "description": "Script: M11.csb (#19/25) | Prev: 柳梦璃：<colour red=255 green=187 blue=0 alpha=255>其实……进去看看 | Next: 韩菱纱：…………"
+  },
+  "D01796": {
+    "message": "韩菱纱：…………",
+    "description": "Script: M11.csb (#20/25) | Prev: 柳梦璃：我们身上都有水袋……若有危险，也随时都可以御剑离开不是吗？ | Next: 韩菱纱：好吧好吧，拗不过你们两个……"
+  },
+  "D01797": {
+    "message": "韩菱纱：好吧好吧，拗不过你们两个……",
+    "description": "Script: M11.csb (#21/25) | Prev: 韩菱纱：………… | Next: 云天河：哈哈，太好了！"
+  },
+  "D01798": {
+    "message": "云天河：哈哈，太好了！",
+    "description": "Script: M11.csb (#22/25) | Prev: 韩菱纱：好吧好吧，拗不过你们两个…… | Next: 韩菱纱：梦璃，你未免对那个傻瓜太好了吧？"
+  },
+  "D01799": {
+    "message": "韩菱纱：梦璃，你未免对那个傻瓜太好了吧？",
+    "description": "Script: M11.csb (#23/25) | Prev: 云天河：哈哈，太好了！ | Next: 柳梦璃：没有啊，是我自己想去看看……"
+  },
+  "D01800": {
+    "message": "柳梦璃：没有啊，是我自己想去看看……",
+    "description": "Script: M11.csb (#24/25) | Prev: 韩菱纱：梦璃，你未免对那个傻瓜太好了吧？ | Next: 韩菱纱：唉，一个愿打，一个愿挨，倒显得我是大坏蛋～"
+  },
+  "D01801": {
+    "message": "韩菱纱：唉，一个愿打，一个愿挨，倒显得我是大坏蛋～",
+    "description": "Script: M11.csb (#25/25) | Prev: 柳梦璃：没有啊，是我自己想去看看……"
+  }
+}
