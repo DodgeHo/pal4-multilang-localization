@@ -12,7 +12,7 @@
     "description": "Script: M02.csb (#3/6) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去青鸾峰</colo"
   },
   "D00373": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Qingluan Peak</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M02.csb (#4/6) | Prev: 3.什么都不做 | Next: 1.去太平村 | Tags: preserve all <...> markup tags exactly"
   },
   "D00374": {
@@ -20,7 +20,7 @@
     "description": "Script: M02.csb (#5/6) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去青鸾峰</colo | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去太平村</colo"
   },
   "D00375": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Taiping Village</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M02.csb (#6/6) | Prev: 1.去太平村 | Tags: preserve all <...> markup tags exactly"
   }
 }
