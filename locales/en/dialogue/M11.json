@@ -12,7 +12,7 @@
     "description": "Script: M11.csb (#3/25) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙村</colo"
   },
   "D01780": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Crescent Village</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M11.csb (#4/25) | Prev: 3.什么都不做 | Next: 1.御剑飞行 | Tags: preserve all <...> markup tags exactly"
   },
   "D01781": {
