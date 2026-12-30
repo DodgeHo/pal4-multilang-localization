@@ -28,7 +28,7 @@
     "description": "Script: M14.csb (#7/170) | Prev: 韩菱纱：会吗？我倒觉得这儿暖暖的。 | Next: 柳梦璃：云公子，你也只是觉得暖暖的？"
   },
   "D02130": {
-    "message": "Liu Mengli: Yun, do you also feel hot?",
+    "message": "Liu Mengli: Yun, do you also just feel warm?",
     "description": "Script: M14.csb (#8/170) | Prev: 慕容紫英：…… | Next: 云天河：……一开始有点热，用了大哥教我的“凝冰诀”，就没什么了～"
   },
   "D02131": {
@@ -60,7 +60,7 @@
     "description": "Script: M14.csb (#15/170) | Prev: 柳梦璃：青阳长老……真的没弄错吗？这样炎热的地方，又怎会有至阴至寒之物？ | Next: 慕容紫英：妖孽，休得伤人！ | Tags: preserve all <...> markup tags exactly"
   },
   "D02138": {
-    "message": "Murong Ziying: Evil creatures, shall not harm!",
+    "message": "Murong Ziying: Evil creatures, do not harm anyone!",
     "description": "Script: M14.csb (#16/170) | Prev: 慕容紫英：长老绝不会说出无把握的事，<colour red=255 green=187 blue=0 alph | Next: 韩菱纱：咦？！是女孩子？"
   },
   "D02139": {
@@ -96,7 +96,7 @@
     "description": "Script: M14.csb (#24/170) | Prev: 柳梦璃：啊，她醒了？ | Next: 少女：我……在哪里…………"
   },
   "D02147": {
-    "message": "Young Girl: Ah... where am I...",
+    "message": "Young Girl: I... where am I...",
     "description": "Script: M14.csb (#25/170) | Prev: 韩菱纱：你怎么样？有没有受伤？ | Next: 慕容紫英：我们来时见你昏倒在地，差点被妖物所害……"
   },
   "D02148": {
@@ -172,7 +172,7 @@
     "description": "Script: M14.csb (#43/170) | Prev: 楚碧痕：………… | Next: 楚碧痕：你、能不能靠过来一点？你体质阴寒，我挨着，便不会觉得那么酷热难耐……"
   },
   "D02166": {
-    "message": "Chu Bihen: You... could you come a little closer? Your have a yin and cold constitution; if I'm near you, I won't feel so unbearably hot...",
+    "message": "Chu Bihen: You... could you come a little closer? You have a yin and cold constitution; if I'm near you, I won't feel so unbearably hot...",
     "description": "Script: M14.csb (#44/170) | Prev: 韩菱纱：怎么了？ | Next: 韩菱纱：可以啊～我还以为是什么事呢。"
   },
   "D02167": {
@@ -388,7 +388,7 @@
     "description": "Script: M14.csb (#97/170) | Prev: 云天河：那……我们是不是不能带走梭罗果？ | Next: 楚寒镜：……就送给你们，当作报答吧。"
   },
   "D02220": {
-    "message": "Chu Hanjing: I'll give them to you, as thanks.",
+    "message": "Chu Hanjing: I'll give it to you, as thanks.",
     "description": "Script: M14.csb (#98/170) | Prev: 楚寒镜：不碍事，梭罗果只是一种依凭，若真成为仙身，反倒不重要了。 | Next: 云天河：哈哈，太好了！"
   },
   "D02221": {
@@ -436,7 +436,7 @@
     "description": "Script: M14.csb (#109/170) | Prev: 慕容紫英：神农洞中妖物太多，我们快取晶石，免得夜长梦多！ | Next: 云天河：好，我来！让我用凝冰诀把它冰起来，不然你们可要烫坏了！"
   },
   "D02232": {
-    "message": "Yun Tianhe: Okay! Let me use Cryomancy spell to ice it, in case anyone gets burned!",
+    "message": "Yun Tianhe: Okay! Let me use Cryomancy to ice it, in case anyone gets burned!",
     "description": "Script: M14.csb (#110/170) | Prev: 柳梦璃：这晶石灼热异常，我们无法取走，云公子能否用凝冰诀试试？ | Next: 柳梦璃：云公子小心一点，我担心……"
   },
   "D02233": {
@@ -448,7 +448,7 @@
     "description": "Script: M14.csb (#112/170) | Prev: 柳梦璃：云公子小心一点，我担心…… | Next: ？？：谁、敢、擅、动！！"
   },
   "D02235": {
-    "message": "???: Who dares touch it without permission!!",
+    "message": "??: Who dares touch it without permission!!",
     "description": "Script: M14.csb (#113/170) | Prev: 云天河：放心吧，大哥教的心法一定没问题，看我的！ | Next: 韩菱纱：什么人？"
   },
   "D02236": {
@@ -468,7 +468,7 @@
     "description": "Script: M14.csb (#117/170) | Prev: 柳梦璃：既然可以说话，应是通灵的妖兽了。 | Next: 熔岩兽王：吾熔岩兽王只听神农大神命令，没必要给女娲的人类任何东西！"
   },
   "D02240": {
-    "message": "Lava Beast King: I, the Lava Beast King, obey only the commands of the great god Shennong. I have no need to give anything to the mankind from Nvwa!",
+    "message": "Lava Beast King: I, the Lava Beast King, obey only the commands of the great god Shennong. I have no need to give anything to Nvwa's humans!",
     "description": "Script: M14.csb (#118/170) | Prev: 柳梦璃：我们取这炙炎石乃是为了助人，你能否通情割让？ | Next: 慕容紫英：和妖物根本毋须多言！更不必手下留情！"
   },
   "D02241": {
@@ -560,7 +560,7 @@
     "description": "Script: M14.csb (#140/170) | Prev: 楚寒镜：……你听见了主人和我说的话，便该知道，唯有善心才能令你身合成仙，若是怀着私念，只能让梭罗树结果，你却一 | Next: 楚碧痕：你说我有私心吗？想要离开这个可怕的地方，算什么私心？！"
   },
   "D02263": {
-    "message": "Chu Bihen: Do you say I harbor selfish thoughts? Wanting to leave this terrible place, what kind of selfish thoughts is that?!",
+    "message": "Chu Bihen: Do you say I harbor selfish thoughts? Wanting to leave this terrible place, what kind of selfish thought is that?!",
     "description": "Script: M14.csb (#141/170) | Prev: 楚碧痕：哈哈，姐姐，你到现在还想骗我？！ | Next: 楚碧痕：我自己的命要由自己决定！不管是主人还是你，都休想左右我！"
   },
   "D02264": {
