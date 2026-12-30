@@ -12,7 +12,7 @@
     "description": "Script: M03.csb (#3/332) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去太平村</colo"
   },
   "D00379": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Taiping Village</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M03.csb (#4/332) | Prev: 3.什么都不做 | Next: 云天河：菱纱说我们要离开这地方了，那些人好像也不想我们留下来…… | Tags: preserve all <...> markup tags exactly"
   },
   "D00380": {
@@ -24,7 +24,7 @@
     "description": "Script: M03.csb (#6/332) | Prev: 云天河：菱纱说我们要离开这地方了，那些人好像也不想我们留下来…… | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去寿阳城</colo"
   },
   "D00382": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Shouyang City</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M03.csb (#7/332) | Prev: 1.去寿阳城 | Next: 韩菱纱：讨厌～昨天明明翻过黄历，怎么大吉也会变大凶？ | Tags: preserve all <...> markup tags exactly"
   },
   "D00383": {
@@ -132,7 +132,7 @@
     "description": "Script: M03.csb (#33/332) | Prev: 云天河：呵呵，这个我懂，以前我做错事，也会被爹罚，但他对我还是很好。 | Next: 韩菱纱：你……哈哈哈，不错不错，锄强扶弱，有当大侠的潜质！"
   },
   "D00409": {
-    "message": "Han Lingsha: Haha, not bad, not bad, fighting the strong and helping the weak-you have the makings of a great hero!",
+    "message": "Han Lingsha: You... haha, not bad, not bad, fighting the strong and helping the weak-you have the makings of a great hero!",
     "description": "Script: M03.csb (#34/332) | Prev: 云天河：如果有个人，别人都对他不好，那他一个怎么可能打赢那么多个，我当然要帮忙，爹说过要保护弱小嘛！ | Next: 韩菱纱：（才怪……）"
   },
   "D00410": {
@@ -204,7 +204,7 @@
     "description": "Script: M03.csb (#51/332) | Prev: 韩菱纱：啰嗦，不然怎么办，打火石被我弄丢了……应该也不会很难吧？没听说那些大侠在野外还有生不起火的。 | Next: 韩菱纱：什么搞错了？"
   },
   "D00427": {
-    "message": "Han Lingsha: What's mistaken?",
+    "message": "Han Lingsha: What did I get wrong?",
     "description": "Script: M03.csb (#52/332) | Prev: 云天河：菱纱，你搞错了！ | Next: 云天河：你在这里等一下！"
   },
   "D00428": {
@@ -504,7 +504,7 @@
     "description": "Script: M03.csb (#126/332) | Prev: 云天河：呵呵，我懂了～爹说女孩子胆子都很小，你一个人待在这会害怕吧？ | Next: 韩菱纱：你懂什么懂，自作聪明的傻瓜！我……我自己……才没那么娇气呢～"
   },
   "D00502": {
-    "message": "Han Lingsha: What do you know, you self-righteous fool! I... I myself... am not that delicate~",
+    "message": "Han Lingsha: What do you know, you know-it-all fool! I... I myself... am not that delicate~",
     "description": "Script: M03.csb (#127/332) | Prev: 云天河：放心，我不去了，肚子饿最多再想别的办法，我先保护好你。 | Next: 云天河：娇气？……不懂……"
   },
   "D00503": {
@@ -532,7 +532,7 @@
     "description": "Script: M03.csb (#133/332) | Prev: 韩菱纱：嘻，你看！ | Next: 韩菱纱：哼哼～吓一跳吧？姑娘我顺手牵羊，不不不，是神机妙算，早就准备好了。"
   },
   "D00509": {
-    "message": "Han Lingsha: Hmph~ Surprised? This lady picked it up, no no, planned ahead and was already prepared.",
+    "message": "Han Lingsha: Hmph~ Surprised? This lady swiped it, no, no, no, planned ahead and was already prepared.",
     "description": "Script: M03.csb (#134/332) | Prev: 云天河：……粽子？！ | Next: 韩菱纱：那个摊主好讨厌，明明说了要给钱，他还纠缠不休，摆明欺负人！"
   },
   "D00510": {
@@ -568,11 +568,11 @@
     "description": "Script: M03.csb (#142/332) | Prev: 韩菱纱：来来来，你过来，看我大发善心，帮你把粽叶剥了，你再尝尝！ | Next: 云天河：……唔……好香！"
   },
   "D00518": {
-    "message": "Yun Tianhe: ..., hmm... smells good!",
+    "message": "Yun Tianhe: ... hmm... smells good!",
     "description": "Script: M03.csb (#143/332) | Prev: 韩菱纱：……这样……再这样……好，大功告成～ | Next: 云天河：不错！和烤的肉不太一样。"
   },
   "D00519": {
-    "message": "Yun Tianhe: Right! It's not quite like roasted meat.",
+    "message": "Yun Tianhe: Not bad! It's not quite like roasted meat.",
     "description": "Script: M03.csb (#144/332) | Prev: 云天河：……唔……好香！ | Next: 韩菱纱：嘻～饥时百味香，有三只粽子也是好的——"
   },
   "D00520": {
@@ -696,7 +696,7 @@
     "description": "Script: M03.csb (#174/332) | Prev: 韩菱纱：往东边跑，快！！ | Next: 韩菱纱：你……你这笨蛋倒学得快……真要你我两条命搁这儿了吗……"
   },
   "D00550": {
-    "message": "Han Lingsha: You... You idiot learn fast... Are we really going to waste our two lives here...",
+    "message": "Han Lingsha: You... You idiot, you learn fast... Are we really going to waste our two lives here...",
     "description": "Script: M03.csb (#175/332) | Prev: 云天河：我不走！你没有不仁，我不可以对你不义！ | Next: ？？：紫英师叔，等一下，等等我嘛！"
   },
   "D00551": {
@@ -704,7 +704,7 @@
     "description": "Script: M03.csb (#176/332) | Prev: 韩菱纱：你……你这笨蛋倒学得快……真要你我两条命搁这儿了吗…… | Next: ？？：真是的，又没追上！"
   },
   "D00552": {
-    "message": "???: Really, didn't catch up again!",
+    "message": "??: Really, didn't catch up again!",
     "description": "Script: M03.csb (#177/332) | Prev: ？？：紫英师叔，等一下，等等我嘛！ | Next: ？？：璇玑，你慢点……"
   },
   "D00553": {
@@ -736,7 +736,7 @@
     "description": "Script: M03.csb (#184/332) | Prev: 璇玑：师叔说过要去陈州察看那里的先天八卦阵有无乱象，我们去了就能遇到他！ | Next: 怀朔：先找个地方歇脚，待御剑术恢复之后，关山万里也不过瞬息而至，又何必急在一时呢？"
   },
   "D00560": {
-    "message": "Huaishuo: Let's find a place to rest first. Once our can cast Sword Flight, traversing mountains and rivers is but an instant. Why rush now?",
+    "message": "Huaishuo: Let's find a place to rest first. Once we can cast Sword Flight, traversing mountains and rivers is but an instant. Why rush now?",
     "description": "Script: M03.csb (#185/332) | Prev: 怀朔：好好好，都依你。 | Next: 璇玑：嗯～你说话要算数！"
   },
   "D00561": {
@@ -772,7 +772,7 @@
     "description": "Script: M03.csb (#193/332) | Prev: 怀朔：师叔最是嫉恶如仇，适才想必也是举手之劳，两位不必放在心上。 | Next: 怀朔：紫英师叔已臻“以气成剑”之境，剑气收发，有形而无质，区区几只小妖，自然应付自如。"
   },
   "D00569": {
-    "message": "Huaishuo: Martial Uncle Ziying has already reached the realm of \"forming swords from qi.\" His sword energy can be manifested and withdrawn-it has form but no physical substance. A few little yaoguais are naturally no trouble for him..",
+    "message": "Huaishuo: Martial Uncle Ziying has already reached the realm of \"forming swords from qi.\" His sword energy can be manifested and withdrawn-it has form but no physical substance. A few little yaoguais are naturally no trouble for him.",
     "description": "Script: M03.csb (#194/332) | Prev: 云天河：他那一招……用几把剑同时砍中妖怪，真是厉害！ | Next: 怀朔：如今这附近妖气已除，二位安心即可。"
   },
   "D00570": {
@@ -868,7 +868,7 @@
     "description": "Script: M03.csb (#217/332) | Prev: 韩菱纱：笨，看上面的图案，一模一样！！ | Next: 韩菱纱：也不一定吧，要是你爹娘在山上隐居好多年，以年纪来算，不太可能是相识的，不过说不定他们和这个修仙门派有什"
   },
   "D00593": {
-    "message": "Han Lingsha: Not necessarily. If your parents have been living in seclusion on the mountain for many years, considering their age, it's unlikely they knew your parents. But perhaps they have some connection with this immortal cultivation sect.",
+    "message": "Han Lingsha: Not necessarily. If your parents have been living in seclusion on the mountain for many years, considering their age, it's unlikely those disciples knew your parents. But perhaps your parents have some connection with this immortal cultivation sect.",
     "description": "Script: M03.csb (#218/332) | Prev: 云天河：真的……这……是不是说明他们认识我爹和我娘？ | Next: 韩菱纱：（看来我估计的没错，这野人的爹应该是剑仙，真是太好了！）"
   },
   "D00594": {
@@ -1124,7 +1124,7 @@
     "description": "Script: M03.csb (#281/332) | Prev: 渔民乙：我把船划到百翎洲边上，就被大漩涡卷了进去……船没了……水下好像有很多长相吓人的妖怪…… | Next: 韩菱纱：我只听过巢湖的百翎洲上住着奇怪的大鸟，倒不知这里的水下有妖怪……"
   },
   "D00657": {
-    "message": "Han Lingsha: I've only heard that strange big birds live on Bailing Isle in Chao Lake, but I didn't know there were yaoguais underwater here...",
+    "message": "Han Lingsha: I've only heard that strange big birds live on Bailing Island in Chao Lake, but I didn't know there were yaoguais underwater here...",
     "description": "Script: M03.csb (#282/332) | Prev: 渔民乙：后来……后来我就醒了…… | Next: 韩菱纱：难道……和那个遗迹有关？"
   },
   "D00658": {
@@ -1168,7 +1168,7 @@
     "description": "Script: M03.csb (#292/332) | Prev: 韩菱纱：哎，等一下！ | Next: 韩菱纱：你有没有船借来用用？<colour red=255 green=187 blue=0 alpha=25"
   },
   "D00668": {
-    "message": "Han Lingsha: Do you have a boat we could borrow?<colour red=255 green=187 blue=0 alpha=255> We want to go near Bailing Island on Chao Lake,</colour><dc0> since they say water demons often harm fishermen, I'd like to see what those monsters, demons, or yaoguais can do to us. Hehe~</dc0>",
+    "message": "Han Lingsha: Do you have a boat we could borrow?<colour red=255 green=187 blue=0 alpha=255> We want to go near Bailing Island on Chao Lake,</colour><dc0> since they say water demons often harm fishermen, I'd like to see what those water demons can do to us. Hehe~</dc0>",
     "description": "Script: M03.csb (#293/332) | Prev: 渔民甲：仙女还有什么吩咐？ | Next: 渔民甲：有，当然有！一条破船，我只怕配不上仙女！ | Tags: preserve all <...> markup tags exactly"
   },
   "D00669": {
@@ -1196,7 +1196,7 @@
     "description": "Script: M03.csb (#299/332) | Prev: 渔民乙：是啊！我们赶紧去告诉其他人这个好消息。 | Next: 柳梦璃：嘻～云公子不会想御船而飞吧。"
   },
   "D00675": {
-    "message": "Liu Mengli: Hehe~ Yun wouldn't be thinking of flying the boat, would you?",
+    "message": "Liu Mengli: Hehe~ Yun, you wouldn't be thinking of flying the boat, would you?",
     "description": "Script: M03.csb (#300/332) | Prev: 云天河：不要钱？……真不错～那等一下办完事，把船搬回去，说不定以后还有用。 | Next: 云天河：对啊！我怎没想到，还是梦璃厉害，嗯……好像很好玩的样子！"
   },
   "D00676": {
@@ -1208,7 +1208,7 @@
     "description": "Script: M03.csb (#302/332) | Prev: 云天河：对啊！我怎没想到，还是梦璃厉害，嗯……好像很好玩的样子！ | Next: 慕容紫英：……上船吧。"
   },
   "D00678": {
-    "message": "Murong Ziying: ..., let's board the boat.",
+    "message": "Murong Ziying: ... Let's board the boat.",
     "description": "Script: M03.csb (#303/332) | Prev: 韩菱纱：（……忍住，不要跟他说话，省得自己被气死……） | Next: 柳梦璃：嗯。"
   },
   "D00679": {
@@ -1236,7 +1236,7 @@
     "description": "Script: M03.csb (#309/332) | Prev: 慕容紫英：<colour red=255 green=187 blue=0 alpha=255>我们正是要潜入 | Next: 慕容紫英：勿要慌张。我会传你们琼华派水息之术，在水中可保口鼻呼气如常。"
   },
   "D00685": {
-    "message": "Murong Ziying: Do not panic. I will teach you the Qionghua Sect's Sub-aqua-hale Technique, allowing normal breathing through nose and mouth underwater.",
+    "message": "Murong Ziying: Do not panic. I will teach you the Qionghua Sect's Water-Breathing Technique, allowing normal breathing through nose and mouth underwater.",
     "description": "Script: M03.csb (#310/332) | Prev: 韩菱纱：咦咦咦？！不是吧？ | Next: 云天河：哈哈，有这么好玩的东西？紫英你干嘛不早说！"
   },
   "D00686": {
@@ -1248,7 +1248,7 @@
     "description": "Script: M03.csb (#312/332) | Prev: 云天河：哈哈，有这么好玩的东西？紫英你干嘛不早说！ | Next: 云天河：水息之术～听起来蛮简单的，我来试试！"
   },
   "D00688": {
-    "message": "Yun Tianhe: Sub-aqua-hale~ Sounds pretty simple, let me try!",
+    "message": "Yun Tianhe: Water-Breathing~ Sounds pretty simple, let me try!",
     "description": "Script: M03.csb (#313/332) | Prev: 慕容紫英：事不宜迟，你们且听好—— | Next: 柳梦璃：那，我先回寿阳一趟了。"
   },
   "D00689": {
