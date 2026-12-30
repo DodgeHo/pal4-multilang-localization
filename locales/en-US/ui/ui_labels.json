@@ -1,138 +1,138 @@
 {
   "UI_0018": {
-    "message": "上一页",
+    "message": "Previous",
     "description": "UI 按钮 | Tiles: 0018:常态, 0019:高亮, 0020:按下, 0021:禁用 | Atlas: imagesets/biaoti0.png | Box: 228x64px | Window: PictureViewWindow | Note: HD 2.0.7 slice not in SD 0.7.0 imagesets; reused from UI_0082 (上一页)."
   },
   "UI_0022": {
-    "message": "下一页",
+    "message": "Next",
     "description": "UI 按钮 | Tiles: 0022:常态, 0023:高亮, 0024:按下, 0025:禁用 | Atlas: imagesets/biaoti0.png | Box: 228x64px | Window: PictureViewWindow | Note: HD 2.0.7 slice not in SD 0.7.0 imagesets; reused from UI_0086 (下一页)."
   },
   "UI_0026": {
-    "message": "丹青绘卷",
+    "message": "Drawings",
     "description": "UI 按钮 | Tiles: 0026:常态, 0027:高亮, 0028:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0029": {
-    "message": "旧的回忆",
+    "message": "Old Memories",
     "description": "UI 按钮 | Tiles: 0029:常态, 0030:高亮, 0031:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0032": {
-    "message": "离开游戏",
+    "message": "Leave",
     "description": "UI 按钮 | Tiles: 0032:常态, 0033:高亮, 0034:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0035": {
-    "message": "前尘忆梦",
+    "message": "Flash back",
     "description": "UI 按钮 | Tiles: 0035:常态, 0036:高亮, 0037:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow | Note: Verbatim casing/spacing from 0.7.0 sprite (lowercase 'b', space)."
   },
   "UI_0038": {
-    "message": "仙剑探密",
+    "message": "Secrets",
     "description": "UI 按钮 | Tiles: 0038:常态, 0039:高亮, 0040:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0041": {
-    "message": "仙剑问答",
+    "message": "Quiz",
     "description": "UI 按钮 | Tiles: 0041:常态, 0042:高亮, 0043:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0044": {
-    "message": "新的开始",
+    "message": "New Begin",
     "description": "UI 按钮 | Tiles: 0044:常态, 0045:高亮, 0046:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0047": {
-    "message": "游戏讯息",
+    "message": "Messages",
     "description": "UI 按钮 | Tiles: 0047:常态, 0048:高亮, 0049:按下 | Atlas: imagesets/biaoti20.png | Box: 389x99px | Window: MainWindow"
   },
   "UI_0054": {
-    "message": "古剑秘藏",
+    "message": "Sword Secrets",
     "description": "UI 按钮 | Tiles: 0054:常态, 0055:高亮, 0056:按下 | Atlas: imagesets/biaoti0.png | Box: 375x95px | Window: IntroductionWindow"
   },
   "UI_0058": {
-    "message": "相关网站",
+    "message": "Website",
     "description": "UI 按钮 | Tiles: 0058:常态, 0059:高亮, 0060:按下 | Atlas: imagesets/biaoti0.png | Box: 375x95px | Window: CastWindow"
   },
   "UI_0061": {
-    "message": "仙剑故事",
+    "message": "Story",
     "description": "UI 按钮 | Tiles: 0061:常态, 0062:高亮, 0063:按下 | Atlas: imagesets/biaoti0.png | Box: 375x95px | Window: IntroductionWindow, PalTestWindow"
   },
   "UI_0064": {
-    "message": "仙剑历史",
+    "message": "History",
     "description": "UI 按钮 | Tiles: 0064:常态, 0065:高亮, 0066:按下 | Atlas: imagesets/biaoti0.png | Box: 375x95px | Window: IntroductionWindow, PalTestWindow"
   },
   "UI_0067": {
-    "message": "仙剑世界",
+    "message": "Pal World",
     "description": "UI 按钮 | Tiles: 0067:常态, 0068:高亮, 0069:按下 | Atlas: imagesets/biaoti0.png | Box: 375x95px | Window: IntroductionWindow, PalTestWindow"
   },
   "UI_0073": {
-    "message": "制作人员",
+    "message": "Credits",
     "description": "UI 按钮 | Tiles: 0073:常态, 0074:高亮, 0075:按下 | Atlas: imagesets/biaoti0.png | Box: 340x95px | Window: CastWindow"
   },
   "UI_0082": {
-    "message": "上一页",
+    "message": "Previous",
     "description": "UI 按钮 | Tiles: 0082:常态, 0083:高亮, 0084:按下, 0085:禁用 | Atlas: imagesets/biaoti20.png | Box: 64x19px | Window: dynamic"
   },
   "UI_0086": {
-    "message": "下一页",
+    "message": "Next",
     "description": "UI 按钮 | Tiles: 0086:常态, 0087:高亮, 0088:按下, 0089:禁用 | Atlas: imagesets/biaoti20.png | Box: 64x19px | Window: dynamic"
   },
   "UI_0102": {
-    "message": "确定",
+    "message": "Confirm",
     "description": "UI 按钮 | Tiles: 0102:常态, 0103:高亮, 0104:按下 | Atlas: imagesets/biaoti20.png | Box: 166x49px | Window: PalTestWindow, TradeWindow | Note: HD 2.0.7 slice not in SD 0.7.0 imagesets; reused from UI_0165 (确定)."
   },
   "UI_0105": {
-    "message": "确定",
+    "message": "Confirm",
     "description": "UI 按钮 | Tiles: 0105:常态, 0106:高亮, 0107:按下 | Atlas: imagesets/biaoti20.png | Box: 166x49px | Window: TutorialWindow, xinshoujiaoxue | Note: HD 2.0.7 slice not in SD 0.7.0 imagesets; reused from UI_0165 (确定)."
   },
   "UI_0147": {
-    "message": "取消",
+    "message": "Cancel",
     "description": "UI 按钮 | Tiles: 0147:常态, 0148:高亮, 0149:按下 | Atlas: imagesets/duihuakuang0.png | Box: 181x60px | Window: CommonDialog, CommonDialog2"
   },
   "UI_0153": {
-    "message": "储存游戏",
+    "message": "Save",
     "description": "UI 按钮 | Tiles: 0153:资源 0 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0154": {
-    "message": "储存游戏",
+    "message": "Save",
     "description": "UI 按钮 | Tiles: 0154:资源 1, 0155:资源 2, 0156:资源 3, 0157:资源 4 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0161": {
-    "message": "读取游戏",
+    "message": "Load",
     "description": "UI 按钮 | Tiles: 0161:资源 0 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0162": {
-    "message": "读取游戏",
+    "message": "Load",
     "description": "UI 按钮 | Tiles: 0162:资源 1, 0163:资源 2, 0164:资源 3 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0165": {
-    "message": "确定",
+    "message": "Confirm",
     "description": "UI 按钮 | Tiles: 0165:常态, 0166:高亮, 0167:按下 | Atlas: imagesets/duihuakuang0.png | Box: 181x60px | Window: CommonDialog, CommonDialog2"
   },
   "UI_0168": {
-    "message": "关",
+    "message": "OFF",
     "description": "UI 按钮 | Tiles: 0168:常态, 0169:高亮, 0170:按下, 0171:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_0172": {
-    "message": "近",
+    "message": "Close",
     "description": "UI 按钮 | Tiles: 0172:常态, 0173:高亮, 0174:按下, 0175:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_0176": {
-    "message": "开",
+    "message": "ON",
     "description": "UI 按钮 | Tiles: 0176:常态, 0177:高亮, 0178:按下, 0179:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_0180": {
-    "message": "离开游戏",
+    "message": "Leave",
     "description": "UI 按钮 | Tiles: 0180:资源 1, 0181:资源 2, 0182:资源 3 | Atlas: imagesets/duihuakuang0.png | Box: 134x130px | Window: SystemSetting"
   },
   "UI_0184": {
-    "message": "系统设定",
+    "message": "Settings",
     "description": "UI 按钮 | Tiles: 0184:资源 0 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0185": {
-    "message": "系统设定",
+    "message": "Settings",
     "description": "UI 按钮 | Tiles: 0185:资源 1, 0186:资源 2, 0187:资源 3 | Atlas: imagesets/duihuakuang0.png | Box: 116x112px | Window: SystemSetting"
   },
   "UI_0188": {
-    "message": "询问",
+    "message": "Ask",
     "description": "UI 按钮 | Tiles: 0188:常态, 0189:高亮, 0190:按下, 0191:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_0192": {
-    "message": "远",
+    "message": "Far",
     "description": "UI 按钮 | Tiles: 0192:常态, 0193:高亮, 0194:按下, 0195:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_0299": {
@@ -152,115 +152,115 @@
     "description": "UI 地图 | Tiles: 0308:资源 1, 0309:资源 2, 0310:资源 3 | Atlas: imagesets/zhujiemian0.png | Box: 39x26px | Window: dynamic | Note: zhujiemian0.png not included in English 0.7.0 pack (compass direction 'N')."
   },
   "UI_0749": {
-    "message": "确定",
+    "message": "Confirm",
     "description": "UI 按钮 | Tiles: 0749:常态, 0750:高亮, 0751:按下 | Atlas: imagesets/maimai0.png | Box: 123x36px | Window: dynamic"
   },
   "UI_0752": {
-    "message": "取消",
+    "message": "Cancel",
     "description": "UI 按钮 | Tiles: 0752:常态, 0753:按下 | Atlas: imagesets/maimai0.png | Box: 122x35px | Window: TradeWindow"
   },
   "UI_0754": {
-    "message": "确定",
+    "message": "Confirm",
     "description": "UI 按钮 | Tiles: 0754:常态, 0755:高亮, 0756:按下 | Atlas: imagesets/maimai0.png | Box: 123x36px | Window: dynamic"
   },
   "UI_0757": {
-    "message": "取消",
+    "message": "Cancel",
     "description": "UI 按钮 | Tiles: 0757:高亮 | Atlas: imagesets/maimai0.png | Box: 122x35px | Window: TradeWindow"
   },
   "UI_0763": {
-    "message": "行动序列 / 可视距离 / 自动战斗 / 新手教学",
+    "message": "ActionOrder / ViewDist. / Auto Battle / Tutorial",
     "description": "UI 配套面板 | Tiles: 0763:设置面板 | Atlas: imagesets/maimai0.png | Box: 1141x133px | Window: SystemSetting | Zones (4, separated by ' / '): top-left / top-right / bottom-left / bottom-right | Note: 4-zone sprite: top-left / top-right / bottom-left / bottom-right."
   },
   "UI_0765": {
-    "message": "买",
+    "message": "Buy",
     "description": "UI 商店与设置 | Tiles: 0765:默认 | Atlas: imagesets/maimai0.png | Box: 134x137px | Window: TradeWindow"
   },
   "UI_0766": {
-    "message": "卖",
+    "message": "Sell",
     "description": "UI 商店与设置 | Tiles: 0766:默认 | Atlas: imagesets/maimai0.png | Box: 134x137px | Window: TradeWindow"
   },
   "UI_0769": {
-    "message": "音乐 / 音效",
+    "message": "Music / SFX",
     "description": "UI 商店与设置 | Tiles: 0769:默认 | Atlas: imagesets/maimai0.png | Box: 86x112px | Window: SystemSetting | Zones (2, separated by ' / '): top (music) / bottom (SFX) | Note: 2-zone sprite: top (music) / bottom (SFX)."
   },
   "UI_0791": {
-    "message": "旧的回忆",
+    "message": "Old Memories",
     "description": "UI 教学 | Tiles: 0791:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0792": {
-    "message": "新的开始",
+    "message": "New Begin",
     "description": "UI 教学 | Tiles: 0792:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0793": {
-    "message": "离开游戏",
+    "message": "Leave",
     "description": "UI 教学 | Tiles: 0793:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0794": {
-    "message": "前尘忆梦",
+    "message": "Flash back",
     "description": "UI 教学 | Tiles: 0794:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic | Note: Verbatim casing/spacing from 0.7.0 sprite."
   },
   "UI_0795": {
-    "message": "仙剑探密",
+    "message": "Secrets",
     "description": "UI 教学 | Tiles: 0795:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0796": {
-    "message": "仙剑问答",
+    "message": "Quiz",
     "description": "UI 教学 | Tiles: 0796:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0797": {
-    "message": "游戏讯息",
+    "message": "Messages",
     "description": "UI 教学 | Tiles: 0797:教学图示 | Atlas: imagesets/maimai0.png | Box: 57x18px | Window: dynamic"
   },
   "UI_0798": {
-    "message": "防",
+    "message": "DEF",
     "description": "UI 教学 | Tiles: 0798:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0799": {
-    "message": "换人",
+    "message": "Switch",
     "description": "UI 教学 | Tiles: 0799:教学图示 | Atlas: imagesets/maimai0.png | Box: 38x16px | Window: dynamic"
   },
   "UI_0800": {
-    "message": "击",
+    "message": "ATK",
     "description": "UI 教学 | Tiles: 0800:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0801": {
-    "message": "术",
+    "message": "SPL",
     "description": "UI 教学 | Tiles: 0801:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0802": {
-    "message": "逃",
+    "message": "ESC",
     "description": "UI 教学 | Tiles: 0802:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0803": {
-    "message": "技",
+    "message": "SKL",
     "description": "UI 教学 | Tiles: 0803:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0804": {
-    "message": "物",
+    "message": "ITM",
     "description": "UI 教学 | Tiles: 0804:教学图示 | Atlas: imagesets/maimai0.png | Box: 23x18px | Window: dynamic"
   },
   "UI_0831": {
-    "message": "使用",
+    "message": "USE",
     "description": "UI 教学 | Tiles: 0831:教学图示 | Atlas: imagesets/maimai0.png | Box: 97x18px | Window: dynamic"
   },
   "UI_0832": {
-    "message": "学习(6)",
+    "message": "Learn (5)",
     "description": "UI 教学 | Tiles: 0832:教学图示 | Atlas: imagesets/maimai0.png | Box: 84x18px | Window: dynamic | Note: Sprite pixel digit reads '5' in 0.7.0 EN, whereas HD 2.0.7 CN reference reads '6' (verify in-game key binding)."
   },
   "UI_0840": {
-    "message": "武 / 防 / 速 / 运 / 灵 / 级",
+    "message": "Phy / Def / Spd / Lck / Wil / Lv",
     "description": "UI 配套面板 | Tiles: 0840:默认 | Atlas: imagesets/gy0.png | Box: 66x190px | Window: TradeWindow | Zones (6, separated by ' / '): top-to-bottom stats | Note: 6-zone stat column: top-to-bottom."
   },
   "UI_0862": {
-    "message": "术",
+    "message": "Spell",
     "description": "UI 战斗 | Tiles: 0862:独立指令 | Atlas: imagesets/zuoxia0.png | Box: 54x42px | Window: CombatMagicSelectWindow"
   },
   "UI_0863": {
-    "message": "技",
+    "message": "Skill",
     "description": "UI 战斗 | Tiles: 0863:独立指令 | Atlas: imagesets/zuoxia0.png | Box: 54x42px | Window: CombatStuntSelectWindow"
   },
   "UI_0864": {
-    "message": "物",
+    "message": "Item",
     "description": "UI 战斗 | Tiles: 0864:独立指令 | Atlas: imagesets/zuoxia0.png | Box: 54x42px | Window: CombatPropertySelectWindow"
   },
   "UI_0865": {
@@ -268,15 +268,15 @@
     "description": "UI 战斗 | Tiles: 0865:常态, 0866:高亮, 0867:按下, 0868:禁用 | Atlas: imagesets/zuoxia0.png | Box: 58x34px | Window: CombatMagicSelectWindow | Note: 0.7.0 EN uses a wind swirl icon with no text."
   },
   "UI_0869": {
-    "message": "辅助",
+    "message": "UTL",
     "description": "UI 战斗 | Tiles: 0869:常态, 0870:高亮, 0871:按下, 0872:禁用 | Atlas: imagesets/zuoxia0.png | Box: 58x34px | Window: CombatPropertySelectWindow"
   },
   "UI_0873": {
-    "message": "攻击",
+    "message": "ATK",
     "description": "UI 战斗 | Tiles: 0873:常态, 0874:高亮, 0875:按下, 0876:禁用 | Atlas: imagesets/zuoxia0.png | Box: 58x34px | Window: CombatPropertySelectWindow"
   },
   "UI_0877": {
-    "message": "恢复",
+    "message": "Heal",
     "description": "UI 战斗 | Tiles: 0877:常态, 0878:高亮, 0879:按下, 0880:禁用 | Atlas: imagesets/zuoxia0.png | Box: 58x34px | Window: CombatPropertySelectWindow"
   },
   "UI_0881": {
@@ -296,163 +296,163 @@
     "description": "UI 战斗 | Tiles: 0893:常态, 0894:高亮, 0895:按下, 0896:禁用 | Atlas: imagesets/zuoxia0.png | Box: 58x34px | Window: CombatMagicSelectWindow | Note: 0.7.0 EN uses an earth rock icon with no text."
   },
   "UI_0897": {
-    "message": "防",
+    "message": "Defend",
     "description": "UI 战斗 | Tiles: 0897:常态, 0898:高亮, 0899:按下, 0900:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0901": {
-    "message": "技",
+    "message": "Skill",
     "description": "UI 战斗 | Tiles: 0901:常态, 0902:高亮, 0903:按下, 0904:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0905": {
-    "message": "术",
+    "message": "Spell",
     "description": "UI 战斗 | Tiles: 0905:常态, 0906:高亮, 0907:按下, 0908:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0909": {
-    "message": "逃",
+    "message": "Escape",
     "description": "UI 战斗 | Tiles: 0909:常态, 0910:高亮, 0911:按下, 0912:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0913": {
-    "message": "物",
+    "message": "Item",
     "description": "UI 战斗 | Tiles: 0913:常态, 0914:高亮, 0915:按下, 0916:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0917": {
-    "message": "击",
+    "message": "Attack",
     "description": "UI 战斗 | Tiles: 0917:常态, 0918:高亮, 0919:按下, 0920:禁用 | Atlas: imagesets/jingquedianji0.png | Box: 60x46px | Window: CombatActionConsoleWindow"
   },
   "UI_0922": {
-    "message": "换人",
+    "message": "Switch",
     "description": "UI 战斗 | Tiles: 0922:高亮 | Atlas: imagesets/gy0.png | Box: 59x22px | Window: CombatRoleState"
   },
   "UI_0923": {
-    "message": "换人",
+    "message": "Switch",
     "description": "UI 战斗 | Tiles: 0923:常态 | Atlas: imagesets/gy0.png | Box: 59x22px | Window: CombatRoleState"
   },
   "UI_0924": {
-    "message": "换人",
+    "message": "Switch",
     "description": "UI 战斗 | Tiles: 0924:按下, 0925:禁用 | Atlas: imagesets/gy0.png | Box: 59x22px | Window: CombatRoleState"
   },
   "UI_1077": {
-    "message": "显示敌方",
+    "message": "Show Enemies",
     "description": "UI 按钮 | Tiles: 1077:常态, 1078:高亮, 1079:按下, 1080:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_1081": {
-    "message": "显示全部",
+    "message": "Show All",
     "description": "UI 按钮 | Tiles: 1081:常态, 1082:高亮, 1083:按下, 1084:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_1085": {
-    "message": "显示我方",
+    "message": "Show Allies",
     "description": "UI 按钮 | Tiles: 1085:常态, 1086:高亮, 1087:按下, 1088:已勾选 | Atlas: imagesets/duihuakuang0.png | Box: 228x51px | Window: SystemSetting"
   },
   "UI_1168": {
-    "message": "储存游戏",
+    "message": "Save",
     "description": "UI 竖排标题 | Tiles: 1168:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: SystemSetting"
   },
   "UI_1169": {
-    "message": "锻冶",
+    "message": "Forge",
     "description": "UI 竖排标题 | Tiles: 1169:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: SmithWindow"
   },
   "UI_1170": {
-    "message": "队伍",
+    "message": "Queue",
     "description": "UI 竖排标题 | Tiles: 1170:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: RoleStateWindow | Note: Verbatim from 0.7.0; consider reviewing vs 'Party'/'Formation'."
   },
   "UI_1171": {
-    "message": "读取游戏",
+    "message": "Load",
     "description": "UI 竖排标题 | Tiles: 1171:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1172": {
-    "message": "剧情概述",
+    "message": "Story",
     "description": "UI 竖排标题 | Tiles: 1172:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: dynamic"
   },
   "UI_1173": {
-    "message": "佩戴",
+    "message": "Equip",
     "description": "UI 竖排标题 | Tiles: 1173:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1174": {
-    "message": "任务",
+    "message": "Quest",
     "description": "UI 竖排标题 | Tiles: 1174:竖题 | Atlas: imagesets/zi0.png | Box: 42x170px | Window: dynamic"
   },
   "UI_1175": {
-    "message": "任务提示",
+    "message": "Task",
     "description": "UI 竖排标题 | Tiles: 1175:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: MissionWindow"
   },
   "UI_1176": {
-    "message": "熔铸",
+    "message": "Smelt",
     "description": "UI 竖排标题 | Tiles: 1176:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: dynamic"
   },
   "UI_1177": {
-    "message": "身体",
+    "message": "Body",
     "description": "UI 竖排标题 | Tiles: 1177:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1178": {
-    "message": "特技",
+    "message": "Skill",
     "description": "UI 竖排标题 | Tiles: 1178:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: dynamic"
   },
   "UI_1179": {
-    "message": "头部",
+    "message": "Head",
     "description": "UI 竖排标题 | Tiles: 1179:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1180": {
-    "message": "物品",
+    "message": "Item",
     "description": "UI 竖排标题 | Tiles: 1180:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1181": {
-    "message": "武器",
+    "message": "Weapon",
     "description": "UI 竖排标题 | Tiles: 1181:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1182": {
-    "message": "仙术",
+    "message": "Spell",
     "description": "UI 竖排标题 | Tiles: 1182:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: magicWindow"
   },
   "UI_1183": {
-    "message": "仙术特技",
+    "message": "Skill&Spell",
     "description": "UI 竖排标题 | Tiles: 1183:竖题 | Atlas: imagesets/zi0.png | Box: 42x170px | Window: dynamic"
   },
   "UI_1184": {
-    "message": "新增",
+    "message": "New",
     "description": "UI 竖排标题 | Tiles: 1184:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1185": {
-    "message": "系统",
+    "message": "System",
     "description": "UI 竖排标题 | Tiles: 1185:竖题 | Atlas: imagesets/zi0.png | Box: 42x170px | Window: dynamic"
   },
   "UI_1186": {
-    "message": "系统设定",
+    "message": "settings",
     "description": "UI 竖排标题 | Tiles: 1186:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic | Note: Verbatim lowercase 's' from 0.7.0 sprite."
   },
   "UI_1187": {
-    "message": "装备",
+    "message": "Gear",
     "description": "UI 竖排标题 | Tiles: 1187:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1188": {
-    "message": "足部",
+    "message": "Feet",
     "description": "UI 竖排标题 | Tiles: 1188:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1189": {
-    "message": "注灵",
+    "message": "Infuse",
     "description": "UI 竖排标题 | Tiles: 1189:竖题 | Atlas: imagesets/zi0.png | Box: 47x189px | Window: dynamic"
   },
   "UI_1190": {
-    "message": "铸造",
+    "message": "Cast",
     "description": "UI 竖排标题 | Tiles: 1190:竖题 | Atlas: imagesets/zi0.png | Box: 42x170px | Window: dynamic | Note: Verbatim from 0.7.0 (literal for 铸造); consider reviewing vs 'Forge'/'Craft'."
   },
   "UI_1191": {
-    "message": "恢复",
+    "message": "Heal",
     "description": "UI 竖排标题 | Tiles: 1191:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: EquipmentWindow, PropertyWindow"
   },
   "UI_1192": {
-    "message": "攻击",
+    "message": "Attack",
     "description": "UI 竖排标题 | Tiles: 1192:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1193": {
-    "message": "辅助",
+    "message": "Utility",
     "description": "UI 竖排标题 | Tiles: 1193:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1194": {
-    "message": "材料",
+    "message": "Materials",
     "description": "UI 竖排标题 | Tiles: 1194:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1195": {
-    "message": "剧情",
+    "message": "Plot",
     "description": "UI 竖排标题 | Tiles: 1195:竖题 | Atlas: imagesets/zi0.png | Box: 85x340px | Window: dynamic"
   },
   "UI_1758": {
@@ -460,67 +460,67 @@
     "description": "UI 按钮 | Tiles: 1758:过场缩略图 | Atlas: imagesets/biaoti30.png | Box: 108x26px | Window: dynamic | Note: biaoti30.png not included in English 0.7.0 pack; UI_0073 (制作人员) is 'Credits'."
   },
   "UI_1799": {
-    "message": "云天河",
+    "message": "Yun Tianhe",
     "description": "UI 按钮 | Tiles: 1799:绿, 1800:金, 1804:蓝 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: RoleStateWindow"
   },
   "UI_1801": {
-    "message": "韩菱纱",
+    "message": "Han Lingsha",
     "description": "UI 按钮 | Tiles: 1801:金 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1802": {
-    "message": "柳梦璃",
+    "message": "Liu Mengli",
     "description": "UI 按钮 | Tiles: 1802:金 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1803": {
-    "message": "慕容紫英",
+    "message": "Murong Ziying",
     "description": "UI 按钮 | Tiles: 1803:金 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1805": {
-    "message": "韩菱纱",
+    "message": "Han Lingsha",
     "description": "UI 按钮 | Tiles: 1805:蓝 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1806": {
-    "message": "柳梦璃",
+    "message": "Liu Mengli",
     "description": "UI 按钮 | Tiles: 1806:蓝 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1807": {
-    "message": "慕容紫英",
+    "message": "Murong Ziying",
     "description": "UI 按钮 | Tiles: 1807:蓝 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: dynamic"
   },
   "UI_1808": {
-    "message": "韩菱纱",
+    "message": "Han Lingsha",
     "description": "UI 按钮 | Tiles: 1808:绿 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: RoleStateWindow"
   },
   "UI_1809": {
-    "message": "柳梦璃",
+    "message": "Liu Mengli",
     "description": "UI 按钮 | Tiles: 1809:绿 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: RoleStateWindow"
   },
   "UI_1810": {
-    "message": "慕容紫英",
+    "message": "Murong Ziying",
     "description": "UI 按钮 | Tiles: 1810:绿 | Atlas: imagesets/gy0.png | Box: 279x51px | Window: RoleStateWindow"
   },
   "UI_2153": {
-    "message": "游戏讯息",
+    "message": "Messages",
     "description": "UI 页面题签 | Tiles: 2153:右上角 | Atlas: imagesets/ACastWindow.png | Box: 430x90px | Window: CastWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0047 (游戏讯息)."
   },
   "UI_2159": {
-    "message": "仙剑问答",
+    "message": "Quiz",
     "description": "UI 页面题签 | Tiles: 2159:右上角 | Atlas: imagesets/APalTestWindow.png | Box: 430x90px | Window: PalTestWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0041 (仙剑问答)."
   },
   "UI_2186": {
-    "message": "仙剑探密",
+    "message": "Secrets",
     "description": "UI 页面题签 | Tiles: 2186:右上角 | Atlas: imagesets/AlntroductionWindow.png | Box: 430x90px | Window: IntroductionWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0038 (仙剑探密)."
   },
   "UI_2192": {
-    "message": "旧的回忆",
+    "message": "Old Memories",
     "description": "UI 页面题签 | Tiles: 2192:右上角 | Atlas: imagesets/AloadWindow.png | Box: 430x90px | Window: loadWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0029 (旧的回忆)."
   },
   "UI_2198": {
-    "message": "前尘忆梦",
+    "message": "Flash back",
     "description": "UI 页面题签 | Tiles: 2198:右上角 | Atlas: imagesets/AmoviePreviewWindow.png | Box: 430x90px | Window: moviePreviewWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0035 (前尘忆梦)."
   },
   "UI_2204": {
-    "message": "丹青绘卷",
+    "message": "Drawings",
     "description": "UI 页面题签 | Tiles: 2204:右上角 | Atlas: imagesets/ApicturePreviewWindow.png | Box: 430x90px | Window: PictureViewWindow, picturePreviewWindow | Note: HD 2.0.7 header slice not in SD 0.7.0 imagesets; reused from UI_0026 (丹青绘卷)."
   }
 }
