@@ -128,7 +128,7 @@
     "description": "Script: M20.csb (#32/190) | Prev: 柳梦璃：他……也许是个很可怜的人，我还从来没有感觉过一个人的灵，像那样孤单、寂寥，简直像要把身边所有的一切都冰 | Next: 慕容紫英：师叔之事，我们做后辈的，不必妄加猜测！"
   },
   "D03045": {
-    "message": "Murong Ziying: Regarding our Martial Uncle 's affairs, we juniors should not speculate recklessly!",
+    "message": "Murong Ziying: Regarding our Martial Uncle's affairs, we juniors should not speculate recklessly!",
     "description": "Script: M20.csb (#33/190) | Prev: 云天河：那，我们以后过来多陪陪他不就好了？ | Next: 慕容紫英：倒是你们几个，究竟如何打开禁地石门的？"
   },
   "D03046": {
@@ -184,7 +184,7 @@
     "description": "Script: M20.csb (#46/190) | Prev: 韩菱纱：啊，险些忘了！还要送水给月牙村的人！怎么办，天都快亮了！ | Next: 韩菱纱：为什么？水灵珠又没拿到！"
   },
   "D03059": {
-    "message": "Han Lingsha: Why? We didn't get the Water Spirit Pearl again!",
+    "message": "Han Lingsha: Why? We still haven't gotten the Water Spirit Pearl!",
     "description": "Script: M20.csb (#47/190) | Prev: 慕容紫英：……不必去了。 | Next: 云天河：对，我也要去！"
   },
   "D03060": {
@@ -284,7 +284,7 @@
     "description": "Script: M20.csb (#71/190) | Prev: 慕容紫英：…………若是如此，我暂且替你保管，看看能不能找到原本的那支剑…… | Next: 慕容紫英：……你既然能寻到剑穗，也算与它有缘。找到原本的配剑之后，若是掌门允许，我自会一同交付给你。"
   },
   "D03084": {
-    "message": "Murong Ziying: ... Since you managed to find the sword tassel, it seems you have a connection with it. After finding the original matching sword, if the sect leader permits, I will naturally deliver it to you together.",
+    "message": "Murong Ziying: ... Since you managed to find the sword tassel, it seems you have a connection with it. After finding the original matching sword, if the sect leader permits, I will naturally deliver them both to you together.",
     "description": "Script: M20.csb (#72/190) | Prev: 韩菱纱：嘻嘻，太好了！ | Next: 韩菱纱：给我？不用、不用，你尽管留着！"
   },
   "D03085": {
@@ -292,7 +292,7 @@
     "description": "Script: M20.csb (#73/190) | Prev: 慕容紫英：……你既然能寻到剑穗，也算与它有缘。找到原本的配剑之后，若是掌门允许，我自会一同交付给你。 | Next: 慕容紫英：……好了，<colour red=255 green=187 blue=0 alpha=255>通通"
   },
   "D03086": {
-    "message": "Murong Ziying: ...Alright,<colour red=255 green=187 blue=0 alpha=255> Everyone back to your rooms,</colour><dc0> If you miss tomorrow's morning lecture, I will not go easy on you!</dc0>",
+    "message": "Murong Ziying: ...Alright,<colour red=255 green=187 blue=0 alpha=255> everyone back to your rooms,</colour><dc0> if you miss tomorrow's morning lecture, I will not go easy on you!</dc0>",
     "description": "Script: M20.csb (#74/190) | Prev: 韩菱纱：给我？不用、不用，你尽管留着！ | Next: 韩菱纱：哼，凶巴巴～ | Tags: preserve all <...> markup tags exactly"
   },
   "D03087": {
@@ -304,7 +304,7 @@
     "description": "Script: M20.csb (#76/190) | Prev: 韩菱纱：哼，凶巴巴～ | Next: 云天河：菱纱，我不明白，你不是说别把师叔当成师叔吗？可你刚才又说，因为他是师叔，才送他东西……？"
   },
   "D03089": {
-    "message": "Yun Tianhe: Lingsha, I don't understand. Didn't you say not to treat Martial Uncle as a Martial Uncle? But you just said you gave him gifts because he is your Martial Uncle ...?",
+    "message": "Yun Tianhe: Lingsha, I don't understand. Didn't you say not to treat Martial Uncle as a Martial Uncle? But you just said you gave him gifts because he is your Martial Uncle...?",
     "description": "Script: M20.csb (#77/190) | Prev: 韩菱纱：不过呢，至少他把剑穗收下了，嘻！ | Next: 韩菱纱：笨，所谓吃人的嘴软、拿人的手短，紫英拿了我的东西，以后就不太会对我们凶了，多少总要有点顾忌吧？"
   },
   "D03090": {
@@ -340,7 +340,7 @@
     "description": "Script: M20.csb (#85/190) | Prev: 慕容紫英：天河，师叔传你的心法…… | Next: 慕容紫英：……各人体质不同，故适合修习的心法也不尽相同，长老传授菱纱心法一事姑且不论，一般而言，所学甚杂未必是"
   },
   "D03098": {
-    "message": "Murong Ziying: ... Each person's constitution differs, so the suitable mental cultivation methods vary. Setting aside the elder teaching Lingsha's method, generally speaking, learning too many different things isn't necessarily good.",
+    "message": "Murong Ziying: ... Each person's constitution differs, so the suitable mental cultivation methods vary. Setting aside the elder teaching Lingsha a method, generally speaking, learning too many different things isn't necessarily good.",
     "description": "Script: M20.csb (#86/190) | Prev: 云天河：怎么？ | Next: 云天河：不是好事？"
   },
   "D03099": {
@@ -412,11 +412,11 @@
     "description": "Script: M20.csb (#103/190) | Prev: 慕容紫英：元亦，你们在这里做什么？ | Next: 元亦：掌门命我们从今日起镇守禁地，未经允许，不得让任何人入内，她自己似乎也要在禁地内闭关了。"
   },
   "D03116": {
-    "message": "Yuanyi: Sect Leader ordered us to guard the forbidden area from today onward. No one is allowed inside without permission. She herself seems to be going to seclusion there.",
+    "message": "Yuanyi: Sect Leader ordered us to guard the forbidden area from today onward. No one is allowed inside without permission. She herself seems to be going into seclusion there.",
     "description": "Script: M20.csb (#104/190) | Prev: 元亦：是紫英师兄！ | Next: 慕容紫英：这等时候，掌门却要闭关？"
   },
   "D03117": {
-    "message": "Murong Ziying: At such a time, the Sect Leader wants seclusion?",
+    "message": "Murong Ziying: At such a time, the Sect Leader wants to go into seclusion?",
     "description": "Script: M20.csb (#105/190) | Prev: 元亦：掌门命我们从今日起镇守禁地，未经允许，不得让任何人入内，她自己似乎也要在禁地内闭关了。 | Next: 元亦：是啊，掌门说妖界或许是有了死守之心，才会在入口布下结界，但我们一日不攻进去，妖界却也未必会主动攻过来。掌"
   },
   "D03118": {
@@ -456,7 +456,7 @@
     "description": "Script: M20.csb (#114/190) | Prev: 夙瑶：哦？几天不见，紫英你竟已目无尊长了？ | Next: 夙瑶：不敢？！那你们几人跑来禁地，所为何来？"
   },
   "D03127": {
-    "message": "Suyao: Dares not?! Then what brings you few to the forbidden area?",
+    "message": "Suyao: You dare not?! Then what brings you few to the forbidden area?",
     "description": "Script: M20.csb (#115/190) | Prev: 慕容紫英：弟子不敢！ | Next: 云天河：我们是来找我大哥、找玄霄的！"
   },
   "D03128": {
@@ -512,7 +512,7 @@
     "description": "Script: M20.csb (#128/190) | Prev: 夙瑶：不然就凭你们在禁地数次大摇大摆地出入，我又怎会不知？ | Next: 慕容紫英：掌门，弟子斗胆。弟子实在不解，难道如此做，只是为了取回望舒剑？此剑乃本门之物，若是向天河索要，他自然"
   },
   "D03141": {
-    "message": "Murong Ziying: Sect Leader, this disciple is bold. I truly don't understand. Could it be that all this is just to retrieve Wangshu Sword? This sword belongs to our sect. If we asked Tianhe for it, he would naturally return it...",
+    "message": "Murong Ziying: Sect Leader, forgive this disciple's boldness. I truly don't understand. Could it be that all this is just to retrieve Wangshu Sword? This sword belongs to our sect. If we asked Tianhe for it, he would naturally return it...",
     "description": "Script: M20.csb (#129/190) | Prev: 韩菱纱：……所以、所以你根本不是靠什么占术，才知道有故人之子上山…… | Next: 夙瑶：你莫弄错，我要的不是望舒剑，而是再度苏醒过来的望舒剑。"
   },
   "D03142": {
@@ -580,11 +580,11 @@
     "description": "Script: M20.csb (#145/190) | Prev: 夙瑶：念！ | Next: 元亦：“吾派第二十代掌门道胤真人以惊世之才，苦修终年，于晚年参悟以阴阳双剑合合之力，携派中弟子飞升之秘法。自此"
   },
   "D03158": {
-    "message": "Yuanyi: Our sect's 20th-generation leader, the Daoyin Perfected Person, with his extraordinary talent and lifelong cultivation, comprehended in his later years the secret of ascension through the combined power of the Yin and Yang swords, enabling disciples to ascend. From then on, our sect devoted three generations of manpower and resources, finally forging the dual swords Xihe and Wangshu.",
+    "message": "Yuanyi: \"Our sect's 20th-generation leader, the Daoyin Perfected Person, with his extraordinary talent and lifelong cultivation, comprehended in his later years the secret of ascension through the combined power of the Yin and Yang swords, enabling disciples to ascend. From then on, our sect devoted three generations of manpower and resources, finally forging the dual swords Xihe and Wangshu.",
     "description": "Script: M20.csb (#146/190) | Prev: 元亦：是！ | Next: 元亦：“阴阳双剑需以‘人剑相合’之法修炼，数载方有所成。而双剑飞升之法，必辅强盛灵力，非人世苦修所能及。道胤真"
   },
   "D03159": {
-    "message": "Yuanyi: \"The Yin-Yang dual swords require cultivation through the 'unity of man and sword' method, taking years to achieve mastery. As for the method of ascending with the dual swords, it must be aided by immense spiritual power, unattainable through mere mortal cultivation. Master Daoyin was truly far-sighted. He once observed the stars at night and divined a wondrous land, exceptionally abundant in spiritual energy, which should be usable by our sect. However, this is a yao realm, not easy to deal with...\"",
+    "message": "Yuanyi: \"The Yin-Yang dual swords require cultivation through the 'unity of man and sword' method, taking years to achieve mastery. As for the method of ascending with the dual swords, it must be aided by immense spiritual power, unattainable through mere mortal cultivation. Daoyin Perfected Person was truly far-sighted. He once observed the stars at night and divined a wondrous land, exceptionally abundant in spiritual energy, which should be usable by our sect. However, this is the yao realm, not easy to deal with...",
     "description": "Script: M20.csb (#147/190) | Prev: 元亦：“吾派第二十代掌门道胤真人以惊世之才，苦修终年，于晚年参悟以阴阳双剑合合之力，携派中弟子飞升之秘法。自此 | Next: 元亦：“……吾派弟子玄霄、夙玉资质上佳，乃被选为双剑宿体。历三载，逢妖界以十九年为一周，再度降临。玄霄、夙玉合"
   },
   "D03160": {
@@ -624,7 +624,7 @@
     "description": "Script: M20.csb (#156/190) | Prev: 夙瑶：若非云天青、夙玉临阵脱逃，玄霄又怎会运功过度？且他无望舒剑支持，内息大乱，才终致阳炎侵体，变为后来的模样 | Next: 韩菱纱：天河，你别理她！不知从哪里找来的卷轴，随便念一念，就要别人相信啊！如果这些都是真的，那这卷轴为何不敢放"
   },
   "D03169": {
-    "message": "Han Lingsha: Tianhe, don't listen to her! Where did she find that scroll, just reciting it casually and expecting others to believe it! If all this were true, why wouldn't this scroll dare to be kept in the scripture library?",
+    "message": "Han Lingsha: Tianhe, don't listen to her! Who knows where she found that scroll, just reading it aloud and expecting others to believe it! If all this were true, why wouldn't they dare keep this scroll in the scripture library?",
     "description": "Script: M20.csb (#157/190) | Prev: 云天河：大哥……他……他是被我爹和我娘害的…… | Next: 夙瑶：派中秘辛，岂是人人可知？何况有你妙手空空，万一卷轴被你所见，那我与玄霄不是功亏一篑？"
   },
   "D03170": {
@@ -724,11 +724,11 @@
     "description": "Script: M20.csb (#181/190) | Prev: 韩菱纱：天河，你…… | Next: 慕容紫英：……禁地这条路已是不通了，<colour red=255 green=187 blue=0 alph"
   },
   "D03194": {
-    "message": "Murong Ziying: ...There is no solution from Forbidden Area, perhaps we should seek Elders Qingyang and Chongguang. They might have ideas for both Martial Uncle Xuanxiao's situation and Mengli's matter...",
+    "message": "Murong Ziying: ...The path through the Forbidden Area is no longer open, <colour red=255 green=187 blue=0 alpha=255>perhaps we should seek Elders Qingyang and Chongguang</colour><dc0>. They might have ideas for both Martial Uncle Xuanxiao's situation and Mengli's matter...</dc0>",
     "description": "Script: M20.csb (#182/190) | Prev: 云天河：爹和娘害了大哥……真的吗？我该怎么办？ | Next: 韩菱纱：……紫英，掌门都已经让我和天河下山了，你……还要跟我们一起吗？ | Tags: preserve all <...> markup tags exactly"
   },
   "D03195": {
-    "message": "Han Lingsha: ...Ziying, the Sect Leader has already allowed Tianhe and me to leave Kunlun mountain. You... will you still come with us?",
+    "message": "Han Lingsha: ...Ziying, the Sect Leader has already told Tianhe and me to leave Kunlun Mountain. You... will you still come with us?",
     "description": "Script: M20.csb (#183/190) | Prev: 慕容紫英：……禁地这条路已是不通了，<colour red=255 green=187 blue=0 alph | Next: 慕容紫英：……我并非不信掌门的话，但是也不能丢下你们不管，就算天河的爹娘……那些事也不该由他来背负……"
   },
   "D03196": {
