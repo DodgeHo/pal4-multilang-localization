@@ -33,14 +33,24 @@ def api_request(
     url: str,
     **kwargs: Any,
 ) -> requests.Response:
-    for attempt in range(5):
-        resp = session.request(method, url, timeout=30, **kwargs)
+    last_exc: Exception | None = None
+    for attempt in range(8):
+        try:
+            resp = session.request(method, url, timeout=30, **kwargs)
+        except requests.RequestException as exc:
+            last_exc = exc
+            wait = min(20, 2 ** min(attempt, 4))
+            print(f"  [net retry {attempt + 1}] {type(exc).__name__}, sleeping {wait}s...", file=sys.stderr, flush=True)
+            time.sleep(wait)
+            continue
         if resp.status_code == 429:
             wait = min(30, 2 ** attempt)
-            print(f"  [429] rate-limited, sleeping {wait}s...", file=sys.stderr)
+            print(f"  [429] rate-limited, sleeping {wait}s...", file=sys.stderr, flush=True)
             time.sleep(wait)
             continue
         return resp
+    if last_exc is not None:
+        raise last_exc
     return resp
 
 
@@ -208,7 +218,7 @@ def main() -> None:
                 "type": "issue" if args.as_issue else "comment",
             }
             if args.as_issue:
-                payload["issueType"] = "current_translation_is_wrong"
+                payload["issueType"] = "translation_mistake"
             r = api_request(
                 session,
                 "POST",
