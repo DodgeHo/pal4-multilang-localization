@@ -60,7 +60,7 @@
     "description": "Script: M19.csb (#15/279) | Prev: 慕容紫英：……师兄，琼华派数百年基业已几近全毁，昔日清修之所，今日变成一座冰封死城，你身为琼华弟子，竟可视而不 | Next: 虚凉：慕容紫英，你自甘堕落，与妖为伍！根本是师门之耻！有何资格在此胡言乱语！"
   },
   "D02749": {
-    "message": "Xuliang: Murong Ziying, you willingly degrade yourself, associating with yaos! You're a disgrace to our sect! How dare you talk nonsense here!",
+    "message": "Xuliang: Murong Ziying, you willingly degrade yourself, associating with yaoguai! You're a disgrace to our sect! How dare you talk nonsense here!",
     "description": "Script: M19.csb (#16/279) | Prev: 慕容紫英：赶快带我去见掌门和师叔！或许还能阻止这场大难！ | Next: 虚凉：琼华派脱离山体，虽然不再受地灵之气庇护、四时如春，但却有双剑灵气支撑，飞往昆仑天光处！用不了多时，本派弟"
   },
   "D02750": {
@@ -96,7 +96,7 @@
     "description": "Script: M19.csb (#24/279) | Prev: 韩菱纱：你说什么！当初明明是紫英饶你一条命！你非但不感激他，还要杀他！ | Next: 慕容紫英：你我相斗，毫无意义，我只要见掌门与师叔！"
   },
   "D02758": {
-    "message": "Murong Ziying: Our fighting is meaningless, I only wish to see the Sect Leader and Martial Uncle !",
+    "message": "Murong Ziying: Our fighting is meaningless, I only wish to see the Sect Leader and Martial Uncle!",
     "description": "Script: M19.csb (#25/279) | Prev: 虚凉：门派叛徒，人人得而诛之！连同你们一起，我今日便要替掌门清理门户！ | Next: 虚凉：住口！不必多说，拔你的剑！"
   },
   "D02759": {
@@ -332,7 +332,7 @@
     "description": "Script: M19.csb (#83/279) | Prev: 慕容紫英：……没事，我撑得住…… | Next: 玄霄：你劝夙瑶能有何用？箭在弦上不得不发！何况以她之力，只能对我惟命是从！"
   },
   "D02817": {
-    "message": "Xuanxiao: What use is persuading Suyao? The arrow is set on and must be fired! Besides, with her power, she can only obey my commands!",
+    "message": "Xuanxiao: What use is persuading Suyao? The arrow is set on the string and must be fired! Besides, with her power, she can only obey my commands!",
     "description": "Script: M19.csb (#84/279) | Prev: 玄霄：我九成功力用于维持琼华不坠，否则刚刚便已将你击毙！ | Next: 云天河：玄霄！——"
   },
   "D02818": {
@@ -404,7 +404,7 @@
     "description": "Script: M19.csb (#101/279) | Prev: 云天河：你不肯放弃飞升……至少我还要救菱纱、救其他人。 | Next: 云天河：……杀气…………没想到我们会有这么一天……"
   },
   "D02835": {
-    "message": "Tianhe: ...Killing intent... I never thought we'd come to this day...",
+    "message": "Yun Tianhe: ...Killing intent... I never thought we'd come to this day...",
     "description": "Script: M19.csb (#102/279) | Prev: 玄霄：哼！当真恩深义重，令人动容！ | Next: 玄霄：还等什么！一起上吧！"
   },
   "D02836": {
@@ -420,7 +420,7 @@
     "description": "Script: M19.csb (#105/279) | Prev: 玄霄：兄弟阋墙、朋友反目！十九年前我便遇过了！ | Next: 玄霄：当初在禁地授你凝冰诀，如今士别三日刮目相看！竟修炼出能与凝冰诀融合一气的灼烈阳气！"
   },
   "D02839": {
-    "message": "Xuanxiao: Back when I taught you Cryomancy in Forbidden Area, and now, after just a short separation, I must view you with new eyes! You've actually cultivated such intense yang energy that can fuse with Cryomancy!",
+    "message": "Xuanxiao: When I taught you Cryomancy in the Forbidden Area, who would have thought that after just a short separation, I would have to view you with new eyes! You've actually cultivated such intense yang energy that can fuse with Cryomancy!",
     "description": "Script: M19.csb (#106/279) | Prev: 玄霄：好小子！真不简单，原来你也不弱！ | Next: 玄霄：云、天、河！你实在令我惊讶！不愧是我的好兄弟！"
   },
   "D02840": {
@@ -460,7 +460,7 @@
     "description": "Script: M19.csb (#115/279) | Prev: 玄霄：你竟能抵御……甚至吸纳我的攻击，看来日后修为必定胜于我！ | Next: 玄霄：如今我只存一成功力，其他须用于维持琼华不坠，你们这样，可也算趁人之危？"
   },
   "D02849": {
-    "message": "Xuanxiao: Now I only have ten percent of my power spare; the rest must be used to keep Qionghua from falling. Is this what you call taking advantage of someone's weakness?",
+    "message": "Xuanxiao: Now I only have ten percent of my power to spare; the rest must be used to keep Qionghua from falling. Is this what you call taking advantage of someone's weakness?",
     "description": "Script: M19.csb (#116/279) | Prev: 云天河：不是！我—— | Next: 云天河：不是的！我不想和你打！"
   },
   "D02850": {
@@ -512,7 +512,7 @@
     "description": "Script: M19.csb (#128/279) | Prev: 玄霄：韩、菱、纱！我知道你在想什么！ | Next: 玄霄：从你走上秘台，我便时刻注意你，你是否想过无力阻止飞升之际，便要自尽？！"
   },
   "D02862": {
-    "message": "Xuanxiao: From the moment you stepped onto the secret platform, I've been watching you. Did you ever think that if you couldn't stop the ascension, you'd have to kill yourself?!",
+    "message": "Xuanxiao: From the moment you stepped onto the secret platform, I've been watching you. Have you been thinking of killing yourself if you can't stop the ascension?!",
     "description": "Script: M19.csb (#129/279) | Prev: 韩菱纱：……！！ | Next: 韩菱纱：你？！我……"
   },
   "D02863": {
@@ -544,7 +544,7 @@
     "description": "Script: M19.csb (#136/279) | Prev: 玄霄：很好！很好！ | Next: 云天河：你——！我根本不是这样想！"
   },
   "D02870": {
-    "message": "Yun Tianhe: You-! That's not what I meant at all!",
+    "message": "Yun Tianhe: You-! That's not what I think at all!",
     "description": "Script: M19.csb (#137/279) | Prev: 玄霄：你体质特异，如今内修仙功、外执神器，云天河！你竟还不知足？看我飞升便心生妒恨、一力阻止吗？！ | Next: 玄霄：休要得意！即便我没有你融合阴阳的修为，但双剑力量何其强悍霸道，若是全力施为——"
   },
   "D02871": {
@@ -584,7 +584,7 @@
     "description": "Script: M19.csb (#146/279) | Prev: 云天河：可恶！太过份了！ | Next: 慕容紫英：天河……<colour red=255 green=187 blue=0 alpha=255>我们一"
   },
   "D02880": {
-    "message": "Murong Ziying: Tianhe...<colour red=255 green=187 blue=0 alpha=255> We must first defeat Sect Leader,</colour><dc0> After all, she wields Wangshu Sword!</dc0>",
+    "message": "Murong Ziying: Tianhe...<colour red=255 green=187 blue=0 alpha=255> We must first defeat Sect Leader,</colour><dc0> after all, she wields Wangshu Sword!</dc0>",
     "description": "Script: M19.csb (#147/279) | Prev: 玄霄：云、天、河！我全力一搏，看看你能支撑多久吧！ | Next: 云天河：好！拼了！ | Tags: preserve all <...> markup tags exactly"
   },
   "D02881": {
@@ -636,7 +636,7 @@
     "description": "Script: M19.csb (#159/279) | Prev: 玄霄：哈哈～～～哈哈哈～～～ | Next: 韩菱纱：天河受伤你很开心吗？！你知不知道他是真的不想跟你打！他心里有多痛苦！"
   },
   "D02893": {
-    "message": "Han Lingsha: Are you happy that Tianhe got hurt?! Don't you know he really do not want to fight you! How much pain he's in!",
+    "message": "Han Lingsha: Are you happy that Tianhe got hurt?! Don't you know he really does not want to fight you! How much pain he's in!",
     "description": "Script: M19.csb (#160/279) | Prev: 韩菱纱：你……你笑什么？ | Next: 玄霄：不自量力！不惧炎寒又如何？！实力相差如此之巨，自保尚且勉强，竟还想分神替别人挡下攻势！"
   },
   "D02894": {
@@ -648,7 +648,7 @@
     "description": "Script: M19.csb (#162/279) | Prev: 玄霄：不自量力！不惧炎寒又如何？！实力相差如此之巨，自保尚且勉强，竟还想分神替别人挡下攻势！ | Next: 玄霄：云天河！我笑你以卵击石、自寻死路！更笑我自己！直到此时仍想留你性命！"
   },
   "D02896": {
-    "message": "Xuanxiao: Yun Tianhe! I laugh at you—an egg against a stone, courting death! And at myself—for still hesitating to end you!",
+    "message": "Xuanxiao: Yun Tianhe! I laugh at you-an egg against a stone, courting death! And at myself-for still hesitating to end you!",
     "description": "Script: M19.csb (#163/279) | Prev: 韩菱纱：……！……是、是为了我们…… | Next: 玄霄：最后一次问你，到底离不离开琼华派？！"
   },
   "D02897": {
@@ -672,11 +672,11 @@
     "description": "Script: M19.csb (#168/279) | Prev: 玄霄：哈哈哈哈！ | Next: 玄霄：……！何人阻我！"
   },
   "D02902": {
-    "message": "Xuanxiao: ...! who dares block me!",
+    "message": "Xuanxiao: ...! Who dares block me!",
     "description": "Script: M19.csb (#169/279) | Prev: 玄霄：顽固至此，我便成全了你！ | Next: ？？：本座乃天帝驾下九天玄女，奉命相传神界旨意。"
   },
   "D02903": {
-    "message": "???: I am the Ninth Heaven Xuannv under the Celestial Emperor's command, sent to convey the divine realm's decree.",
+    "message": "??: I am the Ninth Heaven Xuannv under the Heavenly Emperor's command, sent to convey the divine realm's decree.",
     "description": "Script: M19.csb (#170/279) | Prev: 玄霄：……！何人阻我！ | Next: 夙瑶：……九天玄女娘娘……"
   },
   "D02904": {
@@ -824,7 +824,7 @@
     "description": "Script: M19.csb (#206/279) | Prev: 云天河：可是……就算琼华派做错了，山下那些人有什么错？！ | Next: 九天玄女：云天河，你是质疑天命，还是心存不忍？"
   },
   "D02940": {
-    "message": "Ninth Heaven Xuannv: Yun Tianhe, do you question destiny, or harbor reluctance?",
+    "message": "Ninth Heaven Xuannv: Yun Tianhe, do you question destiny, or harbor pity?",
     "description": "Script: M19.csb (#207/279) | Prev: 云天河：有因才有果，但为什么要报应在其他人身上？！ | Next: 云天河：……我、我想救那些人！"
   },
   "D02941": {
@@ -876,11 +876,11 @@
     "description": "Script: M19.csb (#219/279) | Prev: 九天玄女：玄霄，留你性命，日后必为祸端！ | Next: 九天玄女：玄霄！你心魔已成！本座先将你打入东海漩涡最深之处，另禀天帝，再议生杀！"
   },
   "D02953": {
-    "message": "Ninth Heaven Xuannv: Xuanxiao! Your heart has become a demon! I shall first cast you into the deepest depths of the East Sea's vortex, then report to the Heavenly Emperor to decide your fate-life or death!",
+    "message": "Ninth Heaven Xuannv: Xuanxiao! Your inner demon has taken hold! I shall first cast you into the deepest depths of the East Sea's vortex, then report to the Heavenly Emperor to decide your fate-life or death!",
     "description": "Script: M19.csb (#220/279) | Prev: 玄霄：哈哈！不错！待我成魔，定要杀上天庭，将之夷为平地！！若是怕了，劝你们快快将我除去！！ | Next: 玄霄：唔！……"
   },
   "D02954": {
-    "message": "Xuanxiao: Hmph!...",
+    "message": "Xuanxiao: Ugh!...",
     "description": "Script: M19.csb (#221/279) | Prev: 九天玄女：玄霄！你心魔已成！本座先将你打入东海漩涡最深之处，另禀天帝，再议生杀！ | Next: 九天玄女：一力相抗，只会更加痛苦！"
   },
   "D02955": {
@@ -888,7 +888,7 @@
     "description": "Script: M19.csb (#222/279) | Prev: 玄霄：唔！…… | Next: 九天玄女：本座回天庭复命，望你好自为之，脱身魔障！"
   },
   "D02956": {
-    "message": "Ninth Heaven Xuannv: I return to the Heavenly Court to report. I hope you will behave yourself and free yourself from demonic obstacles!",
+    "message": "Ninth Heaven Xuannv: I return to the Heavenly Court to report. I hope you will conduct yourself wisely and free yourself from demonic obstacles!",
     "description": "Script: M19.csb (#223/279) | Prev: 九天玄女：一力相抗，只会更加痛苦！ | Next: 云天河：等等！你还没有告诉我，要怎样才能救山下那些人！"
   },
   "D02957": {
@@ -900,7 +900,7 @@
     "description": "Script: M19.csb (#225/279) | Prev: 云天河：等等！你还没有告诉我，要怎样才能救山下那些人！ | Next: 云天河：不对，你明明说过，万物就是天道，那人也算天道的一部分吧？！为什么不能自己定自己的命？！"
   },
   "D02959": {
-    "message": "Yun Tianhe: No! You clearly said that all things are within Heavenly Way, and humans are part of the Way of Heaven too, right?! Why can't one decide one's own fate?!",
+    "message": "Yun Tianhe: No! You clearly said that all things are the Heavenly Way, and humans are part of the Heavenly Way too, right?! Why can't one decide one's own fate?!",
     "description": "Script: M19.csb (#226/279) | Prev: 九天玄女：天意难违。 | Next: 云天河：…………我命由我、不由天！"
   },
   "D02960": {
@@ -928,7 +928,7 @@
     "description": "Script: M19.csb (#232/279) | Prev: 云天河：等一下！我不明白什么意思啊——！ | Next: 夙瑶：……紫英……琼华派毁于我手，实在无颜面对历代祖师……"
   },
   "D02966": {
-    "message": "Suyao: Qionghua Sect is now destroyed by my hand-I truly have no face to meet the past masters...",
+    "message": "Suyao: ...Ziying... Qionghua Sect is now destroyed by my hand-I truly have no face to meet the past masters...",
     "description": "Script: M19.csb (#233/279) | Prev: 慕容紫英：掌门…… | Next: 夙瑶：……昔日妒你才华，不再让你修习高深的仙术，实乃目光短浅，望你能原谅我……日后定要再光大琼华派，一切便交付"
   },
   "D02967": {
@@ -1012,7 +1012,7 @@
     "description": "Script: M19.csb (#253/279) | Prev: 韩菱纱：玄霄和这把入魔之剑，不知是谁驾驭了谁…… | Next: 慕容紫英：天火降下！快走！"
   },
   "D02987": {
-    "message": "Murong Ziying: Heavenly fire has bugun! Go, quickly!",
+    "message": "Murong Ziying: Heavenly fire has begun! Go, quickly!",
     "description": "Script: M19.csb (#254/279) | Prev: 云天河：天火！！菱纱、紫英，我们快御剑离开！ | Next: 慕容紫英：唔！……"
   },
   "D02988": {
@@ -1064,7 +1064,7 @@
     "description": "Script: M19.csb (#266/279) | Prev: 韩菱纱：……我不明白……璇玑看起来并无外伤，又怎么会………… | Next: 韩菱纱：无以自保……为什么会这样……这，也是琼华派逆天而行、要遭受的天谴吗？！可是璇玑的年纪还那么小，她根本什"
   },
   "D03000": {
-    "message": "Han Lingsha: Cannot protect... Why is it like this... Is this also the heavenly punishment that Qionghua Sect must suffer for defying the heavens?! But Xuanji is still so young, she hasn't done anything at all...",
+    "message": "Han Lingsha: No way to protect herself... Why is it like this... Is this also the heavenly punishment that Qionghua Sect must suffer for defying the heavens?! But Xuanji is still so young, she hasn't done anything at all...",
     "description": "Script: M19.csb (#267/279) | Prev: 慕容紫英：……琼华派脱离昆仑山，双剑的力量必然与地灵之力彼此激荡，像璇玑这般修为尚浅的弟子，若不能护住心脉，根 | Next: 慕容紫英：……是啊，她年纪尚小，许多事情还不明白，又如何分辨是非曲直？……我却将她一人丢下，害了她……也愧对怀"
   },
   "D03001": {
