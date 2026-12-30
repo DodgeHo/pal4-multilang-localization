@@ -76,7 +76,7 @@
     "description": "Script: Q14.csb (#19/482) | Prev: 云天河：菱纱，你先退后！ | Next: ？？：拖延时间，莫非是在等其他援手？"
   },
   "D09070": {
-    "message": "???: Delaying, are you waiting for other reinforcements?",
+    "message": "??: Delaying, are you waiting for other reinforcements?",
     "description": "Script: Q14.csb (#20/482) | Prev: 韩菱纱：可是，为什么要打？！我们不是敌人啊！ | Next: ？？：休想如愿！"
   },
   "D09071": {
@@ -88,7 +88,7 @@
     "description": "Script: Q14.csb (#22/482) | Prev: ？？：休想如愿！ | Next: ？？：哼，顽抗下去，不过是垂死挣扎！"
   },
   "D09073": {
-    "message": "???: Hmph, resisting is just a futile struggle!",
+    "message": "??: Hmph, resisting is just a futile struggle!",
     "description": "Script: Q14.csb (#23/482) | Prev: 云天河：这个人……不好对付…… | Next: 柳梦璃：归邪将军，请住手！"
   },
   "D09074": {
@@ -212,7 +212,7 @@
     "description": "Script: Q14.csb (#53/482) | Prev: 云天河：也对。她怎么了？对我们好冷淡…… | Next: 婵幽：璃儿，你说的朋友……便是这几人？"
   },
   "D09104": {
-    "message": "Chanyou: Lili, the friends you spoke of... are they?",
+    "message": "Chanyou: Lili, the friends you spoke of... are these the ones?",
     "description": "Script: Q14.csb (#54/482) | Prev: 慕容紫英：一切的事情，恐怕只有她能告诉我们，不妨等下见面再说。 | Next: 柳梦璃：……正是。"
   },
   "D09105": {
@@ -236,7 +236,7 @@
     "description": "Script: Q14.csb (#59/482) | Prev: 柳梦璃：……娘？ | Next: 柳梦璃：娘！他们、他们是我的朋友，不是敌人……"
   },
   "D09110": {
-    "message": "Liu Mengli: They, they are my friends, not enemies...",
+    "message": "Liu Mengli: Mother! They, they are my friends, not enemies...",
     "description": "Script: Q14.csb (#60/482) | Prev: 婵幽：璃儿，你愿意回到我族，我十分高兴，但想不到你竟把“人”都带进了幻瞑宫！ | Next: 婵幽：不是敌人？莫非我看错了，那个穿蓝衣、背剑匣的，不是昆仑琼华派的人？！"
   },
   "D09111": {
@@ -256,7 +256,7 @@
     "description": "Script: Q14.csb (#64/482) | Prev: 婵幽：璃儿，我确实很感激当年救了你的那个人，他将你送给可靠之人抚养，更赠你宝物帝女翡翠，以掩盖身上妖气……没有 | Next: 韩菱纱：不是的！"
   },
   "D09115": {
-    "message": "Han Lingsha: That's not truth!",
+    "message": "Han Lingsha: That's not true!",
     "description": "Script: Q14.csb (#65/482) | Prev: 婵幽：但是，人终究是人！你要与人为伍，也要先想清楚，他们是不是真的接纳你！还是将你当作异类来看！ | Next: 韩菱纱：我们真的是把梦璃当作好朋友，才不在乎她的身份！"
   },
   "D09116": {
@@ -268,7 +268,7 @@
     "description": "Script: Q14.csb (#67/482) | Prev: 韩菱纱：我们真的是把梦璃当作好朋友，才不在乎她的身份！ | Next: 云天河：我们不知道梦璃是什么少主，来这里也只不过因为她忽然离开，我们担心她遇到危险，现在看她没事，也就放心了。"
   },
   "D09118": {
-    "message": "Yun Tianhe: We didn't know Mengli was some kind of mistress. We came here only because she left suddenly, and we worried she might be in danger. Seeing she's fine now, we're relieved.",
+    "message": "Yun Tianhe: We didn't know Mengli was some kind of young mistress. We came here only because she left suddenly, and we worried she might be in danger. Seeing she's fine now, we're relieved.",
     "description": "Script: Q14.csb (#68/482) | Prev: 婵幽：哦？那你们倒是说来听听，区区三个人，便敢胆大包天闯入此地，到底是为了什么？莫非仗着梦璃是幻瞑界少主，就以 | Next: 柳梦璃：云公子……"
   },
   "D09119": {
@@ -476,7 +476,7 @@
     "description": "Script: Q14.csb (#119/482) | Prev: 云天河：那也没差吧，人不也要吃猪吃熊？ | Next: 柳梦璃：不单人会排除异己，妖也会排除异己……我娘，她很讨厌人……"
   },
   "D09170": {
-    "message": "Liu Mengli: It's not just humans who reject outsiders; yaoguais do too... My mother, she detested humans...",
+    "message": "Liu Mengli: It's not just humans who reject outsiders; yaoguais do too... My mother, she detests humans...",
     "description": "Script: Q14.csb (#120/482) | Prev: 柳梦璃：对不起，在妖界之中，你们一定感到很不自在吧？ | Next: 韩菱纱：这没什么，是人先来攻打妖界的吧？你娘要是喜欢人，那才古怪呢。"
   },
   "D09171": {
@@ -500,7 +500,7 @@
     "description": "Script: Q14.csb (#125/482) | Prev: 柳梦璃：……亲眼看见你们出现在幻瞑界时，我几乎不敢相信自己的眼睛……为什么、为什么要冒这样大的危险闯进来？万一 | Next: 云天河：你突然跑进妖界，我很担心你，如果不闯进来看看，万一你出了什么事，我才永远都不会原谅自己。"
   },
   "D09176": {
-    "message": "Yun Tianhe: You suddenly ran into the yao realm, and I was really worried about you. If I hadn't barged in to check, and something happened to you, I would never forgive myself too.",
+    "message": "Yun Tianhe: You suddenly ran into the yao realm, and I was really worried about you. If I hadn't barged in to check, and something happened to you, I would never forgive myself either.",
     "description": "Script: Q14.csb (#126/482) | Prev: 云天河：梦璃，你生气了？ | Next: 云天河：没想到你是什么少主，其实也不用担心什么的……"
   },
   "D09177": {
@@ -572,7 +572,7 @@
     "description": "Script: Q14.csb (#143/482) | Prev: 柳梦璃：幻瞑界被缚住之后，琼华派的确能够通过双剑引取灵力，但那只是幻瞑界灵力的一小部分，我族真正的力量来源乃是 | Next: 柳梦璃：我族虽食梦为生，但在千年以前，也只是灵力十分寻常的妖。自从偶然发现了这处奇地，其间灵力充盈，尤其是这些"
   },
   "D09194": {
-    "message": "Liu Mengli: Though my clan feeds on dreams, a millennium ago, we were ordinary spirits. After discovering this wondrous place rich in spiritual energy, especially these amethysts, our cultivation advanced rapidly.",
+    "message": "Liu Mengli: Though my clan feeds on dreams, a millennium ago, we were just yaoguai with quite ordinary spiritual power. After discovering this wondrous place rich in spiritual energy, especially these amethyst ores, our cultivation advanced rapidly.",
     "description": "Script: Q14.csb (#144/482) | Prev: 韩菱纱：啊！你是说，琼华派的人想抢这些有灵力的石头？ | Next: 柳梦璃：而族长通过紫晶石的力量，才能令整个幻瞑界隐去，避过许多无谓的灾祸。"
   },
   "D09195": {
@@ -584,7 +584,7 @@
     "description": "Script: Q14.csb (#146/482) | Prev: 柳梦璃：而族长通过紫晶石的力量，才能令整个幻瞑界隐去，避过许多无谓的灾祸。 | Next: 柳梦璃：对……一切都是从琼华派发现了幻瞑界开始……他们虽不知紫晶石的存在，却也明白这里蕴涵着强大的灵气……"
   },
   "D09197": {
-    "message": "Liu Mengli: Yes... everything began when Qionghua Sect discovered the Twilight Realm... Although they didn't know about the existence of the Amethyst crystals, they understood this place contained immense spiritual energy...",
+    "message": "Liu Mengli: Yes... everything began when Qionghua Sect discovered the Twilight Realm... Although they didn't know about the existence of the amethyst ore, they understood this place contained immense spiritual energy...",
     "description": "Script: Q14.csb (#147/482) | Prev: 慕容紫英：如此说来，是双剑之力令此地现形？ | Next: 柳梦璃：十九年前，幻瞑界的入口并无结界，琼华派攻入之后，终于发现了紫晶石的秘密，也夺去了不少……如今，他们又怎"
   },
   "D09198": {
@@ -656,7 +656,7 @@
     "description": "Script: Q14.csb (#164/482) | Prev: 云天河：很冷……？ | Next: 韩菱纱：……嗯…………"
   },
   "D09215": {
-    "message": "Han Lingsha: ..., mm...",
+    "message": "Han Lingsha: ...mm...",
     "description": "Script: Q14.csb (#165/482) | Prev: 云天河：菱纱，这样呢？……这样会不会好一点？ | Next: 韩菱纱：天河……你怎么……？"
   },
   "D09216": {
@@ -796,7 +796,7 @@
     "description": "Script: Q14.csb (#199/482) | Prev: 婵幽：你今日体内烈阳与冰寒之气纵横交织，相距甚远都可感到凶煞之气，人非人、怪非怪，在我看来，异日必遭天谴！ | Next: 玄霄：我此一生，已无回头之路！"
   },
   "D09250": {
-    "message": "Xuanxiao: In this life, I have past the point of no return!",
+    "message": "Xuanxiao: In this life, I have passed the point of no return!",
     "description": "Script: Q14.csb (#200/482) | Prev: 玄霄：………… | Next: 玄霄：……竟被一个无能的掌门冰封，如今琼华已非昔日琼华，枉我一心为门派雪耻！妖界也衰弱到不堪一击！"
   },
   "D09251": {
@@ -960,7 +960,7 @@
     "description": "Script: Q14.csb (#240/482) | Prev: 云天河：………… | Next: 韩菱纱：怕痛就应该早点回答我！"
   },
   "D09291": {
-    "message": "Han Lingsha: If you're afraid of hurt, you should have answered me sooner!",
+    "message": "Han Lingsha: If you're afraid of pain, you should have answered me sooner!",
     "description": "Script: Q14.csb (#241/482) | Prev: 云天河：好痛啊！ | Next: 韩菱纱：干嘛？一脸哀怨，我长得有这么不堪入目吗？！"
   },
   "D09292": {
@@ -988,7 +988,7 @@
     "description": "Script: Q14.csb (#247/482) | Prev: 韩菱纱：我在其他人面前好歹也是人见人爱，可是遇上你这野人，总是一肚子火……不知道的人还以为我很爱生气呢，真是… | Next: 韩菱纱：……望舒剑的事，梦璃都跟我说了，又不是你的错，你一副苦瓜脸干什么！"
   },
   "D09298": {
-    "message": "Han Lingsha: ..., Mengli told me about Wangshu Sword. It's not your fault, so why the long face!",
+    "message": "Han Lingsha: ...Mengli told me about Wangshu Sword. It's not your fault, so why the long face!",
     "description": "Script: Q14.csb (#248/482) | Prev: 云天河：哦……我、我是笨了点……常常闯祸…… | Next: 云天河：…………可是、是我害了你……"
   },
   "D09299": {
@@ -1124,7 +1124,7 @@
     "description": "Script: Q14.csb (#281/482) | Prev: 韩菱纱：是不是有事情？ | Next: 奚仲：婵幽大人的身体越来越虚弱了，她希望少主能够尽快继承幻瞑界主人之位。"
   },
   "D09332": {
-    "message": "Xizhong: Lady Chanyou's health is growing weaker. She hopes our young Mistress can soon inherit the position as Mistreess of the Twilight Realm.",
+    "message": "Xizhong: Lady Chanyou's health is growing weaker. She hopes our young Mistress can soon inherit the position as Mistress of the Twilight Realm.",
     "description": "Script: Q14.csb (#282/482) | Prev: 柳梦璃：我…… | Next: 韩菱纱：啊？"
   },
   "D09333": {
@@ -1140,7 +1140,7 @@
     "description": "Script: Q14.csb (#285/482) | Prev: 柳梦璃：你们……跟我一起来吧，我也派人去喊紫英了。 | Next: 云天河：做了妖界的主人，你跟以前会有不一样吗？"
   },
   "D09336": {
-    "message": "Yun Tianhe: As the Mistreess of a yao realm, will you be any different from before?",
+    "message": "Yun Tianhe: As the Mistress of the yao realm, will you be any different from before?",
     "description": "Script: Q14.csb (#286/482) | Prev: 柳梦璃：我希望，那个时刻来临时，我的朋友都能在身边…… | Next: 柳梦璃：我还是我，不一样的是其他事情吧……"
   },
   "D09337": {
@@ -1176,15 +1176,15 @@
     "description": "Script: Q14.csb (#294/482) | Prev: 云天河：这也没什么啦，呵呵。 | Next: 婵幽：所以若有什么话，便趁此机会说完吧。"
   },
   "D09345": {
-    "message": "Chanyou: So if you have anything to say, finish all of them now while you have the chance.",
+    "message": "Chanyou: So if you have anything to say, say it all now while you have the chance.",
     "description": "Script: Q14.csb (#295/482) | Prev: 婵幽：谢你们绝非矫情，但我还是不赞成人与妖交朋友，本想立刻将你们送回人间，但璃儿她希望你们待到仪式之后…… | Next: 云天河：说完？为什么？"
   },
   "D09346": {
-    "message": "Yun Tianhe: Finish all of them? What do you mean?",
+    "message": "Yun Tianhe: Say it all? What do you mean?",
     "description": "Script: Q14.csb (#296/482) | Prev: 婵幽：所以若有什么话，便趁此机会说完吧。 | Next: 婵幽：璃儿她即将继承幻瞑界主人之位，而你们，则会被送回人间，恐怕日后再无会面之期。"
   },
   "D09347": {
-    "message": "Chanyou: Lili is about to inherit the position of master of the Twilight Realm. As for you three, you will be sent back to the mortal world. I am afraid you will not have chance to meet again.",
+    "message": "Chanyou: Lili is about to inherit the position of Mistress of the Twilight Realm. As for you three, you will be sent back to the mortal world. I am afraid you will not have a chance to meet again.",
     "description": "Script: Q14.csb (#297/482) | Prev: 云天河：说完？为什么？ | Next: 云天河：什么？！"
   },
   "D09348": {
@@ -1192,7 +1192,7 @@
     "description": "Script: Q14.csb (#298/482) | Prev: 婵幽：璃儿她即将继承幻瞑界主人之位，而你们，则会被送回人间，恐怕日后再无会面之期。 | Next: 云天河：梦璃你……你要走？！你要……离开……"
   },
   "D09349": {
-    "message": "Yun Tianhe: Mengli you... you're going?! You're... leaving away from...",
+    "message": "Yun Tianhe: Mengli you... you're going?! You're... leaving us...",
     "description": "Script: Q14.csb (#299/482) | Prev: 云天河：什么？！ | Next: 柳梦璃：娘刚才都已经说了……"
   },
   "D09350": {
@@ -1204,7 +1204,7 @@
     "description": "Script: Q14.csb (#301/482) | Prev: 柳梦璃：娘刚才都已经说了…… | Next: 柳梦璃：幻瞑界便是我族故乡，我族宁可灭亡，也不会离开这里的……"
   },
   "D09352": {
-    "message": "Liu Mengli: Twilight Realm is my clan's homeland. My clan would rather perish than leaving this place...",
+    "message": "Liu Mengli: Twilight Realm is my clan's homeland. My clan would rather perish than leave this place...",
     "description": "Script: Q14.csb (#302/482) | Prev: 云天河：为什么一定要走？妖界都已经变成这样，难道不可以让大家一起去人间生活？ | Next: 韩菱纱：可是、可是这样我会很想你，又见不到你……"
   },
   "D09353": {
@@ -1240,7 +1240,7 @@
     "description": "Script: Q14.csb (#310/482) | Prev: 韩菱纱：梦璃，我们、我们并不是你想的那样啊！你知道，我不能—— | Next: 柳梦璃：云公子，拜托你把这个离香草的香囊带回寿阳，交给爹和娘……告诉他们，女儿不孝，不能长伴他们左右，亦不能为"
   },
   "D09361": {
-    "message": "Liu Mengli: Yun, please take this Sachet of Parting Herb incense back to Shouyang and give it to my Father and Mother... Tell them their daughter is unfilial, unable to stay by their side or care for them in their old age. Ask Brother Pei to... to fulfill some filial duty on my behalf, and Mengli would be eternally grateful...",
+    "message": "Liu Mengli: Yun, please take this Parting Herb sachet back to Shouyang and give it to my Father and Mother... Tell them their daughter is unfilial, unable to stay by their side or care for them in their old age. Ask Brother Pei to... to fulfill some filial duty on my behalf, and Mengli would be eternally grateful...",
     "description": "Script: Q14.csb (#311/482) | Prev: 柳梦璃：菱纱，什么都别说，我明白你在担心什么……但是，我还是请你不要放弃…… | Next: 云天河：……我……我一定带到。"
   },
   "D09362": {
@@ -1296,7 +1296,7 @@
     "description": "Script: Q14.csb (#324/482) | Prev: 慕容紫英：……我也一样。 | Next: 婵幽：璃儿，你如此伤怀，又怎能安心继位？"
   },
   "D09375": {
-    "message": "Chanyou: Lili, how can you succeed the throne with such sorrow in your heart?",
+    "message": "Chanyou: Lili, how can you succeed to the throne with such sorrow in your heart?",
     "description": "Script: Q14.csb (#325/482) | Prev: 慕容紫英：保重！ | Next: 婵幽：不如我将你们彼此间的记忆通通消去，日后再无想念，自然也就不会伤心——"
   },
   "D09376": {
@@ -1360,7 +1360,7 @@
     "description": "Script: Q14.csb (#340/482) | Prev: 婵幽：……你且看好！ | Next: 韩菱纱：怎么会……有两个梦璃？！"
   },
   "D09391": {
-    "message": "Han Lingsha: How can... there be two Mengli?!",
+    "message": "Han Lingsha: How can... there be two Menglis?!",
     "description": "Script: Q14.csb (#341/482) | Prev: 婵幽：万灵悉来，神光映幽！引诸方想愿，入梦见之樽——无中而出、虚空即有！！ | Next: 婵幽：梦见樽乃是藏有神秘之力的法器，能够令人幻梦成真。"
   },
   "D09392": {
@@ -1524,7 +1524,7 @@
     "description": "Script: Q14.csb (#381/482) | Prev: 云天河：我一定……每天都会想起你，不会忘记你，不会让另外一个“梦璃”消失，就好像你还陪在我们身边一样…… | Next: 柳梦璃：至少，我是真的陪在云公子的身边……"
   },
   "D09432": {
-    "message": "Liu Mengli: At least... that can I truly stay by your side, Yun...",
+    "message": "Liu Mengli: At least... I can truly stay by your side, Yun...",
     "description": "Script: Q14.csb (#382/482) | Prev: 柳梦璃：…………菱纱……有的时候，我宁可自己是她，就算……就算………… | Next: 云天河：不，你就是你，不用是其他人。"
   },
   "D09433": {
@@ -1532,7 +1532,7 @@
     "description": "Script: Q14.csb (#383/482) | Prev: 柳梦璃：至少，我是真的陪在云公子的身边…… | Next: 柳梦璃：云公子，我……可以喊你一声“天河”吗？"
   },
   "D09434": {
-    "message": "Liu Mengli: Yun, May I call you 'Tianhe'?",
+    "message": "Liu Mengli: Yun, may I call you 'Tianhe'?",
     "description": "Script: Q14.csb (#384/482) | Prev: 云天河：不，你就是你，不用是其他人。 | Next: 云天河：当然……"
   },
   "D09435": {
@@ -1592,7 +1592,7 @@
     "description": "Script: Q14.csb (#398/482) | Prev: 柳梦璃：天河…… | Next: 柳梦璃：……谁言别后终无悔，寒月清宵绮梦回……深知身在情长在，前尘不共彩云飞……"
   },
   "D09449": {
-    "message": "Liu Mengli: ...Who says no regret follows our farewell? When cold moon sets, sweet dreams return to dwell. While I draw breath, my heart's love never flies- But dust of past no more with rainbow dyes.",
+    "message": "Liu Mengli: ...Who says no regret follows our farewell? When cold moon sets, sweet dreams return to dwell. I know while I live, my love endures - Past dust does not fly off with bright clouds.",
     "description": "Script: Q14.csb (#399/482) | Prev: 云天河：不管多久……我都会等…… | Next: 1.是"
   },
   "D09450": {
@@ -1604,7 +1604,7 @@
     "description": "Script: Q14.csb (#401/482) | Prev: 1.是 | Next: 准备好要<colour red=221 green=27 blue=0 alpha=255>去里幻瞑宫</co"
   },
   "D09452": {
-    "message": "Ready to<colour red=221 green=27 blue=0 alpha=255>Inner Twilight Palace</colour><dc0>?</dc0>",
+    "message": "Ready to <colour red=221 green=27 blue=0 alpha=255>go to Inner Twilight Palace</colour><dc0>?</dc0>",
     "description": "Script: Q14.csb (#402/482) | Prev: 2.否 | Next: 奚仲：即使你们是少主的朋友，在幻瞑界也请一切自重。 | Tags: preserve all <...> markup tags exactly"
   },
   "D09453": {
@@ -1620,11 +1620,11 @@
     "description": "Script: Q14.csb (#405/482) | Prev: 云天河：琼华派的人已经冲了进来，<colour red=255 green=187 blue=0 alpha= | Next: 梦筱筱：你们……认识少主？……可是娘告诉我说，不管怎样，都不能相信人，不然下场一定会很惨……"
   },
   "D09456": {
-    "message": "Mengxiaoxiao: You... know the young master?... But Mother told me that no matter what, I must never trust humans, or the outcome will surely be tragic...",
+    "message": "Mengxiaoxiao: You... know the Young Mistress?... But Mother told me that no matter what, I must never trust humans, or the outcome will surely be tragic...",
     "description": "Script: Q14.csb (#406/482) | Prev: 觉糜：幻瞑界不应该有人进来！就算你们认识少主也一样！ | Next: 梦筱筱：呜呜呜！怎么会这样！大家都被人杀死了……呜……"
   },
   "D09457": {
-    "message": "Mengxiaoxiao: Woo! How could this be! Everyone was killed by humans... Woo...",
+    "message": "Mengxiaoxiao: Wuwu! How could this be! Everyone was killed by humans... Wuwu...",
     "description": "Script: Q14.csb (#407/482) | Prev: 梦筱筱：你们……认识少主？……可是娘告诉我说，不管怎样，都不能相信人，不然下场一定会很惨…… | Next: 梦筱筱：都是你们……是你们带那些人来杀大家的吧？娘说的对，绝对不能相信人……"
   },
   "D09458": {
@@ -1640,11 +1640,11 @@
     "description": "Script: Q14.csb (#410/482) | Prev: 子陌：在这战堂中修炼，修为就会提升很快，这一次我们绝不会败！ | Next: 梦北柯：原本我并不憎恨人，十九年一次接近人间，倒也可以看看人间草木，但是如果人想挑起争端，我们也不可能示弱！"
   },
   "D09461": {
-    "message": "Mengbike: I didn't hate humans originally. Getting close to the human world every nineteen years lets us see its flora. But if humans provoke conflict, we won't back down!",
+    "message": "Mengbeike: I didn't hate humans originally. Getting close to the human world every nineteen years lets us see its flora. But if humans provoke conflict, we won't back down!",
     "description": "Script: Q14.csb (#411/482) | Prev: 子陌：我喜欢幻瞑界，喜欢住在幻瞑界的大家，任何人要破坏这里，我一定会拼死守护！ | Next: 梦北柯：你是少主的朋友？那又如何？人真的可信吗？"
   },
   "D09462": {
-    "message": "Mengbeike: You're the young master's friend? So what? Can human really be trusted?",
+    "message": "Mengbeike: You're the Young Mistress's friend? So what? Can humans really be trusted?",
     "description": "Script: Q14.csb (#412/482) | Prev: 梦北柯：原本我并不憎恨人，十九年一次接近人间，倒也可以看看人间草木，但是如果人想挑起争端，我们也不可能示弱！ | Next: 幼幻：听说有许多其他的妖住在人间，人和他们也是整天杀来杀去，为什么人都那么坏？"
   },
   "D09463": {
@@ -1664,7 +1664,7 @@
     "description": "Script: Q14.csb (#416/482) | Prev: 琢韵：归邪将军说我有点笨，修炼起来会比其他貘辛苦，但是只要能守护幻瞑界，再辛苦的修炼我也不怕！ | Next: 琢韵：呜呜呜～归邪将军……他死了……虽然他以前一直说我笨，但其实对我很好很好的……"
   },
   "D09467": {
-    "message": "ChiselRhyme: Wuwu~ General Gui Xie... he's dead... Although he always called me foolish before, he was actually very, very kind to me...",
+    "message": "ChiselRhyme: Wuwu~ General Guixie... he's dead... Although he always called me foolish before, he was actually very, very kind to me...",
     "description": "Script: Q14.csb (#417/482) | Prev: 琢韵：那些人只是想成仙，就要杀我们吗？……成仙可以自己修炼啊，为什么一定要来害我们呢？ | Next: 幻天影：人总是把“不能滥杀无辜”挂在嘴边？那为什么就要来杀我们呢？幻瞑界哪里犯到人间了？！"
   },
   "D09468": {
@@ -1688,7 +1688,7 @@
     "description": "Script: Q14.csb (#422/482) | Prev: 幻天影：归邪和奚仲两位将军是十九年前那场大战后，仅剩的幻瞑护将了，如今连归邪将军也被杀害了，以后再和人开战，我 | Next: 明迷：婵幽大人她……是不是已经快不行了呢？如今归邪将军也死了，我们能依靠的只有少主了……"
   },
   "D09473": {
-    "message": "Mingmi: Lady Chanyou... is she nearing her end? Now that General Guixie is also dead, we can only rely on the young master...",
+    "message": "Mingmi: Lady Chanyou... is she nearing her end? Now that General Guixie is also dead, we can only rely on the Young Mistress...",
     "description": "Script: Q14.csb (#423/482) | Prev: 明迷：十九年前元气大伤，也许这一次我们根本就没有力量对抗琼华派了，但是只要有一口气在，我们也要保护幻瞑界！ | Next: 明迷：求仙到底是什么？那些人为了成仙，竟然连同伴也杀！"
   },
   "D09474": {
@@ -1700,11 +1700,11 @@
     "description": "Script: Q14.csb (#425/482) | Prev: 明迷：求仙到底是什么？那些人为了成仙，竟然连同伴也杀！ | Next: 束幻：我、咳咳……叫我家幼幻……待在这里安分一点，他偏要跑到、咳咳……外头，说什么，跟人……去拼命……就凭他、"
   },
   "D09476": {
-    "message": "Shuhuan: I, cough... tell my child Illuspawn... to stay here quietly, but he insists on running, cough... outside, saying he wants to... fight with others... with his, his meager abilities, that's just... cough, courting death!",
+    "message": "Shuhuan: I, cough... tell my child Illuspawn... to stay here quietly, but he insists on running, cough... outside, saying he wants to... fight humans to the death... with his, his meager abilities, that's just... cough, courting death!",
     "description": "Script: Q14.csb (#426/482) | Prev: 束幻：咳咳、咳咳咳……十九年啦……又是一场浩劫啊，不知道……咳咳……我幻瞑界能不能……咳咳……躲过这一次…… | Next: 束幻：我家幼幻……刚才一点都……咳咳，一点都不怕，很勇敢地迎敌，虽然……咳咳，还是敌、敌不过……但也总算……为"
   },
   "D09477": {
-    "message": "Shuhuan: My little Huan... just now, not at all... *cough*... not afraid at all, bravely faced the enemy. Though... *cough*... still couldn't defeat... but at least... protected... *cough*... everyone, didn't die in vain...",
+    "message": "Shuhuan: My little Illuspawn... just now, not at all... cough... not afraid at all, bravely faced the enemy. Though... cough... still couldn't defeat them... but at least... protected... cough... everyone, didn't die in vain...",
     "description": "Script: Q14.csb (#427/482) | Prev: 束幻：我、咳咳……叫我家幼幻……待在这里安分一点，他偏要跑到、咳咳……外头，说什么，跟人……去拼命……就凭他、 | Next: 束幻：……儿子死了很多年，咳咳，现在连孙儿、孙儿也死在人的手里……这到底是为什么啊？……"
   },
   "D09478": {
@@ -1720,7 +1720,7 @@
     "description": "Script: Q14.csb (#430/482) | Prev: 灵梦：我听说，人间是个很大很大的地方，有各种各样我们幻瞑界没有的东西，可是人都很可怕……我们去不了人间玩…… | Next: 灵梦：梦璃姐姐一定会成为幻瞑界的主人吧？我知道，婵幽大人的身体越来越不好了，已经不能再像以前一样带着我们对抗人"
   },
   "D09481": {
-    "message": "Lingmeng: Will Sister Mengli become the Mistreess of the Twilight Realm? I know, Lady Chanyou's health is getting worse; she can no longer lead us against humans like before...",
+    "message": "Lingmeng: Will Sister Mengli become the Mistress of the Twilight Realm? I know, Lady Chanyou's health is getting worse; she can no longer lead us against humans like before...",
     "description": "Script: Q14.csb (#431/482) | Prev: 灵梦：子陌和幼幻都是我最好的朋友，可现在、现在他们都不在了……等我长大了，一定要杀了那些人，给他们报仇！ | Next: 幽蒙：唉，人总说我们妖是怪物，在我看来，人才是怪物，为了得到他们想要的，什么事都做得出来……"
   },
   "D09482": {
@@ -1728,11 +1728,11 @@
     "description": "Script: Q14.csb (#432/482) | Prev: 灵梦：梦璃姐姐一定会成为幻瞑界的主人吧？我知道，婵幽大人的身体越来越不好了，已经不能再像以前一样带着我们对抗人 | Next: 幽蒙：你是梦璃少主的朋友吧？……唉，这世上能和妖好好共处的人实在是不多……也算难得了……"
   },
   "D09483": {
-    "message": "Youmeng: You're a friend of Young Mistress Mengli, right? ...Sigh, there are very few human in this world who can get along well with yaoguais... That's quite rare...",
+    "message": "Youmeng: You're a friend of Young Mistress Mengli, right? ...Sigh, there are very few humans in this world who can get along well with yaoguais... That's quite rare...",
     "description": "Script: Q14.csb (#433/482) | Prev: 幽蒙：唉，人总说我们妖是怪物，在我看来，人才是怪物，为了得到他们想要的，什么事都做得出来…… | Next: 幽蒙：婵幽大人会让梦璃少主继承她的位子吧？毕竟这些年来，她勉强支撑，灵力耗费得已经差不多了……也许不久之后，她"
   },
   "D09484": {
-    "message": "Youmeng: Lady Chanyou will let Young Mistress Mengli succeed her position, right? After all, these years she's been barely holding on, her spiritual power is almost exhausted... Maybe soon, she'll leave us...",
+    "message": "Youmeng: Lady Chanyou will let Young Mistress Mengli succeed to her position, right? After all, these years she's been barely holding on, her spiritual power is almost exhausted... Maybe soon, she'll leave us...",
     "description": "Script: Q14.csb (#434/482) | Prev: 幽蒙：你是梦璃少主的朋友吧？……唉，这世上能和妖好好共处的人实在是不多……也算难得了…… | Next: 幽蒙：梦璃少主还年轻得很，就要肩负起整个幻瞑界了……幸好奚仲大人还能在她身边帮她……"
   },
   "D09485": {
@@ -1748,7 +1748,7 @@
     "description": "Script: Q14.csb (#437/482) | Prev: 清乐：琼华派迟早会攻破结界的，我宁可跟他们同归于尽，也好过坐以待毙！ | Next: 清乐：下一个十九年，梦璃少主真的能重振幻瞑界吗？……是不是过了十九年，又要和人拼个不死不休……"
   },
   "D09488": {
-    "message": "Clearjoy: In the next nineteen years, can Mistress Mengli really revive Twilight Realm?... Will we have to fight humans to the death again after nineteen years...",
+    "message": "Clearjoy: In the next nineteen years, can Young Mistress Mengli really revive Twilight Realm?... Will we have to fight humans to the death again after nineteen years...",
     "description": "Script: Q14.csb (#438/482) | Prev: 清乐：人常常做一些稀奇古怪的东西，我就看过他们的梦，也学会做一些人间的东西，我知道，并不是所有人都像琼华派那样 | Next: 昔琳：十九年前那场大战，那些人不仅杀了好多貘，还耗损了我们不少灵力，能活下来的，也都变得体弱多病，不能再战了…"
   },
   "D09489": {
@@ -1756,7 +1756,7 @@
     "description": "Script: Q14.csb (#439/482) | Prev: 清乐：下一个十九年，梦璃少主真的能重振幻瞑界吗？……是不是过了十九年，又要和人拼个不死不休…… | Next: 昔琳：真没想到……你们这些人竟然反过来帮貘，我一开始还不是很相信你们，现在看来，你们的确是少主的朋友啊……"
   },
   "D09490": {
-    "message": "Silin: I truly never expected... you mortals would actually help the bakus in return. At first, I wasn't very convinced about you, but now it seems you really are the Young Mistress's friends...",
+    "message": "Silin: I truly never expected... you mortals would actually help the bakus instead. At first, I wasn't very convinced about you, but now it seems you really are the Young Mistress's friends...",
     "description": "Script: Q14.csb (#440/482) | Prev: 昔琳：十九年前那场大战，那些人不仅杀了好多貘，还耗损了我们不少灵力，能活下来的，也都变得体弱多病，不能再战了… | Next: 昔琳：能活着看到少主继位，我就已经满足了……不知什么时候，幻瞑界才能恢复往日的繁华……"
   },
   "D09491": {
@@ -1776,7 +1776,7 @@
     "description": "Script: Q14.csb (#444/482) | Prev: 意菲菲：……谢谢你帮了我们……但是……幻瞑界和人还是有仇，我永远都不会饶过那些人……我也忘不了死了的子陌他们… | Next: 澈磨：传说在人间有个叫蜀山的地方，那里有真正的妖界，不会受到人的扰乱和攻打，为什么、为什么幻瞑界却是这样惨……"
   },
   "D09495": {
-    "message": "Chemo: They say there's a place in the mortal world called Mount Shu, where a true yao realm exists, undisturbed and unassailed by humans. Why, why must the Twilight Realm suffer so tragically...",
+    "message": "Chemo: They say there's a place in the mortal world called Shu Mountain, where a true yao realm exists, undisturbed and unassailed by humans. Why, why must the Twilight Realm suffer so tragically...",
     "description": "Script: Q14.csb (#445/482) | Prev: 澈磨：我年纪大了，都快死了……可我放不下自己的孩子，那些人都是很残忍的，连这么小的孩子他们也不会放过，十九年前 | Next: 澈磨：幻瞑界就算毁灭了，也不是被那些卑劣的人打败的，我们都宁可像归邪将军那样战死……"
   },
   "D09496": {
@@ -1804,7 +1804,7 @@
     "description": "Script: Q14.csb (#451/482) | Prev: 思尘落：梦璃姐姐也很厉害，有她在，我不怕那些人，就算以后要再和他们拼命，我也不怕…… | Next: 雾惑：总有孩子想出去看看外面的世界，对他们来说，也许不想天天闷在这个地方，但是人妖不两立，他们去了人间只是送死"
   },
   "D09502": {
-    "message": "Fogglamour: There are always children who want to go out and see the world. For them, perhaps they don't want to be cooped up in this place every day. But humans and yaos cannot coexist; if they go to the human world, they'd just be walking to their deaths... Not everyone is as fortunate our young Mistress.",
+    "message": "Fogglamour: There are always children who want to go out and see the world. For them, perhaps they don't want to be cooped up in this place every day. But humans and yaos cannot coexist; if they go to the human world, they'd just be walking to their deaths... Not everyone is as fortunate as our Young Mistress.",
     "description": "Script: Q14.csb (#452/482) | Prev: 雾惑：你们人啊，口是心非、表里不一，白天兄弟相称，梦里刀剑相向，我看多了人的梦，对这种事情最了解了。 | Next: 雾惑：那些人要靠吸取幻瞑界的灵力来修仙，自己不努力，却梦想一步登天，你们人从来都这样贪心不足的！"
   },
   "D09503": {
@@ -1828,11 +1828,11 @@
     "description": "Script: Q14.csb (#457/482) | Prev: 凝莫彻：少主被人养育了十九年，到如今才突然回来，说不定她对人的感情反而更深，不然又怎会让你们进来幻瞑界…… | Next: 风黎：幻瞑界中，以婵幽大人的灵力最强，只是十九年前她被人重伤，不宜再催动灵力，如今的少主又还不够强，这一次确是"
   },
   "D09508": {
-    "message": "Mengli: In the Twilight Realm, Lady Chanyou has the strongest spiritual power. But nineteen years ago, she was severely injured and shouldn't exert her power further. The current young mistress isn't strong enough yet. This time, the odds are truly against us...",
+    "message": "Fengli: In the Twilight Realm, Lady Chanyou has the strongest spiritual power. But nineteen years ago, she was severely injured and shouldn't exert her power further. The current young mistress isn't strong enough yet. This time, the odds are truly against us...",
     "description": "Script: Q14.csb (#458/482) | Prev: 凝莫彻：我不知道少主是怎么想的，可婵幽大人一定会让她成为新的幻瞑之主，你们还是快点离开吧，妖和人注定不能相交的 | Next: 风黎：婵幽大人支撑幻瞑界这么久，也是该歇息歇息了……以后就靠少主和奚仲大人了……"
   },
   "D09509": {
-    "message": "Mengli: Lady Chanyou has supported Twilight Realm for so long, it's time for her to rest... From now on, it's up to the Young Mistress and Lord Xizhong...",
+    "message": "Fengli: Lady Chanyou has supported Twilight Realm for so long, it's time for her to rest... From now on, it's up to the Young Mistress and Lord Xizhong...",
     "description": "Script: Q14.csb (#459/482) | Prev: 风黎：幻瞑界中，以婵幽大人的灵力最强，只是十九年前她被人重伤，不宜再催动灵力，如今的少主又还不够强，这一次确是 | Next: 晓雾：明知敌不过，扉衣他们却还是要坚持死守……我、我真的不喜欢打打杀杀的事情，为什么不能想别的办法解决呢？"
   },
   "D09510": {
@@ -1844,7 +1844,7 @@
     "description": "Script: Q14.csb (#461/482) | Prev: 晓雾：明知敌不过，扉衣他们却还是要坚持死守……我、我真的不喜欢打打杀杀的事情，为什么不能想别的办法解决呢？ | Next: 莫云光：貘能吃人的梦，知道人心里在想些什么，可是人却只活在自己的世界中，他们根本不愿意了解其他的东西，只要被他"
   },
   "D09512": {
-    "message": "Moyunguang: Bakus can eat human's dreams and know what's in their hearts, but humans only live in their own world. They simply aren't willing to understand other things. As long as they classify something as alien, they'll exterminate it without mercy!",
+    "message": "Moyunguang: Bakus can eat humans' dreams and know what's in their hearts, but humans only live in their own world. They simply aren't willing to understand other things. As long as they classify something as alien, they'll exterminate it without mercy!",
     "description": "Script: Q14.csb (#462/482) | Prev: 晓雾：那些人太残忍了！！扉衣身上中了好几剑，是被他们活活砍死的！我、我以后要一直修炼，一定要变强，替扉衣、还有 | Next: 莫云光：幻瞑界如天轨运移，每十九年最接近人间一次，这原本也是自然之理，如今却变成了整个幻瞑界最大的浩劫……"
   },
   "D09513": {
@@ -1868,11 +1868,11 @@
     "description": "Script: Q14.csb (#467/482) | Prev: 寂同岚：幻瞑界原本悠游于天地之间，从不参与六界纷争，若不是人来犯我，又怎会有今日的局面？ | Next: 游非：婵幽大人从前经常与诸位将军在幻瞑宫内共商大事，可是如今她的身体一日比一日差，几乎从不踏出幻瞑宫，只有少主"
   },
   "D09518": {
-    "message": "Youfei: Lady Chanyou used to frequently discuss important matters with the generals in the Twilight Palace. But now her health worsens day by day, and she hardly ever steps out of the palace. Only the news of the young master's return from the mortal world made her very happy and lifted her spirits somewhat.",
+    "message": "Youfei: Lady Chanyou used to frequently discuss important matters with the generals in the Twilight Palace. But now her health worsens day by day, and she hardly ever steps out of the palace. Only the news of the Young Mistress's return from the mortal world made her very happy and lifted her spirits somewhat.",
     "description": "Script: Q14.csb (#468/482) | Prev: 寂同岚：任何一族都会有兴衰，如今幻瞑界虽是处境艰难，但只要不遭灭族，我们必有再兴起的一日。 | Next: 游非：梦璃少主继承了婵幽大人的血脉，又有奚仲将军从旁辅佐，日后一定会成为出色的幻瞑之主吧。"
   },
   "D09519": {
-    "message": "Youfei: Young Lady Mengli has inherited Lady Chanyou's bloodline, and with General Xizhong assisting from the side, she will surely become an outstanding master of Twilight in the future.",
+    "message": "Youfei: Young Mistress Mengli has inherited Lady Chanyou's bloodline, and with General Xizhong assisting from the side, she will surely become an outstanding Mistress of Twilight in the future.",
     "description": "Script: Q14.csb (#469/482) | Prev: 游非：婵幽大人从前经常与诸位将军在幻瞑宫内共商大事，可是如今她的身体一日比一日差，几乎从不踏出幻瞑宫，只有少主 | Next: 烟漠漠：娘的身体一直不好，听族里的前辈们说，是很久以前被仙人打伤的，就像婵幽大人的伤一样……"
   },
   "D09520": {
@@ -1892,7 +1892,7 @@
     "description": "Script: Q14.csb (#473/482) | Prev: 思宁：月神带来宁静的夜晚，夜晚带来美丽的梦幻，我们幻瞑一族以梦为食，以月华为灵，从来都是与世无争，却怎会招惹了 | Next: 空月：五界生灵寂灭为鬼，人与妖、仙与兽，全都是一样的，人们为什么总是以为妖是害人的，仙才是救人的呢？"
   },
   "D09524": {
-    "message": "Kongyue: When beings from the five realms perish, they become ghosts-humans, yaoguais, immortals, beasts, all are the same. Why do mortal always think yaos harm while immortals save?",
+    "message": "Kongyue: When beings from the five realms perish, they become ghosts-humans, yaoguais, immortals, beasts, all are the same. Why do mortals always think yaos harm while immortals save?",
     "description": "Script: Q14.csb (#474/482) | Prev: 思宁：修仙的事情，我不太懂，但至少知道“修成正果”需行善积德，琼华派人如此滥杀无辜，怎么可能修成仙身？！ | Next: 空月：可笑那些琼华弟子，杀我们的时候就说“妖即是恶”，可他们杀自己人的时候，不也一样毫不手软？哼！"
   },
   "D09525": {
@@ -1900,11 +1900,11 @@
     "description": "Script: Q14.csb (#475/482) | Prev: 空月：五界生灵寂灭为鬼，人与妖、仙与兽，全都是一样的，人们为什么总是以为妖是害人的，仙才是救人的呢？ | Next: 承清影：人们总是说“仙人”是没有感情和欲望的“人”，可是我知道，“仙人”在梦里也还是一样会哭会笑，和普通“人”"
   },
   "D09526": {
-    "message": "Chengqingying: People always say that 'Immortals' are 'mortal' without emotions or desires, but I know that 'Immortals' still cry and laugh in their dreams, no different from ordinary 'people'.",
+    "message": "Chengqingying: People always say that 'Immortals' are 'mortals' without emotions or desires, but I know that 'Immortals' still cry and laugh in their dreams, no different from ordinary 'people'.",
     "description": "Script: Q14.csb (#476/482) | Prev: 空月：可笑那些琼华弟子，杀我们的时候就说“妖即是恶”，可他们杀自己人的时候，不也一样毫不手软？哼！ | Next: 承清影：修仙的人最爱说“拯救苍生”……其实根本就是胡说！难道妖就不属“苍生”，可以随意屠戮吗？"
   },
   "D09527": {
-    "message": "Chengqngying: Those who cultivate immortality love to talk about 'saving all living beings'... It's utter nonsense! Are yaoguais not part of 'all living beings', to be slaughtered at will?",
+    "message": "Chengqingying: Those who cultivate immortality love to talk about 'saving all living beings'... It's utter nonsense! Are yaoguais not part of 'all living beings', to be slaughtered at will?",
     "description": "Script: Q14.csb (#477/482) | Prev: 承清影：人们总是说“仙人”是没有感情和欲望的“人”，可是我知道，“仙人”在梦里也还是一样会哭会笑，和普通“人” | Next: 枕影：谢谢，谢谢你！这回束幻爷爷可有救了！这些黄色的星星是我的宝贝，送给你，谢谢你对我们这么好！"
   },
   "D09528": {
@@ -1920,7 +1920,7 @@
     "description": "Script: Q14.csb (#480/482) | Prev: 溪玉幻：是炼火珠？不错、不错，没想到还有人会帮我们貘…… | Next: 束幻爷爷身上的旧伤又复发了，可是我这里的药有点不太够，你能帮我找一些<colour red=255 green"
   },
   "D09531": {
-    "message": "Grandpa Shuhuan's old injury flared up again, but I'm low on medicine. Could you help me find some<colour red=255 green=187 blue=0 alpha=255> WorldwideBreeze</colour><dc0> and</dc0><colour red=255 green=187 blue=0 alpha=255> Divine Water</colour><dc0>? </dc0><colour red=255 green=187 blue=0 alpha=255> At least five bottles of each</colour><dc0>. If we can cure Grandpa Shuhuan, I'll repay you!</dc0><br/><dc0>Are you willing to help me find some?</dc0>",
+    "message": "Grandpa Shuhuan's old injury flared up again, but I'm low on medicine. Could you help me find some<colour red=255 green=187 blue=0 alpha=255> WorldwideBreeze</colour><dc0> and</dc0><colour red=255 green=187 blue=0 alpha=255> Divine Water</colour><dc0>?</dc0><colour red=255 green=187 blue=0 alpha=255> At least five bottles of each</colour><dc0>. If we can cure Grandpa Shuhuan, I'll repay you!</dc0><br/><dc0>Are you willing to help me find some?</dc0>",
     "description": "Script: Q14.csb (#481/482) | Prev: 溪玉幻：这几种新的注灵方法是我自创的，现在告诉你，算是报答你对我们这么好。 | Next: 我冷焰寮中铸炼兵刃的火焰乃是以紫晶石的灵力幻化，虽含极强的灵力，但却始终不够热，若能取得传说中的<colour | Tags: preserve all <...> markup tags exactly"
   },
   "D09532": {
