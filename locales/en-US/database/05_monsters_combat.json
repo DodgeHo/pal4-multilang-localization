@@ -92,11 +92,11 @@
     "description": "Table: AiType | Field: [条目#9]"
   },
   "B00024": {
-    "message": "Fox Third Grandfather",
+    "message": "Third Grand Uncle Fox",
     "description": "Table: AiType | Field: [条目#10]"
   },
   "B00025": {
-    "message": "Molten Beast King",
+    "message": "Lava Beast King",
     "description": "Table: AiType | Field: [条目#11]"
   },
   "B00026": {
@@ -108,11 +108,11 @@
     "description": "Table: AiType | Field: [条目#13]"
   },
   "B00028": {
-    "message": "Xuanxiao · Transformation",
+    "message": "Xuanxiao - Transformation",
     "description": "Table: AiType | Field: [条目#14]"
   },
   "B00029": {
-    "message": "Fox Third Grandfather1",
+    "message": "Third Grand Uncle Fox 1",
     "description": "Table: AiType | Field: [条目#15]"
   },
   "B00030": {
@@ -136,15 +136,15 @@
     "description": "Table: AiType | Field: [条目#20]"
   },
   "B00035": {
-    "message": "Kui Zhao Armor 1",
+    "message": "Kuizhao Armor 1",
     "description": "Table: AiType | Field: [条目#21]"
   },
   "B00036": {
-    "message": "Kui Zhao Armor 2",
+    "message": "Kuizhao Armor 2",
     "description": "Table: AiType | Field: [条目#22]"
   },
   "B00037": {
-    "message": "Su Yao",
+    "message": "Suyao",
     "description": "Table: AiType | Field: [条目#23]"
   },
   "B00038": {
@@ -152,7 +152,7 @@
     "description": "Table: EnemyState | Field: [表说明]"
   },
   "B00039": {
-    "message": "Enemy DeathQuantity",
+    "message": "Enemy Death Quantity",
     "description": "Table: EnemyState | Field: [条目#0]"
   },
   "B00040": {
@@ -168,7 +168,7 @@
     "description": "Table: EnemyState | Field: [条目#3]"
   },
   "B00057": {
-    "message": "Physical AttackTarget",
+    "message": "Physical Attack Target",
     "description": "Table: PhysicalAttackTarget | Field: [表说明]"
   },
   "B00058": {
@@ -192,7 +192,7 @@
     "description": "Table: PhysicalAttackType | Field: [条目#1]"
   },
   "B00080": {
-    "message": "RaceCategory",
+    "message": "Race Category",
     "description": "Table: Race | Field: [表说明]"
   },
   "B00081": {
@@ -236,7 +236,7 @@
     "description": "Table: TeamState | Field: [条目#1]"
   },
   "B00119": {
-    "message": "Companion DeathQuantity",
+    "message": "Companion Death Quantity",
     "description": "Table: TeamState | Field: [条目#2]"
   },
   "B00120": {
@@ -308,7 +308,7 @@
     "description": "Table: WeaknessID_2 | Field: [条目#8]"
   },
   "B00148": {
-    "message": "Forbiden",
+    "message": "Forbidden",
     "description": "Table: WeaknessID_2 | Field: [条目#9]"
   },
   "B00149": {
@@ -352,7 +352,7 @@
     "description": "Table: WeaknessID_3 | Field: [条目#17]"
   },
   "B00159": {
-    "message": "Antidote",
+    "message": "Poison Immune",
     "description": "Table: WeaknessID_3 | Field: [条目#18]"
   },
   "B00160": {
@@ -484,7 +484,7 @@
     "description": "Table: CombatFormulaConfig | Field: [列名]memo"
   },
   "B00225": {
-    "message": "Physical DamageParameter 1",
+    "message": "Physical Damage Parameter 1",
     "description": "Table: CombatFormulaConfig | Field: memo@1"
   },
   "B00226": {
@@ -496,11 +496,11 @@
     "description": "Table: CombatFormulaConfig | Field: memo@3"
   },
   "B00228": {
-    "message": "Physical DamageParameter 3",
+    "message": "Physical Damage Parameter 3",
     "description": "Table: CombatFormulaConfig | Field: memo@4"
   },
   "B00229": {
-    "message": "Luck penalty critical rate modifier",
+    "message": "Luck difference critical rate modifier",
     "description": "Table: CombatFormulaConfig | Field: memo@5"
   },
   "B00230": {
@@ -532,15 +532,15 @@
     "description": "Table: CombatFormulaConfig | Field: memo@12"
   },
   "B00237": {
-    "message": "AssistParameter 1",
+    "message": "Assist Parameter 1",
     "description": "Table: CombatFormulaConfig | Field: memo@13"
   },
   "B00238": {
-    "message": "AssistParameter 2",
+    "message": "Assist Parameter 2",
     "description": "Table: CombatFormulaConfig | Field: memo@14"
   },
   "B00239": {
-    "message": "AssistParameter 2",
+    "message": "Assist Parameter 2",
     "description": "Table: CombatFormulaConfig | Field: memo@15"
   },
   "B00240": {
@@ -552,11 +552,11 @@
     "description": "Table: CombatFormulaConfig | Field: memo@17"
   },
   "B00242": {
-    "message": "Experience increases Parameter 1",
+    "message": "Experience Growth Parameter 1",
     "description": "Table: CombatFormulaConfig | Field: memo@18"
   },
   "B00243": {
-    "message": "Experience increases Parameter 2",
+    "message": "Experience Growth Parameter 2",
     "description": "Table: CombatFormulaConfig | Field: memo@19"
   },
   "B00244": {
@@ -576,7 +576,7 @@
     "description": "Table: CombatFormulaConfig | Field: memo@23"
   },
   "B00248": {
-    "message": "Luck penalty critical rate modifier",
+    "message": "Luck difference critical rate modifier",
     "description": "Table: CombatFormulaConfig | Field: memo@24"
   },
   "B00249": {
@@ -608,7 +608,7 @@
     "description": "Table: CombatFormulaConfig | Field: memo@31"
   },
   "B00256": {
-    "message": "Quick BattleExperience Value adjustment",
+    "message": "Quick Battle Experience Value adjustment",
     "description": "Table: CombatFormulaConfig | Field: memo@32"
   },
   "B00259": {
@@ -668,7 +668,7 @@
     "description": "Table: CombatPrize | Field: [列名]EST_UNATTACKED"
   },
   "B00273": {
-    "message": "One Person's HP Fully Restored",
+    "message": "One Person's HP Full",
     "description": "Table: CombatPrize | Field: [列名]EST_HP_IN_MAX"
   },
   "B00274": {
@@ -680,15 +680,15 @@
     "description": "Table: CombatPrize | Field: [列名]EST_TAKE_ACTION"
   },
   "B00276": {
-    "message": "Defeat all Monster before the enemy acts",
+    "message": "Defeat all Monsters before the enemy acts",
     "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_DIDNT_ACT"
   },
   "B00277": {
-    "message": "MonsterFlee",
+    "message": "Monster Flee",
     "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_FLEE"
   },
   "B00278": {
-    "message": "MonsterDeath",
+    "message": "Monster Death",
     "description": "Table: CombatPrize | Field: [列名]EST_MONSTER_DEAD"
   },
   "B00279": {
@@ -700,7 +700,7 @@
     "description": "Table: CombatPrize | Field: [列名]EST_LEVEL_LOWER"
   },
   "B00281": {
-    "message": "Normal AttackHit",
+    "message": "Normal Attack Hit",
     "description": "Table: CombatPrize | Field: [列名]EST_PHYSICAL_ATK"
   },
   "B00282": {
@@ -708,11 +708,11 @@
     "description": "Table: CombatPrize | Field: [列名]EST_KNOCK_OUT"
   },
   "B00283": {
-    "message": "Defeat all Monster within the first round",
+    "message": "Defeat all Monsters within the first round",
     "description": "Table: CombatPrize | Field: [列名]EST_WIN_AT_THE_FIRST_BOUT"
   },
   "B00284": {
-    "message": "All Monster defeated by the same protagonist",
+    "message": "All Monsters defeated by the same protagonist",
     "description": "Table: CombatPrize | Field: [列名]EST_KO_BY_ONE_ROLE"
   },
   "B00285": {
@@ -748,7 +748,7 @@
     "description": "Table: CombatScene | Field: [列名]FLOOR"
   },
   "B00331": {
-    "message": "BattleScene",
+    "message": "Battle Scene",
     "description": "Table: CombatScene | Field: [列名]COMBAT_SCENE"
   },
   "B00332": {
@@ -756,7 +756,7 @@
     "description": "Table: Role | Field: [列名]ROLE_ID"
   },
   "B00333": {
-    "message": "Characters Name",
+    "message": "Character Name",
     "description": "Table: Role | Field: [列名]RA_NAME"
   },
   "B00334": {
@@ -816,7 +816,7 @@
     "description": "Table: Role | Field: [列名]CA_SPEED"
   },
   "B00348": {
-    "message": "Lucky",
+    "message": "Luck",
     "description": "Table: Role | Field: [列名]CA_LUCKY"
   },
   "B00349": {
@@ -824,7 +824,7 @@
     "description": "Table: Role | Field: [列名]CA_WILL"
   },
   "B00350": {
-    "message": "Earth",
+    "message": "Water",
     "description": "Table: Role | Field: [列名]EFE_WATER"
   },
   "B00351": {
@@ -932,7 +932,7 @@
     "description": "Table: Role | Field: [列名]CA_PAY_FOR_SPARE"
   },
   "B00377": {
-    "message": "Normal AttackTarget",
+    "message": "Normal Attack Target",
     "description": "Table: Role | Field: [列名]PHYSICAL_ATK_TARGET"
   },
   "B00378": {
@@ -940,15 +940,15 @@
     "description": "Table: Role | Field: [列名]PHYSICAL_ATK_RANGE"
   },
   "B00379": {
-    "message": "Injured Sound Effect1",
+    "message": "Injured Sound Effect 1",
     "description": "Table: Role | Field: [列名]SOUND_WOUNDED1"
   },
   "B00380": {
-    "message": "Injured Sound Effect2",
+    "message": "Injured Sound Effect 2",
     "description": "Table: Role | Field: [列名]SOUND_WOUNDED2"
   },
   "B00381": {
-    "message": "Injured Sound Effect3",
+    "message": "Injured Sound Effect 3",
     "description": "Table: Role | Field: [列名]SOUND_WOUNDED3"
   },
   "B00382": {
@@ -1008,11 +1008,11 @@
     "description": "Table: AiProperty | Field: [列名]APA_SKILL_RATE"
   },
   "B02248": {
-    "message": "UseSummon skill (BOSS only)",
+    "message": "Use Summon skill (BOSS only)",
     "description": "Table: AiProperty | Field: [列名]APA_SUMMON_RATE"
   },
   "B02249": {
-    "message": "ReviveDeath's companion (Protagonist only)",
+    "message": "Revive fallen companions (Protagonist only)",
     "description": "Table: AiProperty | Field: [列名]APA_REVIVE_RATE"
   },
   "B02250": {
@@ -1020,15 +1020,15 @@
     "description": "Table: AiProperty | Field: [列名]APA_ASSIGN_TARGET"
   },
   "B02251": {
-    "message": "Chance of Perform Attack on specified Target",
+    "message": "Chance to Perform Attack on specified Target",
     "description": "Table: AiProperty | Field: [列名]APA_FOR_ASSIGN_TARGET"
   },
   "B02252": {
-    "message": "Targets the unit with the lowest HP percentage with Use skill or performs Attack",
+    "message": "Use a skill on, or Perform Attack on, the unit with the lowest HP percentage",
     "description": "Table: AiProperty | Field: [列名]APA_FOR_THE_DANGEROUS"
   },
   "B02253": {
-    "message": "Use Use skill on any person or perform Attack",
+    "message": "Use a skill on any person or perform Attack",
     "description": "Table: AiProperty | Field: [列名]APA_FOR_RANDOM"
   },
   "B03956": {
@@ -1036,7 +1036,7 @@
     "description": "Table: Monster | Field: [列名]MONSTER_ID"
   },
   "B03957": {
-    "message": "MonsterName",
+    "message": "Monster Name",
     "description": "Table: Monster | Field: [列名]MA_NAME"
   },
   "B03958": {
@@ -1064,7 +1064,7 @@
     "description": "Table: Monster | Field: [列名]IS_BOSS"
   },
   "B03964": {
-    "message": "MonsterAI Type",
+    "message": "Monster AI Type",
     "description": "Table: Monster | Field: [列名]AI_TYPE"
   },
   "B03965": {
@@ -1112,7 +1112,7 @@
     "description": "Table: Monster | Field: [列名]EFE_THUNDER"
   },
   "B03976": {
-    "message": "Air",
+    "message": "Wind",
     "description": "Table: Monster | Field: [列名]EFE_AIR"
   },
   "B03977": {
@@ -1220,7 +1220,7 @@
     "description": "Table: Monster | Field: [列名]CA_LEVEL"
   },
   "B04003": {
-    "message": "Normal AttackTarget",
+    "message": "Normal Attack Target",
     "description": "Table: Monster | Field: [列名]PHYSICAL_ATK_TARGETT"
   },
   "B04004": {
@@ -1252,7 +1252,7 @@
     "description": "Table: Monster | Field: [列名]MONSTER_MAGIC_6"
   },
   "B04011": {
-    "message": "Can StealItem ID",
+    "message": "Stealable Item ID",
     "description": "Table: Monster | Field: [列名]CA_LOSABLE_PROPERTY"
   },
   "B04012": {
@@ -1304,7 +1304,7 @@
     "description": "Table: Monster | Field: [列名]MA_MIN_DROP_MONEY"
   },
   "B04024": {
-    "message": "Ally TP increaseValue",
+    "message": "Ally TP increase Value",
     "description": "Table: Monster | Field: [列名]MA_ATK_ADDED_RAGE"
   },
   "B04025": {
@@ -1312,23 +1312,23 @@
     "description": "Table: Monster | Field: [列名]CA_RAGE"
   },
   "B04026": {
-    "message": "Injured Sound Effect1",
+    "message": "Injured Sound Effect 1",
     "description": "Table: Monster | Field: [列名]SOUND_WOUNDED1"
   },
   "B04027": {
-    "message": "Injured Sound Effect2",
+    "message": "Injured Sound Effect 2",
     "description": "Table: Monster | Field: [列名]SOUND_WOUNDED2"
   },
   "B04028": {
-    "message": "Injured Sound Effect3",
+    "message": "Injured Sound Effect 3",
     "description": "Table: Monster | Field: [列名]SOUND_WOUNDED3"
   },
   "B04029": {
-    "message": "Injured Sound Effect4",
+    "message": "Injured Sound Effect 4",
     "description": "Table: Monster | Field: [列名]SOUND_WOUNDED4"
   },
   "B04030": {
-    "message": "Injured Sound Effect5",
+    "message": "Injured Sound Effect 5",
     "description": "Table: Monster | Field: [列名]SOUND_WOUNDED5"
   },
   "B04031": {
@@ -1344,7 +1344,7 @@
     "description": "Table: Monster | Field: [列名]COUNT"
   },
   "B04034": {
-    "message": "Immune to Stun",
+    "message": "Paralyze Immunity",
     "description": "Table: Monster | Field: [列名]EASB_BONDAGE_IMMUNITY"
   },
   "B04035": {
@@ -1352,7 +1352,7 @@
     "description": "Table: Monster | Field: [列名]EASB_SEAL_IMMUNITY"
   },
   "B04036": {
-    "message": "No Immunity",
+    "message": "Forbid Immunity",
     "description": "Table: Monster | Field: [列名]EASB_FORBIDEN_IMMUNITY"
   },
   "B04037": {
@@ -1360,11 +1360,11 @@
     "description": "Table: Monster | Field: [列名]EASB_SLEEP_IMMUNITY"
   },
   "B04038": {
-    "message": "Berserk Immunity",
+    "message": "Mad Immunity",
     "description": "Table: Monster | Field: [列名]EASB_MAD_IMMUNITY"
   },
   "B04039": {
-    "message": "Random Immunity",
+    "message": "Confusion Immunity",
     "description": "Table: Monster | Field: [列名]EASB_DISORDER_IMMUNITY"
   },
   "B04040": {
@@ -1376,11 +1376,11 @@
     "description": "Table: Monster | Field: [列名]EASA_FIRE_IMMUNITY"
   },
   "B04042": {
-    "message": "Thunder Poison Immune",
+    "message": "Thunder Poison Immunity",
     "description": "Table: Monster | Field: [列名]EASA_THUNDER_IMMUNITY"
   },
   "B04043": {
-    "message": "Wind Poison Immune",
+    "message": "Wind Poison Immunity",
     "description": "Table: Monster | Field: [列名]EASA_AIR_IMMUNITY"
   },
   "B04044": {
@@ -1404,7 +1404,7 @@
     "description": "Table: Monster | Field: MA_DESC@2500 | Newlines: preserve 2 line break(s)"
   },
   "B04049": {
-    "message": "Toad",
+    "message": "Vermilion Toad",
     "description": "Table: Monster | Field: MA_NAME@2501"
   },
   "B04050": {
@@ -1664,7 +1664,7 @@
     "description": "Table: Monster | Field: MA_NAME@2537"
   },
   "B04114": {
-    "message": "Thorn Spike\n\nLv.28 Yao\n\nEarth\n\n(Physical Reflect)",
+    "message": "Thorn\n\nLv.28 Yao\n\nEarth\n\n(Physical Reflect)",
     "description": "Table: Monster | Field: MA_DESC@2537 | Newlines: preserve 2 line break(s)"
   },
   "B04115": {
@@ -1676,7 +1676,7 @@
     "description": "Table: Monster | Field: MA_DESC@2538 | Newlines: preserve 2 line break(s)"
   },
   "B04117": {
-    "message": "Earthquake",
+    "message": "Dust Devil",
     "description": "Table: Monster | Field: MA_NAME@2539"
   },
   "B04118": {
@@ -1724,7 +1724,7 @@
     "description": "Table: Monster | Field: MA_DESC@2544 | Newlines: preserve 2 line break(s)"
   },
   "B04129": {
-    "message": "Immortal Rider ",
+    "message": "Immortal Rider",
     "description": "Table: Monster | Field: MA_NAME@2545"
   },
   "B04130": {
@@ -1744,7 +1744,7 @@
     "description": "Table: Monster | Field: MA_NAME@2547"
   },
   "B04134": {
-    "message": "Ferocious\n\nLv.39 Yao\n\nFire\n\n(Fire Immune and Magic Reflect)",
+    "message": "Ningzheng\n\nLv.39 Yao\n\nFire\n\n(Fire Immune and Magic Reflect)",
     "description": "Table: Monster | Field: MA_DESC@2547 | Newlines: preserve 3 line break(s)"
   },
   "B04135": {
@@ -1756,7 +1756,7 @@
     "description": "Table: Monster | Field: MA_DESC@2548 | Newlines: preserve 3 line break(s)"
   },
   "B04137": {
-    "message": "Flameplume",
+    "message": "Flame Plume",
     "description": "Table: Monster | Field: MA_NAME@2549"
   },
   "B04138": {
@@ -1784,7 +1784,7 @@
     "description": "Table: Monster | Field: MA_NAME@2552"
   },
   "B04144": {
-    "message": "Fire Fiend\n\nLv.41 Yao\n\nThunder\n\n(Fire Immune)",
+    "message": "Fire Demon\n\nLv.41 Yao\n\nThunder\n\n(Fire Immune)",
     "description": "Table: Monster | Field: MA_DESC@2552 | Newlines: preserve 2 line break(s)"
   },
   "B04145": {
@@ -1812,7 +1812,7 @@
     "description": "Table: Monster | Field: MA_DESC@2557 | Newlines: preserve 3 line break(s)"
   },
   "B04151": {
-    "message": "Soul Devour",
+    "message": "Soul Devourer",
     "description": "Table: Monster | Field: MA_NAME@2558"
   },
   "B04152": {
@@ -1820,7 +1820,7 @@
     "description": "Table: Monster | Field: MA_DESC@2558 | Newlines: preserve 3 line break(s)"
   },
   "B04153": {
-    "message": "Rain Summon",
+    "message": "Raincaller",
     "description": "Table: Monster | Field: MA_NAME@2559"
   },
   "B04154": {
@@ -1868,7 +1868,7 @@
     "description": "Table: Monster | Field: MA_DESC@2564 | Newlines: preserve 2 line break(s)"
   },
   "B04165": {
-    "message": "Cangjiao",
+    "message": "Azure Horn",
     "description": "Table: Monster | Field: MA_NAME@2565"
   },
   "B04166": {
@@ -1988,11 +1988,11 @@
     "description": "Table: Monster | Field: MA_DESC@2579 | Newlines: preserve 2 line break(s)"
   },
   "B04195": {
-    "message": "Spirit Rune",
+    "message": "Talisman",
     "description": "Table: Monster | Field: MA_NAME@2580"
   },
   "B04196": {
-    "message": "Talisman Rune\n\nLv.3 Spirit\n\nWind\n\n(Physical Immune)",
+    "message": "Talisman\n\nLv.3 Spirit\n\nWind\n\n(Physical Immune)",
     "description": "Table: Monster | Field: MA_DESC@2580 | Newlines: preserve 2 line break(s)"
   },
   "B04197": {
@@ -2052,7 +2052,7 @@
     "description": "Table: Monster | Field: MA_DESC@2589 | Newlines: preserve 2 line break(s)"
   },
   "B04211": {
-    "message": " Lava Beast King",
+    "message": "Lava Beast King",
     "description": "Table: Monster | Field: MA_NAME@2590"
   },
   "B04212": {
@@ -2072,7 +2072,7 @@
     "description": "Table: Monster | Field: MA_NAME@2592"
   },
   "B04216": {
-    "message": "Candle-Holding Dragon\n\nLev. ?? Deity \n\n??",
+    "message": "Candle-Holding Dragon\n\nLv. ?? Deity \n\n??",
     "description": "Table: Monster | Field: MA_DESC@2592 | Newlines: preserve 2 line break(s)"
   },
   "B04217": {
@@ -2080,7 +2080,7 @@
     "description": "Table: Monster | Field: MA_NAME@2593"
   },
   "B04218": {
-    "message": "Goumang\n\nLevel ??\n\nSpirit Wind\n\n(Wind Reflect)",
+    "message": "Goumang\n\nLv. ??\n\nSpirit\n\nWind\n\n(Wind Reflect)",
     "description": "Table: Monster | Field: MA_DESC@2593 | Newlines: preserve 2 line break(s)"
   },
   "B04219": {
@@ -2096,7 +2096,7 @@
     "description": "Table: Monster | Field: MA_NAME@2595"
   },
   "B04222": {
-    "message": "Tong Ji\n\nLv.56 Yao\n\nWind\n\n(Wind Reflect)",
+    "message": "Tongji\n\nLv.56 Yao\n\nWind\n\n(Wind Reflect)",
     "description": "Table: Monster | Field: MA_DESC@2595 | Newlines: preserve 2 line break(s)"
   },
   "B04223": {
@@ -2124,11 +2124,11 @@
     "description": "Table: Monster | Field: MA_DESC@2598 | Newlines: preserve 2 line break(s)"
   },
   "B04229": {
-    "message": "Xuanxiao · Transformation",
+    "message": "Xuanxiao - Transformation",
     "description": "Table: Monster | Field: MA_NAME@2599"
   },
   "B04230": {
-    "message": "Xuanxiao\n\nLevel 60 Human\n\n??",
+    "message": "Xuanxiao\n\nLv.60 Human\n\n??",
     "description": "Table: Monster | Field: MA_DESC@2599 | Newlines: preserve 2 line break(s)"
   },
   "B04231": {
@@ -2140,11 +2140,11 @@
     "description": "Table: Monster | Field: MA_DESC@2600 | Newlines: preserve 2 line break(s)"
   },
   "B04233": {
-    "message": "Fox Third Grandfather",
+    "message": "Fox Lord",
     "description": "Table: Monster | Field: MA_NAME@2601"
   },
   "B04234": {
-    "message": "Fox Third Grand Elder\n\nLv.39 Immortal\n\nEarth",
+    "message": "Fox Lord\n\nLv.39 Immortal\n\nEarth",
     "description": "Table: Monster | Field: MA_DESC@2601 | Newlines: preserve 2 line break(s)"
   },
   "B04235": {
@@ -2152,7 +2152,7 @@
     "description": "Table: Monster | Field: MA_NAME@2602"
   },
   "B04236": {
-    "message": "Kuizhao\n\nLevel ??\n\nSpirit Water\n\n(Physical Immune)",
+    "message": "Kuizhao\n\nLv. ??\n\nSpirit\n\nWater\n\n(Physical Immune)",
     "description": "Table: Monster | Field: MA_DESC@2602 | Newlines: preserve 2 line break(s)"
   },
   "B04237": {
@@ -2160,7 +2160,7 @@
     "description": "Table: Monster | Field: MA_NAME@2603"
   },
   "B04238": {
-    "message": "Candle-Holding Dragon\n\nLevel ?\n\nDeity??",
+    "message": "Candle-Holding Dragon\n\nLv. ??\n\nDeity\n\n??",
     "description": "Table: Monster | Field: MA_DESC@2603 | Newlines: preserve 2 line break(s)"
   },
   "B04239": {
@@ -2336,7 +2336,7 @@
     "description": "Table: Monster | Field: MA_NAME@2720"
   },
   "B04282": {
-    "message": "Soul Devourer\n\nLv.44 Yao\n\nFire and Earth\n\n(Magic Reflect and Physical Immune)",
+    "message": "Soul Snatch\n\nLv.44 Yao\n\nFire and Earth\n\n(Magic Reflect and Physical Immune)",
     "description": "Table: Monster | Field: MA_DESC@2720 | Newlines: preserve 2 line break(s)"
   },
   "B04283": {
@@ -2416,11 +2416,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASI_NONE"
   },
   "B04653": {
-    "message": "Immune to Stun",
+    "message": "Paralyze Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_BONDAGE_IMMUNITY"
   },
   "B04654": {
-    "message": "Ghost Clan ATK param",
+    "message": "Ghost ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_GHOST_RACE_ATK"
   },
   "B04655": {
@@ -2444,7 +2444,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAST_D"
   },
   "B04660": {
-    "message": "%s Flee Success!!",
+    "message": "%s escapes!",
     "description": "Table: CombatTranslation | Field: Translation@%s fleed"
   },
   "B04661": {
@@ -2456,11 +2456,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS2"
   },
   "B04663": {
-    "message": "%s Revive!!",
+    "message": "%s revived!!",
     "description": "Table: CombatTranslation | Field: Translation@%s is reviving"
   },
   "B04664": {
-    "message": "%s is dead already",
+    "message": "%s is already dead",
     "description": "Table: CombatTranslation | Field: Translation@%s become dead"
   },
   "B04665": {
@@ -2468,15 +2468,15 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS6"
   },
   "B04666": {
-    "message": "%s casts spell %s Targ",
+    "message": "%s casts %s on [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s castMagic %s to %s"
   },
   "B04667": {
-    "message": "%s removed mutually e",
+    "message": "%s unlearns skill %d",
     "description": "Table: CombatTranslation | Field: Translation@%s removeMutexSkill %d"
   },
   "B04668": {
-    "message": "Sleep Immune",
+    "message": "Sleep Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_SLEEP_IMMUNITY"
   },
   "B04669": {
@@ -2484,7 +2484,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_MAD"
   },
   "B04670": {
-    "message": "Hit by Water Art Hit",
+    "message": "Hit by Water Art",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_WATER"
   },
   "B04671": {
@@ -2496,7 +2496,7 @@
     "description": "Table: CombatTranslation | Field: Translation@PLAYER_TYPE"
   },
   "B04673": {
-    "message": "Forbiden",
+    "message": "Forbidden",
     "description": "Table: CombatTranslation | Field: Translation@EASB_FORBIDEN"
   },
   "B04674": {
@@ -2504,7 +2504,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EPAR_NEAR"
   },
   "B04675": {
-    "message": "%s uses skill %s Targe",
+    "message": "%s uses %s on [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s stunt %s to %s"
   },
   "B04676": {
@@ -2516,7 +2516,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS"
   },
   "B04678": {
-    "message": "Water Pois",
+    "message": "Water Poison",
     "description": "Table: CombatTranslation | Field: Translation@EASA_WATER"
   },
   "B04679": {
@@ -2524,7 +2524,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_ADDITIONAL"
   },
   "B04680": {
-    "message": "%s is alive already",
+    "message": "%s is already alive",
     "description": "Table: CombatTranslation | Field: Translation@%s become alive"
   },
   "B04681": {
@@ -2548,7 +2548,7 @@
     "description": "Table: CombatTranslation | Field: Translation@Inventory Add Money %d"
   },
   "B04686": {
-    "message": "Beast Race ATK Param",
+    "message": "Beast ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_BEAST_RACE_ATK"
   },
   "B04687": {
@@ -2556,11 +2556,11 @@
     "description": "Table: CombatTranslation | Field: Translation@ePT_ZIYING_FAVOR"
   },
   "B04688": {
-    "message": "Wind ATK refl",
+    "message": "Wind ATK reflect",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_REACT"
   },
   "B04689": {
-    "message": "Cheap Trick Fourth F",
+    "message": "Cheap Trick No.4",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL4"
   },
   "B04690": {
@@ -2568,7 +2568,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_REACT"
   },
   "B04691": {
-    "message": "Wind Pois",
+    "message": "Wind Poison",
     "description": "Table: CombatTranslation | Field: Translation@EASA_AIR"
   },
   "B04692": {
@@ -2604,7 +2604,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_SEAL"
   },
   "B04700": {
-    "message": "Random Immune",
+    "message": "Confusion Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_DISORDER_IMMUNITY"
   },
   "B04701": {
@@ -2612,7 +2612,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ERES_ORNAMENT1"
   },
   "B04702": {
-    "message": "%s Use Items %s, Targe",
+    "message": "%s uses %s on [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s use property %s to %s"
   },
   "B04703": {
@@ -2620,7 +2620,7 @@
     "description": "Table: CombatTranslation | Field: Translation@%s attack %s"
   },
   "B04704": {
-    "message": "Rage",
+    "message": "TP",
     "description": "Table: CombatTranslation | Field: Translation@CA_RAGE"
   },
   "B04705": {
@@ -2636,7 +2636,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_MAD"
   },
   "B04708": {
-    "message": "Demon Race ATK Param",
+    "message": "Demon ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_DEMON_RACE_ATK"
   },
   "B04709": {
@@ -2664,11 +2664,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EPAT_SINGLE"
   },
   "B04715": {
-    "message": "Spirit Clan ATK para",
+    "message": "Spirit ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_SPIRIT_RACE_ATK"
   },
   "B04716": {
-    "message": "Battle Pos",
+    "message": "Battle Position",
     "description": "Table: CombatTranslation | Field: Translation@CombatPosition"
   },
   "B04717": {
@@ -2676,11 +2676,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASC_REFLECTION"
   },
   "B04718": {
-    "message": "Flee",
+    "message": "Flee Type",
     "description": "Table: CombatTranslation | Field: Translation@EAI_COWARDLY"
   },
   "B04719": {
-    "message": "HP recovery paramete",
+    "message": "HP recovery param",
     "description": "Table: CombatTranslation | Field: Translation@CA_HP_REGAIN_PARAM"
   },
   "B04720": {
@@ -2696,11 +2696,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EPAR_FAR"
   },
   "B04723": {
-    "message": "%s <Fiercely>Attack [",
+    "message": "%s hits [%s] hard",
     "description": "Table: CombatTranslation | Field: Translation@%s critical Atk %s"
   },
   "B04724": {
-    "message": "%s Skill %d on body ha",
+    "message": "%s lost skill %d",
     "description": "Table: CombatTranslation | Field: Translation@%s removeSkill %d"
   },
   "B04725": {
@@ -2708,7 +2708,7 @@
     "description": "Table: CombatTranslation | Field: Translation@%s flee fail..."
   },
   "B04726": {
-    "message": "Cheap Trick Fifth Fo",
+    "message": "Cheap Trick No.5",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL5"
   },
   "B04727": {
@@ -2720,7 +2720,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ESTT_USE"
   },
   "B04729": {
-    "message": "Cheap Trick First Fo",
+    "message": "Cheap Trick No.1",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL1"
   },
   "B04730": {
@@ -2740,7 +2740,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS7"
   },
   "B04734": {
-    "message": "MP recovery paramete",
+    "message": "MP recovery param",
     "description": "Table: CombatTranslation | Field: Translation@CA_MP_REGAIN_PARAM"
   },
   "B04735": {
@@ -2748,11 +2748,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS3"
   },
   "B04736": {
-    "message": "Thund ATK refl",
+    "message": "Thunder ATK reflect",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_REACT"
   },
   "B04737": {
-    "message": "%s is immune %s, Skill",
+    "message": "%s immune %s %d by %s",
     "description": "Table: CombatTranslation | Field: Translation@%s immunity %s, skill:%d, caster: %s"
   },
   "B04738": {
@@ -2768,7 +2768,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ePT_ZIYING"
   },
   "B04741": {
-    "message": "Thund Pois",
+    "message": "Thunder Poison",
     "description": "Table: CombatTranslation | Field: Translation@EASA_THUNDER"
   },
   "B04742": {
@@ -2776,7 +2776,7 @@
     "description": "Table: CombatTranslation | Field: Translation@PHYSICAL_ATK_RANGE"
   },
   "B04743": {
-    "message": "Physical ATK abs",
+    "message": "Physical ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_EXTRACT"
   },
   "B04744": {
@@ -2792,7 +2792,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_CRITICAL"
   },
   "B04747": {
-    "message": "Divine Clan ATK para",
+    "message": "Divine ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_IMMORTAL_RACE_ATK"
   },
   "B04748": {
@@ -2816,7 +2816,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASE_NONE"
   },
   "B04753": {
-    "message": "%s joins Battle",
+    "message": "%s joins battle",
     "description": "Table: CombatTranslation | Field: Translation@%s has joined stage"
   },
   "B04754": {
@@ -2824,7 +2824,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ePT_TIANHE"
   },
   "B04755": {
-    "message": "%s triggers %s skill %d",
+    "message": "%s trig %s %d %s>%s",
     "description": "Table: CombatTranslation | Field: Translation@%s triger %s Skill %d, caster: %s target: %s"
   },
   "B04756": {
@@ -2832,19 +2832,19 @@
     "description": "Table: CombatTranslation | Field: Translation@EAST_A"
   },
   "B04757": {
-    "message": "Wind Pois Immune",
+    "message": "Wind Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASA_AIR_IMMUNITY"
   },
   "B04758": {
-    "message": "Abnormal E",
+    "message": "Status E",
     "description": "Table: CombatTranslation | Field: Translation@EAST_E"
   },
   "B04759": {
-    "message": "Earth Elem ATK Absor",
+    "message": "Earth ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_EXTRACT"
   },
   "B04760": {
-    "message": "Undying Art ATK Para",
+    "message": "Magic ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@CA_MAGIC_ATTACK_PARAM"
   },
   "B04761": {
@@ -2860,11 +2860,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS9"
   },
   "B04764": {
-    "message": "%s Call function %d ap",
+    "message": "%s fn %d on [%s] id %d",
     "description": "Table: CombatTranslation | Field: Translation@%s call fun %d to %s, skill:%d"
   },
   "B04765": {
-    "message": "Physical ATK refl",
+    "message": "Physical ATK reflect",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_REACT"
   },
   "B04766": {
@@ -2872,7 +2872,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS5"
   },
   "B04767": {
-    "message": "Human Race ATK Param",
+    "message": "Human ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_HUMAN_RACE_ATK"
   },
   "B04768": {
@@ -2884,19 +2884,19 @@
     "description": "Table: CombatTranslation | Field: Translation@EASC_POISON_PROOF"
   },
   "B04770": {
-    "message": "Hit by Fire Art Hit",
+    "message": "Hit by Fire Art",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_FIRE"
   },
   "B04771": {
-    "message": "Earth Pois",
+    "message": "Earth Poison",
     "description": "Table: CombatTranslation | Field: Translation@EASA_EARTH"
   },
   "B04772": {
-    "message": "Fire ATK refl",
+    "message": "Fire ATK reflect",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_REACT"
   },
   "B04773": {
-    "message": "Abnormal G",
+    "message": "Status G",
     "description": "Table: CombatTranslation | Field: Translation@EAST_G"
   },
   "B04774": {
@@ -2908,11 +2908,11 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_COUNTERPUNCH_RATE"
   },
   "B04776": {
-    "message": "Abnormal C",
+    "message": "Status C",
     "description": "Table: CombatTranslation | Field: Translation@EAST_C"
   },
   "B04777": {
-    "message": "Berserk Immune",
+    "message": "Mad Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_MAD_IMMUNITY"
   },
   "B04778": {
@@ -2924,7 +2924,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ECP_FIFTH"
   },
   "B04780": {
-    "message": "Aggressive",
+    "message": "Aggressive Type",
     "description": "Table: CombatTranslation | Field: Translation@EAI_CRAZY"
   },
   "B04781": {
@@ -2936,7 +2936,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_SPEED"
   },
   "B04783": {
-    "message": "Requested Monster of",
+    "message": "Monster %d not found",
     "description": "Table: CombatTranslation | Field: Translation@SUMMONED MONSTER CAN'T FIND IN DATABASE!! id:%d"
   },
   "B04784": {
@@ -2944,7 +2944,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_DISORDER"
   },
   "B04785": {
-    "message": "Recover",
+    "message": "Recover Type",
     "description": "Table: CombatTranslation | Field: Translation@EAI_CARE_HEALTH"
   },
   "B04786": {
@@ -2952,7 +2952,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASC_NONE"
   },
   "B04787": {
-    "message": "Pois Immune",
+    "message": "Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASB_NONE_IMMUNITY"
   },
   "B04788": {
@@ -2960,7 +2960,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_MAX_HP"
   },
   "B04789": {
-    "message": "Fire Pois Immune",
+    "message": "Fire Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASA_FIRE_IMMUNITY"
   },
   "B04790": {
@@ -2972,7 +2972,7 @@
     "description": "Table: CombatTranslation | Field: Translation@COMBAT_POSITION_MAX"
   },
   "B04792": {
-    "message": "Accessory2",
+    "message": "Accessory 2",
     "description": "Table: CombatTranslation | Field: Translation@ERES_ORNAMENT2"
   },
   "B04793": {
@@ -2988,19 +2988,19 @@
     "description": "Table: CombatTranslation | Field: Translation@EASG_HITTED_MORTALLY"
   },
   "B04796": {
-    "message": "Hit by Earth Art Hit",
+    "message": "Hit by Earth Art",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_EARTH"
   },
   "B04797": {
-    "message": "Thund ATK abs",
+    "message": "Thunder ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_EXTRACT"
   },
   "B04798": {
-    "message": "Earth Elem ATK Bonus",
+    "message": "Earth ATK+",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_ADDITIONAL"
   },
   "B04799": {
-    "message": "Normal",
+    "message": "Normal Type",
     "description": "Table: CombatTranslation | Field: Translation@EAI_NORMAL"
   },
   "B04800": {
@@ -3008,7 +3008,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED"
   },
   "B04801": {
-    "message": "Lucky",
+    "message": "Luck",
     "description": "Table: CombatTranslation | Field: Translation@CA_LUCKY"
   },
   "B04802": {
@@ -3016,7 +3016,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_HP"
   },
   "B04803": {
-    "message": "Cheap Trick Third Fo",
+    "message": "Cheap Trick No.3",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL3"
   },
   "B04804": {
@@ -3024,7 +3024,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASA_NONE_IMMUNITY"
   },
   "B04805": {
-    "message": "Water ATK abs",
+    "message": "Water ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_WATER_EXTRACT"
   },
   "B04806": {
@@ -3052,7 +3052,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ERES_WEAPON"
   },
   "B04812": {
-    "message": "Undying Race ATK Par",
+    "message": "Immortal ATK Param",
     "description": "Table: CombatTranslation | Field: Translation@ERR_FAIRY_RACE_ATK"
   },
   "B04813": {
@@ -3064,7 +3064,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EFE_WATER"
   },
   "B04815": {
-    "message": "Cheap Trick Second F",
+    "message": "Cheap Trick No.2",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL2"
   },
   "B04816": {
@@ -3072,7 +3072,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ePT_TIANHE_FAVOR"
   },
   "B04817": {
-    "message": "Earth Pois Immune",
+    "message": "Earth Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASA_EARTH_IMMUNITY"
   },
   "B04818": {
@@ -3080,7 +3080,7 @@
     "description": "Table: CombatTranslation | Field: Translation@%s end action"
   },
   "B04819": {
-    "message": "Fire Pois",
+    "message": "Fire Poison",
     "description": "Table: CombatTranslation | Field: Translation@EASA_FIRE"
   },
   "B04820": {
@@ -3100,7 +3100,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_MP"
   },
   "B04824": {
-    "message": "Thund ATK+",
+    "message": "Thunder ATK+",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_ADDITIONAL"
   },
   "B04825": {
@@ -3120,35 +3120,35 @@
     "description": "Table: CombatTranslation | Field: Translation@EASG_FENDOF"
   },
   "B04829": {
-    "message": "Thund Pois Immune",
+    "message": "Thunder Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASA_THUNDER_IMMUNITY"
   },
   "B04830": {
-    "message": "Seal Immune",
+    "message": "Seal Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_SEAL_IMMUNITY"
   },
   "B04831": {
-    "message": "Flee Failed",
+    "message": "Escape Failed",
     "description": "Table: CombatTranslation | Field: Translation@EASH_FLEE_FAIL"
   },
   "B04832": {
-    "message": "%s Block [%s]'s savage",
+    "message": "%s blocks [%s]'s hit",
     "description": "Table: CombatTranslation | Field: Translation@%s fend off %s's attacking"
   },
   "B04833": {
-    "message": "Summon %d pieces Mons",
+    "message": "Summon %d x %s[%d]",
     "description": "Table: CombatTranslation | Field: Translation@Summon %d monster %s[%d]"
   },
   "B04834": {
-    "message": "First Order",
+    "message": "First Seat",
     "description": "Table: CombatTranslation | Field: Translation@ECP_FIRST"
   },
   "B04835": {
-    "message": "Water ATK refl",
+    "message": "Water ATK reflect",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_WATER_REACT"
   },
   "B04836": {
-    "message": "Hit by Wind Art Hit",
+    "message": "Hit by Wind Art",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_AIR"
   },
   "B04837": {
@@ -3160,7 +3160,7 @@
     "description": "Table: CombatTranslation | Field: Translation@%s start action"
   },
   "B04839": {
-    "message": "No Immune",
+    "message": "Forbid Immunity",
     "description": "Table: CombatTranslation | Field: Translation@EASB_FORBIDEN_IMMUNITY"
   },
   "B04840": {
@@ -3172,7 +3172,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_EXPERIENCE"
   },
   "B04842": {
-    "message": "Hit by Thund Art Hit",
+    "message": "Hit by Thunder Art",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_THUNDER"
   },
   "B04843": {
@@ -3184,7 +3184,7 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_WILL"
   },
   "B04845": {
-    "message": "%s Flee Failed!!",
+    "message": "%s fails to flee!!",
     "description": "Table: CombatTranslation | Field: Translation@%s flee fail"
   },
   "B04846": {
@@ -3200,7 +3200,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAST_F"
   },
   "B04849": {
-    "message": "%s Attack [%s] has no",
+    "message": "%s misses [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s attacking %s is missed"
   },
   "B04850": {
@@ -3212,7 +3212,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_SLEEP"
   },
   "B04852": {
-    "message": "Pois (any)",
+    "message": "Poison (any)",
     "description": "Table: CombatTranslation | Field: Translation@EASA_ANY"
   },
   "B04853": {
@@ -3220,15 +3220,15 @@
     "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_HITTING"
   },
   "B04854": {
-    "message": "Fire ATK abs",
+    "message": "Fire ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_EXTRACT"
   },
   "B04855": {
-    "message": "Hit by Spell Hit",
+    "message": "Hit by Spell",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_MAGIC"
   },
   "B04856": {
-    "message": "Bound",
+    "message": "Barrier",
     "description": "Table: CombatTranslation | Field: Translation@EASC_BOUND"
   },
   "B04857": {
@@ -3240,15 +3240,15 @@
     "description": "Table: CombatTranslation | Field: Translation@EASA_NONE"
   },
   "B04859": {
-    "message": "AttackType",
+    "message": "Attack Type",
     "description": "Table: CombatTranslation | Field: Translation@PHYSICAL_ATK_TARGETT"
   },
   "B04860": {
-    "message": "Requested Items to i",
+    "message": "No item id:%d",
     "description": "Table: CombatTranslation | Field: Translation@ADDED PROP CAN'T FIND IN DATABASE!! id:%d"
   },
   "B04861": {
-    "message": "Wind ATK abs",
+    "message": "Wind ATK absorb",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_EXTRACT"
   },
   "B04862": {
@@ -3256,7 +3256,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EASF_NONE"
   },
   "B04863": {
-    "message": "Water Pois Immune",
+    "message": "Water Poison Immune",
     "description": "Table: CombatTranslation | Field: Translation@EASA_WATER_IMMUNITY"
   },
   "B04864": {
@@ -3264,7 +3264,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS8"
   },
   "B04865": {
-    "message": "%s enabled defense/ev",
+    "message": "%s on guard",
     "description": "Table: CombatTranslation | Field: Translation@%s defend..."
   },
   "B04866": {
@@ -3300,7 +3300,7 @@
     "description": "Table: CombatTranslation | Field: Translation@EFE_AIR"
   },
   "B04874": {
-    "message": "Concealed",
+    "message": "Invisible",
     "description": "Table: CombatTranslation | Field: Translation@EASC_CONCEALED"
   },
   "B04875": {
