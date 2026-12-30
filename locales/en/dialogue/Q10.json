@@ -4,7 +4,7 @@
     "description": "Script: Q10.csb (#1/207) | Next: 1.去百翎洲"
   },
   "D08390": {
-    "message": "1. Go to Bailing Isle",
+    "message": "1. Go to Bailing Island",
     "description": "Script: Q10.csb (#2/207) | Prev: 耀咚：这里是“巢卫队”的机要重地，快走开！ | Next: 2.御剑飞行"
   },
   "D08391": {
@@ -16,7 +16,7 @@
     "description": "Script: Q10.csb (#4/207) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去百翎洲</colo"
   },
   "D08393": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Bailing Island</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#5/207) | Prev: 3.什么都不做 | Next: 1.去东北平台 | Tags: preserve all <...> markup tags exactly"
   },
   "D08394": {
@@ -40,7 +40,7 @@
     "description": "Script: Q10.csb (#10/207) | Prev: 4.去西南平台 | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>中央平台</col"
   },
   "D08399": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>Central</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Central Platform</colour><dc0>]. </dc0><colour red=255 green=102 blue=0 alpha=255>Where to</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#11/207) | Prev: 5.什么都不做 | Next: 1.去中央平台 | Tags: preserve all <...> markup tags exactly"
   },
   "D08400": {
@@ -48,7 +48,7 @@
     "description": "Script: Q10.csb (#12/207) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>中央平台</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>东北平台</col"
   },
   "D08401": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>Northeast</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Northeast Platform</colour><dc0>]. </dc0><colour red=255 green=102 blue=0 alpha=255>Where to</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#13/207) | Prev: 1.去中央平台 | Next: 2.去东北平台 | Tags: preserve all <...> markup tags exactly"
   },
   "D08402": {
@@ -56,7 +56,7 @@
     "description": "Script: Q10.csb (#14/207) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>东北平台</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>东南平台</col"
   },
   "D08403": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>Southeast</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Southeast Platform</colour><dc0>]. </dc0><colour red=255 green=102 blue=0 alpha=255>Where to</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#15/207) | Prev: 2.去东北平台 | Next: 3.去东南平台 | Tags: preserve all <...> markup tags exactly"
   },
   "D08404": {
@@ -64,7 +64,7 @@
     "description": "Script: Q10.csb (#16/207) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>东南平台</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>西北平台</col"
   },
   "D08405": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>Northwest</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Northwest Platform</colour><dc0>]. </dc0><colour red=255 green=102 blue=0 alpha=255>Where to</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#17/207) | Prev: 3.去东南平台 | Next: 4.去西北平台 | Tags: preserve all <...> markup tags exactly"
   },
   "D08406": {
@@ -72,7 +72,7 @@
     "description": "Script: Q10.csb (#18/207) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>西北平台</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>西南平台</col"
   },
   "D08407": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>Southwest</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Southwest Platform</colour><dc0>]. </dc0><colour red=255 green=102 blue=0 alpha=255>Where to</colour><dc0>?</dc0>",
     "description": "Script: Q10.csb (#19/207) | Prev: 4.去西北平台 | Next: 韩菱纱：这些是！…… | Tags: preserve all <...> markup tags exactly"
   },
   "D08408": {
@@ -132,7 +132,7 @@
     "description": "Script: Q10.csb (#33/207) | Prev: 韩菱纱：现在就跟这儿的妖翻脸，恐怕不太好…… | Next: 慕容紫英：虽是以玄霄师叔之事为先，但深入妖类巢穴，绝不可掉以轻心！"
   },
   "D08422": {
-    "message": "Murong Ziying: Although Uncle Xuanxiao's matter is the priority, we must not let our guard down deep in a yao-nest!",
+    "message": "Murong Ziying: Although Martial Uncle Xuanxiao's matter is the priority, we must not let our guard down deep in a yao-nest!",
     "description": "Script: Q10.csb (#34/207) | Prev: 慕容紫英：……不必，我跟你们一起去！ | Next: 韩菱纱：……好吧，不到万不得已，我们别和这里的妖起冲突。"
   },
   "D08423": {
@@ -180,7 +180,7 @@
     "description": "Script: Q10.csb (#45/207) | Prev: 槐米：快！你没看见那个人吗？！就是他杀了爹和娘！ | Next: 慕容紫英：我道是谁？原来是女萝岩的妖孽，竟还有漏网之鱼！"
   },
   "D08434": {
-    "message": "Murong Ziying: I wonder who you are! So you're the evil creatures from Nvluo Rock, there's still some slipped through!",
+    "message": "Murong Ziying: I wondered who it was! So you're the evil creatures from Nvluo Rock - some actually slipped through!",
     "description": "Script: Q10.csb (#46/207) | Prev: 槐枝：对！是他，就是他！把爹和娘都害死了！ | Next: 韩菱纱：紫英，你听我说——"
   },
   "D08435": {
@@ -204,7 +204,7 @@
     "description": "Script: Q10.csb (#51/207) | Prev: 云天河：紫英，住手！ | Next: 云天河：槐米它们是朋友！"
   },
   "D08440": {
-    "message": "Yun Tianhe: These sophoramons are our friends!",
+    "message": "Yun Tianhe: Huaimi and the others are our friends!",
     "description": "Script: Q10.csb (#52/207) | Prev: 慕容紫英：……天河，你是什么意思？ | Next: 慕容紫英：什么？！可笑！人与妖岂能做朋友？"
   },
   "D08441": {
@@ -348,7 +348,7 @@
     "description": "Script: Q10.csb (#87/207) | Prev: 槐枝：喵～这边的妖很多，但是大家都很好，不会随便伤人的。 | Next: 槐枝：喵～谢谢，你是好人！"
   },
   "D08476": {
-    "message": "Huaizhi: Meow~ Thank you, you're good persons!",
+    "message": "Huaizhi: Meow~ Thank you, you're a good person!",
     "description": "Script: Q10.csb (#88/207) | Prev: 柳梦璃：离开女萝岩之后，我常常担心你们。现在看到你们都平安无事，终于可以放心了。 | Next: 槐米：……喵！你们说的鲲鳞，是不是一种大鱼的鳞片？"
   },
   "D08477": {
@@ -424,7 +424,7 @@
     "description": "Script: Q10.csb (#106/207) | Prev: 云天河：真的吗？太好了！ | Next: 柳梦璃：辛苦你了，槐米！还有，谢谢你们的长老！"
   },
   "D08495": {
-    "message": "Liu Mengli: You've worked hard, Huaimi! And thank your elders!",
+    "message": "Liu Mengli: You've worked hard, Huaimi! And thank your Elder!",
     "description": "Script: Q10.csb (#107/207) | Prev: 槐米：喵……这个东西寒气好重，要不是长老在上面施了法，我根本拿不了…… | Next: 槐米：不过，喵，长老还说……他说……"
   },
   "D08496": {
@@ -464,7 +464,7 @@
     "description": "Script: Q10.csb (#116/207) | Prev: 槐米：喵～那你们一定要再来哦…… | Next: 柳梦璃：嗯……不过有件事我还是不明白，槐米你说湖里的妖不会伤人，那些人是自己溺水的，可是为什么会突然有这么多人"
   },
   "D08505": {
-    "message": "Liu Mengli: Mm...But there's one thing I still don't understand. Huaimi, you said the yaoguais under the lake don't harm people-those people drowned themselves. But why would so many suddenly drown?",
+    "message": "Liu Mengli: Mm... But there's one thing I still don't understand. Huaimi, you said the yaoguais under the lake don't harm people-those people drowned on their own. But why would so many suddenly drown?",
     "description": "Script: Q10.csb (#117/207) | Prev: 云天河：当然，一定来！ | Next: 槐米：喵，那是因为湖上多了好多漩涡，船划到附近就会被卷走。"
   },
   "D08506": {
@@ -552,7 +552,7 @@
     "description": "Script: Q10.csb (#138/207) | Prev: 燎翼：麻烦你们收好兵器，这里的妖大多都很弱小，受不起惊吓。 | Next: 卫英：身为“巢卫队”的一员，就要以护卫居巢国为头等大事，时刻警惕有没有恶人入侵，这是队长对我们说的！"
   },
   "D08527": {
-    "message": "Wei Ying: As a member of the 'Juchao Guard Team', protecting Juchao Kingdom is our top priority. We must always stay vigilant against invaders-that's what our captain told us!",
+    "message": "Wei Ying: As a member of the 'Juchao Guard', protecting Juchao Kingdom is our top priority. We must always stay vigilant against invaders-that's what our captain told us!",
     "description": "Script: Q10.csb (#139/207) | Prev: 燎翼：居巢国的妖都不希望和外界起任何冲突，只想平平静静过日子，你们只要不伤害这里的妖，我们就能共处。 | Next: 卫英：你也想加入“巢卫队”？虽然你是槐米他们的朋友，但是队长说过，人到底不可信，我们“巢卫队”只收妖，不收人～"
   },
   "D08528": {
@@ -564,7 +564,7 @@
     "description": "Script: Q10.csb (#141/207) | Prev: 卫英：你也想加入“巢卫队”？虽然你是槐米他们的朋友，但是队长说过，人到底不可信，我们“巢卫队”只收妖，不收人～ | Next: 冰儿：居巢国以前只是沉入湖底的古城，是巢祖带着一群能干的妖怪，把它修建成现在这样，后来我们就给巢祖建了一座神殿"
   },
   "D08530": {
-    "message": "Bing'er: Juchao Kingdom was originally just a sunken ancient city at the lake bottom. Nest Ancestor led a group of capable yaoguais to rebuild it into what it is now, so later we built a shrine for Nest Ancestor~",
+    "message": "Bing'er: Juchao Kingdom was originally just a sunken ancient city at the lake bottom. Ancestor Chao led a group of capable yaoguais to rebuild it into what it is now, so later we built a shrine for Ancestor Chao~",
     "description": "Script: Q10.csb (#142/207) | Prev: 卫英：最近都没什么人再溺水了，我们“巢卫队”也轻松很多，不然每次都把他们送回岸边，也够累的…… | Next: 冰儿：你们就是槐米的朋友？还救过他们？看来人有坏的，也有好的，好人就可以和我们做朋友～"
   },
   "D08531": {
@@ -648,7 +648,7 @@
     "description": "Script: Q10.csb (#162/207) | Prev: 霓蝶：沐璇是我见过的所有人中最最好的了，经常到我店里来帮忙不说，做了点心还不忘给我带一份～ | Next: 哧溜：哎？又有人来啊？最近来居巢国的“人”也多起来，上回还看见影棘带了一个人类女子进来，这一待就再也不走了～"
   },
   "D08551": {
-    "message": "Chiliu: Huh? humans? Recently, more 'humans' have been coming to Juchao Kingdom. Last time, I even saw Yingji bring a human woman in, and she stayed and never left~",
+    "message": "Chiliu: Huh? Another human? Recently, more 'humans' have been coming to Juchao Kingdom. Last time, I even saw Yingji bring a human woman in, and she stayed and never left~",
     "description": "Script: Q10.csb (#163/207) | Prev: 霓蝶：这阵子居巢国来了许多妖怪，有几个身上还带着伤，大概是在外头被欺负了，才逃到我们这儿来。 | Next: 哧溜：有一回我偷了别的妖的东西，不巧被他发现，当时我拔起所有的腿就跑，他追也追不上，嘿嘿！"
   },
   "D08552": {
@@ -660,7 +660,7 @@
     "description": "Script: Q10.csb (#165/207) | Prev: 哧溜：有一回我偷了别的妖的东西，不巧被他发现，当时我拔起所有的腿就跑，他追也追不上，嘿嘿！ | Next: 河颐：这里有许多殷商时留下的古物，刻着奇怪文字的龟板瓦片和青铜器，上面记载着制造青铜器的方法，我估计啊～所有的"
   },
   "D08554": {
-    "message": "He Yi: There are many artifacts here from the Yin-Shang period-tortoise shells, pottery shards, and bronze hosts inscribed with strange characters. They record methods of bronze-making. I reckon~ among all the yaoguais, I'm probably the only one who can read these characters~",
+    "message": "He Yi: There are many artifacts here from the Yin-Shang period-tortoise shells, pottery shards, and bronze vessels inscribed with strange characters. They record methods of bronze-making. I reckon~ among all the yaoguais, I'm probably the only one who can read these characters~",
     "description": "Script: Q10.csb (#166/207) | Prev: 哧溜：本以为住这儿的妖越来越多，随便找几个偷点东西就能过活，没想到“巢卫队”管得挺严，成天被他们盯着，想做点坏 | Next: 河颐：我真正的兴趣不是开店，而是像人一样，开个学堂，教所有的妖认字～"
   },
   "D08555": {
@@ -684,7 +684,7 @@
     "description": "Script: Q10.csb (#171/207) | Prev: 泱瑢：既然你们帮过槐米他们，那么应该不是坏人，只是有两三个好人有什么用？大多数人还不是很讨厌妖怪…… | Next: 琰矍：我们“巢卫队”的成员，为了能保护居巢国的大家，每天都在用心修炼～我今天就是奉了队长之命，到铁钺铜爵来买练"
   },
   "D08560": {
-    "message": "Yan Jue: We members of the 'Juchao Guard Team' train diligently every day to protect everyone in Juchao Kingdom! Today, I'm here at Iron & Bronze on our captain's orders to buy practice weapons!",
+    "message": "Yan Jue: We members of the 'Juchao Guard' train diligently every day to protect everyone in Juchao Kingdom! Today, I'm here at Iron & Bronze on our captain's orders to buy practice weapons!",
     "description": "Script: Q10.csb (#172/207) | Prev: 泱瑢：一、二、三，开吃！……哇，好难吃～我做的糯米团子怎么总也不像沐璇做的那么好吃～ | Next: 琰矍：看在你们救过妖的份上，“巢卫队”不会和你们为敌，但如果有一天你们伤了居巢国的妖，“巢卫队”一定不会罢休！"
   },
   "D08561": {
@@ -740,7 +740,7 @@
     "description": "Script: Q10.csb (#185/207) | Prev: 淼森：长老平时很少露面，看起来不管事，但发生在居巢国的大小事情，没有他不知道的。 | Next: 耀咚：清闲是清闲，只是我加入“巢卫队”也有好久了，不知道什么时候才能受到队长重用呢……"
   },
   "D08574": {
-    "message": "Yaodong: It's leisurely, but I've been in the 'Juchao Guard Team' for a long time. I wonder when I'll gain the captain's trust...",
+    "message": "Yaodong: It's leisurely, but I've been in the 'Juchao Guard' for a long time. I wonder when I'll gain the captain's trust...",
     "description": "Script: Q10.csb (#186/207) | Prev: 曲酊：老弟，我说我们这差事还真不错，又清闲又威风～ | Next: 曲酊：别白日做梦了～就我们这样，连只鸡都不敢杀的，还想受重用？还是安分点，做好份内的事就行～"
   },
   "D08575": {
@@ -752,11 +752,11 @@
     "description": "Script: Q10.csb (#188/207) | Prev: 曲酊：别白日做梦了～就我们这样，连只鸡都不敢杀的，还想受重用？还是安分点，做好份内的事就行～ | Next: 曲酊：不断有其他地方的妖迁来，大家都想在这里定居，我们“巢卫队”的责任也越来越重了！"
   },
   "D08577": {
-    "message": "Qu Ding: Yaoguais from other places keep migrating here. Everyone wants to settle down, so the responsibility of our 'Juchao Guard Team' grows heavier and heavier!",
+    "message": "Qu Ding: Yaoguais from other places keep migrating here. Everyone wants to settle down, so the responsibility of our 'Juchao Guard' grows heavier and heavier!",
     "description": "Script: Q10.csb (#189/207) | Prev: 耀咚：我不过随口说说……只是看着队长他们都在里头议事，我们却在门口守着，心里不是滋味…… | Next: 耀咚：要是以后这里的妖更多了，不知道我这守卫还当不当得成？希望不会有其他妖怪来和我抢……"
   },
   "D08578": {
-    "message": "Yaodong: If there are more yaos here in the future, I wonder if I can still keep this guard job? I hope no other yaoguais come to compete with me...",
+    "message": "Yaodong: If there are more yaoguais here in the future, I wonder if I can still keep this guard job? I hope no other yaoguais come to compete with me...",
     "description": "Script: Q10.csb (#190/207) | Prev: 曲酊：不断有其他地方的妖迁来，大家都想在这里定居，我们“巢卫队”的责任也越来越重了！ | Next: 咕噜：要是真有什么剑仙来了居巢国，“巢卫队”应该也没什么用吧？他们其实也都是弱小的妖怪……不过比我强了一点点…"
   },
   "D08579": {
@@ -800,7 +800,7 @@
     "description": "Script: Q10.csb (#200/207) | Prev: 冥丝阴风：真是没见过世面！我皇宫都去过，那才叫富丽堂皇，到处都是奇珍异宝！不过嘛……作为一个容身之所，这里也马 | Next: 冥丝阴风：听说这里的“巢卫队”正在招人手哎～我打定主意去了，凭我的实力～一定能行！"
   },
   "D08589": {
-    "message": "Mingsi Yinfeng: I heard the 'Juchao Guard Team' here is recruiting~ I've decided to go. With my skills~ I'm sure to make it!",
+    "message": "Mingsi Yinfeng: I heard the 'Juchao Guard' here is recruiting~ I've decided to go. With my skills~ I'm sure to make it!",
     "description": "Script: Q10.csb (#201/207) | Prev: 癞头：这地方好就好在不会有什么剑仙、道士来捉妖，只要不用东躲西藏地过日子，就比什么都好！ | Next: 火焱：没错没错，就是这个东西，让我好好钻研一番～"
   },
   "D08590": {
@@ -820,11 +820,11 @@
     "description": "Script: Q10.csb (#205/207) | Prev: 河颐：哈哈，正是这些兽皮和木炭没错！这回终于能开书院啦！现在先清理一下铺子，等我把铺子里所有的石头都卖完了，就 | Next: 我听说<colour red=255 green=187 blue=0 alpha=255>百翎洲巨鸟身上的灵"
   },
   "D08594": {
-    "message": "I've heard that the<colour red=255 green=187 blue=0 alpha=255> Spirit Spur on the giant bird of Bailing Isle</colour><dc0> contain special spiritual power. If you can find one for me, I can teach you how to harness its power.</dc0><br/><dc0>Will you help?</dc0>",
+    "message": "I've heard that the<colour red=255 green=187 blue=0 alpha=255> Spirit Spur on the giant bird of Bailing Island</colour><dc0> contains special spiritual power. If you can find one for me, I can teach you how to harness its power.</dc0><br/><dc0>Will you help?</dc0>",
     "description": "Script: Q10.csb (#206/207) | Prev: 开启新交易品 | Next: 这居巢国中，青铜鼎上记述着无数前朝旧事，却只有我才能看懂，实在无趣得很，不如开间书院，教大家都来认识认识这些字 | Tags: preserve all <...> markup tags exactly"
   },
   "D08595": {
-    "message": "In Juchao Kingdom, the bronze cauldron records countless old tales, but only I can read them. So boring. I might as well open a academy to teach everyone. For that, I need <colour red=255 green=187 blue=0 alpha=255>ten pieces of Beast Hide and Charcoal</colour><dc0> as paper and ink. You're human, so getting those should be easy, right? Will you help?</dc0>",
+    "message": "In Juchao Kingdom, the bronze cauldron records countless old tales, but only I can read them. So boring. I might as well open an academy to teach everyone. For that, I need <colour red=255 green=187 blue=0 alpha=255>ten pieces of Beast Hide and Charcoal</colour><dc0> as paper and ink. You're human, so getting those should be easy, right?</dc0><br/><dc0>Will you help?</dc0>",
     "description": "Script: Q10.csb (#207/207) | Prev: 我听说<colour red=255 green=187 blue=0 alpha=255>百翎洲巨鸟身上的灵 | Tags: preserve all <...> markup tags exactly"
   }
 }
