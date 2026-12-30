@@ -28,7 +28,7 @@
     "description": "Script: Q12.csb (#7/77) | Prev: 慕容紫英：……想不到……我竟与一个妖相处了这么久，而且毫无所觉…… | Next: 慕容紫英：……我不知道……该怎么做才是对的，就像那个时候向掌门要水灵珠，似乎是我错了，但究竟错在哪里，却一点都"
   },
   "D08799": {
-    "message": "Murong Ziying: ... I don't know... what's the right thing to do? Like when I asked Sect Leader for the Water Spirit Pearl, it seems I was wrong, but I don't understand at all where exactly I went wrong...",
+    "message": "Murong Ziying: ... I don't know... what the right thing to do is. Like when I asked Sect Leader for the Water Spirit Pearl, it seems I was wrong, but I don't understand at all where exactly I went wrong...",
     "description": "Script: Q12.csb (#8/77) | Prev: 云天河：可是，在意这种事根本没啥用吧？我爹说的话，你不也听到了？ | Next: 云天河：不一样，那个时候根本是小气掌门的错吧！"
   },
   "D08800": {
@@ -116,7 +116,7 @@
     "description": "Script: Q12.csb (#29/77) | Prev: 韩菱纱：不好！我明明看见了！你都不知道，我有多想你，在转轮镜台的时候，我以为你已经转世去了，所以才不出现…… | Next: 韩菱纱：……伯父，你说什么救不了我？为什么你会在这里划船？"
   },
   "D08821": {
-    "message": "Han Lingsha: ... Uncle, what do you mean you can't save me? Why are you rowing a boat here?",
+    "message": "Han Lingsha: ... Uncle, what do you mean you wouldn't have been able to save me? Why are you rowing a boat here?",
     "description": "Script: Q12.csb (#30/77) | Prev: 韩北旷：傻丫头，我要是转世，今天不就救不了你了？ | Next: 韩北旷：……不止是我……几乎所有韩家人，死后都会在鬼界做苦役……我便是负责摆渡这青竹船，必要时往来人鬼两界……"
   },
   "D08822": {
@@ -292,7 +292,7 @@
     "description": "Script: Q12.csb (#73/77) | Prev: 韩菱纱：我也是……伯父，你先别走，再多和我说些话好不好？ | Next: 韩菱纱：伯父，我会告诉族人，让他们别再去惊扰死者了……不过有机会的话，我还是要去找长生之法。"
   },
   "D08865": {
-    "message": "Han Lingsha: Uncle, I'll tell my clansmen not to disturb the deceased anymore... But if I get the chance, I still want to search for longevity art.",
+    "message": "Han Lingsha: Uncle, I'll tell my clansmen not to disturb the deceased anymore... But if I get the chance, I still want to search for the longevity art.",
     "description": "Script: Q12.csb (#74/77) | Prev: 韩北旷：……时候差不多，你们该回阳间了。 | Next: 韩北旷：丫头，别总那样辛苦，多为自己想想吧。"
   },
   "D08866": {
