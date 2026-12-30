@@ -188,7 +188,7 @@
     "description": "Script: M17.csb (#47/146) | Prev: 云天河：这把弓真的很不错，但是…… | Next: 云天河：……早知道来这里是要拿弓，我死都不会让你来……"
   },
   "D02559": {
-    "message": "Yun Tianhe: ... If I'd known coming here was to get a bow, I'd have never let you come, no matter what you say...",
+    "message": "Yun Tianhe: ... If I'd known coming here was to get a bow, I'd have never let you come, even if it killed me...",
     "description": "Script: M17.csb (#48/146) | Prev: 韩菱纱：什么……？ | Next: 韩菱纱：为什么？"
   },
   "D02560": {
@@ -252,7 +252,7 @@
     "description": "Script: M17.csb (#63/146) | Prev: 云天河：我…… | Next: 云天河：啊？怎么？"
   },
   "D02575": {
-    "message": "Yun Tianhe: Huh? How?",
+    "message": "Yun Tianhe: Huh? What is it?",
     "description": "Script: M17.csb (#64/146) | Prev: 韩菱纱：云、天、河。 | Next: 韩菱纱：不管我还有多少时间，一定要记得我这个好朋友，好吗？"
   },
   "D02576": {
@@ -304,7 +304,7 @@
     "description": "Script: M17.csb (#76/146) | Prev: 慕容紫英：（……九龙缚丝剑穗…………菱纱……） | Next: ？？：罪人！还不快将后羿射日弓放下！"
   },
   "D02588": {
-    "message": "???: Sinner! Quickly put down the Houyi Sun Bow!",
+    "message": "??: Sinner! Quickly put down the Houyi Sun Bow!",
     "description": "Script: M17.csb (#77/146) | Prev: 韩菱纱：拿到了，走吧！ | Next: 云天河：谁？！"
   },
   "D02589": {
@@ -336,7 +336,7 @@
     "description": "Script: M17.csb (#84/146) | Prev: 韩菱纱：……！！你怎么会知道…… | Next: 慕容紫英：夺取二魂六魄？！难道菱纱的曾祖父……"
   },
   "D02596": {
-    "message": "Murong Ziying: Take the better part of ... soul?! Could it be Lingsha's great-grandfather...",
+    "message": "Murong Ziying: Take the better part of one's soul?! Could it be Lingsha's great-grandfather...",
     "description": "Script: M17.csb (#85/146) | Prev: 句芒：念你窃取神器并非利己私心，本神将饶你不死，也不夺你二魂六魄！速将后弈射日弓归位，即刻离开封神陵！ | Next: 韩菱纱：可是，这把弓——"
   },
   "D02597": {
@@ -404,7 +404,7 @@
     "description": "Script: M17.csb (#101/146) | Prev: 云天河：等等！ | Next: 句芒：本神将不容罪人玷污神器！此乃天经地义！"
   },
   "D02613": {
-    "message": "Goumang: We will not allow a sinner to defile the divine artifact! This is heaven's ordinance!",
+    "message": "Goumang: This divine general will not allow a sinner to defile the divine artifact! This is heaven's ordinance!",
     "description": "Script: M17.csb (#102/146) | Prev: 云天河：可恶！这把弓要是不能拿，我们就不拿！但你干嘛要打伤她？！ | Next: 云天河：你，可恶！我——"
   },
   "D02614": {
@@ -440,7 +440,7 @@
     "description": "Script: M17.csb (#110/146) | Prev: 韩菱纱：……别担心……我的伤其实还好，只不过最近总是很容易没力…… | Next: 韩菱纱：……心如明镜……三世澄澈……"
   },
   "D02622": {
-    "message": "Han Lingsha: ... Clear as a mirror across three lifetimes...",
+    "message": "Han Lingsha: ...A heart clear as a mirror... purity across three lifetimes...",
     "description": "Script: M17.csb (#111/146) | Prev: 句芒：罪人之手，不容玷污神器！心如明镜、三世澄澈之人，方有资格成为神器之主！ | Next: 韩菱纱：那……那天河呢？天河能拿这把弓吗？！换他拿……是不是就没关系？"
   },
   "D02623": {
@@ -500,7 +500,7 @@
     "description": "Script: M17.csb (#125/146) | Prev: 韩菱纱：天河！！ | Next: 句芒：盘古有训，纵横六界，诸事皆有缘法！凡人仰观苍天，无明日月潜息、四时更替，幽冥之间，万物已循因缘，恒大者则"
   },
   "D02637": {
-    "message": "Goumang: Pangu has taught that across Six Realms, all things follow predestined fate! Mortals gaze at Heavens, unaware of sun and moon's hidden cycles, changing seasons. Between Netherworlds, all things follow causality; the greatest constant is the 'Way of Heaven'.",
+    "message": "Goumang: Pangu has taught that across the Six Realms, all things follow predestined fate! Mortals gaze at the heavens, unaware of the sun and moon's hidden cycles and changing seasons. Within the unseen realm, all things follow causality; the greatest constant is the 'way of heavens'.",
     "description": "Script: M17.csb (#126/146) | Prev: 云天河：……我、想要这把弓！ | Next: 句芒：今日始，后羿射日弓尊你为主，力量挥放多寡，决于主人！"
   },
   "D02638": {
