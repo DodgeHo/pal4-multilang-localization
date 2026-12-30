@@ -28,7 +28,7 @@
     "description": "Script: M04.csb (#7/100) | Prev: 云天河：啊嚏！啊嚏！！ | Next: 云天河：咦？<colour red=255 green=187 blue=0 alpha=255>那边有个发光"
   },
   "D00715": {
-    "message": "Yun Tianhe: Huh?<colour red=255 green=187 blue=0 alpha=255>There's something glowing over there, let's go take a look~</colour>",
+    "message": "Yun Tianhe: Huh?<colour red=255 green=187 blue=0 alpha=255> There's something glowing over there, let's go take a look~</colour>",
     "description": "Script: M04.csb (#8/100) | Prev: 韩菱纱：……自作自受，又不是出门踏青，野人还闻什么花香……听好了，这地方不太对劲，和之前的山野树林不一样，别大 | Next: 韩菱纱：………… | Tags: preserve all <...> markup tags exactly"
   },
   "D00716": {
@@ -72,15 +72,15 @@
     "description": "Script: M04.csb (#18/100) | Prev: 韩菱纱：哼，你又知道了。 | Next: ？？：梦影雾花，尽是虚空，因心想杂乱，方随逐诸尘——"
   },
   "D00726": {
-    "message": "??: Dream shadows, misty flowers-all are emptiness.; because thoughts are chaotic, they chase after worldly dust-",
+    "message": "??: Dream shadows, misty flowers-all are emptiness; because thoughts are chaotic, they chase after worldly dust-",
     "description": "Script: M04.csb (#19/100) | Prev: 云天河：因为没有杀气啊～ | Next: ？？：不如～万～般～皆～散！"
   },
   "D00727": {
-    "message": "???: Why not~ let~ all~ scatter!",
+    "message": "??: Why not~ let~ all~ scatter!",
     "description": "Script: M04.csb (#20/100) | Prev: ？？：梦影雾花，尽是虚空，因心想杂乱，方随逐诸尘—— | Next: ？？：这“千华灵幻之阵”对人无害的，没想到你们用了这么久才出阵——"
   },
   "D00728": {
-    "message": "???: This 'Thousand Blossoms Illusion Array' is harmless to humans. I'm surprised it took you so long to break free-",
+    "message": "??: This 'Thousand Blossoms Illusion Array' is harmless to humans. I'm surprised it took you so long to break free-",
     "description": "Script: M04.csb (#21/100) | Prev: ？？：不如～万～般～皆～散！ | Next: 云天河：你……"
   },
   "D00729": {
@@ -148,7 +148,7 @@
     "description": "Script: M04.csb (#37/100) | Prev: 云天河：你也认识我爹？……我不知道他现在好不好，他病死很久了。 | Next: ？？：……怎么会这样……当年他在祸乱中救我一命，我一直想再找到他、报答他。"
   },
   "D00745": {
-    "message": "???: ...How could this be... Back then, he saved my life during the chaos. I've always wanted to find him again and repay him.",
+    "message": "??: ...How could this be... Back then, he saved my life during the chaos. I've always wanted to find him again and repay him.",
     "description": "Script: M04.csb (#38/100) | Prev: ？？：云叔过世了？！ | Next: 云天河：你是柳波波的女儿？"
   },
   "D00746": {
@@ -156,7 +156,7 @@
     "description": "Script: M04.csb (#39/100) | Prev: ？？：……怎么会这样……当年他在祸乱中救我一命，我一直想再找到他、报答他。 | Next: ？？：我叫柳梦璃。"
   },
   "D00747": {
-    "message": "???: I'm Liu Mengli.",
+    "message": "??: I'm Liu Mengli.",
     "description": "Script: M04.csb (#40/100) | Prev: 云天河：你是柳波波的女儿？ | Next: 韩菱纱：啊，明白了！原来你就是那个半老徐娘？！"
   },
   "D00748": {
@@ -240,7 +240,7 @@
     "description": "Script: M04.csb (#60/100) | Prev: 云天河：柳波波，我和菱纱要走了，以后再来找你玩～ | Next: 韩菱纱：什么“贼”！我可是堂堂正正的“大盗”，听清楚哦，是大～盗～！！"
   },
   "D00768": {
-    "message": "Han Lingsha: What 'thief'! I'm an honest-to-goodness 'great bandit', Get it right! Great~bandit~!!",
+    "message": "Han Lingsha: What 'thief'! I'm an honest-to-goodness 'great bandit'. Get it right! Great~bandit~!!",
     "description": "Script: M04.csb (#61/100) | Prev: 柳世封：她、她便是那个女贼？！如此说来，带罪之身岂能四处乱跑！这位姑娘理应回到衙门，听候发落。 | Next: 韩菱纱：再说我不偷不抢活人的东西，死人都已经入土了，那些陪葬的瓶瓶罐罐根本用不上，把它们拿来帮助更需要的人，又"
   },
   "D00769": {
@@ -312,7 +312,7 @@
     "description": "Script: M04.csb (#78/100) | Prev: 韩菱纱：（……可怜的老爹……连反对都这么软弱无力，真是孝儿呀……孝、顺、女、儿……） | Next: 韩菱纱：笨蛋！你高兴个什么劲？天底下的妖怪又不是只有一种。"
   },
   "D00786": {
-    "message": "Han Lingsha: Fool! What are you so happy about? There's more than one kind of yaoguais in the world.",
+    "message": "Han Lingsha: Fool! What are you so happy about? There's more than one kind of yaoguai in the world.",
     "description": "Script: M04.csb (#79/100) | Prev: 云天河：要去打妖怪？好啊好啊～上回输给那些家伙，这次可不会再输了！ | Next: 柳梦璃：…………"
   },
   "D00787": {
