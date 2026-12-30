@@ -1,6 +1,6 @@
 {
   "B00043": {
-    "message": "EquipmentCategory",
+    "message": "Equipment Category",
     "description": "Table: EquipClass | Field: [表说明]"
   },
   "B00044": {
@@ -68,11 +68,11 @@
     "description": "Table: EquipRelation | Field: [列名]TYPE"
   },
   "B00198": {
-    "message": "Characters Growth Parameters",
+    "message": "Character Growth Parameters",
     "description": "Table: UpgradeParam | Field: [表说明]"
   },
   "B00199": {
-    "message": "Characters ID",
+    "message": "Character ID",
     "description": "Table: UpgradeParam | Field: [列名]ID"
   },
   "B00200": {
@@ -92,27 +92,27 @@
     "description": "Table: UpgradeParam | Field: [列名]HpUpgradeParam4"
   },
   "B00204": {
-    "message": "Divine Growth Parameter 1",
+    "message": "MP Growth Parameter 1",
     "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam1"
   },
   "B00205": {
-    "message": "Divine Growth Parameter 2",
+    "message": "MP Growth Parameter 2",
     "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam2"
   },
   "B00206": {
-    "message": "Divine Growth Parameter 3",
+    "message": "MP Growth Parameter 3",
     "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam3"
   },
   "B00207": {
-    "message": "Martial Growth Parameter 1",
+    "message": "Physical Growth Parameter 1",
     "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam1"
   },
   "B00208": {
-    "message": "Martial Growth Parameter 2",
+    "message": "Physical Growth Parameter 2",
     "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam2"
   },
   "B00209": {
-    "message": "Martial Growth Parameter 3",
+    "message": "Physical Growth Parameter 3",
     "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam3"
   },
   "B00210": {
@@ -152,15 +152,15 @@
     "description": "Table: UpgradeParam | Field: [列名]LuckyUpgradeParam3"
   },
   "B00219": {
-    "message": "Spirit Growth Parameter 1",
+    "message": "Will Growth Parameter 1",
     "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam1"
   },
   "B00220": {
-    "message": "Spirit Growth Parameter 2",
+    "message": "Will Growth Parameter 2",
     "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam2"
   },
   "B00221": {
-    "message": "Spirit Growth Parameter 3",
+    "message": "Will Growth Parameter 3",
     "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam3"
   },
   "B00291": {
@@ -200,7 +200,7 @@
     "description": "Table: UpgradeData | Field: [列名]CA_SPEED"
   },
   "B00300": {
-    "message": "Lucky",
+    "message": "Luck",
     "description": "Table: UpgradeData | Field: [列名]CA_LUCKY"
   },
   "B00301": {
@@ -376,7 +376,7 @@
     "description": "Table: Equip | Field: [列名]ePT_ZIYING_LV_LMT"
   },
   "B02269": {
-    "message": "Mount Special Effect",
+    "message": "Attached Special Effect",
     "description": "Table: Equip | Field: [列名]EA_ATTACHED_EFFECT"
   },
   "B02270": {
@@ -552,7 +552,7 @@
     "description": "Table: Equip | Field: EA_NAME@3501"
   },
   "B02313": {
-    "message": "A longsword made of wood, often used by Taoists to exorcise ghosts. (Male use)",
+    "message": "A longsword made of wood, often used by Taoists to exorcise ghosts. (Male)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3501"
   },
   "B02314": {
@@ -612,7 +612,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3508"
   },
   "B02328": {
-    "message": "Jade-Hilt DragonSword",
+    "message": "Jade-Hilt Dragon Sword",
     "description": "Table: Equip | Field: EA_NAME@3509"
   },
   "B02329": {
@@ -640,7 +640,7 @@
     "description": "Table: Equip | Field: EA_NAME@3512"
   },
   "B02335": {
-    "message": "The sword edge is sharp; when Use, true qi condenses into frost at the tip, hence its name. (For men)",
+    "message": "The sword edge is sharp; when used, true qi condenses into frost at the tip, hence its name. (For men)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3512"
   },
   "B02336": {
@@ -648,7 +648,7 @@
     "description": "Table: Equip | Field: EA_NAME@3513"
   },
   "B02337": {
-    "message": "A sword forged from cold iron, exceptionally flexible, can wrap around a finger. When Use, applying force unleashes immense power, truly soft overcoming hard. (Male use)",
+    "message": "A sword forged from cold iron, exceptionally flexible, can wrap around a finger. When used, applying force unleashes immense power, truly soft overcoming hard. (Male use)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3513"
   },
   "B02338": {
@@ -688,7 +688,7 @@
     "description": "Table: Equip | Field: EA_NAME@3518"
   },
   "B02347": {
-    "message": "When drawn, this sword radiates awe-inspiring power across the land. Legend says enshrining it in Ancestral Hall ensures peace for the region. (Male use)",
+    "message": "When drawn, this sword radiates awe-inspiring power across the land. Legend says enshrining it in an ancestral hall ensures peace for the region. (Male use)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3518"
   },
   "B02348": {
@@ -712,7 +712,7 @@
     "description": "Table: Equip | Field: EA_NAME@3521"
   },
   "B02353": {
-    "message": "This sword Channeling, but requires a master of profound inner strength to tame it, ultimately achieving unity of man and blade. (Male)",
+    "message": "This sword is sentient, but requires a master of profound inner strength to tame it, ultimately achieving unity of man and blade. (Male)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3521"
   },
   "B02354": {
@@ -752,7 +752,7 @@
     "description": "Table: Equip | Field: EA_NAME@3526"
   },
   "B02363": {
-    "message": "An exotic weapon, originally specialized for naval combat, also called water-splitting Emei Daggers. (Lingsha)",
+    "message": "An exotic weapon, originally specialized for naval combat, also called Water-Splitting Emei Piercers. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3526"
   },
   "B02364": {
@@ -808,7 +808,7 @@
     "description": "Table: Equip | Field: EA_NAME@3533"
   },
   "B02377": {
-    "message": "Infused with Taiji energy, it harmonizes the five elements. When channeled with inner force, its destructive power increases. (Ling Sha)",
+    "message": "Infused with Taiji energy, it harmonizes the five elements. When channeled with inner force, its destructive power increases. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3533"
   },
   "B02378": {
@@ -816,7 +816,7 @@
     "description": "Table: Equip | Field: EA_NAME@3534"
   },
   "B02379": {
-    "message": "Channeling object, , can sense killing spirit from a thousand miles away. (Lingsha)",
+    "message": "A sentient object with a baleful aura of its own, it can sense killing intent from a thousand miles away. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3534"
   },
   "B02380": {
@@ -832,7 +832,7 @@
     "description": "Table: Equip | Field: EA_NAME@3536"
   },
   "B02383": {
-    "message": "Sharp and lightweight, holding it feels a slight chill emanating, definitely extraordinary. (For Lingsha)",
+    "message": "Sharp and lightweight, holding it, one feels a faint chill emanating, definitely extraordinary. (For Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3536"
   },
   "B02384": {
@@ -840,7 +840,7 @@
     "description": "Table: Equip | Field: EA_NAME@3537"
   },
   "B02385": {
-    "message": "The blade flows like a green serpent, but as this Weapon is extremely small, when wielded, only its shadow is seen, not its form. (For Lingxia)",
+    "message": "The blade flows like a green serpent, but as this weapon is extremely small, when wielded, only its shadow is seen, not its form. (For Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3537"
   },
   "B02386": {
@@ -856,7 +856,7 @@
     "description": "Table: Equip | Field: EA_NAME@3539"
   },
   "B02389": {
-    "message": "When the sword is swung, it makes the sound of flowing water and waterfalls. Small yet majestic, very mystical, hence its name. (Ling Sha)",
+    "message": "When the sword is swung, it makes the sound of flowing water and waterfalls. Small yet majestic, very mystical, hence its name. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3539"
   },
   "B02390": {
@@ -864,7 +864,7 @@
     "description": "Table: Equip | Field: EA_NAME@3540"
   },
   "B02391": {
-    "message": "This sword widely absorbs the spiritual essence of mountains and rivers, concentrating it on its blade, thus able to wound with sword qi intangibly. (Ling Sha)",
+    "message": "This sword widely absorbs the spiritual essence of mountains and rivers, concentrating it on its blade, thus able to wound with sword qi intangibly. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3540"
   },
   "B02392": {
@@ -880,7 +880,7 @@
     "description": "Table: Equip | Field: EA_NAME@3542"
   },
   "B02395": {
-    "message": "Forged from a mythical beast's horn fused with rare gems, this sword absorbs the beast's spiritual energy upon completion, transforming into a gentle green glow. (For Lingxia)",
+    "message": "Forged from a mythical beast's horn fused with rare gems, this sword absorbs the beast's spiritual energy upon completion, transforming into a gentle green glow. (For Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3542"
   },
   "B02396": {
@@ -888,7 +888,7 @@
     "description": "Table: Equip | Field: EA_NAME@3543"
   },
   "B02397": {
-    "message": "The entire body overflows with rainbow light, its sharp edge condensed from the qi of heaven and earth. When swung, heaven and earth change color, dazzling Soul Snatch. (Lingsha)",
+    "message": "The entire body overflows with rainbow light, its sharp edge condensed from the qi of heaven and earth. When swung, heaven and earth change color, dazzling the eye and snatching the soul. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3543"
   },
   "B02398": {
@@ -904,7 +904,7 @@
     "description": "Table: Equip | Field: EA_NAME@3545"
   },
   "B02401": {
-    "message": "Playing this Qin produces great aroma, refreshing the spirit. (Mengli)",
+    "message": "Playing this Qin releases a delicate fragrance, refreshing the spirit. (Mengli)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3545"
   },
   "B02402": {
@@ -928,7 +928,7 @@
     "description": "Table: Equip | Field: EA_NAME@3548"
   },
   "B02407": {
-    "message": "True to its name, the music flowing from its strings resembles deep mountain Youquan, but only those who understand the qin can Use. (Meng Li)",
+    "message": "True to its name, the music flowing from its strings resembles a hidden spring deep in the mountains, but only those who understand the qin can use it. (Mengli)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3548"
   },
   "B02408": {
@@ -936,7 +936,7 @@
     "description": "Table: Equip | Field: EA_NAME@3549"
   },
   "B02409": {
-    "message": "This Qin uses Celestial Silkworm for strings; internal force music, sharp enough to shatter jade. (Mengli)",
+    "message": "This qin is strung with celestial silkworm silk; when its music is driven by inner force, it becomes sharp enough to shatter jade. (Mengli)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3549"
   },
   "B02410": {
@@ -976,7 +976,7 @@
     "description": "Table: Equip | Field: EA_NAME@3554"
   },
   "B02419": {
-    "message": "With sharp strings and a rugged, gnarled body, this qin is actually polished from diamond stone. Playing it sounds like ghostly weeping. (Meng Li)",
+    "message": "With sharp strings and a rugged, gnarled body, this qin is actually polished from diamond stone. Playing it sounds like ghostly weeping. (Mengli)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3554"
   },
   "B02420": {
@@ -984,7 +984,7 @@
     "description": "Table: Equip | Field: EA_NAME@3555"
   },
   "B02421": {
-    "message": "This zither is also called the 'Demonic Zither.' When its strings move, blood must be seen. The more blood it drinks, the greener the zither body becomes, hence the name 'Jade Blood.' (Mengli)",
+    "message": "This zither is also called the 'Demonic Zither.' When its strings move, blood must be seen. The more blood it drinks, the greener the zither body becomes, hence the name 'Blood Jade.' (Mengli)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3555"
   },
   "B02422": {
@@ -1004,7 +1004,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3557"
   },
   "B02426": {
-    "message": "ClothBand",
+    "message": "Cloth Band",
     "description": "Table: Equip | Field: EA_NAME@3558"
   },
   "B02427": {
@@ -1012,7 +1012,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3558"
   },
   "B02428": {
-    "message": "SilkBand",
+    "message": "Silk Band",
     "description": "Table: Equip | Field: EA_NAME@3559"
   },
   "B02429": {
@@ -1020,7 +1020,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3559"
   },
   "B02430": {
-    "message": "WindBand",
+    "message": "Wind Band",
     "description": "Table: Equip | Field: EA_NAME@3560"
   },
   "B02431": {
@@ -1036,11 +1036,11 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3561"
   },
   "B02434": {
-    "message": "DragonPatternHeadband",
+    "message": "Dragon Pattern Headband",
     "description": "Table: Equip | Field: EA_NAME@3562"
   },
   "B02435": {
-    "message": "Woven from golden Silk Thread, with dragon patterns and spells, can bring good fortune to Equip individuals in danger. (For males)",
+    "message": "Woven from golden silk thread, with dragon patterns and spells, can turn misfortune into fortune for the wearer. (For males)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3562"
   },
   "B02436": {
@@ -1060,7 +1060,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3564"
   },
   "B02440": {
-    "message": "PrismBand",
+    "message": "Prism Band",
     "description": "Table: Equip | Field: EA_NAME@3565"
   },
   "B02441": {
@@ -1068,7 +1068,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3565"
   },
   "B02442": {
-    "message": "VermilionPearlCrown",
+    "message": "Vermilion Pearl Crown",
     "description": "Table: Equip | Field: EA_NAME@3566"
   },
   "B02443": {
@@ -1088,7 +1088,7 @@
     "description": "Table: Equip | Field: EA_NAME@3568"
   },
   "B02447": {
-    "message": "Forged from Kunlun Purple Crow Black, exceptionally sturdy yet light as a feather. (Ziying)",
+    "message": "Forged from Kunlun Crow Ore, exceptionally sturdy yet light as a feather. (Ziying)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3568"
   },
   "B02448": {
@@ -1100,7 +1100,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3569"
   },
   "B02450": {
-    "message": "SunlordCrown",
+    "message": "Sunlord Crown",
     "description": "Table: Equip | Field: EA_NAME@3570"
   },
   "B02451": {
@@ -1108,7 +1108,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3570"
   },
   "B02452": {
-    "message": "ImperialCrown",
+    "message": "Imperial Crown",
     "description": "Table: Equip | Field: EA_NAME@3571"
   },
   "B02453": {
@@ -1116,7 +1116,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3571"
   },
   "B02454": {
-    "message": "GreenBand",
+    "message": "Green Band",
     "description": "Table: Equip | Field: EA_NAME@3572"
   },
   "B02455": {
@@ -1124,7 +1124,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3572"
   },
   "B02456": {
-    "message": "FloralCirclet",
+    "message": "Floral Circlet",
     "description": "Table: Equip | Field: EA_NAME@3573"
   },
   "B02457": {
@@ -1132,7 +1132,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3573"
   },
   "B02458": {
-    "message": "GildedScarf",
+    "message": "Gilded Scarf",
     "description": "Table: Equip | Field: EA_NAME@3574"
   },
   "B02459": {
@@ -1140,7 +1140,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3574"
   },
   "B02460": {
-    "message": "BraidBand",
+    "message": "Braid Band",
     "description": "Table: Equip | Field: EA_NAME@3575"
   },
   "B02461": {
@@ -1152,7 +1152,7 @@
     "description": "Table: Equip | Field: EA_NAME@3576"
   },
   "B02463": {
-    "message": "A brocade kerchief woven from ice Silk, dyed crimson. When tying hair, it resembles lotus petals. (Female use)",
+    "message": "A brocade kerchief woven from ice silk, dyed crimson. When tying hair, it resembles lotus petals. (Female use)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3576"
   },
   "B02464": {
@@ -1168,7 +1168,7 @@
     "description": "Table: Equip | Field: EA_NAME@3578"
   },
   "B02467": {
-    "message": "A spiritual object polished from Langhuan Jade, seven gems arranged like the Big Dipper; Equip aids in drawing toxins from the body. (For females)",
+    "message": "A spiritual object polished from Langhuan Jade, seven gems arranged like the Big Dipper; wearing it aids in drawing toxins from the body. (For females)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3578"
   },
   "B02468": {
@@ -1176,11 +1176,11 @@
     "description": "Table: Equip | Field: EA_NAME@3579"
   },
   "B02469": {
-    "message": "A bell tied with a two-colored sky Silk ribbon, one gold, one silver. When meeting a kindred spirit, the bell emits multicolored light. (Female use)",
+    "message": "A pair of bells tied with two-colored celestial silkworm thread, one gold and one silver. When meeting a kindred spirit, the bells emit multicolored light. (Female use)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3579"
   },
   "B02470": {
-    "message": "WhirlingHairband",
+    "message": "Whirling Hairband",
     "description": "Table: Equip | Field: EA_NAME@3580"
   },
   "B02471": {
@@ -1188,15 +1188,15 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3580"
   },
   "B02472": {
-    "message": "WillowJadeHairpin",
+    "message": "Willow Jade Hairpin",
     "description": "Table: Equip | Field: EA_NAME@3581"
   },
   "B02473": {
-    "message": "Named after the divine wood 'Jiao Liu,' simple and fragrant. The Use jade itself is extremely rare, with Channeling connecting to the divine. (Lingsha)",
+    "message": "Named after the divine wood 'Jiao Liu,' it has an antique charm and a faint fragrance. The jade it is made from is extremely rare, sentient and attuned to the divine. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3581"
   },
   "B02474": {
-    "message": "PhoenixHairpin",
+    "message": "Phoenix Hairpin",
     "description": "Table: Equip | Field: EA_NAME@3582"
   },
   "B02475": {
@@ -1216,7 +1216,7 @@
     "description": "Table: Equip | Field: EA_NAME@3584"
   },
   "B02479": {
-    "message": "When worn by a person with spiritual energy, it emits a green-blue glow, like a heavenly maiden descending, majestic and awe-inspiring. (Ling Sha)",
+    "message": "When worn by a person with spiritual energy, it emits a green-blue glow, like a heavenly maiden descending, majestic and awe-inspiring. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3584"
   },
   "B02480": {
@@ -1236,7 +1236,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3586"
   },
   "B02484": {
-    "message": "BraveRobe",
+    "message": "Brave Robe",
     "description": "Table: Equip | Field: EA_NAME@3587"
   },
   "B02485": {
@@ -1244,7 +1244,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3587"
   },
   "B02486": {
-    "message": "CloudCloak",
+    "message": "Cloud Cloak",
     "description": "Table: Equip | Field: EA_NAME@3588"
   },
   "B02487": {
@@ -1260,7 +1260,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3589"
   },
   "B02490": {
-    "message": "ElegantRobe",
+    "message": "Elegant Robe",
     "description": "Table: Equip | Field: EA_NAME@3590"
   },
   "B02491": {
@@ -1292,7 +1292,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3593"
   },
   "B02498": {
-    "message": "TaoistRobe",
+    "message": "Taoist Robe",
     "description": "Table: Equip | Field: EA_NAME@3594"
   },
   "B02499": {
@@ -1308,7 +1308,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3595"
   },
   "B02502": {
-    "message": "Diamond Silk Armor",
+    "message": "Steel Silk Armor",
     "description": "Table: Equip | Field: EA_NAME@3596"
   },
   "B02503": {
@@ -1332,7 +1332,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3598"
   },
   "B02508": {
-    "message": "YinYangRobe",
+    "message": "Yin-Yang Robe",
     "description": "Table: Equip | Field: EA_NAME@3599"
   },
   "B02509": {
@@ -1340,7 +1340,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3599"
   },
   "B02510": {
-    "message": "BarbedArmor",
+    "message": "Barbed Armor",
     "description": "Table: Equip | Field: EA_NAME@3600"
   },
   "B02511": {
@@ -1348,7 +1348,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3600"
   },
   "B02512": {
-    "message": "XuanwuArmor",
+    "message": "Xuanwu Armor",
     "description": "Table: Equip | Field: EA_NAME@3601"
   },
   "B02513": {
@@ -1368,11 +1368,11 @@
     "description": "Table: Equip | Field: EA_NAME@3603"
   },
   "B02517": {
-    "message": "Legendary armor worn by divine weapons, gathering the essence of heaven and earth, containing supreme divine power. (Tianhe)",
+    "message": "Legendary armor worn by divine soldiers, gathering the essence of heaven and earth, containing supreme divine power. (Tianhe)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3603"
   },
   "B02518": {
-    "message": "SilkCloak",
+    "message": "Silk Cloak",
     "description": "Table: Equip | Field: EA_NAME@3604"
   },
   "B02519": {
@@ -1388,11 +1388,11 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3605"
   },
   "B02522": {
-    "message": "SheerRobe",
+    "message": "Sheer Robe",
     "description": "Table: Equip | Field: EA_NAME@3606"
   },
   "B02523": {
-    "message": "Made of light, thin gauze, Texture mottled, elegant and beautiful. (For women)",
+    "message": "Made of light, thin gauze, with a mottled texture, elegant and beautiful. (For women)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3606"
   },
   "B02524": {
@@ -1400,7 +1400,7 @@
     "description": "Table: Equip | Field: EA_NAME@3607"
   },
   "B02525": {
-    "message": "A cloak inlaid with Ancient Jade, sewn from premium brocade. Ancient Jade is smooth and mellow, said to Channeling. (Female)",
+    "message": "A cloak inlaid with Ancient Jade, sewn from premium brocade. The ancient jade is smooth and mellow, said to be sentient. (Female)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3607"
   },
   "B02526": {
@@ -1420,7 +1420,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3609"
   },
   "B02530": {
-    "message": "PhoenixCloak",
+    "message": "Phoenix Cloak",
     "description": "Table: Equip | Field: EA_NAME@3610"
   },
   "B02531": {
@@ -1428,7 +1428,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3610"
   },
   "B02532": {
-    "message": "BlossomDress",
+    "message": "Blossom Dress",
     "description": "Table: Equip | Field: EA_NAME@3611"
   },
   "B02533": {
@@ -1452,7 +1452,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3613"
   },
   "B02538": {
-    "message": "MixedTunic",
+    "message": "Mixed Tunic",
     "description": "Table: Equip | Field: EA_NAME@3614"
   },
   "B02539": {
@@ -1460,7 +1460,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3614"
   },
   "B02540": {
-    "message": "RainbowFeatherDress",
+    "message": "Rainbow Feather Dress",
     "description": "Table: Equip | Field: EA_NAME@3615"
   },
   "B02541": {
@@ -1468,11 +1468,11 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3615"
   },
   "B02542": {
-    "message": "SeaSilkTunic",
+    "message": "Sea Silk Tunic",
     "description": "Table: Equip | Field: EA_NAME@3616"
   },
   "B02543": {
-    "message": "Once woven by merfolk of the sea as tribute to the Dragon King; somehow its crafting method was lost to the mortal realm. (Female)",
+    "message": "Once woven by merfolk of the sea as tribute to the Dragon King; somehow its crafting method found its way into the mortal realm. (Female)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3616"
   },
   "B02544": {
@@ -1492,7 +1492,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3618"
   },
   "B02548": {
-    "message": "EtherealDress",
+    "message": "Ethereal Dress",
     "description": "Table: Equip | Field: EA_NAME@3619"
   },
   "B02549": {
@@ -1500,11 +1500,11 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3619"
   },
   "B02550": {
-    "message": "BlossomRobe",
+    "message": "Blossom Robe",
     "description": "Table: Equip | Field: EA_NAME@3620"
   },
   "B02551": {
-    "message": "The fabric underwent a 49-day incense fumigation process, thus rich in exotic fragrance, long-lasting and pervasive. (Ling Sha)",
+    "message": "The fabric underwent a 49-day incense fumigation process, thus rich in exotic fragrance, long-lasting and pervasive. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3620"
   },
   "B02552": {
@@ -1556,7 +1556,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3626"
   },
   "B02564": {
-    "message": "WarBoots",
+    "message": "War Boots",
     "description": "Table: Equip | Field: EA_NAME@3627"
   },
   "B02565": {
@@ -1576,7 +1576,7 @@
     "description": "Table: Equip | Field: EA_NAME@3629"
   },
   "B02569": {
-    "message": "Mortals need these shoes to Sword Flight. (For men)",
+    "message": "Mortals need these shoes to achieve Sword Flight. (For men)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3629"
   },
   "B02570": {
@@ -1596,7 +1596,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3631"
   },
   "B02574": {
-    "message": "VitalShoes",
+    "message": "Vital Shoes",
     "description": "Table: Equip | Field: EA_NAME@3632"
   },
   "B02575": {
@@ -1612,7 +1612,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3633"
   },
   "B02578": {
-    "message": "ShiftBoots",
+    "message": "Shift Boots",
     "description": "Table: Equip | Field: EA_NAME@3634"
   },
   "B02579": {
@@ -1624,7 +1624,7 @@
     "description": "Table: Equip | Field: EA_NAME@3635"
   },
   "B02581": {
-    "message": "Lightweight short boots popular among martial arts women, made from Beast Hide. (For women)",
+    "message": "Lightweight short boots popular among martial arts women, made from beast hide. (For women)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3635"
   },
   "B02582": {
@@ -1644,7 +1644,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3637"
   },
   "B02586": {
-    "message": "GoldShoes",
+    "message": "Gold Shoes",
     "description": "Table: Equip | Field: EA_NAME@3638"
   },
   "B02587": {
@@ -1660,7 +1660,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3639"
   },
   "B02590": {
-    "message": "GildedBoots",
+    "message": "Gilded Boots",
     "description": "Table: Equip | Field: EA_NAME@3640"
   },
   "B02591": {
@@ -1672,7 +1672,7 @@
     "description": "Table: Equip | Field: EA_NAME@3641"
   },
   "B02593": {
-    "message": "Shoe surface embroidered with golden auspicious clouds, phoenixes flying and dancing, vivid and lively, implying Auspicious. (For females)",
+    "message": "Shoe surface embroidered with golden auspicious clouds, phoenixes flying and dancing, vivid and lively, symbolizing good fortune. (For females)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3641"
   },
   "B02594": {
@@ -1688,7 +1688,7 @@
     "description": "Table: Equip | Field: EA_NAME@3643"
   },
   "B02597": {
-    "message": "The golden phoenix embroidered on the shoes appears lifelike, as if ready to take flight. Wearing them brings fortune in adversity, warding off all evil. (Ling Sha)",
+    "message": "The golden phoenix embroidered on the shoes appears lifelike, as if ready to take flight. Wearing them brings fortune in adversity, warding off all evil. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3643"
   },
   "B02598": {
@@ -1708,15 +1708,15 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3645"
   },
   "B02602": {
-    "message": "AuroraBoots",
+    "message": "Aurora Boots",
     "description": "Table: Equip | Field: EA_NAME@3646"
   },
   "B02603": {
-    "message": "Even in the bitter cold of the far north, these shoes provide warmth, with faint five-colored divine light shimmering like a rainbow in the snow. (Ling Sha)",
+    "message": "Even in the bitter cold of the far north, these shoes provide warmth, with faint five-colored divine light shimmering like a rainbow in the snow. (Lingsha)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3646"
   },
   "B02604": {
-    "message": "RubyBoots",
+    "message": "Ruby Boots",
     "description": "Table: Equip | Field: EA_NAME@3647"
   },
   "B02605": {
@@ -1732,7 +1732,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3648"
   },
   "B02608": {
-    "message": "DragonArmRing",
+    "message": "Dragon Arm Ring",
     "description": "Table: Equip | Field: EA_NAME@3649"
   },
   "B02609": {
@@ -1740,11 +1740,11 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3649"
   },
   "B02610": {
-    "message": "AfterimageWaistGuard",
+    "message": "Afterimage Waist Guard",
     "description": "Table: Equip | Field: EA_NAME@3650"
   },
   "B02611": {
-    "message": "A belt woven from golden Silk, lightweight yet protective, enabling one to move with such speed that only a shadow is seen, not the body. (For males)",
+    "message": "A belt woven from golden silkworm silk, lightweight yet protective, enabling one to move with such speed that only a shadow is seen, not the body. (For males)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3650"
   },
   "B02612": {
@@ -1780,7 +1780,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3654"
   },
   "B02620": {
-    "message": "CloudPatternWaistband",
+    "message": "Cloud Pattern Waistband",
     "description": "Table: Equip | Field: EA_NAME@3655"
   },
   "B02621": {
@@ -1788,7 +1788,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3655"
   },
   "B02622": {
-    "message": "SubdueDragonBracers",
+    "message": "Subdue Dragon Bracers",
     "description": "Table: Equip | Field: EA_NAME@3656"
   },
   "B02623": {
@@ -1796,7 +1796,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3656"
   },
   "B02624": {
-    "message": "SilverRing",
+    "message": "Silver Ring",
     "description": "Table: Equip | Field: EA_NAME@3657"
   },
   "B02625": {
@@ -1816,7 +1816,7 @@
     "description": "Table: Equip | Field: EA_NAME@3659"
   },
   "B02629": {
-    "message": "A lustrous round stone painted with a celestial maiden soaring. Equip can tread clouds and mist, moving swift as the wind. (Female)",
+    "message": "A lustrous round stone painted with a celestial maiden soaring. The wearer can tread clouds and mist, moving swift as the wind. (Female)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3659"
   },
   "B02630": {
@@ -1824,7 +1824,7 @@
     "description": "Table: Equip | Field: EA_NAME@3660"
   },
   "B02631": {
-    "message": "An ornament made by wrapping Silk Thread around a copper coin, often used as a token of love. (For women)",
+    "message": "An ornament made by wrapping silk thread around a copper coin, often used as a token of love. (For women)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3660"
   },
   "B02632": {
@@ -1832,7 +1832,7 @@
     "description": "Table: Equip | Field: EA_NAME@3661"
   },
   "B02633": {
-    "message": "A Sachet with tassels, strung with colorful beads, very beautiful. (Female)",
+    "message": "A sachet with tassels, strung with colorful beads, very beautiful. (Female)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3661"
   },
   "B02634": {
@@ -1840,7 +1840,7 @@
     "description": "Table: Equip | Field: EA_NAME@3662"
   },
   "B02635": {
-    "message": "A handkerchief woven from ice Silk, with a jade pendant; brings comfort and refreshing vigor. (Female)",
+    "message": "A handkerchief woven from ice silk, with a jade pendant; brings comfort and refreshing vigor. (Female)",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3662"
   },
   "B02636": {
@@ -1860,7 +1860,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3664"
   },
   "B02640": {
-    "message": "LotusJadeBracelet",
+    "message": "Lotus Jade Bracelet",
     "description": "Table: Equip | Field: EA_NAME@3665"
   },
   "B02641": {
@@ -1872,7 +1872,7 @@
     "description": "Table: Equip | Field: EA_NAME@3666"
   },
   "B02643": {
-    "message": "A green ring carved with swastika patterns, containing glowing golden sand grains.",
+    "message": "A blue ring carved with swastika patterns, containing glowing golden sand grains.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3666"
   },
   "B02644": {
@@ -1900,7 +1900,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3669"
   },
   "B02650": {
-    "message": "SpiritGourd",
+    "message": "Spirit Gourd",
     "description": "Table: Equip | Field: EA_NAME@3670"
   },
   "B02651": {
@@ -1912,7 +1912,7 @@
     "description": "Table: Equip | Field: EA_NAME@3671"
   },
   "B02653": {
-    "message": "A pair of bracelets engraved with the characters for 'Heaven' and 'Earth,' imbued with magical power. It is said that wearing them on Equip can make rivers flow backward and mountains turn upside down.",
+    "message": "A pair of bracelets engraved with the characters for 'Heaven' and 'Earth,' imbued with magical power. It is said that wearing them can make rivers flow backward and mountains turn upside down.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3671"
   },
   "B02654": {
@@ -1928,7 +1928,7 @@
     "description": "Table: Equip | Field: EA_NAME@3673"
   },
   "B02657": {
-    "message": "Colorful and bright glass button, dazzling and brilliant, making one feel like falling into a kaleidoscopic world.",
+    "message": "Colorful and bright color-glazed buckle, dazzling and brilliant, making one feel like falling into a kaleidoscopic world.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3673"
   },
   "B02658": {
@@ -1936,7 +1936,7 @@
     "description": "Table: Equip | Field: EA_NAME@3674"
   },
   "B02659": {
-    "message": "Resembling a crystal-clear ice lingzhi mushroom, a royal treasure; Equip grants divine protection.",
+    "message": "Resembling a crystal-clear ice lingzhi mushroom, a royal treasure; the wearer receives divine protection.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3674"
   },
   "B02660": {
@@ -1972,7 +1972,7 @@
     "description": "Table: Equip | Field: EA_DESCRIPTION@3678"
   },
   "B02668": {
-    "message": "GoldenLockPendant",
+    "message": "Golden Lock Pendant",
     "description": "Table: Equip | Field: EA_NAME@3679"
   },
   "B02669": {
@@ -1984,7 +1984,7 @@
     "description": "Table: Equip | Field: EA_NAME@3680"
   },
   "B02671": {
-    "message": "A string of Buddha beads threaded with gold wire, carved with Buddha images; Equip grants powerful magic.",
+    "message": "A string of Buddha beads threaded with gold wire, carved with Buddha images; wearing it grants powerful magic.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3680"
   },
   "B02672": {
@@ -2016,7 +2016,7 @@
     "description": "Table: Equip | Field: EA_NAME@3684"
   },
   "B02679": {
-    "message": "Equip worn on body, a talisman that uses spiritual energy for protection.",
+    "message": "A talisman worn on the body that protects with spiritual energy.",
     "description": "Table: Equip | Field: EA_DESCRIPTION@3684"
   },
   "B02680": {
