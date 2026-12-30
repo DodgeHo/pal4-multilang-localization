@@ -80,7 +80,7 @@
     "description": "Script: M07.csb (#20/280) | Prev: 韩菱纱：至于这一对，除了镇邪，还在肚子里灌满了油，被当作“长明灯”来用。 | Next: 韩菱纱：嘻嘻～何止百年，传说长明灯的灯油是秘法制成，点亮以后能千万年不灭。"
   },
   "D01136": {
-    "message": "Han Lingsha: Hehe~ Not just a hundred years. Legend says the oil in the eternal lamp is made by a secret method, burning for millennia without going out.",
+    "message": "Han Lingsha: Hehe~ Not just a hundred years. Legend says the oil in the eternal lamp is made by a secret method, burning for millions of years without going out.",
     "description": "Script: M07.csb (#21/280) | Prev: 柳梦璃：这灯火……竟能百年不熄？ | Next: 韩菱纱：淮南王老头怎么说也是一方镇侯，用得起这种宝贝，倒也不稀奇呢！"
   },
   "D01137": {
@@ -132,7 +132,7 @@
     "description": "Script: M07.csb (#33/280) | Prev: 云天河：前面是北，后面是南，左面是西，右面是东，所以<colour red=255 green=187 blu | Next: 韩菱纱：你不要给我得理不饶人！就算姑娘我有那么一～点～点认不清方向，一～点～点路痴，用鼻子闻的我都知道出口在哪"
   },
   "D01149": {
-    "message": "Han Lingsha: Don't you push your luck with me! Even if this girl is just a *little* bit directionally challenged, a *tiny* bit of a path-forgetter, I could sniff my way to the exit! Anyway, we're going that way!!",
+    "message": "Han Lingsha: Don't you push your luck with me! Even if this girl is just a little bit directionally challenged, a tiny bit of a path-forgetter, I could sniff my way to the exit! Anyway, we're going that way!!",
     "description": "Script: M07.csb (#34/280) | Prev: 韩菱纱：云～天～河！！ | Next: 云天河：没、没有啦，我就是想问问清楚……"
   },
   "D01150": {
@@ -292,7 +292,7 @@
     "description": "Script: M07.csb (#73/280) | Prev: 云天河：是蛤蟆，还有两只～ | Next: 柳梦璃：我记得书中好像把蛤蟆叫作“蟾蜍”，却还是个吉物呢。"
   },
   "D01189": {
-    "message": "Liu Mengli: I remember the book called a toad a 'Bufo', and it's actually considered an auspicious creature.",
+    "message": "Liu Mengli: I remember the book called a toad a 'chanchu', and it's actually considered an auspicious creature.",
     "description": "Script: M07.csb (#74/280) | Prev: 韩菱纱：……蛤蟆就蛤蟆，恶心死了，还嚷嚷什么…… | Next: 韩菱纱：那倒是！传说嫦娥奔月，飞升成仙，月亮里就有只很大很大的蛤蟆，所以这丑东西也变得讨人喜欢起来。"
   },
   "D01190": {
@@ -300,7 +300,7 @@
     "description": "Script: M07.csb (#75/280) | Prev: 柳梦璃：我记得书中好像把蛤蟆叫作“蟾蜍”，却还是个吉物呢。 | Next: 柳梦璃：据说淮南王生前笃好寻仙修炼之术，最后同八位老者服食仙丹而飞升，“八公山”也因此得名，不知是真是假……"
   },
   "D01191": {
-    "message": "Liu Mengli: They say Huainan King was devoted to seeking immortality and cultivation, finally ascending with eight elders after taking an elixir, 'ba gong' means eight lords, hence we call here 'Mount Bagong'. Not sure if it's true...",
+    "message": "Liu Mengli: They say Huainan King was devoted to seeking immortality and cultivation, finally ascending with eight elders after taking an elixir, 'ba gong' means eight lords, hence this place is called 'Bagong Mountain'. Not sure if it's true...",
     "description": "Script: M07.csb (#76/280) | Prev: 韩菱纱：那倒是！传说嫦娥奔月，飞升成仙，月亮里就有只很大很大的蛤蟆，所以这丑东西也变得讨人喜欢起来。 | Next: 韩菱纱：天知道呐～反正我进他的冥宫看过，那老头的棺椁里没有尸骨，说不定真的变神仙去了……"
   },
   "D01192": {
@@ -356,7 +356,7 @@
     "description": "Script: M07.csb (#89/280) | Prev: 云天河：真的！是爹告诉我的，他说有种叫“阴阳紫阕”的好东西，人吃了以后身体就会变很壮～ | Next: 韩菱纱：听名字就知道，阴阳紫阕分为阴、阳两部分，长是长在一块儿，在地下一千年才能成玉石之形，这个时候把它挖出来"
   },
   "D01205": {
-    "message": "Han Lingsha: Just from the name, you can tell the Yin-Yang Celestial Jades is divided into yin and yang parts. They grow together, and it takes a thousand years underground to form a jade-like shape. Digging it up at this stage and crafting it into jade ware makes it a priceless treasure!",
+    "message": "Han Lingsha: Just from the name, you can tell the Yin-Yang Celestial Jades are divided into yin and yang parts. They grow together, and it takes a thousand years underground to form a jade-like shape. Digging them up at this stage and crafting them into jade ware makes them a priceless treasure!",
     "description": "Script: M07.csb (#90/280) | Prev: 韩菱纱：……哼，算你说对一半。 | Next: 柳梦璃：既然是“玉”……又怎能服食？"
   },
   "D01206": {
@@ -368,7 +368,7 @@
     "description": "Script: M07.csb (#92/280) | Prev: 柳梦璃：既然是“玉”……又怎能服食？ | Next: 韩菱纱：要是阴阳紫阕成为玉石后，没有被人挖出来，再过上一千年，玉髓成精，就能用来填肚子了，至于功效怎样，我可不"
   },
   "D01208": {
-    "message": "Han Lingsha: If the Yin-Yang Celestial Jades becomes jade and isn't dug up, after another thousand years, the jade essence could become sentient and be used to fill one's stomach. As for its effects, I'm not sure.",
+    "message": "Han Lingsha: If the Yin-Yang Celestial Jades become jade and aren't dug up, after another thousand years, the jade essence could become sentient and be used to fill one's stomach. As for their effects, I'm not sure.",
     "description": "Script: M07.csb (#93/280) | Prev: 韩菱纱：这个嘛，就是它最最神奇的地方啰～ | Next: 韩菱纱：只是听说它有了灵性便要乱跑，阳实和阴实会分开，凡人如果只得其中一个吃下去，反而不好！"
   },
   "D01209": {
@@ -384,11 +384,11 @@
     "description": "Script: M07.csb (#96/280) | Prev: 柳梦璃：那不是和成了精的人参差不多？真是有趣得很～ | Next: 韩菱纱：这阴阳紫阕如果感应到极盛的阳气与阴气，便会激发灵力，只碰触一边，或是阴阳互换，就一点用都没有。"
   },
   "D01212": {
-    "message": "Han Lingsha: This Yin-Yang Celestial Jades, if it senses extremely strong yang energy and yin energy, will activate its spiritual power. If only one side is touched, or if yin and yang are swapped, it's completely useless.",
+    "message": "Han Lingsha: These Yin-Yang Celestial Jades, if they sense extremely strong yang energy and yin energy, will activate their spiritual power. If only one side is touched, or if yin and yang are swapped, they're completely useless.",
     "description": "Script: M07.csb (#97/280) | Prev: 韩菱纱：有趣的还多着呢！ | Next: 韩菱纱：看来淮南王是请了奇人把它们做成机关，恰好男为阳、女为阴，被我和天河碰到，倒把这机关给破了。"
   },
   "D01213": {
-    "message": "Han Lingsha: It seems King Huainan hired a skilled artisan to turn them into mechanisms. Coincidentally, male represents yang while female represents yin; when Tianhe and I encountered them, we just cracked the mechanism.",
+    "message": "Han Lingsha: It seems King Huainan hired a skilled artisan to turn them into mechanisms. Coincidentally, male represents yang while female represents yin; when Tianhe and I touched them, we just cracked the mechanism.",
     "description": "Script: M07.csb (#98/280) | Prev: 韩菱纱：这阴阳紫阕如果感应到极盛的阳气与阴气，便会激发灵力，只碰触一边，或是阴阳互换，就一点用都没有。 | Next: 韩菱纱：走吧，我们赶快进到秘道里，看看淮南王老头用了这么贵重的宝物当开门锁，门里面又有什么呢～"
   },
   "D01214": {
@@ -512,15 +512,15 @@
     "description": "Script: M07.csb (#128/280) | Prev: 韩菱纱：糟糕！不会是碰到厉鬼了吧？ | Next: ？？：哈哈哈！本王重见天日了！！"
   },
   "D01244": {
-    "message": "???: Hahaha! I, thy king, behold the light of day once more!!",
+    "message": "??: Hahaha! This king beholds the light of day once more!!",
     "description": "Script: M07.csb (#129/280) | Prev: 柳梦璃：是那个壶发出的声音！大家小心！ | Next: ？？：唔？！尔等何人？！"
   },
   "D01245": {
-    "message": "???: Hmm?! Who are ye?!",
+    "message": "??: Hmm?! Who are ye?!",
     "description": "Script: M07.csb (#130/280) | Prev: ？？：哈哈哈！本王重见天日了！！ | Next: 韩菱纱：本王？难道是……"
   },
   "D01246": {
-    "message": "Han Lingsha: \"I, thy king\"? Could it be...",
+    "message": "Han Lingsha: \"This king\"? Could it be...",
     "description": "Script: M07.csb (#131/280) | Prev: ？？：唔？！尔等何人？！ | Next: 云天河：笨……王……？"
   },
   "D01247": {
@@ -528,7 +528,7 @@
     "description": "Script: M07.csb (#132/280) | Prev: 韩菱纱：本王？难道是…… | Next: ？？：尔等竟敢如此无礼？！受死！"
   },
   "D01248": {
-    "message": "???: How darest thou show such disrespect?! Perish!",
+    "message": "??: How dare ye show such disrespect?! Perish!",
     "description": "Script: M07.csb (#133/280) | Prev: 云天河：笨……王……？ | Next: 淮南王：……尔等究竟何人？莫非是那妖道的门徒？！"
   },
   "D01249": {
@@ -536,7 +536,7 @@
     "description": "Script: M07.csb (#134/280) | Prev: ？？：尔等竟敢如此无礼？！受死！ | Next: 韩菱纱：你、你自称“本王”，难道是淮南王？！你不是已经成仙了？"
   },
   "D01250": {
-    "message": "Han Lingsha: You... you call yourself \"I, thy king\". Are you really the Huainan King?! Didn't you attain immortality?",
+    "message": "Han Lingsha: You... you call yourself \"this king\". Are you really the Huainan King?! Didn't you attain immortality?",
     "description": "Script: M07.csb (#135/280) | Prev: 淮南王：……尔等究竟何人？莫非是那妖道的门徒？！ | Next: 淮南王：成仙？"
   },
   "D01251": {
@@ -544,7 +544,7 @@
     "description": "Script: M07.csb (#136/280) | Prev: 韩菱纱：你、你自称“本王”，难道是淮南王？！你不是已经成仙了？ | Next: 淮南王：当初本王自是积功德、求仙道，却不想被一个无耻道士所欺，和八位贤人服下所谓“太仙霞丹”，反而送掉性命！"
   },
   "D01252": {
-    "message": "Huainan King: In those days, I, thy king, indeed accumulated merit and sought the immortal path, yet never thought to be deceived by a shameless Taoist! Eight Lords and I consumed the so-called 'Grand Immortal Aurora Elixir', only to forfeit our lives!",
+    "message": "Huainan King: In those days, this king indeed accumulated merit and sought the immortal path, yet never thought to be deceived by a shameless Taoist! The Eight Lords and I consumed the so-called 'Grand Immortal Aurora Elixir', only to forfeit our lives!",
     "description": "Script: M07.csb (#137/280) | Prev: 淮南王：成仙？ | Next: 韩菱纱：啊！！"
   },
   "D01253": {
@@ -552,7 +552,7 @@
     "description": "Script: M07.csb (#138/280) | Prev: 淮南王：当初本王自是积功德、求仙道，却不想被一个无耻道士所欺，和八位贤人服下所谓“太仙霞丹”，反而送掉性命！ | Next: 淮南王：那妖道一心骗取荣华富贵，眼见酿成大祸，又心恐本王索命报复，便将本王与八公的魂魄封于赤绯玉壶，自行逃之夭"
   },
   "D01254": {
-    "message": "Huainan King: That treacherous Taoist, bent on obtaining wealth and glory, saw the disaster he had caused and feared that I, the king, would seek revenge. So he sealed the souls of thy king and the eight lords inside the Crimson Jade Pot and fled!",
+    "message": "Huainan King: That treacherous Taoist, bent on obtaining wealth and glory, saw the disaster he had caused and feared that this king would seek revenge. So he sealed the souls of this king and the Eight Lords inside the crimson jade flask and fled!",
     "description": "Script: M07.csb (#139/280) | Prev: 韩菱纱：啊！！ | Next: 淮南王：如今真乃天助我也！"
   },
   "D01255": {
@@ -560,7 +560,7 @@
     "description": "Script: M07.csb (#140/280) | Prev: 淮南王：那妖道一心骗取荣华富贵，眼见酿成大祸，又心恐本王索命报复，便将本王与八公的魂魄封于赤绯玉壶，自行逃之夭 | Next: 淮南王：这玉壶力量渐失，尔等又闯入此间，有生人阳气为助力，本王与八公得以更早脱出，日后定要索那妖道性命！"
   },
   "D01256": {
-    "message": "Huainan King: The power of this jade vessel wanes, yet ye have trespassed hither. With some breath of living souls as aid, I, thy king, and the Eight Lords may sooner break free. Verily shall I claim that Taoist's life anon!",
+    "message": "Huainan King: The power of this jade vessel wanes, yet ye have trespassed hither. With some breath of living souls as aid, this king and the Eight Lords may sooner break free. Verily shall I claim that Taoist's life anon!",
     "description": "Script: M07.csb (#141/280) | Prev: 淮南王：如今真乃天助我也！ | Next: 韩菱纱：……我说老头你啊……你死都死了，还让手下写什么《玉鼎灵丹文》骗人，又把地宫修得神神秘秘，让姑娘我白白高"
   },
   "D01257": {
@@ -588,11 +588,11 @@
     "description": "Script: M07.csb (#147/280) | Prev: 柳梦璃：世间改朝易代，你早已不是淮南王了，你要找的道士已经不在世上，你如何报仇？ | Next: 柳梦璃：你应该知道，你是在自欺欺人。"
   },
   "D01263": {
-    "message": "Liu Mengli: Thou knowest in thy heart thou dost deceive thyself.",
+    "message": "Liu Mengli: You should know that you are only deceiving yourself.",
     "description": "Script: M07.csb (#148/280) | Prev: 淮南王：……一派胡言！！ | Next: 淮南王：好！那么本王即刻出去，杀光全天下的道士！以泄本王数载怨恨！！"
   },
   "D01264": {
-    "message": "Huainan King: Well then! I, thy king, shall forthwith emerge and slay every Taoist under heaven! To vent mine accumulated wrath of years!!",
+    "message": "Huainan King: Well then! This king shall forthwith emerge and slay every Taoist under heaven! To vent mine accumulated wrath of years!!",
     "description": "Script: M07.csb (#149/280) | Prev: 柳梦璃：你应该知道，你是在自欺欺人。 | Next: 柳梦璃：那些墓中的鬼魂可是因你而出？"
   },
   "D01265": {
@@ -612,7 +612,7 @@
     "description": "Script: M07.csb (#153/280) | Prev: 淮南王：哈哈哈哈，看来本王的仆役也都醒了，如此甚妙！ | Next: 淮南王：区区几个贱民竟然非议本王！本王就先吸干尔等的精血，再出去杀光全天下的道士！"
   },
   "D01269": {
-    "message": "Huainan King: Base churls dare censure me, thy king! First shall I drain your vital essences, then emerge to slaughter every Taoist under heaven!",
+    "message": "Huainan King: Base churls dare censure this king! First shall I drain your vital essences, then emerge to slaughter every Taoist under heaven!",
     "description": "Script: M07.csb (#154/280) | Prev: 柳梦璃：害你的人早已不在人世，你怎能以这股怨气伤及无辜？！ | Next: 云天河：哼！又是一个先不仁的家伙，虽然你说的话我听不大懂，但我不会让你出去乱杀人的！"
   },
   "D01270": {
@@ -628,7 +628,7 @@
     "description": "Script: M07.csb (#157/280) | Prev: 韩菱纱：（这野人被惹毛了……） | Next: 淮南王：哈哈！本王便让尔等见识见识八公的怨力！"
   },
   "D01273": {
-    "message": "Huainan King: Hah! I, thy king, shall show ye the baleful might of the Eight Lords!",
+    "message": "Huainan King: Hah! This king shall show ye the baleful might of the Eight Lords!",
     "description": "Script: M07.csb (#158/280) | Prev: 云天河：他也不怎么经打，刚刚都被打败了，我一个人就可以对付他！ | Next: 云天河：啥？！……八加一等于九……那个，我们要不要一起打？"
   },
   "D01274": {
@@ -644,7 +644,7 @@
     "description": "Script: M07.csb (#161/280) | Prev: 韩菱纱：（真想揍扁你这笨蛋……） | Next: 淮南王：本王……本王还要千秋……万代……与……天同……寿…………"
   },
   "D01277": {
-    "message": "Huainan King: I, thy king... thy king would endure for millennia... forever ... and share... heaven's... longevity............",
+    "message": "Huainan King: This king... this king would endure for millennia... forever... and share... heaven's... longevity............",
     "description": "Script: M07.csb (#162/280) | Prev: 淮南王：不可能！这不可能…… | Next: 淮南王：……我不甘心……我……诅咒……你们…………"
   },
   "D01278": {
@@ -656,7 +656,7 @@
     "description": "Script: M07.csb (#164/280) | Prev: 淮南王：……我不甘心……我……诅咒……你们………… | Next: 云天河：为什么去见玉黄大弟？他大哥是谁？"
   },
   "D01280": {
-    "message": "Yun Tianhe: Why do you go to meet the Jade Brother? Who is Jade?",
+    "message": "Yun Tianhe: Why go meet the Jade Little Brother? Who's his big brother?",
     "description": "Script: M07.csb (#165/280) | Prev: 韩菱纱：好险……还以为这次真的要去见玉皇大帝了呢…… | Next: 柳梦璃：幸好……这淮南王生前求仙不成，心里怨恨极重，若是让他跑了出去，不知有多少百姓要遭殃……"
   },
   "D01281": {
@@ -724,7 +724,7 @@
     "description": "Script: M07.csb (#181/280) | Prev: 柳梦璃：……都怪我不好……我真的什么都不知道……有没有可以帮你的？ | Next: 云天河：呵呵，不说就不说，反正我帮你一起找就好了！"
   },
   "D01297": {
-    "message": "Yun Tianhe: Hehe, we don't have to - I'll simply help you search for it!",
+    "message": "Yun Tianhe: Hehe, if you don't want to talk about it, then don't - I'll just help you search for it!",
     "description": "Script: M07.csb (#182/280) | Prev: 韩菱纱：谢谢，可是……这是我们韩家的事……我不想再多说了…… | Next: 云天河：原来你不是只会玩，还像爹说过的一样，救人于水火之中～他说这种人最了不起了！"
   },
   "D01298": {
@@ -844,7 +844,7 @@
     "description": "Script: M07.csb (#211/280) | Prev: 韩菱纱：有人、有人把淮南王的冥宫风水给破了！难怪那些鬼怪都跑出来！ | Next: 韩菱纱：……嗯，话这么说也没错啦！"
   },
   "D01327": {
-    "message": "Han Lingsha: ... That's true, but!",
+    "message": "Han Lingsha: ...Mm, that's true!",
     "description": "Script: M07.csb (#212/280) | Prev: 柳梦璃：菱纱，你是说……墓道中的厉鬼和淮南王要从玉壶里出来，并无半点因由？ | Next: 韩菱纱：（呃……我竟然被野人感染，说话跟他一样……）"
   },
   "D01328": {
@@ -876,7 +876,7 @@
     "description": "Script: M07.csb (#219/280) | Prev: 韩菱纱：梦璃你放心～淮南王老头选的风水还不是顶好，这地宫虽然在龙脉处，但怎么看也只是个小旁支，就算风水骤变，也 | Next: 韩菱纱：算是不幸中的大幸吧～这儿如今成了地缚之象，怨魂都被束缚住，跑不出地宫，以后我们找个厉害的道士来收魂，也"
   },
   "D01335": {
-    "message": "Han Lingsha: It's a blessing in disguise~ This place has now become an'earth-bound' phenomenon, trapping the resentful souls so they can't escape the underground palace. Later, we can find a powerful Taoist to collect the souls, doing a great good deed!",
+    "message": "Han Lingsha: It's a blessing in disguise~ This place has now become an 'earth-bound' phenomenon, trapping the resentful souls so they can't escape the underground palace. Later, we can find a powerful Taoist to collect the souls, doing a great good deed!",
     "description": "Script: M07.csb (#220/280) | Prev: 柳梦璃：可是这些鬼怪不会出去害人吗？ | Next: 柳梦璃：但愿不要有人误闯进来，枉送了性命……"
   },
   "D01336": {
@@ -952,7 +952,7 @@
     "description": "Script: M07.csb (#238/280) | Prev: 韩菱纱：呀——！大大大、大姐相公的头—— | Next: 青年：妖怪会吃人！我们快逃！"
   },
   "D01354": {
-    "message": "Youth: Fiends eat human! Let's run!",
+    "message": "Youth: Fiends eat humans! Let's run!",
     "description": "Script: M07.csb (#239/280) | Prev: 猎户：身、身体和头都分了家，还不见血！那人一定是妖怪！ | Next: 夙莘：唉，看样子陈州也不能待了……不过这些人真没礼貌，自己打猎时惹了祸，好心救他们还被当妖怪……"
   },
   "D01355": {
@@ -968,7 +968,7 @@
     "description": "Script: M07.csb (#242/280) | Prev: 韩菱纱：大姐…… | Next: 慕容紫英：师叔！您这是……"
   },
   "D01358": {
-    "message": "Murong Ziying: Martial Aunt! What you are doing?...",
+    "message": "Murong Ziying: Martial Aunt! What are you doing?...",
     "description": "Script: M07.csb (#243/280) | Prev: 夙莘：不怕不怕，小事一桩～ | Next: 云天河：太厉害了！太好玩了！头掉了还能接回去，怎么做的？能不能教我？！"
   },
   "D01359": {
@@ -1068,7 +1068,7 @@
     "description": "Script: M07.csb (#267/280) | Prev: 夙莘：行了，没事的话，我要走了。 | Next: 夙莘：什么？！你这孩子怎么不早说？老鼠已经被我换酒换完了，和别人谈只能换到一小壶，你是我师侄的师侄，好歹也要给"
   },
   "D01383": {
-    "message": "Sushen: What?! Why didn't you say so earlier, kid? I've already traded all the mice for wine. Trading with others only gets me a small pot. You're my grand-disciple's disciple, you should at least give me two pots. What a pity... what a loss...",
+    "message": "Sushen: What?! Why didn't you say so earlier, kid? I've already traded all the mice for wine. Trading with others only gets me a small pot. You're my martial nephew's martial nephew, you should at least give me two pots. What a pity... what a loss...",
     "description": "Script: M07.csb (#268/280) | Prev: 云天河：等、等等！你不是会做可以动的木头老鼠吗？能不能给我一只？我买酒来跟你换～ | Next: 云天河：现在说……来不及了吗？"
   },
   "D01384": {
@@ -1076,7 +1076,7 @@
     "description": "Script: M07.csb (#269/280) | Prev: 夙莘：什么？！你这孩子怎么不早说？老鼠已经被我换酒换完了，和别人谈只能换到一小壶，你是我师侄的师侄，好歹也要给 | Next: 夙莘：当然，别小看小小的机关鼠，做它的材料可不好找……算了算了，这个东西先拿去玩儿，以后有缘再见，我再送你一只"
   },
   "D01385": {
-    "message": "Sushen: Of course, don't underestimate the tiny mechanical mouse; the materials to make it are hard to find... Never mind, take this to play with for now. If we meet again by fate, I'll give you another one~",
+    "message": "Sushen: Of course, don't underestimate the tiny mechanical mouse; the materials to make it are hard to find... Never mind, take this to play with for now. If we meet again by fate, I'll give you one~",
     "description": "Script: M07.csb (#270/280) | Prev: 云天河：现在说……来不及了吗？ | Next: 夙莘：冷毅，咱们走了。"
   },
   "D01386": {
@@ -1092,7 +1092,7 @@
     "description": "Script: M07.csb (#273/280) | Prev: 慕容紫英：师叔！ | Next: 夙莘：唉，妖界又快来了吧？你可得保重，千万别一不小心香消玉殒了，哈哈。"
   },
   "D01389": {
-    "message": "Sushen: Sigh, the yao realm is coming again soon, right? You must take care, don't accidentally perish, haha.",
+    "message": "Sushen: Sigh, the yao realm is coming again soon, right? You must take care, don't go fading away like a delicate flower, haha.",
     "description": "Script: M07.csb (#274/280) | Prev: 夙莘：……小紫英，我离开昆仑山时，你才九岁，还有点胖胖的，像个面团儿，想不到一晃眼已经长成一个好男人了…… | Next: 慕容紫英：师叔……"
   },
   "D01390": {
@@ -1104,7 +1104,7 @@
     "description": "Script: M07.csb (#276/280) | Prev: 慕容紫英：师叔…… | Next: 韩菱纱：什么“香消玉殒”，这大姐讲话好乱七八糟……不过，她真的好潇洒，叫人羡慕……"
   },
   "D01392": {
-    "message": "Han Lingsha: What's with this 'accidentally perish'? This lady talks such nonsense... But she's so free-spirited, it's really enviable...",
+    "message": "Han Lingsha: What's with this 'fading away like a delicate flower'? This lady talks such nonsense... But she's so free-spirited, it's really enviable...",
     "description": "Script: M07.csb (#277/280) | Prev: 夙莘：我啊，最讨厌离别时不干脆，所以别再说什么了，就让我这样走吧。 | Next: 慕容紫英：师叔的性情原本并非如此，也不知这十年间究竟发生过什么……"
   },
   "D01393": {
