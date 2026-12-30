@@ -20,7 +20,7 @@
     "description": "Script: Q09.csb (#5/365) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去狐仙居</colo"
   },
   "D08029": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Fox Immortal's Abode</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q09.csb (#6/365) | Prev: 3.什么都不做 | Next: 1.御剑飞行 | Tags: preserve all <...> markup tags exactly"
   },
   "D08030": {
@@ -164,7 +164,7 @@
     "description": "Script: Q09.csb (#41/365) | Prev: 慕容紫英：我等乃是昆仑琼华派的弟子，略通剑术，有什么事请尽管开口！ | Next: 夏元辰：我女儿莲宝十有八九是被隐香山的狐仙带走了，诸位若是愿意，请随我去救救她，<colour red=255"
   },
   "D08065": {
-    "message": "Xia Yuanchen: My daughter, Lianbao, is most likely taken by the fox immortal of Mount Yinxiang. If you're willing, please come with me to save her,<colour red=255 green=187 blue=0 alpha=255> Mount Yinxiang is northeast of the fox immortal Temple</colour><dc0>!</dc0>",
+    "message": "Xia Yuanchen: My daughter, Lianbao, was most likely taken by the fox immortal of Yinxiang Mountain. If you're willing, please come with me to save her,<colour red=255 green=187 blue=0 alpha=255> Yinxiang Mountain is northeast of the Fox Immortal Temple</colour><dc0>!</dc0>",
     "description": "Script: Q09.csb (#42/365) | Prev: 夏元辰：竟是修道之人！这太好了！ | Next: 韩菱纱：可是，那个狐仙为什么要抓走你女儿呢？狐仙不是应该佑护一方的吗？ | Tags: preserve all <...> markup tags exactly"
   },
   "D08066": {
@@ -276,7 +276,7 @@
     "description": "Script: Q09.csb (#69/365) | Prev: 青年乙：这天大的好事，大伙儿快去告诉其他人！ | Next: 老者：恩公，你们是即墨的大恩人，请一定要留下来，看看今晚的花灯啊！"
   },
   "D08093": {
-    "message": "Elder: Benefactor, you are the great saviors of Jimo. Please stay and see lanterns tonight !",
+    "message": "Elder: Benefactor, you are the great saviors of Jimo. Please stay and see the lanterns tonight!",
     "description": "Script: Q09.csb (#70/365) | Prev: 青年甲：对对对，让所有人都知道！ | Next: 韩菱纱：老伯，我们一定去～我最喜欢漂亮的花灯了！"
   },
   "D08094": {
@@ -436,11 +436,11 @@
     "description": "Script: Q09.csb (#109/365) | Prev: 夏元辰：静兰她又温柔又漂亮…… | Next: 柳梦璃：那她现在在哪儿？没有和你住一起吗？"
   },
   "D08133": {
-    "message": "Liu Mengli: You said 'was'. Then where is she now? Does she not live with you?",
+    "message": "Liu Mengli: Then where is she now? Does she not live with you?",
     "description": "Script: Q09.csb (#110/365) | Prev: 夏元辰：以前，我住在即墨附近的山里，每到夜晚，我就把光纪寒图展开，置于山巅，看起来犹如星尘下凡一般，那是静兰最 | Next: 夏元辰：她？她已经过世几百年了……"
   },
   "D08134": {
-    "message": "Xia Yuanchen: She? She has passed away hundreds of years ago...",
+    "message": "Xia Yuanchen: She? She passed away hundreds of years ago...",
     "description": "Script: Q09.csb (#111/365) | Prev: 柳梦璃：那她现在在哪儿？没有和你住一起吗？ | Next: 柳梦璃：……！！"
   },
   "D08135": {
@@ -448,7 +448,7 @@
     "description": "Script: Q09.csb (#112/365) | Prev: 夏元辰：她？她已经过世几百年了…… | Next: 夏元辰：……说不定都投胎转世、几度轮回，我是地仙，而她只是一介凡人，人仙殊途啊……"
   },
   "D08136": {
-    "message": "Xia Yuanchen: ...They've probably all been reincarnated, gone through several cycles. I'm an earth immortal, and she was just a human. Humans and immortals are different paths...",
+    "message": "Xia Yuanchen: ...She's probably already been reincarnated, gone through several cycles. I'm an earth immortal, and she was just a human. Humans and immortals walk different paths...",
     "description": "Script: Q09.csb (#113/365) | Prev: 柳梦璃：……！！ | Next: 柳梦璃：对不起……让你想起伤心事……"
   },
   "D08137": {
@@ -468,7 +468,7 @@
     "description": "Script: Q09.csb (#117/365) | Prev: 夏元辰：世间多少有情人磨难重重，终究有缘无份，我和静兰已足够幸福，又怎敢再有更多奢求？ | Next: 夏元辰：小兄弟倒是豁达得很～"
   },
   "D08141": {
-    "message": "Xia Yuanchen: This little man is quite open-minded~",
+    "message": "Xia Yuanchen: This young man is quite open-minded~",
     "description": "Script: Q09.csb (#118/365) | Prev: 云天河：呵呵，对啊，只要这辈子过得开心就好，其他许多事想也没用～ | Next: 夏元辰：来，这光纪寒图你们收好。"
   },
   "D08142": {
@@ -524,7 +524,7 @@
     "description": "Script: Q09.csb (#131/365) | Prev: 韩菱纱：呀——！好冰…… | Next: 云天河：还好……不会冷啊。"
   },
   "D08155": {
-    "message": "Yun Tianhe: Works for me... not that cold.",
+    "message": "Yun Tianhe: It's fine... it doesn't feel cold.",
     "description": "Script: Q09.csb (#132/365) | Prev: 夏元辰：姑娘切莫动手，女子体寒，更不可执拿此物，待我想想如何是好…… | Next: 夏元辰：小兄弟你……！"
   },
   "D08156": {
@@ -560,7 +560,7 @@
     "description": "Script: Q09.csb (#140/365) | Prev: 韩菱纱：（……少得意，真不晓得你到底吃什么长大的，连这么冷都受得了……） | Next: 云天河：啊？这么好的弓，送给我？"
   },
   "D08164": {
-    "message": "Yun Tianhe: Huh? Such a good bow, you give it to me?",
+    "message": "Yun Tianhe: Huh? You're giving such a good bow to me?",
     "description": "Script: Q09.csb (#141/365) | Prev: 夏元辰：我看这位小兄弟似乎擅使弓箭，这把“开元追月弓”不如一并送给你吧。 | Next: 夏元辰：无妨，我不懂使弓，赠给小兄弟，也算是为它找到真正的主人。"
   },
   "D08165": {
@@ -644,7 +644,7 @@
     "description": "Script: Q09.csb (#161/365) | Prev: 云天河：呵呵，有鱼～能烤来吃哦～ | Next: 韩菱纱：呆子！人家一番心意，你居然只注意到鱼……"
   },
   "D08185": {
-    "message": "Han Lingsha: You dummy! They was pouring hearts out, and all you noticed was the fish...",
+    "message": "Han Lingsha: You dummy! They were pouring their hearts out, and all you noticed was the fish...",
     "description": "Script: Q09.csb (#162/365) | Prev: 云天河：谢谢你们～～ | Next: 柳梦璃：你们看～那些花灯，是不是就是白天说的——"
   },
   "D08186": {
@@ -760,7 +760,7 @@
     "description": "Script: Q09.csb (#190/365) | Prev: 道臻：…………盗取丹药乃是我一人所为，师父并不知情。 | Next: 道臻：我并非假意，一念之差，我便会杀了那女妖，将道闰带回蜀山。"
   },
   "D08214": {
-    "message": "Daozhen: I'm not being insincere. With one wrong thought, I would have killed that she-yao and brought Daorun back to Mount Shu.",
+    "message": "Daozhen: I wasn't being insincere. With one wrong thought, I would have killed that she-yao and brought Daorun back to Shu Mountain.",
     "description": "Script: Q09.csb (#191/365) | Prev: 慕容紫英：……！果然……你不愿道闰痛苦，所以假意怒斥，再将丹药给他，最后拂袖而去，他更不会起疑…… | Next: 道臻：可是，这样做又有什么意义？道闰往后一生都不会再快乐了……"
   },
   "D08215": {
@@ -772,7 +772,7 @@
     "description": "Script: Q09.csb (#193/365) | Prev: 道臻：可是，这样做又有什么意义？道闰往后一生都不会再快乐了…… | Next: 道臻：……道闰很小的时候，我们爹娘便枉死于妖物手中，后来我与他拜入蜀山门下，我发誓遵师门之命，斩妖除魔、守护黎"
   },
   "D08217": {
-    "message": "Daozhen: ...When Daorun was very young, our parents were unjustly killed by fiends. Later, he and I joined the Mount Shu sect. I vowed to follow our master's orders, slay demons and yaoguais, and protect the common people.",
+    "message": "Daozhen: ...When Daorun was very young, our parents were unjustly killed by fiends. Later, he and I joined the Shu Mountain Sect. I vowed to follow our master's orders, slay demons and yaoguais, and protect the common people.",
     "description": "Script: Q09.csb (#194/365) | Prev: 慕容紫英：在你心中，他一人之愿终究胜过了门规道义。 | Next: 道臻：……可是在更早以前……我也发过誓，要尽我所能照顾这个唯一的弟弟，让他一世幸福。我从未想过，有朝一日，要守"
   },
   "D08218": {
@@ -800,7 +800,7 @@
     "description": "Script: Q09.csb (#200/365) | Prev: 道臻：此事请勿告诉道闰，若说起于私念，也是我的，而非他的，所有罪孽由我一人承担，与他无关。 | Next: 慕容紫英：……道闰呢？"
   },
   "D08224": {
-    "message": "Murong Ziying: ..., where's Daorun?",
+    "message": "Murong Ziying: ... Where's Daorun?",
     "description": "Script: Q09.csb (#201/365) | Prev: 韩菱纱：紫英，原来你在这里。 | Next: 韩菱纱：他……他和妻子打算去居巢国隐居，已经走了……"
   },
   "D08225": {
@@ -848,7 +848,7 @@
     "description": "Script: Q09.csb (#212/365) | Prev: 徐威：听夏元辰说你们把那狐仙狠狠教训了一顿？！这、这真是太好了！以后是不是都可以安心过日子了？！ | Next: 殷大娘：狐三太爷可是真神仙～我特地准备了这些鲜果肥鸡给他做寿礼，不知道还合不合他的心意？"
   },
   "D08236": {
-    "message": "Auntie Yin: Third Grand Lord Fox is a true immortal~ I specially prepared these fresh fruits and plump chickens as birthday gifts for him. I wonder if they'll suit his taste?",
+    "message": "Auntie Yin: Third Grand Uncle Fox is a true immortal~ I specially prepared these fresh fruits and plump chickens as birthday gifts for him. I wonder if they'll suit his taste?",
     "description": "Script: Q09.csb (#213/365) | Prev: 徐威：狐仙被赶跑后，就再也没回来生事，这都是你们的大恩大德啊～ | Next: 殷大娘：哎呀！大侠，多亏了你！我们以后再也不用受那只狐狸的欺压了！"
   },
   "D08237": {
@@ -860,11 +860,11 @@
     "description": "Script: Q09.csb (#215/365) | Prev: 殷大娘：哎呀！大侠，多亏了你！我们以后再也不用受那只狐狸的欺压了！ | Next: 王进辉：我这儿最好的酒是醪酒，酒香浓郁，口味醇厚，传说春秋时齐国公朝拜崂山仙人～用的就是这酒。"
   },
   "D08239": {
-    "message": "Wang Jinhui: The best wine I have here is Lao Jiu, rich in aroma and mellow in taste. Legend says during the Spring and Autumn period, the Duke of Qi used this wine to pay homage to the immortal of Mount Lao~.",
+    "message": "Wang Jinhui: The best wine I have here is rice wine, rich in aroma and mellow in taste. Legend says during the Spring and Autumn period, the Duke of Qi used this wine to pay homage to the immortal of Mount Lao~",
     "description": "Script: Q09.csb (#216/365) | Prev: 殷大娘：最近的日子好起来了，卖了这阵子晒的鱼干，就可以给儿子裁一件新衣裳。 | Next: 王进辉：今天是狐仙他老人家的寿辰，待会儿我得让娘子带几大坛醪酒送去狐仙庙，这事可不能忘了！"
   },
   "D08240": {
-    "message": "Wang Jinhui: Today is the Fox Immortal's birthday. Later, I must have my wife bring several large jars of rice wine to the Fox Immortal Temple. This matter must not be forgotten!",
+    "message": "Wang Jinhui: Today is the Fox Immortal's birthday. Later, I must have my wife bring several large jars of Lao Jiu to the Fox Immortal Temple. This matter must not be forgotten!",
     "description": "Script: Q09.csb (#217/365) | Prev: 王进辉：我这儿最好的酒是醪酒，酒香浓郁，口味醇厚，传说春秋时齐国公朝拜崂山仙人～用的就是这酒。 | Next: 王进辉：托你们的福！酒窖里的陈年老酒再也不用供奉给那只狐狸啦！店里特别开了三坛十年陈的好酒庆贺，大侠们可要来两"
   },
   "D08241": {
@@ -880,7 +880,7 @@
     "description": "Script: Q09.csb (#220/365) | Prev: 王进辉：那狐狸自从被打跑后，就再也没敢回来，真是太感激你了～ | Next: 赵大山：我？还不是花生、干果、蜜饯，还有狐仙最爱的醪酒！"
   },
   "D08244": {
-    "message": "Zhao Dashan: Me? Just peanuts, dried fruits, preserved fruits, and the fermented wine the fox immortal loves most!",
+    "message": "Zhao Dashan: Me? Just peanuts, dried fruits, preserved fruits, and the rice wine the fox immortal loves most!",
     "description": "Script: Q09.csb (#221/365) | Prev: 马开：老赵，这次狐仙大寿，你供了什么啊？ | Next: 马开：我说你怎么年年都供这些东西啊？我这回特地弄了一条十斤重的大黄鱼，还在鱼肚里塞上对虾、扇贝、蟹肉，包准讨他"
   },
   "D08245": {
@@ -896,11 +896,11 @@
     "description": "Script: Q09.csb (#224/365) | Prev: 赵大山：我们凡人哪里猜得准狐仙的心思呐～还是安稳一些，既然往年的供品都没啥问题，那今年还是如此吧！ | Next: 赵大山：唉……救得了一时救不了一世啊～他们总不可能在这儿待一辈子吧？万一狐仙又回来，那可怎么办？"
   },
   "D08248": {
-    "message": "Zhao Dashan: Sigh... We can save them for now, but not forever. They can't possibly stay here their whole lives, right? What if the Fox Immortal returns? What then?",
+    "message": "Zhao Dashan: Sigh... They can save us for now, but not forever. They can't possibly stay here their whole lives, right? What if the Fox Immortal returns? What then?",
     "description": "Script: Q09.csb (#225/365) | Prev: 马开：老赵，听说了没？那个神气活现的狐仙被几位奇人打得毫无还手之力，真是大快人心！ | Next: 马开：老赵那人就是怕这怕那的，我早说狐仙不会再回来生事，可他偏偏不信！瞧，现在大伙儿不都过得好好的？"
   },
   "D08249": {
-    "message": "Ma Kai: Old Zhao fears everything. I said the fox immortal won't return, but he wouldn't believe! See, everyone's fine now, right?",
+    "message": "Ma Kai: Old Zhao fears everything. I said the fox immortal won't return, but he wouldn't believe me! See, everyone's fine now, right?",
     "description": "Script: Q09.csb (#226/365) | Prev: 赵大山：唉……救得了一时救不了一世啊～他们总不可能在这儿待一辈子吧？万一狐仙又回来，那可怎么办？ | Next: 赵大山：别人总说我做事瞻前顾后、怕这怕那，其实我只想安安稳稳过日子，所谓“小心驶得万年船”嘛。"
   },
   "D08250": {
@@ -908,7 +908,7 @@
     "description": "Script: Q09.csb (#227/365) | Prev: 马开：老赵那人就是怕这怕那的，我早说狐仙不会再回来生事，可他偏偏不信！瞧，现在大伙儿不都过得好好的？ | Next: 赵大山：即墨最有名的东西就是花生、对虾和醪酒，不过每年县里最好的干果海产、酒馆里最好的酒，都得供奉给狐仙才是。"
   },
   "D08251": {
-    "message": "Zhao Dashan: Jimo's most famous products are peanuts, prawns, and rice wine. But each year, the county's best dried goods, seafood, and winery wines must be offered to the Fox Immortal.",
+    "message": "Zhao Dashan: Jimo's most famous products are peanuts, prawns, and Lao Jiu. But each year, the county's best dried goods, seafood, and winery wines must be offered to the Fox Immortal.",
     "description": "Script: Q09.csb (#228/365) | Prev: 赵大山：别人总说我做事瞻前顾后、怕这怕那，其实我只想安安稳稳过日子，所谓“小心驶得万年船”嘛。 | Next: 赵大山：我总觉得现在高兴还太早了，那狐仙未必就不敢再生事端，还是少说点话，安安份份过日子吧……"
   },
   "D08252": {
@@ -944,7 +944,7 @@
     "description": "Script: Q09.csb (#236/365) | Prev: 邹师父：最早的时候，即墨可没有狐仙庙，后来，为了让狐仙知道咱们是诚心拜他的，所以就为他建了座庙。 | Next: 邹师父：狐三太爷平时常捉弄大家，这回总算被人教训了！哈哈哈！"
   },
   "D08260": {
-    "message": "Master Zou: Third Grand Lord Fox always plays tricks on everyone-this time he finally got taught a lesson! Hahaha!",
+    "message": "Master Zou: Third Grand Uncle Fox always plays tricks on everyone-this time he finally got taught a lesson! Hahaha!",
     "description": "Script: Q09.csb (#237/365) | Prev: 邹师父：我那徒儿小时候总是笨手笨脚的，做事总比别人慢半拍，当时我就跟他说了，人笨不要紧，只要勤快些，不怕学不会 | Next: 邹师父：小毛那孩子前几日来找我打刀，说是要练武，虽然有志气是不错，但是就他那样瞎练，哪天才能学成啊？"
   },
   "D08261": {
@@ -956,7 +956,7 @@
     "description": "Script: Q09.csb (#239/365) | Prev: 邹师父：小毛那孩子前几日来找我打刀，说是要练武，虽然有志气是不错，但是就他那样瞎练，哪天才能学成啊？ | Next: 秋兰：啊！婆婆……您、您只给了我一文钱，买几个白面馒头都不够，让我怎么——"
   },
   "D08263": {
-    "message": "Qiulan: Ah! Granny... you, you only gave me one coin. That's not even enough for a few plain steamed buns. How can I-",
+    "message": "Qiulan: Ah! Mother-in-law... you, you only gave me one coin. That's not even enough for a few plain steamed buns. How can I-",
     "description": "Script: Q09.csb (#240/365) | Prev: 王大婶：秋兰！让你出来买糕点，送到狐仙庙！你怎么还在这儿？！是不是又在偷懒？！ | Next: 王大婶：好啊，过门没几天，别的不会，顶嘴的功夫倒是长进了，啊？！要是天黑之前还没把糕点供上，你就自己看着办吧！"
   },
   "D08264": {
@@ -972,7 +972,7 @@
     "description": "Script: Q09.csb (#243/365) | Prev: 秋兰：…… | Next: 秋兰：我是从很远的地方嫁过来的，虽然这儿的隐香山不比太平村旁的黄山秀美，但这里东南临海，站在海边望过去，可比巢"
   },
   "D08267": {
-    "message": "Qiulan: I married here from afar. Though Mount Yinxiang isn't as beautiful as Mount Huang near Taiping Village, the southeast faces the sea. Gazing from the shore, it's far more open than Chao Lake. The only trouble is my mother-in-law...",
+    "message": "Qiulan: I married here from afar. Though Yinxiang Mountain isn't as beautiful as Mount Huang near Taiping Village, the southeast faces the sea. Gazing from the shore, it's far more open than Chao Lake. The only trouble is my mother-in-law...",
     "description": "Script: Q09.csb (#244/365) | Prev: 秋兰：婆婆让我到市集买糕点，但却只给了我一文钱，怎么买啊…… | Next: 秋兰：狐仙被打跑了，大伙儿都很高兴，可我没买糕点，婆婆还是不高兴，我到底要怎么做才能讨婆婆喜欢呢？……"
   },
   "D08268": {
@@ -992,7 +992,7 @@
     "description": "Script: Q09.csb (#248/365) | Prev: 汤二娘：方正这人，小时候傻楞楞的，干什么都比别人慢一拍。现在做起事来倒也有模有样，不光打铁，他连木匠的活也会干 | Next: 汤二娘：狐三太爷不在了？那狐仙庙要来何用？依我看倒不如重新修一下，换尊观音娘娘进去，也好让大家求个吉利～"
   },
   "D08272": {
-    "message": "Tang Erniang: The Third Grand Lord Fox is gone? Then what use is the Fox Immortal Temple? I think it'd be better to renovate it, put a statue of Guanyin inside, so everyone can pray for good fortune~",
+    "message": "Tang Erniang: The Lord Fox is gone? Then what use is the Fox Immortal Temple? I think it'd be better to renovate it, put a statue of Guanyin inside, so everyone can pray for good fortune~",
     "description": "Script: Q09.csb (#249/365) | Prev: 汤二娘：想起那时修建狐仙庙，全县的男人，能干活的都出了力，一木一石，都是大伙儿的汗水啊！ | Next: 汤二娘：菩萨保佑，千万别让那狐三太爷又回来欺压大伙儿……"
   },
   "D08273": {
@@ -1008,7 +1008,7 @@
     "description": "Script: Q09.csb (#252/365) | Prev: 桑碧荷：相公是海上打鱼的人，不过他喜欢扎花灯，每年给狐仙贺寿的时候，整个即墨的花灯，一大半是他扎的～ | Next: 桑碧荷：狐仙真的被教训了吗？上回，大半夜的我相公突然就被变到了隐香山的树林里，第二天早晨醒来，吓都吓死了，幸好"
   },
   "D08276": {
-    "message": "Sang Bihe: Was the fox immortal really taught a lesson? Last time, my husband was suddenly transported to the woods of Mount Yinxiang in the middle of the night. Waking up the next morning, he was scared to death-luckily no wild beasts ate him...",
+    "message": "Sang Bihe: Was the fox immortal really taught a lesson? Last time, my husband was suddenly transported to the woods of Yinxiang Mountain in the middle of the night. Waking up the next morning, he was scared to death-luckily no wild beasts ate him...",
     "description": "Script: Q09.csb (#253/365) | Prev: 桑碧荷：现在整个即墨，家家户户都挂着花灯，等到晚上点起来，那场面～可比上元节更热闹。 | Next: 桑碧荷：狐仙被赶跑了，大家的日子都好过了，明年若是还有灯会，一定比今年更热闹，欢迎你们再来～"
   },
   "D08277": {
@@ -1064,7 +1064,7 @@
     "description": "Script: Q09.csb (#266/365) | Prev: 乐陵：……以后我们都不用给狐仙祝寿了？也就是说不用把烧肉省给他吃了？～ | Next: 刘天宝：要是你打算在即墨住上一段日子，就一定得进这里的狐仙庙拜拜，庙就修在东北面的山上。"
   },
   "D08290": {
-    "message": "Liu Tianbao: If you plan to stay in Jimo awhile, must visit the Fox Immortal Temple here. It's built on the northeast mountain.",
+    "message": "Liu Tianbao: If you plan to stay in Jimo awhile, you must visit the Fox Immortal Temple here. It's built on the northeast mountain.",
     "description": "Script: Q09.csb (#267/365) | Prev: 乐陵：再也不用把好吃的东西都送到狐仙庙去了～昨天我吃了娘煮的肉，真开心，嘻嘻！ | Next: 刘天宝：我们能够得到狐仙的庇护，真是三生有幸啊，绝对不能对他无礼，你们外来人也是，言语中一定要千万注意！"
   },
   "D08291": {
@@ -1140,11 +1140,11 @@
     "description": "Script: Q09.csb (#285/365) | Prev: 姚冠华：那狐狸就喜欢捉弄人，我媳妇对他一向诚心，每次上香都毕恭毕敬，每次上供都给最好的东西，可狐狸有哪一次保佑 | Next: 何知润：这里人人都把那狐狸说的像神仙，害我想上山看看它到底长什么样，说不定根本就只是一狐狸精！"
   },
   "D08309": {
-    "message": "He Zhirun: Everyone here talks about that fox like it's a deity, making me want to go up the mountain to see what it really looks like. Maybe it's just a fox immortal after all!",
+    "message": "He Zhirun: Everyone here talks about that fox like it's a deity, making me want to go up the mountain to see what it really looks like. Maybe it's just a fox spirit after all!",
     "description": "Script: Q09.csb (#286/365) | Prev: 姚冠华：啊哈哈～老天有眼呐，我媳妇连生三个女孩，这胎终于生了个男孩！我姚家有后了！我姚家有后了！ | Next: 何知润：姑娘，往隐香山狐仙居是不是就从这里上山？"
   },
   "D08310": {
-    "message": "He Zhirun: Miss, is this the way up to the Fox Immortal's Abode on Mount Yinxiang?",
+    "message": "He Zhirun: Miss, is this the way up to the Fox Immortal's Abode on Yinxiang Mountain?",
     "description": "Script: Q09.csb (#287/365) | Prev: 何知润：这里人人都把那狐狸说的像神仙，害我想上山看看它到底长什么样，说不定根本就只是一狐狸精！ | Next: 李秀华：问这个做什么？狐仙不喜欢有人上山打扰他，你最好别去啊。"
   },
   "D08311": {
@@ -1184,15 +1184,15 @@
     "description": "Script: Q09.csb (#296/365) | Prev: 李秀华：我们受那狐狸的坑害，苦了好多年啦！有人把狐狸赶跑，他们真是即墨的大恩人！ | Next: 余小童：即墨人经常会莫名其妙患些小毛小病，也不用什么特别的药，几钱巴豆下肚，清了肠胃就什么都好了，师父说这都是"
   },
   "D08320": {
-    "message": "Yu Xiaotong: Jimo people often get inexplicable minor illnesses. They don't need special medicine-just a few qian of croton seeds to clear the stomach, and they're fine. Master says this is all thanks to the protection of Third Grand Lord Fox!",
+    "message": "Yu Xiaotong: Jimo people often get inexplicable minor illnesses. They don't need special medicine-just a few qian of croton seeds to clear the stomach, and they're fine. Master says this is all thanks to the protection of Lord Fox!",
     "description": "Script: Q09.csb (#297/365) | Prev: 李秀华：夏元辰带着莲宝去了外地，长途跋涉的，他真懂怎么照顾小孩吗？ | Next: 余小童：狐三太爷保佑，师父刚从行商那儿高价买来的云南田七，千万别变成树干片啊！"
   },
   "D08321": {
-    "message": "Yu Xiaotong: Third Grand Lord Fox, please bless us. Master just bought Yunnan pseudo-ginseng at a high price from a merchant. Please don't let it turn into wood chips!",
+    "message": "Yu Xiaotong: Lord Fox, please bless us. Master just bought Yunnan pseudo-ginseng at a high price from a merchant. Please don't let it turn into wood chips!",
     "description": "Script: Q09.csb (#298/365) | Prev: 余小童：即墨人经常会莫名其妙患些小毛小病，也不用什么特别的药，几钱巴豆下肚，清了肠胃就什么都好了，师父说这都是 | Next: 余小童：那个讨厌的狐三太爷终于被赶跑了！店里上好的长白人参再也不会被换成萝卜干了！"
   },
   "D08322": {
-    "message": "Yu Xiaotong: That annoying Third Grand Lord Fox has finally been driven away! The shop's finest Changbai ginseng will never be swapped for dried radish again!",
+    "message": "Yu Xiaotong: That annoying Lord Fox has finally been driven away! The shop's finest Changbai ginseng will never be swapped for dried radish again!",
     "description": "Script: Q09.csb (#299/365) | Prev: 余小童：狐三太爷保佑，师父刚从行商那儿高价买来的云南田七，千万别变成树干片啊！ | Next: 余小童：我看都这么久了，狐三太爷也没再回来，八成是被吓破了胆，爬回他的老窝去啦！"
   },
   "D08323": {
@@ -1256,7 +1256,7 @@
     "description": "Script: Q09.csb (#314/365) | Prev: 丁萍：夏大哥离开即墨也有一段日子了，不知道他们父女俩现在过得怎么样？我好想他……不，好想他们…… | Next: 郭九：不知道武阳那边的灯笼挂得怎么样了？我去看看，要是挂完了，找他一起喝两杯去！"
   },
   "D08338": {
-    "message": "Guo Jiu: I wonder how the lantern hanging in Wuyang is coming along? I'll go check. If it's done, I'll find him for a couple of drinks!",
+    "message": "Guo Jiu: I wonder how the lantern hanging with Wuyang is coming along? I'll go check. If it's done, I'll find him for a couple of drinks!",
     "description": "Script: Q09.csb (#315/365) | Prev: 郭九：总算把所有的灯笼都挂上去了，我还特地用粗绳扎得牢牢的，就算风再大，也绝不会被吹倒！ | Next: 郭九：好久没有这样心情畅快了，哈哈！常年受那死狐狸的欺压，连觉都睡不安稳，还老怕他故意把船弄翻，每次出海都要小"
   },
   "D08339": {
@@ -1360,7 +1360,7 @@
     "description": "Script: Q09.csb (#340/365) | Prev: 任老爹：哎呀呀，这回可真是太好喽！那臭狐狸欺负我们七、八年了，现在终于遭了报应！英雄您可要在咱即墨多待几天，让 | Next: 张艳：你是说，这块石头是刘大哥让你带来的？他还是这样，把铸剑用的矿石当宝贝，可惜我一点都不懂呢……"
   },
   "D08364": {
-    "message": "Zhang Yan: You're saying this stone was brought by Brother Liu? He's still like that, treating ore for sword forging as treasure. Unfortunately, I don't understand it at all...",
+    "message": "Zhang Yan: You're saying Brother Liu asked you to bring this stone? He's still like that, treating ore for sword forging as treasure. Unfortunately, I don't understand it at all...",
     "description": "Script: Q09.csb (#341/365) | Prev: 任老爹：哈哈哈，老头子我才钓了一小会儿鱼，这鱼篓子就满啦！回家拿给儿子媳妇，要煮要卖都随他们！ | Next: 张艳：<colour red=255 green=187 blue=0 alpha=255>如果你再去寿阳，就"
   },
   "D08365": {
@@ -1372,7 +1372,7 @@
     "description": "Script: Q09.csb (#343/365) | Prev: 张艳：<colour red=255 green=187 blue=0 alpha=255>如果你再去寿阳，就 | Next: 张艳：记得我小的时候，狐三太爷刚来隐香山，有时候还是会帮帮我们的，是后来才渐渐开始欺负人的……不过不管怎么样，"
   },
   "D08367": {
-    "message": "Zhang Yan: I remember when I was little, Lord Fox had just come to Mount Yinxiang and sometimes still helped us. It was later that he gradually started bullying people... But no matter what, these are all things of the past!",
+    "message": "Zhang Yan: I remember when I was little, Lord Fox had just come to Yinxiang Mountain and sometimes still helped us. It was later that he gradually started bullying people... But no matter what, these are all things of the past!",
     "description": "Script: Q09.csb (#344/365) | Prev: 张艳：海上的天气总是变化无常，就算现在看起来风平浪静，到了夜里说不定就来几场暴风雨。没有经验丰富的渔人陪着，可 | Next: 张艳：以前夏大哥在的时候，总是帮大伙很多忙，爷爷的病也是夏大哥帮忙才治好的……不知道现在夏大哥去了哪里，过得怎"
   },
   "D08368": {
@@ -1408,7 +1408,7 @@
     "description": "Script: Q09.csb (#352/365) | Prev: 赵常：最近海上风平浪静，出海的人带回来的海产也比以前多，咱店里的各式海味炒菜可是一样也不缺，英雄您可要尝尝不？ | Next: 宋笑生：我说那狐狸到底有什么本事，让整个即墨的人都对他如此恭敬？原来也不过是一只狐精，几个名不见经传的小毛孩子"
   },
   "D08376": {
-    "message": "Song Xiaosheng: I said, what abilities does that fox actually have to make everyone in Jimo respect him so much? Turns out he's just a fox immortal, driven off by a few unknown little kids. So boring~",
+    "message": "Song Xiaosheng: I said, what abilities does that fox actually have to make everyone in Jimo respect him so much? Turns out he's just a fox spirit, driven off by a few unknown little kids. So boring~",
     "description": "Script: Q09.csb (#353/365) | Prev: 宋笑生：这里的人真是奇怪，竟把一只狐狸敬得像神仙？若那狐狸真这么有本事，那我“夺命书生”宋笑生倒想会他一会～ | Next: 宋笑生：糟糕！我竟然忘记曾飞鸽传书约唐家堡五小姐陈州相见之事了！唐五小姐向来刁蛮，这回我竟然爽了她的约，可是大"
   },
   "D08377": {
@@ -1420,7 +1420,7 @@
     "description": "Script: Q09.csb (#355/365) | Prev: 宋笑生：糟糕！我竟然忘记曾飞鸽传书约唐家堡五小姐陈州相见之事了！唐五小姐向来刁蛮，这回我竟然爽了她的约，可是大 | Next: 谭九：少侠您年纪不大，修为却不浅，更奇的是我竟然没有在江湖上听过少侠的名号！看少侠的打扮……难道您是传说中的蜀"
   },
   "D08379": {
-    "message": "Tan Jiu: Young master, you're not old, yet your cultivation is profound. Strangely, I've never heard your name in the martial world! Judging by your attire... could you be the legendary Sword Immortal of Mount Shu?",
+    "message": "Tan Jiu: Young master, you're not old, yet your cultivation is profound. Strangely, I've never heard your name in the martial world! Judging by your attire... could you be the legendary Sword Immortal of Shu Mountain?",
     "description": "Script: Q09.csb (#356/365) | Prev: 谭九：不是说“夺命书生”宋笑生和唐家堡的三小姐相约陈州吗？可是我今天早上路过狐仙庙时，好像看到了那个“夺命书生 | Next: 谭九：嘿嘿，告诉你一个秘密！在这世上，有一种会走会跑的神秘水滴，总是说一些奇奇怪怪的话，但是那些话中却往往包含"
   },
   "D08380": {
@@ -1428,7 +1428,7 @@
     "description": "Script: Q09.csb (#357/365) | Prev: 谭九：少侠您年纪不大，修为却不浅，更奇的是我竟然没有在江湖上听过少侠的名号！看少侠的打扮……难道您是传说中的蜀 | Next: 宋圆：只有绿豆糕的味道特别好？唉……其实这几样糕点当中，只有绿豆糕是我娘子做的，其余都是我的手艺。没想到我精心"
   },
   "D08381": {
-    "message": "Song Yuan: Only the mung bean cakes taste really good? Sigh... Actually, among these dim sums, only the mung bean cakes were made by my wife, the rest are my handiwork. I never expected that after all my diligent practice these days, my skill still can't match my wife's... Here, you can have these dim sums. Next time I'll definitely make tastier ones!",
+    "message": "Song Yuan: Only the mung bean cakes taste really good? Sigh... Actually, among these pastries, only the mung bean cakes were made by my wife, the rest are my handiwork. I never expected that after all my diligent practice these days, my skill still can't match my wife's... Here, you can have these pastries. Next time I'll definitely make tastier ones!",
     "description": "Script: Q09.csb (#358/365) | Prev: 谭九：嘿嘿，告诉你一个秘密！在这世上，有一种会走会跑的神秘水滴，总是说一些奇奇怪怪的话，但是那些话中却往往包含 | Next: 方正：原来、原来是秀华？嘿、嘿嘿～她、她说改天还会再来，哈哈、哈哈哈哈～～来，这几件东西你拿好了，别客气！"
   },
   "D08382": {
@@ -1436,7 +1436,7 @@
     "description": "Script: Q09.csb (#359/365) | Prev: 宋圆：只有绿豆糕的味道特别好？唉……其实这几样糕点当中，只有绿豆糕是我娘子做的，其余都是我的手艺。没想到我精心 | Next: 余子坚：英雄！您真是我们即墨人的大英雄！打跑了狐仙，还帮我找回了这支救命用的参！这些药是我一直藏着舍不得卖的，"
   },
   "D08383": {
-    "message": "Yu Zijian: Hero! You truly are the great hero of our Jimonese! You drove away the fox immortal and even helped me retrieve this life-saving ginseng! These medicines are ones I've been hoarding, reluctant to sell. I give them to you, hero, as a small token of my gratitude!",
+    "message": "Yu Zijian: Hero! You truly are the great hero of the people of Jimo! You drove away the fox immortal and even helped me retrieve this life-saving ginseng! These medicines are ones I've been hoarding, reluctant to sell. I give them to you, hero, as a small token of my gratitude!",
     "description": "Script: Q09.csb (#360/365) | Prev: 方正：原来、原来是秀华？嘿、嘿嘿～她、她说改天还会再来，哈哈、哈哈哈哈～～来，这几件东西你拿好了，别客气！ | Next: 花费100文钱住宿吗？"
   },
   "D08384": {
@@ -1448,11 +1448,11 @@
     "description": "Script: Q09.csb (#362/365) | Prev: 花费100文钱住宿吗？ | Next: 哈哈，小哥，如果你有时间，能不能帮我把这包糕点拿去给<colour red=255 green=187 blu"
   },
   "D08386": {
-    "message": "Hey, young man, if you have a moment, could you deliver this package of pastries to Uncle Ren on the plank road below? Would you be willing to help me out?",
+    "message": "Hey, young man, if you have a moment, could you deliver this package of pastries to<colour red=255 green=187 blue=0 alpha=255> Uncle Ren on the plank road below</colour><dc0>?</dc0><br/><dc0>Would you be willing to help me out?</dc0>",
     "description": "Script: Q09.csb (#363/365) | Prev: 谭德海：您身上的钱不够。 | Next: 不知道是什么时候的事情，铺子里忽然多出一条发带，上面还绣了我的名字……可是我用的衣裳帽子都是直接买现成的，从来 | Tags: preserve all <...> markup tags exactly"
   },
   "D08387": {
-    "message": "I don't know when it happened, but a hair ribbon suddenly appeared in the shop, and it even has my name embroidered on it... But all the clothes and hats I use are bought ready-made, I've never seen anything like this! Young man, can you<colour red=255 green=187 blue=0 alpha=255> help me ask around</colour><dc0>, has anyone lost a hair ribbon?</dc0>",
+    "message": "I don't know when it happened, but a hair ribbon suddenly appeared in the shop, and it even has my name embroidered on it... But all the clothes and hats I use are bought ready-made, I've never seen anything like this! Young man, can you<colour red=255 green=187 blue=0 alpha=255> help me ask around</colour><dc0>, has anyone lost a hair ribbon?</dc0><br/><dc0>Will you go ask for me?</dc0>",
     "description": "Script: Q09.csb (#364/365) | Prev: 哈哈，小哥，如果你有时间，能不能帮我把这包糕点拿去给<colour red=255 green=187 blu | Next: 唉呀呀！我的天哪！上好的紫蕴玄参，王家婆婆等着救命用的，竟被<colour red=255 green=187 | Tags: preserve all <...> markup tags exactly"
   },
   "D08388": {
