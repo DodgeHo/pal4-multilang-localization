@@ -44,11 +44,11 @@
     "description": "Table: Mission | Field: NAME@2"
   },
   "B00674": {
-    "message": "Now you can go to the Stone Sink Creek Cave northwest to pursue Wild Boar!",
+    "message": "Now you can go to Stone Sink Cave to the northwest to pursue the Wild Boar!",
     "description": "Table: Mission | Field: DESCRIPTION@2"
   },
   "B00675": {
-    "message": "Find the Boar Fiend in Cave",
+    "message": "Find the Pig Fiend in Cave",
     "description": "Table: Mission | Field: NAME@3"
   },
   "B00676": {
@@ -56,7 +56,7 @@
     "description": "Table: Mission | Field: DESCRIPTION@3"
   },
   "B00677": {
-    "message": "Find the Boar Fiend in Cave",
+    "message": "Find the Pig Fiend in Cave",
     "description": "Table: Mission | Field: NAME@4"
   },
   "B00678": {
@@ -84,7 +84,7 @@
     "description": "Table: Mission | Field: NAME@7"
   },
   "B00684": {
-    "message": "Got all the important things. Before leaving, just need to go to Tree House once more. It's on that big tree at Green Luan Peak~",
+    "message": "Got all the important things. Before descending the mountain, just go to the Tree House once more. It's on that big tree at Qingluan Peak~",
     "description": "Table: Mission | Field: DESCRIPTION@7"
   },
   "B00685": {
@@ -92,7 +92,7 @@
     "description": "Table: Mission | Field: NAME@8"
   },
   "B00686": {
-    "message": "Everything is packed; you can descend the mountain from the southwest side of Green Luan Peak via Ziyun Ridge.",
+    "message": "Everything is packed; you can descend the mountain from the southwest side of Qingluan Peak via Violet Ledge.",
     "description": "Table: Mission | Field: DESCRIPTION@8"
   },
   "B00687": {
@@ -116,7 +116,7 @@
     "description": "Table: Mission | Field: NAME@11"
   },
   "B00692": {
-    "message": "It's getting dark. Lingsha dislikes sleeping in the woods, so hurry to the shore of Lake Chao.",
+    "message": "It's getting dark. Lingsha dislikes sleeping in the woods, so hurry to the shore of Chao Lake.",
     "description": "Table: Mission | Field: DESCRIPTION@11"
   },
   "B00693": {
@@ -156,7 +156,7 @@
     "description": "Table: Mission | Field: NAME@16"
   },
   "B00702": {
-    "message": "Pei Jian's 'boss' seems to know Father. Better check the place he mentioned first. It's near Shouyang's north gate: 'Liu Residence'.",
+    "message": "Pei Jian's 'boss' seems to know Father. Better check the place he mentioned first. It's near Shouyang's north gate: 'Liu Mansion'.",
     "description": "Table: Mission | Field: DESCRIPTION@16"
   },
   "B00703": {
@@ -164,7 +164,7 @@
     "description": "Table: Mission | Field: NAME@17"
   },
   "B00704": {
-    "message": "Uncle Liu is still waiting inside the house; better not wander now, hurry inside is key.",
+    "message": "Ankle Liu is still waiting inside the house; better not wander now, it's important to hurry inside.",
     "description": "Table: Mission | Field: DESCRIPTION@17"
   },
   "B00705": {
@@ -196,7 +196,7 @@
     "description": "Table: Mission | Field: NAME@21"
   },
   "B00712": {
-    "message": "Ling Sha and Liu Bobo are at Front Hall. Front Hall seems to be the room where we dined with Liu Bobo last night.",
+    "message": "Lingsha and Ankle Liu are at the Front Hall. The Front Hall seems to be the room where we dined with Ankle Liu last night.",
     "description": "Table: Mission | Field: DESCRIPTION@21"
   },
   "B00713": {
@@ -204,7 +204,7 @@
     "description": "Table: Mission | Field: NAME@22"
   },
   "B00714": {
-    "message": "We must now go investigate Nvluo Rock. Exit through Shouyang's north gate to reach Bagong Mountain Nüluo Rock.",
+    "message": "Recently, yaoguai in Nvluo Rock have been harming people, and we must go investigate. Exit through Shouyang's north gate to reach Bagong Mountain Nvluo Rock.",
     "description": "Table: Mission | Field: DESCRIPTION@22"
   },
   "B00715": {
@@ -212,7 +212,7 @@
     "description": "Table: Mission | Field: NAME@23"
   },
   "B00716": {
-    "message": "We must now go investigate Nvluo Rock. Exit through Shouyang's north gate to reach Bagong Mountain Nüluo Rock.",
+    "message": "Recently, yaoguai in Nvluo Rock have been harming people, and we must go investigate. Exit through Shouyang's north gate to reach Bagong Mountain Nvluo Rock.",
     "description": "Table: Mission | Field: DESCRIPTION@23"
   },
   "B00717": {
@@ -244,7 +244,7 @@
     "description": "Table: Mission | Field: NAME@27"
   },
   "B00724": {
-    "message": "The matter of monsters harming people has been clarified. We can now return to Shouyang Liu Residence to report the Nüluo Rock affair to Lord Liu and Lady Liu.",
+    "message": "The matter of monsters harming people has been resolved. We can now return to Liu Mansion in Shouyang to report the Nvluo Rock affair to Ankle Liu and Ant Liu.",
     "description": "Table: Mission | Field: DESCRIPTION@27"
   },
   "B00725": {
@@ -252,7 +252,7 @@
     "description": "Table: Mission | Field: NAME@28"
   },
   "B00726": {
-    "message": "Ling Sha has run off again. The Liu Residence courtyard is elegantly scenic with blooming flowers. Might as well stroll around.\n\n",
+    "message": "Lingsha has run off again, leaving me alone. The Liu Mansion courtyard is elegant, and the backyard is full of blooming flowers. Might as well stroll around.",
     "description": "Table: Mission | Field: DESCRIPTION@28"
   },
   "B00727": {
@@ -268,7 +268,7 @@
     "description": "Table: Mission | Field: NAME@30"
   },
   "B00730": {
-    "message": "Lingsha and Mengli are already waiting outside Liu Residence; hurry and join them?",
+    "message": "Lingsha and Mengli are already waiting outside Liu Mansion; hurry and join them?",
     "description": "Table: Mission | Field: DESCRIPTION@30"
   },
   "B00731": {
@@ -292,7 +292,7 @@
     "description": "Table: Mission | Field: NAME@33"
   },
   "B00736": {
-    "message": "Although Ling Sha is a bit unsure of the direction, it's better to trust the path she indicated and head north to have a look.",
+    "message": "Although Lingsha is a bit unsure of the direction, it's better to trust the path she indicated and head north to have a look.",
     "description": "Table: Mission | Field: DESCRIPTION@33"
   },
   "B00737": {
@@ -340,7 +340,7 @@
     "description": "Table: Mission | Field: NAME@39"
   },
   "B00748": {
-    "message": "We still need to help Qin Ji tonight. If you get tired from wandering around the city, go Inn Rest for a while.",
+    "message": "We still need to help Qin Ji tonight. If you get tired from wandering around the city, go rest at the inn for a while.",
     "description": "Table: Mission | Field: DESCRIPTION@39"
   },
   "B00749": {
@@ -364,7 +364,7 @@
     "description": "Table: Mission | Field: NAME@42"
   },
   "B00754": {
-    "message": "Daybreak; Qin Ji has Leave Chenzhou. Now, head downstairs to find Mengli.",
+    "message": "Daybreak; Qin Ji has left Chenzhou. Now, head downstairs to find Mengli.",
     "description": "Table: Mission | Field: DESCRIPTION@42"
   },
   "B00755": {
@@ -380,7 +380,7 @@
     "description": "Table: Mission | Field: NAME@44"
   },
   "B00758": {
-    "message": "Arrived in Buxian Town, Western Regions. Lingxia is unwell. Rest at Inn Rest before ascending the tough mountain path\n\n",
+    "message": "Arrived in Boxian Town, Western Regions. Lingsha seems unwell. Rest at the inn for a night before ascending the tough mountain path.",
     "description": "Table: Mission | Field: DESCRIPTION@44"
   },
   "B00759": {
@@ -388,7 +388,7 @@
     "description": "Table: Mission | Field: NAME@45"
   },
   "B00760": {
-    "message": "After resting overnight, Ling Sha has Recover her spirits. Now just exit south from Buxian Town to ascend the immortal mountain.",
+    "message": "After resting overnight, Lingsha has recovered her spirits. Now just exit south from Boxian Town to ascend the immortal mountain.",
     "description": "Table: Mission | Field: DESCRIPTION@45"
   },
   "B00761": {
@@ -444,7 +444,7 @@
     "description": "Table: Mission | Field: NAME@52"
   },
   "B00774": {
-    "message": "Collect all thirteen Nine-Eyed Stone and bring them back to God of Wealth to pass the trial.",
+    "message": "Collect all thirteen Nine-Eyed Stones and bring them back to the God of Wealth to pass the trial.",
     "description": "Table: Mission | Field: DESCRIPTION@52"
   },
   "B00775": {
@@ -452,15 +452,15 @@
     "description": "Table: Mission | Field: NAME@53"
   },
   "B00776": {
-    "message": "Joined Kunlun Qionghua Sect. Rest in disciple quarters near Sword Dance Terrace per Master Ziying. Tianhe's room has stone lions.\n\n",
+    "message": "Joined Kunlun Qionghua Sect. Rest in the disciple quarters near Sword Dance Terrace as Martial Uncle Ziying instructed. Tianhe's room has stone lions.",
     "description": "Table: Mission | Field: DESCRIPTION@53"
   },
   "B00777": {
-    "message": "Sword Dance Plain Training",
+    "message": "Sword Dance Terrace Training",
     "description": "Table: Mission | Field: NAME@54"
   },
   "B00778": {
-    "message": "Master said to meet at Sword Dance Terrace; it's time to officially start cultivating at Kunlun Qionghua Sect.",
+    "message": "Martial Uncle said to meet at Sword Dance Terrace; it's time to officially start cultivating at Kunlun Qionghua Sect.",
     "description": "Table: Mission | Field: DESCRIPTION@54"
   },
   "B00779": {
@@ -468,7 +468,7 @@
     "description": "Table: Mission | Field: NAME@55"
   },
   "B00780": {
-    "message": "To have fun in Sword Flight Down the Mountain, first need to exit through the Front Mountain mountain gate.",
+    "message": "To fly down the mountain on your sword and have some fun, you must first exit through the Front Mountain Sect Gate.",
     "description": "Table: Mission | Field: DESCRIPTION@55"
   },
   "B00781": {
@@ -508,7 +508,7 @@
     "description": "Table: Mission | Field: NAME@60"
   },
   "B00790": {
-    "message": "This is a Sword' flies up, pointing directly at Back Mountain Forbidden Area. Investigate the forbidden land!\n\n",
+    "message": "'This is a Sword' flies up, pointing directly at the Back Mountain Forbidden Area. Go investigate the Forbidden Area behind Chengtian Sword Platform!",
     "description": "Table: Mission | Field: DESCRIPTION@60"
   },
   "B00791": {
@@ -516,7 +516,7 @@
     "description": "Table: Mission | Field: NAME@61"
   },
   "B00792": {
-    "message": "This is a Sword' flies up, pointing directly at Back Mountain Forbidden Area. Investigate the forbidden land!\n\n",
+    "message": "'This is a Sword' flies up, pointing directly at the Back Mountain Forbidden Area. Go investigate the Forbidden Area behind Chengtian Sword Platform!",
     "description": "Table: Mission | Field: DESCRIPTION@61"
   },
   "B00793": {
@@ -548,7 +548,7 @@
     "description": "Table: Mission | Field: NAME@65"
   },
   "B00800": {
-    "message": "According to Huaishuo, the hour of Zi has arrived, time to LeaveSifan Valley.",
+    "message": "According to Huaishuo, the hour of Zi has arrived; it is time to leave Reflection Valley.",
     "description": "Table: Mission | Field: DESCRIPTION@65"
   },
   "B00801": {
@@ -556,7 +556,7 @@
     "description": "Table: Mission | Field: NAME@66"
   },
   "B00802": {
-    "message": "A full day has passed since seeing Xuanxiao yesterday; should be able to Go to Forbidden Area Again find them now, right?",
+    "message": "A full day has passed since seeing Xuanxiao yesterday; we should be able to go to the Forbidden Area to find him again now, right?",
     "description": "Table: Mission | Field: DESCRIPTION@66"
   },
   "B00803": {
@@ -564,7 +564,7 @@
     "description": "Table: Mission | Field: NAME@67"
   },
   "B00804": {
-    "message": "A full day has passed since seeing Xuanxiao yesterday; should be able to Go to Forbidden Area Again find them now, right?",
+    "message": "A full day has passed since seeing Xuanxiao yesterday; we should be able to go to the Forbidden Area to find him again now, right?",
     "description": "Table: Mission | Field: DESCRIPTION@67"
   },
   "B00805": {
@@ -596,15 +596,15 @@
     "description": "Table: Mission | Field: NAME@71"
   },
   "B00812": {
-    "message": "To help Xia Yuanchen find his daughter, take the mountain path northeast of Jimo to Hidden Fragrance Mountain.",
+    "message": "To help Xia Yuanchen find his daughter, take the mountain path northeast of Jimo to Yinxiang Mountain.",
     "description": "Table: Mission | Field: DESCRIPTION@71"
   },
   "B00813": {
-    "message": "Find Someone in Hidden Fragrance",
+    "message": "Find Someone in Yinxiang",
     "description": "Table: Mission | Field: NAME@72"
   },
   "B00814": {
-    "message": "Xia Yuanchen vanished, daughter missing. Venture into Hidden Fragrance Mountain to investigate.\n\n",
+    "message": "Xia Yuanchen vanished, and his daughter is missing. Venture into Yinxiang Mountain to investigate.",
     "description": "Table: Mission | Field: DESCRIPTION@72"
   },
   "B00815": {
@@ -636,7 +636,7 @@
     "description": "Table: Mission | Field: NAME@76"
   },
   "B00822": {
-    "message": "Jimo's group finally achieved merit completion. Heard there will be lantern night market tonight, why not go out for a stroll.",
+    "message": "Our trip to Jimo has finally been a complete success. Heard there will be a lantern night market tonight; why not go out for a stroll?",
     "description": "Table: Mission | Field: DESCRIPTION@76"
   },
   "B00823": {
@@ -676,7 +676,7 @@
     "description": "Table: Mission | Field: NAME@81"
   },
   "B00832": {
-    "message": "I've slept enough. Yesterday Mengli Body felt unwell, I wonder how she is now. Let's go out and find them.",
+    "message": "I've slept enough. Yesterday Mengli felt unwell; I wonder how she is now. Let's go out and find them.",
     "description": "Table: Mission | Field: DESCRIPTION@81"
   },
   "B00833": {
@@ -684,7 +684,7 @@
     "description": "Table: Mission | Field: NAME@82"
   },
   "B00834": {
-    "message": "Though Ling Sha looks weary, she insists on pressing ahead without rest. Let's head to Emperor Yan Shennong Cave now!",
+    "message": "Though Lingsha looks weary, she insists on pressing ahead without rest. Let's head to Emperor Yan Shennong Cave now!",
     "description": "Table: Mission | Field: DESCRIPTION@82"
   },
   "B00835": {
@@ -696,11 +696,11 @@
     "description": "Table: Mission | Field: DESCRIPTION@83"
   },
   "B00837": {
-    "message": "Moonlit Realm",
+    "message": "Moonlit Vale",
     "description": "Table: Mission | Field: NAME@84"
   },
   "B00838": {
-    "message": "Chu Bihen knows where the utmost yin cold object is. Escort her home to cave's 'Moonlit Realm'.\n\n",
+    "message": "Chu Bihen knows where the utmost yin cold object is. Escort her home to the cave's 'Moonlit Vale'.",
     "description": "Table: Mission | Field: DESCRIPTION@84"
   },
   "B00839": {
@@ -708,15 +708,15 @@
     "description": "Table: Mission | Field: NAME@85"
   },
   "B00840": {
-    "message": "Go to Blazing Flame Cave northwest of Moonlit Realm and retrieve the Fire Stone hidden there.",
+    "message": "Go to Blazing Flame Cave northwest of Moonlit Vale and retrieve the Fire Stone hidden there.",
     "description": "Table: Mission | Field: DESCRIPTION@85"
   },
   "B00841": {
-    "message": "Return to Moonlit Realm",
+    "message": "Return to Moonlit Vale",
     "description": "Table: Mission | Field: NAME@86"
   },
   "B00842": {
-    "message": "Take Fire Stone to Return to Moonlit Realm and deliver it to the Suoluo Tree Immortal sisters.",
+    "message": "Take the Fire Stone back to Moonlit Vale and deliver it to the Suoluo Tree Immortal sisters.",
     "description": "Table: Mission | Field: DESCRIPTION@86"
   },
   "B00843": {
@@ -736,11 +736,11 @@
     "description": "Table: Mission | Field: DESCRIPTION@88"
   },
   "B00847": {
-    "message": "Go to Chaohu",
+    "message": "Go to Chao Lake",
     "description": "Table: Mission | Field: NAME@89"
   },
   "B00848": {
-    "message": "Decided to leave after gathering three Cold Artifacts. No need for leniency. Fly to Chaohu Lake to find third artifact.\n\n",
+    "message": "Decided to leave after gathering the three Cold Artifacts. No need to ask for leniency. Fly to Chao Lake to find the third artifact.",
     "description": "Table: Mission | Field: DESCRIPTION@89"
   },
   "B00849": {
@@ -776,11 +776,11 @@
     "description": "Table: Mission | Field: DESCRIPTION@93"
   },
   "B00857": {
-    "message": "LeaveJuchao Kingdom",
+    "message": "Leave Juchao Kingdom",
     "description": "Table: Mission | Field: NAME@94"
   },
   "B00858": {
-    "message": "With Huaimi's help, obtained Kun Scale, but the Juchao Kingdom elder's attitude was unfriendly; better leave the shore quickly.\n\n",
+    "message": "With Huaimi's help, we obtained the Kun Scale, but the Juchao Kingdom elder's attitude was unfriendly; better return to shore quickly.",
     "description": "Table: Mission | Field: DESCRIPTION@94"
   },
   "B00859": {
@@ -788,7 +788,7 @@
     "description": "Table: Mission | Field: NAME@95"
   },
   "B00860": {
-    "message": "Now that Three Cold Artifacts is found, return to Qionghua Sect!",
+    "message": "Now that the three Cold Artifacts are found, return to Qionghua Sect!",
     "description": "Table: Mission | Field: DESCRIPTION@95"
   },
   "B00861": {
@@ -796,7 +796,7 @@
     "description": "Table: Mission | Field: NAME@96"
   },
   "B00862": {
-    "message": "Go to Back to find Xuanxiao, hand over the two cold artifacts, and ask about how to handle the argument with Ziying.\n\n",
+    "message": "Go to the Back Mountain Forbidden Area to find Xuanxiao, hand over the two Cold Artifacts, and ask how to handle the argument with Ziying.",
     "description": "Table: Mission | Field: DESCRIPTION@96"
   },
   "B00863": {
@@ -812,7 +812,7 @@
     "description": "Table: Mission | Field: NAME@98"
   },
   "B00866": {
-    "message": "The yao realm has arrived; outside is very Danger, yet Mengli ran out alone. Hurry and bring her back!",
+    "message": "The yao realm has arrived; outside is very dangerous, yet Mengli ran out alone. Hurry and bring her back!",
     "description": "Table: Mission | Field: DESCRIPTION@98"
   },
   "B00867": {
@@ -844,7 +844,7 @@
     "description": "Table: Mission | Field: NAME@102"
   },
   "B00874": {
-    "message": "First, go to the northwest Great Barren Buzhou mountain to find the passage to Enter Ghost Realm; we'll discuss other matters later.",
+    "message": "First, go to Mount Buzhou in the northwestern wilderness to find the passage to the Ghost Realm; we'll discuss other matters later.",
     "description": "Table: Mission | Field: DESCRIPTION@102"
   },
   "B00875": {
@@ -860,7 +860,7 @@
     "description": "Table: Mission | Field: NAME@104"
   },
   "B00878": {
-    "message": "Candle-Holding Dragon says that if you can walk onto Coiling Dragon Pillar, he will consider give you the portal to the ghost realm.\n\n",
+    "message": "Candle-Holding Dragon says that if you can walk onto Coiling Dragon Pillar, he will consider opening the array leading to the Ghost Realm.",
     "description": "Table: Mission | Field: DESCRIPTION@104"
   },
   "B00879": {
@@ -868,7 +868,7 @@
     "description": "Table: Mission | Field: NAME@105"
   },
   "B00880": {
-    "message": "The magic array leading to the Ghost Realm has been opened, allowing passage through the array Enter Ghost Realm at any time.",
+    "message": "The magic array leading to the Ghost Realm has been opened, allowing you to enter the Ghost Realm through the array at any time.",
     "description": "Table: Mission | Field: DESCRIPTION@105"
   },
   "B00881": {
@@ -876,7 +876,7 @@
     "description": "Table: Mission | Field: NAME@106"
   },
   "B00882": {
-    "message": "The area around Impermanence Hall is very vast, and it's unclear where Shadowveil Sprig actually is. Search carefully.",
+    "message": "The area around the Hall of Impermanence is very vast, and it's unclear where the Shadowveil Sprig actually is. Search carefully.",
     "description": "Table: Mission | Field: DESCRIPTION@106"
   },
   "B00883": {
@@ -884,27 +884,27 @@
     "description": "Table: Mission | Field: NAME@107"
   },
   "B00884": {
-    "message": "Near Impermanence Hall, there is a Turning Mirror Platform; heard that there one can see deceased relatives.",
+    "message": "Near the Hall of Impermanence, there is a Turning Mirror Platform; heard that there one can see deceased relatives.",
     "description": "Table: Mission | Field: DESCRIPTION@107"
   },
   "B00885": {
-    "message": "Flee to Abyss of Exile",
+    "message": "Flee to Exile Abyss",
     "description": "Table: Mission | Field: NAME@108"
   },
   "B00886": {
-    "message": "Meeting with deceased ones before Turning Mirror Platform has disturbed the ghost realm; now we can only flee to Abyss of Exile.\n\n",
+    "message": "Meeting with deceased ones before Turning Mirror Platform has disturbed the ghost realm; now we can only flee to Exile Abyss.",
     "description": "Table: Mission | Field: DESCRIPTION@108"
   },
   "B00887": {
-    "message": "Go to Ming River",
+    "message": "Go to Styx River",
     "description": "Table: Mission | Field: NAME@109"
   },
   "B00888": {
-    "message": "Cross Abyss of Exile, reach the Styx River, board the Green Bamboo Boat docked there, and return to the mortal world!",
+    "message": "Cross Exile Abyss, reach the Styx River, board the Green Bamboo Boat docked there, and return to the mortal world!",
     "description": "Table: Mission | Field: DESCRIPTION@109"
   },
   "B00889": {
-    "message": "LeaveFengdu",
+    "message": "Leave Fengdu",
     "description": "Table: Mission | Field: NAME@110"
   },
   "B00890": {
@@ -916,7 +916,7 @@
     "description": "Table: Mission | Field: NAME@111"
   },
   "B00892": {
-    "message": "espite tomb raiding shortening lifespan, Ling Sha insists on one last raid at Fengshen Mausoleum. Can't let her risk alone.\n\n",
+    "message": "Despite tomb raiding shortening her lifespan, Lingsha insists on one last raid at Fengshen Mausoleum. Can't let her go alone.",
     "description": "Table: Mission | Field: DESCRIPTION@111"
   },
   "B00893": {
@@ -932,7 +932,7 @@
     "description": "Table: Mission | Field: NAME@113"
   },
   "B00896": {
-    "message": "Regardless, we've finally obtained Houyi Sun Bow. Now hurry back to Qionghua Sect and enter the yao realm's Search for Mengli.\n\n",
+    "message": "Regardless, we've finally obtained the Houyi Sun Bow. Now hurry back to Qionghua Sect and enter the yao realm to search for Mengli.",
     "description": "Table: Mission | Field: DESCRIPTION@113"
   },
   "B00897": {
@@ -940,7 +940,7 @@
     "description": "Table: Mission | Field: NAME@114"
   },
   "B00898": {
-    "message": "Regardless, we've finally obtained Houyi Sun Bow. Now hurry back to Qionghua Sect and enter the yao realm's Search for Mengli.\n\n",
+    "message": "Regardless, we've finally obtained the Houyi Sun Bow. Now hurry back to Qionghua Sect and enter the yao realm to search for Mengli.",
     "description": "Table: Mission | Field: DESCRIPTION@114"
   },
   "B00899": {
@@ -948,7 +948,7 @@
     "description": "Table: Mission | Field: NAME@115"
   },
   "B00900": {
-    "message": "Mengli invites everyone to meet yao realm Mistress, her birth mother, on the bottom floor of Twilight Palace.",
+    "message": "Mengli invites everyone to go to Twilight Palace at the bottom of Spindream to meet the Mistress of the Yao Realm, her birth mother.",
     "description": "Table: Mission | Field: DESCRIPTION@115"
   },
   "B00901": {
@@ -968,11 +968,11 @@
     "description": "Table: Mission | Field: DESCRIPTION@117"
   },
   "B00905": {
-    "message": "Guard Twilight Palace Crisis",
+    "message": "Guard the Twilight Realm",
     "description": "Table: Mission | Field: NAME@118"
   },
   "B00906": {
-    "message": "Qionghua Sect has broken the barrier and invaded Twilight Realm. Hurry back to Twilight Palace and check!",
+    "message": "Qionghua Sect really has fought their way in. Either way, let's head to the outer area and check the situation first.",
     "description": "Table: Mission | Field: DESCRIPTION@118"
   },
   "B00907": {
@@ -980,7 +980,7 @@
     "description": "Table: Mission | Field: NAME@119"
   },
   "B00908": {
-    "message": "Go to Twilight  Realm Entrance, find the Qionghua Sect members! Stop them from targeting the Dream Eater clan!",
+    "message": "Go to Twilight Realm Entrance, find the Qionghua Sect members! Stop them from targeting the Baku clan!",
     "description": "Table: Mission | Field: DESCRIPTION@119"
   },
   "B00909": {
@@ -988,15 +988,15 @@
     "description": "Table: Mission | Field: NAME@120"
   },
   "B00910": {
-    "message": "Mengli is about to become the master of the yao realm, inviting Tianhe, Lingsha, and Ziying to Inner Twilight  Palace.",
+    "message": "Mengli is about to become the Mistress of the Yao Realm, and invites Tianhe, Lingsha, and Ziying to Inner Twilight Palace.",
     "description": "Table: Mission | Field: DESCRIPTION@120"
   },
   "B00911": {
-    "message": "Visit Elder Again",
+    "message": "Visit the Elders Again",
     "description": "Table: Mission | Field: NAME@121"
   },
   "B00912": {
-    "message": "Now we can only ask the two elders if there's any way to stop Xuanxiao use the two Swords.",
+    "message": "Now we can only ask the two elders if there's any way to stop Xuanxiao from using the dual swords.",
     "description": "Table: Mission | Field: DESCRIPTION@121"
   },
   "B00913": {
@@ -1004,7 +1004,7 @@
     "description": "Table: Mission | Field: NAME@122"
   },
   "B00914": {
-    "message": "Elder Zonglian's notes might have been left by Yun Tianqing at Green Luan Peak; try searching carefully back at Green Luan Peak.",
+    "message": "Elder Zonglian's journal might have been left by Yun Tianqing at Qingluan Peak; try searching carefully back at Qingluan Peak.",
     "description": "Table: Mission | Field: DESCRIPTION@122"
   },
   "B00915": {
@@ -1028,15 +1028,15 @@
     "description": "Table: Mission | Field: NAME@125"
   },
   "B00920": {
-    "message": "Lingsha has suddenly disappeared! Quickly search for her on Green Luan Peak!",
+    "message": "Lingsha has suddenly disappeared! Quickly search for her on Qingluan Peak!",
     "description": "Table: Mission | Field: DESCRIPTION@125"
   },
   "B00921": {
-    "message": "Go Further to Buxian Town",
+    "message": "Return to Boxian Town",
     "description": "Table: Mission | Field: NAME@126"
   },
   "B00922": {
-    "message": "First, go to Buxian Town to assess the situation, then find a way to go to Qionghua Sect and persuade Xuanxiao to abandon ascension!",
+    "message": "First, go to Boxian Town to assess the situation, then find a way to go to Qionghua Sect and persuade Xuanxiao to abandon ascension!",
     "description": "Table: Mission | Field: DESCRIPTION@126"
   },
   "B00923": {
@@ -1044,7 +1044,7 @@
     "description": "Table: Mission | Field: NAME@127"
   },
   "B00924": {
-    "message": "Qionghua Sect hasn't ascended to the heavenly light yet; riding a sword up should still reach it!",
+    "message": "Qionghua Sect hasn't ascended to the radiance site yet; using Sword Flight, we should still be able to reach it!",
     "description": "Table: Mission | Field: DESCRIPTION@127"
   },
   "B00925": {
@@ -1052,7 +1052,7 @@
     "description": "Table: Mission | Field: NAME@128"
   },
   "B00926": {
-    "message": "Xuanxiao and Su Yao might be on the secret platform on the Cloud Terrace side. Go directly to Cloud Terrace to find them!",
+    "message": "Xuanxiao and Suyao might be on the secret platform on the Cloud Terrace side. Go directly to Cloud Terrace to find them!",
     "description": "Table: Mission | Field: DESCRIPTION@128"
   },
   "B00927": {
@@ -1100,7 +1100,7 @@
     "description": "Table: Mission | Field: NAME@205"
   },
   "B00938": {
-    "message": "Shouyang snack stall owner wants one each: Drunken Jujube, fried Dough Twists, milk tea, pilaf, Laojiu, and Eight-Treasure Rice .\n\n",
+    "message": "Shouyang snack stall owner wants one each: Drunken Jujube, Fried Dough Twists, milk tea, pilaf, Laojiu, and Red and Green Eight-Treasure Rice.",
     "description": "Table: Mission | Field: DESCRIPTION@205"
   },
   "B00939": {
@@ -1124,11 +1124,11 @@
     "description": "Table: Mission | Field: NAME@208"
   },
   "B00944": {
-    "message": "hang Yan refused Master Liu's gift and said strange things. Tell Liu Tieshan at Shouyang Tieze Residence.\n\n",
+    "message": "Zhang Yan refused Master Liu's gift and said strange things. Tell Liu Tieshan at Shouyang Tieze Residence.",
     "description": "Table: Mission | Field: DESCRIPTION@208"
   },
   "B00945": {
-    "message": "Baoyu Asks About Love",
+    "message": "Precious Jade Asks About Love",
     "description": "Table: Mission | Field: NAME@209"
   },
   "B00946": {
@@ -1156,7 +1156,7 @@
     "description": "Table: Mission | Field: NAME@212"
   },
   "B00952": {
-    "message": "Help Jishun return the extra money to Xiala. Xiala is near the grape trellis above the carriage post station.",
+    "message": "Help Jishun return the extra money to Xara. Xara is near the grape trellis above the carriage post station.",
     "description": "Table: Mission | Field: DESCRIPTION@212"
   },
   "B00953": {
@@ -1164,7 +1164,7 @@
     "description": "Table: Mission | Field: NAME@213"
   },
   "B00954": {
-    "message": "Xiala has already accepted Jishun's money. Go back and tell Jishun.",
+    "message": "Xara has already accepted Jishun's money. Go back and tell Jishun.",
     "description": "Table: Mission | Field: DESCRIPTION@213"
   },
   "B00955": {
@@ -1172,7 +1172,7 @@
     "description": "Table: Mission | Field: NAME@214"
   },
   "B00956": {
-    "message": "Buxian Town auspiciously completes Commission.",
+    "message": "Boxian Town Jishun Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@214"
   },
   "B00957": {
@@ -1180,7 +1180,7 @@
     "description": "Table: Mission | Field: NAME@215"
   },
   "B00958": {
-    "message": "Help carriage post owner Dilber find the person who threatened to 'steal a marriage.'",
+    "message": "Help carriage post owner Dilbar find the person who threatened to 'steal a marriage.'",
     "description": "Table: Mission | Field: DESCRIPTION@215"
   },
   "B00959": {
@@ -1188,7 +1188,7 @@
     "description": "Table: Mission | Field: NAME@216"
   },
   "B00960": {
-    "message": "Tell Dilibaier about Tayif's matter.",
+    "message": "Tell Dilbar about Tayif's matter.",
     "description": "Table: Mission | Field: DESCRIPTION@216"
   },
   "B00961": {
@@ -1196,7 +1196,7 @@
     "description": "Table: Mission | Field: NAME@217"
   },
   "B00962": {
-    "message": "Buxian Town Dilbair Commission completed.",
+    "message": "Boxian Town Dilbar Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@217"
   },
   "B00963": {
@@ -1244,7 +1244,7 @@
     "description": "Table: Mission | Field: NAME@223"
   },
   "B00974": {
-    "message": "Moon Village Li Yuanyong Commission completed.",
+    "message": "Crescent Village Li Yuanyong Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@223"
   },
   "B00975": {
@@ -1268,7 +1268,7 @@
     "description": "Table: Mission | Field: NAME@226"
   },
   "B00980": {
-    "message": "Help Boss Song deliver a plate of pastries to Old Man Ren on the seaside pier for tasting.",
+    "message": "Help Boss Song deliver a plate of pastries to Uncle Ren on the seaside pier for tasting.",
     "description": "Table: Mission | Field: DESCRIPTION@226"
   },
   "B00981": {
@@ -1276,7 +1276,7 @@
     "description": "Table: Mission | Field: NAME@227"
   },
   "B00982": {
-    "message": "Relay Old Man Ren's words to Shopkeeper Song.",
+    "message": "Relay Uncle Ren's words to Shopkeeper Song.",
     "description": "Table: Mission | Field: DESCRIPTION@227"
   },
   "B00983": {
@@ -1300,7 +1300,7 @@
     "description": "Table: Mission | Field: NAME@230"
   },
   "B00988": {
-    "message": "Return and tell Fangzheng Li Xiuhua's feelings.",
+    "message": "Return and tell Fang Zheng about Li Xiuhua's feelings.",
     "description": "Table: Mission | Field: DESCRIPTION@230"
   },
   "B00989": {
@@ -1324,7 +1324,7 @@
     "description": "Table: Mission | Field: NAME@233"
   },
   "B00994": {
-    "message": "Juchao Kingdom Huo Yan Commission completed.",
+    "message": "Juchao Kingdom FireBlaze Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@233"
   },
   "B00995": {
@@ -1364,7 +1364,7 @@
     "description": "Table: Mission | Field: NAME@238"
   },
   "B01004": {
-    "message": "Find a Wooden Sword for the boss of FengduWard Off Evil Iron Shop.",
+    "message": "Find a Wooden Sword for the boss of Fengdu Ward Off Evil Iron Shop.",
     "description": "Table: Mission | Field: DESCRIPTION@238"
   },
   "B01005": {
@@ -1388,7 +1388,7 @@
     "description": "Table: Mission | Field: NAME@241"
   },
   "B01010": {
-    "message": "Huanming Realm Pillow Shadow Commission completed.",
+    "message": "Twilight Realm Zhenying Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@241"
   },
   "B01011": {
@@ -1404,7 +1404,7 @@
     "description": "Table: Mission | Field: NAME@243"
   },
   "B01014": {
-    "message": "Huanming Realm Xi Yuhuan Commission completed.",
+    "message": "Twilight Realm Xi Yuhuan Commission completed.",
     "description": "Table: Mission | Field: DESCRIPTION@243"
   },
   "B01015": {
@@ -1412,7 +1412,7 @@
     "description": "Table: Mission | Field: NAME@300"
   },
   "B01016": {
-    "message": "In Chenzhou, met Jingyang, a Minister's Son in Ministry of Rites, who paints terribly. Return later to see him.\n\n",
+    "message": "In Chenzhou, met Jing Yang, the son of the Minister of Rites, who paints terribly. Return later to see him.",
     "description": "Table: Mission | Field: DESCRIPTION@300"
   },
   "B01017": {
@@ -1420,7 +1420,7 @@
     "description": "Table: Mission | Field: NAME@301"
   },
   "B01018": {
-    "message": "Jingyang sells art to buy medicine for his father, framed and ill. Moved by him, Lingsha withdraws money from Treasure Aura Bank to help.\n\n",
+    "message": "Jing Yang sells art to buy medicine for his father, framed and ill. Moved by his filial piety, Lingsha plans to withdraw money from Treasure Aura Bank to help.",
     "description": "Table: Mission | Field: DESCRIPTION@301"
   },
   "B01019": {
@@ -1428,15 +1428,15 @@
     "description": "Table: Mission | Field: NAME@302"
   },
   "B01020": {
-    "message": "Jingyang claims a descendant will become Shu's Great Wealth and repay then. Debt unrecoverable in this lifetime! (completed)\n\n",
+    "message": "Jing Yang claims a descendant will become Shu's Great Wealth and repay then. Debt unrecoverable in this lifetime! (completed)",
     "description": "Table: Mission | Field: DESCRIPTION@302"
   },
   "B01021": {
-    "message": "Shushan Disciple",
+    "message": "Shu Mountain Disciple",
     "description": "Table: Mission | Field: NAME@303"
   },
   "B01022": {
-    "message": "That cold-faced, warm-hearted Shu Shan disciple said he's tracking a sect traitor. He flew northeast. Help if time permits.\n\n",
+    "message": "That cold-faced, warm-hearted Shu Mountain disciple said he's tracking a sect traitor. He flew northeast. Help if time permits.",
     "description": "Table: Mission | Field: DESCRIPTION@303"
   },
   "B01023": {
@@ -1444,7 +1444,7 @@
     "description": "Table: Mission | Field: NAME@304"
   },
   "B01024": {
-    "message": "Dao Zhen defied master and stole Shu Shan elixir to protect his brother. Returned to Shu Shan to face punishment. (completed)\n\n",
+    "message": "Daozhen defied his master and stole Shu Mountain elixir to protect his brother. Returned to Shu Mountain to face punishment. (completed)",
     "description": "Table: Mission | Field: DESCRIPTION@304"
   },
   "B01025": {
@@ -1452,7 +1452,7 @@
     "description": "Table: Mission | Field: NAME@305"
   },
   "B01026": {
-    "message": "Help Xuanxiao fetch a section of Phoenix Flower Branch from Drunken Flower Shade in the back mountain.",
+    "message": "Help Xuanxiao fetch a section of Phoenix Flower Branch from Drunken Bower in the back mountain.",
     "description": "Table: Mission | Field: DESCRIPTION@305"
   },
   "B01027": {
@@ -1484,7 +1484,7 @@
     "description": "Table: Mission | Field: NAME@309"
   },
   "B01034": {
-    "message": "Xuanji doesn't want Hua Shuo's bugs. Hua Shuo finds them interesting and keeps them in his room. Wonder what will happen later?\n\n",
+    "message": "Xuanji doesn't want Huaishuo's bugs. Huaishuo finds them interesting and keeps them in his room. Wonder what will happen later?",
     "description": "Table: Mission | Field: DESCRIPTION@309"
   },
   "B01035": {
@@ -1492,7 +1492,7 @@
     "description": "Table: Mission | Field: NAME@310"
   },
   "B01036": {
-    "message": "Qionghua Sect ascended, killing many low cultivation disciples, including Xuanji... ( completed)\n\n",
+    "message": "Qionghua Sect ascended, killing many low-cultivation disciples, including Xuanji... (completed)",
     "description": "Table: Mission | Field: DESCRIPTION@310"
   },
   "B01037": {
@@ -1508,7 +1508,7 @@
     "description": "Table: Mission | Field: NAME@312"
   },
   "B01040": {
-    "message": "After learning her lover Li killed her father, Ouyang Mingzhu chose death. Uncle Zhong guards her in Chenzhou. Visit him if possible.\n\n",
+    "message": "After learning her lover Li Jiangliu killed her father, Ouyang Mingzhu chose death. Uncle Zhong guards her in Chenzhou. Visit him if possible.",
     "description": "Table: Mission | Field: DESCRIPTION@312"
   },
   "B01041": {
@@ -1516,7 +1516,7 @@
     "description": "Table: Mission | Field: NAME@313"
   },
   "B01042": {
-    "message": "Returning to Chenzhou, Zhong Bo handled his lady's funeral and plans to relocate. (Pearl Has Tears completed)\n\n",
+    "message": "Returning to Chenzhou, Uncle Zhong handled his lady's funeral and plans to relocate. (Pearl Has Tears completed)",
     "description": "Table: Mission | Field: DESCRIPTION@313"
   },
   "B01043": {
@@ -1528,7 +1528,7 @@
     "description": "Table: Mission | Field: DESCRIPTION@314"
   },
   "B01045": {
-    "message": "Master Su Shen",
+    "message": "Martial Aunt Sushen",
     "description": "Table: Mission | Field: NAME@315"
   },
   "B01046": {
@@ -1536,11 +1536,11 @@
     "description": "Table: Mission | Field: DESCRIPTION@315"
   },
   "B01047": {
-    "message": "Mechanical Man",
+    "message": "Mechanical Puppet",
     "description": "Table: Mission | Field: NAME@316"
   },
   "B01048": {
-    "message": "Suxin refused to return to Qionghua Sect, giving Ziying a wooden chest. If Sect Leader asks, open chest in front of him.\n\n",
+    "message": "Sushen refused to return to Qionghua Sect, giving Ziying a wooden chest. If Sect Leader asks, open it in front of her.",
     "description": "Table: Mission | Field: DESCRIPTION@316"
   },
   "B01049": {
@@ -1548,7 +1548,7 @@
     "description": "Table: Mission | Field: NAME@317"
   },
   "B01050": {
-    "message": "Mechanical eagle from Sushen's box spoke with her voice, saying she won't return to Qionghua. Sect leader disappointed. ( completed)\n\n",
+    "message": "Mechanical eagle from Sushen's box spoke with her voice, saying she won't return to Qionghua. Sect Leader disappointed. (completed)",
     "description": "Table: Mission | Field: DESCRIPTION@317"
   },
   "B01051": {
@@ -1580,7 +1580,7 @@
     "description": "Table: Mission | Field: NAME@321"
   },
   "B01058": {
-    "message": "Xiaokui says this sword is a cursed sword that backlashes, so dangerous. Ziying vows to purify it and takes it away. (completed)\n\n",
+    "message": "Xiaokui says this sword is a Fellblade that backlashes on its wielder, making it very dangerous. Ziying vows to purify it and takes it away. (completed)",
     "description": "Table: Mission | Field: DESCRIPTION@321"
   },
   "B01059": {
@@ -1600,7 +1600,7 @@
     "description": "Table: Story | Field: NAME@10300"
   },
   "B01063": {
-    "message": "On remote Green Luan Peak, the young\n\nYun Tianhe was honoring his late\n\nfather. As he prepared to roast a wild\n\nboar as an offering, a large boar\n\ndashed into Stone Sink Creek Cave.\n\nGrabbing his bow and sword, Tianhe\n\nchased after it.",
+    "message": "On remote Qingluan Peak, the young\nYun Tianhe was honoring his late\nfather. As he prepared to roast a wild\nboar as an offering, a large boar\ndashed into Stone Sink Cave.\nGrabbing his bow and sword, Tianhe\nchased after it.",
     "description": "Table: Story | Field: MEMO@10300 | Newlines: preserve 1 line break(s)"
   },
   "B01064": {
@@ -1608,7 +1608,7 @@
     "description": "Table: Story | Field: NAME@11300"
   },
   "B01065": {
-    "message": "Tianhe found the cave mechanism\nbreached. Suspecting a boar spirit, he\npursued and met a red-clad girl who\nvanished. Convinced she was the\nspirit, he searched deeper. The girl\nreappeared and explained herself.\nSuddenly, the talisman spirit Kui Zhao\nattacked. Overpowered, Tianhe nocked\nhis sword. Seeing This is a Sword, Kui\nZhao submitted and turned to paper,\nrevealing a hidden door. Beyond it\nwere his parents' coffins. A casual\nswing of the glowing sword unleashed\nan aura that destroyed the tomb.",
+    "message": "Tianhe found the cave mechanism\nbreached. Suspecting a boar spirit, he\npursued and met a red-clad girl who\nvanished. Convinced she was the\nspirit, he searched deeper. The girl\nreappeared and explained herself.\nSuddenly, the talisman spirit Kuizhao\nattacked. Overpowered, Tianhe nocked\nhis sword. Seeing This is a Sword, Kuizhao\nsubmitted and turned to paper,\nrevealing a hidden door. Beyond it\nwere his parents' coffins. A casual\nswing of the glowing sword unleashed\nan aura that destroyed the tomb.",
     "description": "Table: Story | Field: MEMO@11300 | Newlines: preserve 3 line break(s)"
   },
   "B01066": {
@@ -1616,7 +1616,7 @@
     "description": "Table: Story | Field: NAME@20300"
   },
   "B01067": {
-    "message": "Afraid of his father's wrath but\ncurious about the world, Tianhe took\nThis is a Sword and an Ancient Jade,\ndescending with Ling Sha. They reached\nTaiping Village during the Dragon Boat\nFestival. As night fell, Ling Sha went\nto ask the village chief for lodging.",
+    "message": "Afraid of his father's wrath but\ncurious about the world, Tianhe took\nThis is a Sword and an Ancient Jade,\ndescending with Lingsha. They reached\nTaiping Village during the Dragon Boat\nFestival. As night fell, Lingsha went\nto ask the village chief for lodging.",
     "description": "Table: Story | Field: MEMO@20300 | Newlines: preserve 2 line break(s)"
   },
   "B01068": {
@@ -1624,7 +1624,7 @@
     "description": "Table: Story | Field: NAME@20700"
   },
   "B01069": {
-    "message": "Waiting for Ling Sha, Tianhe ate\nzongzi without paying, angering the\nvendor. Then, seeing villagers chase a\nhen, he shot it, thinking he was\nhelping. This enraged the crowd. The\nvendor summoned Zhong Kui to teach\nTianhe a lesson. Tianhe and Ling Sha\ndefeated him, causing a commotion that\ndrew the chief. Recognizing Tianhe as\nYun Tianqing's son, the chief\nrecounted his father's past misdeeds\nand expelled them.",
+    "message": "Waiting for Lingsha, Tianhe ate\nzongzi without paying, angering the\nvendor. Then, seeing villagers chase a\nhen, he shot it, thinking he was\nhelping. This enraged the crowd. The\nvendor summoned Zhong Kui to teach\nTianhe a lesson. Tianhe and Lingsha\ndefeated him, causing a commotion that\ndrew the chief. Recognizing Tianhe as\nYun Tianqing's son, the chief\nrecounted his father's past misdeeds\nand expelled them.",
     "description": "Table: Story | Field: MEMO@20700 | Newlines: preserve 1 line break(s)"
   },
   "B01070": {
@@ -1632,7 +1632,7 @@
     "description": "Table: Story | Field: NAME@21600"
   },
   "B01071": {
-    "message": "Expelled and with night falling, they\ncamped by Chaohu Lake. Tianhe's huge\nappetite consumed all their food. At\nnight, his attempt to hunt attracted\nmonsters. Outmatched and injured, they\nwere saved by a young man on a sword\nwho swiftly killed the monsters and\nleft. Soon, Huaishuo and Xuanji\nappeared, chasing him to Chenzhou.\nLing Sha called them sword immortals.\nTianhe noticed the young man's\nclothing pattern matched his Ancient\nJade's, so they decided to go to\nChenzhou.",
+    "message": "Expelled and with night falling, they\ncamped by Chao Lake. Tianhe's huge\nappetite consumed all their food. At\nnight, his attempt to hunt attracted\nmonsters. Outmatched and injured, they\nwere saved by a young man on a sword\nwho swiftly killed the monsters and\nleft. Soon, Huaishuo and Xuanji\nappeared, chasing him to Chenzhou.\nLingsha called them sword immortals.\nTianhe noticed the young man's\nclothing pattern matched his Ancient\nJade's, so they decided to go to\nChenzhou.",
     "description": "Table: Story | Field: MEMO@21600 | Newlines: preserve 3 line break(s)"
   },
   "B01072": {
@@ -1640,23 +1640,23 @@
     "description": "Table: Story | Field: NAME@21900"
   },
   "B01073": {
-    "message": "In Shouyang City, while Ling Sha\nbought food, Tianhe saw her portrait\non a notice and took it down,\nprompting constables to arrest her.\nChief constable Pei Jian intervened,\ninviting Tianhe to Magistrate Liu's\nresidence. Ling Sha was taken away,\nand Tianhe went with Pei Jian.",
+    "message": "In Shouyang City, while Lingsha\nbought food, Tianhe saw her portrait\non a notice and took it down,\nprompting constables to arrest her.\nChief constable Pei Jian intervened,\ninviting Tianhe to Liu Mansion.\nLingsha was taken away,\nand Tianhe went with Pei Jian.",
     "description": "Table: Story | Field: MEMO@21900 | Newlines: preserve 1 line break(s)"
   },
   "B01074": {
-    "message": "Liu Residence Old Friend",
+    "message": "Liu Mansion Old Friend",
     "description": "Table: Story | Field: NAME@30300"
   },
   "B01075": {
-    "message": "Magistrate Liu Shifeng was an old\nfriend of Yun Tianqing. He knew little\nabout him but revealed Yun had once\nbrought a baby girl, now his daughter\nLiu Mengli. That night, Ling Sha woke\nTianhe, wanting to leave for Chenzhou.\nExiting, they found themselves in\nmist. Navigating through it, they met\nMengli, who had cast the spell to test\nTianhe. Grateful to Yun Tianqing, she\nwas saddened by his death. She\nproposed a deal: Ling Sha would\ninvestigate the Nvluo Rock monster\nincident in exchange for having her\nwanted posters removed. They agreed\nand set out together the next day.",
+    "message": "Magistrate Liu Shifeng was an old\nfriend of Yun Tianqing. He knew little\nabout him but revealed Yun had once\nbrought a baby girl, now his daughter\nLiu Mengli. That night, Lingsha woke\nTianhe, wanting to leave for Chenzhou.\nExiting, they found themselves in\nmist. Navigating through it, they met\nMengli, who had cast the spell to test\nTianhe. Grateful to Yun Tianqing, she\nwas saddened by his death. She\nproposed a deal: Lingsha would\ninvestigate the Nvluo Rock monster\nincident in exchange for having her\nwanted posters removed. They agreed\nand set out together the next day.",
     "description": "Table: Story | Field: MEMO@30300 | Newlines: preserve 2 line break(s)"
   },
   "B01076": {
-    "message": "Nvluo Huaiyao",
+    "message": "Nvluo Sophoramon",
     "description": "Table: Story | Field: NAME@31300"
   },
   "B01077": {
-    "message": "Nvluo Rock was littered with dead\npagoda tree demons. Ling Sha fell into\na trap. Reaching the depths, they\nfound frightened young demons who made\nthe trap. The demons explained they\nharmed people because overharvesting\nof Lixiang Grass left them without\nfood. A sword immortal had killed the\nadults. Persuaded to leave, the young\ndemons were promised moderate\nharvesting. Grateful, they gave the\nEarth Spirit Pearl. Using it to\nreturn, they saw Huaishuo and Xuanji\narriving. To protect the young demons,\nTianhe lied to send them away. Moved,\nMengli decided to join their quest.",
+    "message": "Nvluo Rock was littered with dead\nsophoramon. Lingsha fell into\na trap. Reaching the depths, they\nfound frightened young ones who made\nthe trap. They explained they\nharmed people because overharvesting\nof Parting Herb left them without\nfood. A sword immortal had killed the\nadults. Persuaded to leave, the young\nsophoramon were promised moderate\nharvesting. Grateful, they gave the\nEarth Spirit Pearl. Using it to\nreturn, they saw Huaishuo and Xuanji\narriving. To protect the young ones,\nTianhe lied to send them away. Moved,\nMengli decided to join their quest.",
     "description": "Table: Story | Field: MEMO@31300 | Newlines: preserve 3 line break(s)"
   },
   "B01078": {
@@ -1672,7 +1672,7 @@
     "description": "Table: Story | Field: NAME@51400"
   },
   "B01081": {
-    "message": "In Chenzhou, they met Qin Ji, a Qin\nfamily daughter-in-law who left home\nseeking immortality. Returning to find\nher husband dead, she wished to pay\nrespects at his tablet in the guarded\nThousand Buddha Pagoda. The group\nagreed to help her enter at night.\nThere, they met Jiang Shi, a concubine\nmarried during the husband's illness.\nJiang Shi scolded Qin Ji and made her\npromise to leave Chenzhou forever\nafter offering incense. Qin Ji\ncomplied. The next day, she played a\nfarewell song and vanished. Jiang Shi\ncommitted suicide that night. Later,\nHuaishuo and Xuanji agreed to fly them\nto Buxian Town, but they must walk the\nfinal path themselves.",
+    "message": "In Chenzhou, they met Qin Ji, a Qin\nfamily daughter-in-law who left home\nseeking immortality. Returning to find\nher husband dead, she wished to pay\nrespects at his tablet in the guarded\nThousand Buddha Pagoda. The group\nagreed to help her enter at night.\nThere, they met Lady Jiang, a concubine\nmarried during the husband's illness.\nLady Jiang scolded Qin Ji and made her\npromise to leave Chenzhou forever\nafter offering incense. Qin Ji\ncomplied. The next day, she played a\nfarewell song and vanished. Lady Jiang\ncommitted suicide that night. Later,\nHuaishuo and Xuanji agreed to fly them\nto Boxian Town, but they must walk the\nfinal path themselves.",
     "description": "Table: Story | Field: MEMO@51400 | Newlines: preserve 4 line break(s)"
   },
   "B01082": {
@@ -1680,7 +1680,7 @@
     "description": "Table: Story | Field: NAME@60800"
   },
   "B01083": {
-    "message": "After resting in Buxian Town due to\nLing Sha's discomfort, they ascended\nTaiyi Immortal Path. Tianhe was\nattacked by a monster, saved again by\nthe young swordsman. Hearing they\nsought immortality, he regretted\nhelping and left coldly. Midway, a\nfemale warrior explained the mountain\npeak housed the strict Kunlun Qionghua\nSect. Many aspirants failed and stayed\nhalfway, hoping to retry. Thanking\nher, they continued to the sect.",
+    "message": "After resting in Boxian Town due to\nLingsha's discomfort, they ascended\nTaiyi Immortal Path. Tianhe was\nattacked by a monster, saved again by\nthe young swordsman. Hearing they\nsought immortality, he regretted\nhelping and left coldly. Midway, a\nfemale warrior explained the mountain\npeak housed the strict Kunlun Qionghua\nSect. Many aspirants failed and stayed\nhalfway, hoping to retry. Thanking\nher, they continued to the sect.",
     "description": "Table: Story | Field: MEMO@60800 | Newlines: preserve 3 line break(s)"
   },
   "B01084": {
@@ -1688,7 +1688,7 @@
     "description": "Table: Story | Field: NAME@61300"
   },
   "B01085": {
-    "message": "At the majestic Qionghua Sect gate,\nthey were stopped but then summoned by\nthe leader, Su Yao. She mentioned Yun\nTianqing and agreed to accept them if\nthey passed a trial in the Illusory\nRealm of Xuyu. Succeeding, they\nformally joined. Su Yao assigned a\nteaching uncle-the young swordsman\nMurong Ziying.",
+    "message": "At the majestic Qionghua Sect gate,\nthey were stopped but then summoned by\nthe leader, Suyao. She mentioned Yun\nTianqing and agreed to accept them if\nthey passed a trial in the Illusory\nRealm of Xuyu. Succeeding, they\nformally joined. Suyao assigned a\nteaching Martial Uncle - the young\nswordsman Murong Ziying.",
     "description": "Table: Story | Field: MEMO@61300 | Newlines: preserve 3 line break(s)"
   },
   "B01086": {
@@ -1696,7 +1696,7 @@
     "description": "Table: Story | Field: NAME@70500"
   },
   "B01087": {
-    "message": "Tianhe overslept and was scolded.\nZiying taught them cultivation and\nsword-riding, and explained rules: the\nBack Mountain was forbidden, and a\ndemon realm reappears every nineteen\nyears, having wounded the sect before.\nAfter Ziying left, the newly skilled\ntrio decided to fly down the mountain\nto unwind.",
+    "message": "Tianhe overslept and was scolded.\nZiying taught them cultivation and\nsword-riding, and explained rules: the\nBack Mountain was forbidden, and a\nyao realm reappears every nineteen\nyears, having wounded the sect before.\nAfter Ziying left, the newly skilled\ntrio decided to fly down the mountain\nto unwind.",
     "description": "Table: Story | Field: MEMO@70500 | Newlines: preserve 2 line break(s)"
   },
   "B01088": {
@@ -1704,7 +1704,7 @@
     "description": "Table: Story | Field: NAME@71200"
   },
   "B01089": {
-    "message": "Flying to a desert, they found a\nsuffering village. A mother\ncontemplated killing her newborn to\nspare it hardship. They gave water and\nfood. Ziying arrived angry but\nprioritized helping. The chief said\nthe Water Spirit Pearl could revive\ntheir water source. Ziying promised to\nborrow it from the sect. Back at\nQionghua, Leader Su Yao refused.",
+    "message": "Flying to a desert, they found a\nsuffering village. A mother\ncontemplated killing her newborn to\nspare it hardship. They gave water and\nfood. Ziying arrived angry but\nprioritized helping. The chief said\nthe Water Spirit Pearl could revive\ntheir water source. Ziying promised to\nborrow it from the sect. Back at\nQionghua, Sect Leader Suyao refused.",
     "description": "Table: Story | Field: MEMO@71200 | Newlines: preserve 3 line break(s)"
   },
   "B01090": {
@@ -1712,7 +1712,7 @@
     "description": "Table: Story | Field: NAME@80100"
   },
   "B01091": {
-    "message": "At night, This is a Sword pointed to\nthe forbidden area. Using the Ancient\nJade, they opened a gate. Inside an\nicy cave, they found a man, Xuanxiao,\nfrozen in ice. He said Tianhe's sword\nwas Wangshu, paired with the sealed\nXihe, both forged by Qionghua. The\njade was a key. Tianhe's parents were\nhis juniors. Ziying arrived,\nrecognized Xuanxiao from his master's\norders, and bowed. Xuanxiao ordered\nZiying not to tell the leader and sent\nthem away.",
+    "message": "At night, This is a Sword pointed to\nthe forbidden area. Using the Ancient\nJade, they opened a gate. Inside an\nicy cave, they found a man, Xuanxiao,\nfrozen in ice. He said Tianhe's sword\nwas Wangshu, paired with the sealed\nXihe, both forged by Qionghua. The\njade was a key. Tianhe's parents were\nhis juniors. Ziying arrived,\nrecognized Xuanxiao from his\ngrandmaster's orders, and bowed.\nXuanxiao ordered Ziying not to tell\nthe Sect Leader and sent them away.",
     "description": "Table: Story | Field: MEMO@80100 | Newlines: preserve 4 line break(s)"
   },
   "B01092": {
@@ -1720,7 +1720,7 @@
     "description": "Table: Story | Field: NAME@90100"
   },
   "B01093": {
-    "message": "Tianhe later visited Xuanxiao again.\nXuanxiao explained he was punished\nlong ago. Though he could break free,\nhis fiery energy required three cold\nartifacts to suppress safely. Tianhe\noffered to help. Moved, Xuanxiao\ntaught him the Freezing Spell and sent\nhim to elders Qingyang and Chongguang.\nThe elders revealed the artifacts were\nin Jimo, Chaohu, and Shennong Cave.",
+    "message": "Tianhe later visited Xuanxiao again.\nXuanxiao explained he was punished\nlong ago. Though he could break free,\nhis fiery energy required three cold\nartifacts to suppress safely. Tianhe\noffered to help. Moved, Xuanxiao\ntaught him Cryomancy and sent\nhim to elders Qingyang and Chongguang.\nThe elders revealed the artifacts were\nin Jimo, Chao Lake, and Shennong Cave.",
     "description": "Table: Story | Field: MEMO@90100 | Newlines: preserve 3 line break(s)"
   },
   "B01094": {
@@ -1728,7 +1728,7 @@
     "description": "Table: Story | Field: NAME@91200"
   },
   "B01095": {
-    "message": "In Jimo during a fox spirit's\nbirthday, people seemed troubled. They\nhelped scholar Xia Yuanchen find his\nadopted daughter, taken by Fox Third\nGrandfather to torment the mountain\ngod Xia. They confronted the fox,\nrescued the girl, and drove him away.\nXia Yuanchen gifted them the Guangji\nCold Map.",
+    "message": "In Jimo during a fox spirit's\nbirthday, people seemed troubled. They\nhelped scholar Xia Yuanchen find his\nadopted daughter, taken by Third Grand\nUncle Fox to torment the mountain\ngod Xia. They confronted the fox,\nrescued the girl, and drove him away.\nXia Yuanchen gifted them the Guangji\nCold Map.",
     "description": "Table: Story | Field: MEMO@91200 | Newlines: preserve 3 line break(s)"
   },
   "B01096": {
@@ -1744,7 +1744,7 @@
     "description": "Table: Story | Field: NAME@101400"
   },
   "B01099": {
-    "message": "In the hot Shennong Cave, they saved\nhalf-immortal Chu Bihan. She and her\nsister Chu Hanjing were tree spirits\nneeding the Fire Stone to become\nimmortal and produce the Suoluo Fruit\nartifact. The elder sister was\nreluctant, but Tianhe fetched the\nstone. The younger sister then\nrevealed only one could ascend.\nIgnoring warnings, she merged with the\nstone. The fruit formed, but her soul\nperished. The elder sister explained\ntheir master's warning about selfish\ndesires, then her soul also perished.\nDepressed, they left.",
+    "message": "In the hot Shennong Cave, they saved\nhalf-immortal Chu Bihen. She and her\nsister Chu Hanjing were tree spirits\nneeding the Fire Stone to become\nimmortal and produce the Suoluo Fruit\nartifact. The elder sister was\nreluctant, but Tianhe fetched the\nstone. The younger sister then\nrevealed only one could ascend.\nIgnoring warnings, she merged with the\nstone. The fruit formed, but her soul\nperished. The elder sister explained\ntheir master's warning about selfish\ndesires, then her soul also perished.\nDepressed, they left.",
     "description": "Table: Story | Field: MEMO@101400 | Newlines: preserve 5 line break(s)"
   },
   "B01100": {
@@ -1752,7 +1752,7 @@
     "description": "Table: Story | Field: NAME@110200"
   },
   "B01101": {
-    "message": "Back at Qionghua, disciples accused\nLing Sha of theft. The leader refused\nto see them. Tianhe expressed a desire\nto leave after finding the last\nartifact. The others agreed. Under the\nmoon, they spoke with a sense of\nfarewell. The next morning, they set\nout for Chaohu.",
+    "message": "Back at Qionghua, disciples accused\nLingsha of theft. Sect Leader refused\nto see them. Tianhe expressed a desire\nto leave after finding the last\nartifact. The others agreed. Under the\nmoon, they spoke with a sense of\nfarewell. The next morning, they set\nout for Chao Lake.",
     "description": "Table: Story | Field: MEMO@110200 | Newlines: preserve 2 line break(s)"
   },
   "B01102": {
@@ -1760,7 +1760,7 @@
     "description": "Table: Story | Field: NAME@110701"
   },
   "B01103": {
-    "message": "At Chaohu Lake, they rescued a\ndrowning villager. Borrowing a boat\nand diving, they found an underwater\ndemon nest, Juchao Kingdom. They met\nthe little pagoda tree demon from\nbefore. It recognized Ziying as its\nparents' killer. Tianhe blocked Ziying\nfrom attacking, causing a rift. The\nlittle demon said the kind demons here\nweren't causing the whirlpools and\ngave them the Kun Scale artifact.",
+    "message": "At Chao Lake, they rescued a\ndrowning villager. Borrowing a boat\nand diving, they found an underwater\nyao nest, Juchao Kingdom. They met\nthe little sophoramon from\nbefore. It recognized Ziying as its\nparents' killer. Tianhe blocked Ziying\nfrom attacking, causing a rift. The\nlittle sophoramon said the kind yaoguai\nhere weren't causing the whirlpools and\ngave them the Kun Scale artifact.",
     "description": "Table: Story | Field: MEMO@110701 | Newlines: preserve 4 line break(s)"
   },
   "B01104": {
@@ -1768,15 +1768,15 @@
     "description": "Table: Story | Field: NAME@120400"
   },
   "B01105": {
-    "message": "Mengli returned to Shouyang to warn\nfishermen. Troubled by the argument,\nTianhe visited Xuanxiao, who counseled\nhim. Tianhe gave him two artifacts and\nspoke of leaving. Xuanxiao didn't\nforce him to stay but borrowed Wangshu\nSword to break the ice and face the\ncoming demon realm.",
+    "message": "Mengli returned to Shouyang to warn\nfishermen. Troubled by the argument,\nTianhe visited Xuanxiao, who counseled\nhim. Tianhe gave him two artifacts and\nspoke of leaving. Xuanxiao didn't\nforce him to stay but borrowed Wangshu\nSword to break the ice and face the\ncoming yao realm.",
     "description": "Table: Story | Field: MEMO@120400 | Newlines: preserve 1 line break(s)"
   },
   "B01106": {
-    "message": "Demon Realm Descends",
+    "message": "Yao Realm Descends",
     "description": "Table: Story | Field: NAME@120700"
   },
   "B01107": {
-    "message": "Mengli visited Tianhe at morning,\nconfessed her feelings, and left\nabruptly when Ling Sha announced the\ndemon realm's arrival. Tianhe found\nMengli on Cloud Terrace. She revealed\nthe demon realm was her homeland; Yun\nTianqing had saved her long ago. She\nthen entered the realm. Tianhe chased\nbut was repelled by its barrier and\nsaved by Ziying.",
+    "message": "Mengli visited Tianhe in the morning,\nconfessed her feelings, and left\nabruptly when Lingsha announced the\nyao realm's arrival. Tianhe found\nMengli on Cloud Terrace. She revealed\nthe yao realm was her homeland; Yun\nTianqing had saved her long ago. She\nthen entered the realm. Tianhe chased\nbut was repelled by its barrier and\nsaved by Ziying.",
     "description": "Table: Story | Field: MEMO@120700 | Newlines: preserve 2 line break(s)"
   },
   "B01108": {
@@ -1784,7 +1784,7 @@
     "description": "Table: Story | Field: NAME@121100"
   },
   "B01109": {
-    "message": "Wanting answers, Tianhe went to the\nforbidden area but was blocked by\ndisciples. Leader Su Yao emerged,\nsaying Xuanxiao used him and wouldn't\nsee him. She blamed Xuanxiao's sealing\non Yun Tianqing and Su Yu's betrayal\nnineteen years ago. Shocked, they\ndecided to seek advice from the elders\nat Qingfeng Stream.",
+    "message": "Wanting answers, Tianhe went to the\nforbidden area but was blocked by\ndisciples. Sect Leader Suyao emerged,\nsaying Xuanxiao used him and wouldn't\nsee him. She blamed Xuanxiao's sealing\non Yun Tianqing and Suyu's betrayal\nnineteen years ago. Shocked, they\ndecided to seek advice from the elders\nat Breezy Brook.",
     "description": "Table: Story | Field: MEMO@121100 | Newlines: preserve 3 line break(s)"
   },
   "B01110": {
@@ -1792,7 +1792,7 @@
     "description": "Table: Story | Field: NAME@130500"
   },
   "B01111": {
-    "message": "The elders were unwilling to judge the\npast. They said to cross the demon\nrealm's barrier, they needed Shadow-\nBranch from the ghost realm,\naccessible via Mount Buzhou. There,\nthey met the ancient Dragon Holding\nthe Candle. Intrigued by Tianhe's\nfearlessness and belief in controlling\nhis own fate, the dragon opened the\npath, hinting at a future cost. Tianhe\nfelt strange energies clash inside him\nbut soon calmed.",
+    "message": "The elders were unwilling to judge the\npast. They said to cross the yao\nrealm's barrier, they needed Shadowveil\nSprig from the ghost realm,\naccessible via Mount Buzhou. There,\nthey met the ancient Candle-Holding\nDragon. Intrigued by Tianhe's\nfearlessness and belief in controlling\nhis own fate, the dragon opened the\npath, hinting at a future cost. Tianhe\nfelt strange energies clash inside him\nbut soon calmed.",
     "description": "Table: Story | Field: MEMO@130500 | Newlines: preserve 3 line break(s)"
   },
   "B01112": {
@@ -1800,7 +1800,7 @@
     "description": "Table: Story | Field: NAME@130700"
   },
   "B01113": {
-    "message": "In the ghost realm, they stole Shadow-\nBranch and found the Turning Mirror\nPlatform. Tianhe saw his father Yun\nTianqing, who explained: Qionghua used\nthe Twin Swords to trap the demon\nrealm and absorb its power, causing a\nbloody war. Yun Tianqing and Su Yu,\nopposed to the war, fled with Wangshu\nSword and a rescued young demon.\nLosing one sword ruined Qionghua's\nplan. Su Yu later died from the\nsword's cold backlash, and Yun\nTianqing died from trying to save her.\nXuanxiao, losing Wangshu's balance,\nbecame mad and was sealed",
+    "message": "In the ghost realm, they stole\nShadowveil Sprig and found the Turning\nMirror Platform. Tianhe saw his father\nYun Tianqing, who explained: Qionghua\nused the dual swords to trap the yao\nrealm and absorb its power, causing a\nbloody war. Yun Tianqing and Suyu,\nopposed to the war, fled with Wangshu\nSword and a rescued young demon.\nLosing one sword ruined Qionghua's\nplan. Suyu later died from the\nsword's cold backlash, and Yun\nTianqing died from trying to save her.\nXuanxiao, losing Wangshu's balance,\nbecame mad and was sealed.",
     "description": "Table: Story | Field: MEMO@130700 | Newlines: preserve 2 line break(s)"
   },
   "B01114": {
@@ -1808,7 +1808,7 @@
     "description": "Table: Story | Field: NAME@131200"
   },
   "B01115": {
-    "message": "Ghost soldiers arrived to arrest them\nfor the private meeting. A ghost\nofficial, Ren Kui, helped them escape\nto the Abyss of Exile and onto the\nGreen Bamboo Boat. The boatman was\nLing Sha's uncle, Han Beikuang. He\nrevealed their clan's short lifespans\nwere punishment for tomb raiding, and\nthey atoned as ghost officials. Ling\nSha realized her quest for longevity\nwas likely futile.",
+    "message": "Ghost soldiers arrived to arrest them\nfor the private meeting. A ghost\nofficial, Rengui, helped them escape\nto Exile Abyss and onto the\nGreen Bamboo Boat. The boatman was\nLingsha's uncle, Han Beikuang. He\nrevealed their clan's short lifespans\nwere punishment for tomb raiding, and\nthey atoned as ghost officials. Lingsha\nrealized her quest for longevity\nwas likely futile.",
     "description": "Table: Story | Field: MEMO@131200 | Newlines: preserve 2 line break(s)"
   },
   "B01116": {
@@ -1816,23 +1816,23 @@
     "description": "Table: Story | Field: NAME@140100"
   },
   "B01117": {
-    "message": "Back in the mortal world, Ling Sha\ninsisted on raiding Fengshen Mausoleum\ndespite the risks. Inside, she tried\nto take the divine Houyi's bow for\nTianhe. The guardian Ju Mang condemned\nher but, upon sensing Tianhe's pure\nsoul and divine dragon aura, allowed\nthe bow to accept him as master.",
+    "message": "Back in the mortal world, Lingsha\ninsisted on raiding Fengshen Mausoleum\ndespite the risks. Inside, she tried\nto take the divine Houyi's bow for\nTianhe. The guardian Ju Mang condemned\nher but, upon sensing Tianhe's pure\nsoul and divine dragon aura, allowed\nthe bow to accept him as master.",
     "description": "Table: Story | Field: MEMO@140100 | Newlines: preserve 3 line break(s)"
   },
   "B01118": {
-    "message": "Demon Realm Illusory Dream",
+    "message": "Yao Realm Illusory Dream",
     "description": "Table: Story | Field: NAME@140700"
   },
   "B01119": {
-    "message": "Using Shadow-Branch, they entered the\ndemon realm and were confronted by\nguards until Mengli appeared. Her\nattitude was cold. She took them to\nmeet her mother, the ruler Chanyou.",
+    "message": "Using Shadowveil Sprig, they entered\nthe yao realm and were confronted by\nguards until Mengli appeared. Her\nattitude was cold. She took them to\nmeet her mother, the ruler Chanyou.",
     "description": "Table: Story | Field: MEMO@140700 | Newlines: preserve 2 line break(s)"
   },
   "B01120": {
-    "message": "Xuanxiao To Dream",
+    "message": "Xuanxiao's Past Dream",
     "description": "Table: Story | Field: NAME@141200"
   },
   "B01121": {
-    "message": "Chanyou, though unfriendly, let them\nenter a dream to witness the events of\nnineteen years ago, finally\nunderstanding Xuanxiao's sealing",
+    "message": "Chanyou, though unfriendly, let them\nenter a dream to witness the events of\nnineteen years ago, finally\nunderstanding Xuanxiao's sealing.",
     "description": "Table: Story | Field: MEMO@141200 | Newlines: preserve 2 line break(s)"
   },
   "B01122": {
@@ -1840,7 +1840,7 @@
     "description": "Table: Story | Field: NAME@150100"
   },
   "B01123": {
-    "message": "Qionghua breached the barrier and\nattacked. Huaishuo died protecting\nZiying from fellow disciples. At the\nentrance, they met the freed, sinister\nXuanxiao. Tianhe attacked, but Su Yao\nblocked with Wangshu Sword, causing\nLing Sha to faint. Xuanxiao revealed\nLing Sha was the new Wangshu host, her\nhealth failing from its power drain.\nHe invited Tianhe to ascend together,\ngiving him the Water Spirit Pearl.\nTianhe refused and tried to seize the\nsword. Remembering Tianhe's help,\nXuanxiao didn't harm him, withdrew the\nbinding, and left with the sect.",
+    "message": "Qionghua breached the barrier and\nattacked. Huaishuo died protecting\nZiying from fellow disciples. At the\nentrance, they met the freed, sinister\nXuanxiao. Tianhe attacked, but Suyao\nblocked with Wangshu Sword, causing\nLingsha to faint. Xuanxiao revealed\nLingsha was the new Wangshu host, her\nhealth failing from its power drain.\nHe invited Tianhe to ascend together,\ngiving him the Water Spirit Pearl.\nTianhe refused and tried to seize the\nsword. Remembering Tianhe's help,\nXuanxiao didn't harm him, withdrew the\nbinding, and left with the sect.",
     "description": "Table: Story | Field: MEMO@150100 | Newlines: preserve 4 line break(s)"
   },
   "B01124": {
@@ -1848,7 +1848,7 @@
     "description": "Table: Story | Field: NAME@160200"
   },
   "B01125": {
-    "message": "Ling Sha woke and comforted the guilt-\nridden Tianhe. Mengli had to stay as\nthe new clan leader. At their painful\nparting, Chanyou used a Dreaming\nVessel to create a soulless likeness\nof Mengli to stay with them. Mengli\nsent them back, promising a future\nmeeting, perhaps in another life.\nDespondent, Tianhe wanted to confront\nXuanxiao but was dissuaded. They\ndecided to consult the elders once\nmore.",
+    "message": "Lingsha woke and comforted the guilt-\nridden Tianhe. Mengli had to stay as\nthe new clan leader. At their painful\nparting, Chanyou used a Dreaming\nVessel to create a soulless likeness\nof Mengli to stay with them. Mengli\nsent them back, promising a future\nmeeting, perhaps in another life.\nDespondent, Tianhe wanted to confront\nXuanxiao but was dissuaded. They\ndecided to consult the elders once\nmore.",
     "description": "Table: Story | Field: MEMO@160200 | Newlines: preserve 3 line break(s)"
   },
   "B01126": {
@@ -1856,7 +1856,7 @@
     "description": "Table: Story | Field: NAME@161000"
   },
   "B01127": {
-    "message": "At Qingfeng Stream, they found\nChongguang dead and Qingyang crippled\nby Xuanxiao, who sought Elder Zong\nLian's journal. Qingyang said the\njournal, given to Yun Tianqing, was\nthe only hope to stop Xuanxiao's\ndisastrous ascension. Tianhe retrieved\nit from Green Luan Peak. Ling Sha's\ncondition worsened. Studying it,\nZiying found only two ways: persuade\nXuanxiao to stop, or kill him.\nResolved, Tianhe decided to return to\nQionghua and try persuasion, despite a\nforeboding feeling.",
+    "message": "At Breezy Brook, they found\nChongguang dead and Qingyang crippled\nby Xuanxiao, who sought Elder\nZonglian's journal. Qingyang said the\njournal, given to Yun Tianqing, was\nthe only hope to stop Xuanxiao's\ndisastrous ascension. Tianhe retrieved\nit from Qingluan Peak. Lingsha's\ncondition worsened. Studying it,\nZiying found only two ways: persuade\nXuanxiao to stop, or kill him.\nResolved, Tianhe decided to return to\nQionghua and try persuasion, despite a\nforeboding feeling.",
     "description": "Table: Story | Field: MEMO@161000 | Newlines: preserve 3 line break(s)"
   },
   "B01128": {
@@ -1876,7 +1876,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@10201"
   },
   "B01132": {
-    "message": "1-1. Offering Pig to Ancestor",
+    "message": "1-1. Offering Pig to Father",
     "description": "Table: StoryDesc | Field: MEMO@10201"
   },
   "B01133": {
@@ -1884,7 +1884,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@10300"
   },
   "B01134": {
-    "message": "1-2-1. Morning: Hunting Boars",
+    "message": "1-2-1. Sink Creek Boar Hunt",
     "description": "Table: StoryDesc | Field: MEMO@10300"
   },
   "B01135": {
@@ -1892,7 +1892,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@10400"
   },
   "B01136": {
-    "message": "1-2-2. Morning: Hunting Boars",
+    "message": "1-2-2. Sink Creek Boar Hunt",
     "description": "Table: StoryDesc | Field: MEMO@10400"
   },
   "B01137": {
@@ -1900,7 +1900,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@10500"
   },
   "B01138": {
-    "message": "1-2-3. Morning: Hunting Boars",
+    "message": "1-2-3. Sink Creek Boar Hunt",
     "description": "Table: StoryDesc | Field: MEMO@10500"
   },
   "B01139": {
@@ -2340,7 +2340,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@71400"
   },
   "B01248": {
-    "message": "5-1-1.Cold Sword Night Cry",
+    "message": "5-1-1. Cold Sword Night Cry",
     "description": "Table: StoryDesc | Field: MEMO@71400"
   },
   "B01249": {
@@ -2348,7 +2348,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@71500"
   },
   "B01250": {
-    "message": "5-1-2.Cold Sword Night Cry",
+    "message": "5-1-2. Cold Sword Night Cry",
     "description": "Table: StoryDesc | Field: MEMO@71500"
   },
   "B01251": {
@@ -2356,7 +2356,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@71900"
   },
   "B01252": {
-    "message": "5-1-3.Cold Sword Night Cry",
+    "message": "5-1-3. Cold Sword Night Cry",
     "description": "Table: StoryDesc | Field: MEMO@71900"
   },
   "B01253": {
@@ -2364,7 +2364,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@72200"
   },
   "B01254": {
-    "message": "5-1-4.Cold Sword Night Cry",
+    "message": "5-1-4. Cold Sword Night Cry",
     "description": "Table: StoryDesc | Field: MEMO@72200"
   },
   "B01255": {
@@ -2372,7 +2372,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@80100"
   },
   "B01256": {
-    "message": "5-1-5.Cold Sword Night Cry",
+    "message": "5-1-5. Cold Sword Night Cry",
     "description": "Table: StoryDesc | Field: MEMO@80100"
   },
   "B01257": {
@@ -2692,7 +2692,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@130200"
   },
   "B01336": {
-    "message": "8-1-1. Imperial Wrath",
+    "message": "8-1-1. Dragon's Wrath",
     "description": "Table: StoryDesc | Field: MEMO@130200"
   },
   "B01337": {
@@ -2700,7 +2700,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@130201"
   },
   "B01338": {
-    "message": "8-1-2. Imperial Wrath",
+    "message": "8-1-2. Dragon's Wrath",
     "description": "Table: StoryDesc | Field: MEMO@130201"
   },
   "B01339": {
@@ -2708,7 +2708,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@130500"
   },
   "B01340": {
-    "message": "8-1-3. Imperial Wrath",
+    "message": "8-1-3. Dragon's Wrath",
     "description": "Table: StoryDesc | Field: MEMO@130500"
   },
   "B01341": {
@@ -2788,7 +2788,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@140700"
   },
   "B01360": {
-    "message": "8-4-1. Lord of the Demon Realm",
+    "message": "8-4-1. Mistress of the Yao Realm",
     "description": "Table: StoryDesc | Field: MEMO@140700"
   },
   "B01361": {
@@ -2796,7 +2796,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@140701"
   },
   "B01362": {
-    "message": "8-4-2. Lord of the Demon Realm",
+    "message": "8-4-2. Mistress of the Yao Realm",
     "description": "Table: StoryDesc | Field: MEMO@140701"
   },
   "B01363": {
@@ -2804,7 +2804,7 @@
     "description": "Table: StoryDesc | Field: CHAPTER@141201"
   },
   "B01364": {
-    "message": "9-1-1. Qionghua's Heavy Dream",
+    "message": "9-1-1. Qionghua's Recurring Dream",
     "description": "Table: StoryDesc | Field: MEMO@141201"
   },
   "B01365": {
@@ -2972,7 +2972,7 @@
     "description": "Table: Scene | Field: NAME@14"
   },
   "B03679": {
-    "message": "Chief's  Lower",
+    "message": "Chief's Lower",
     "description": "Table: Scene | Field: NAME@15"
   },
   "B03680": {
@@ -2988,7 +2988,7 @@
     "description": "Table: Scene | Field: NAME@18"
   },
   "B03683": {
-    "message": "Residence Wu",
+    "message": "Residence E",
     "description": "Table: Scene | Field: NAME@19"
   },
   "B03684": {
@@ -3016,7 +3016,7 @@
     "description": "Table: Scene | Field: NAME@25"
   },
   "B03690": {
-    "message": "InnGuest Room A",
+    "message": "Inn Guest Room A",
     "description": "Table: Scene | Field: NAME@26"
   },
   "B03691": {
@@ -3268,15 +3268,15 @@
     "description": "Table: Scene | Field: NAME@88"
   },
   "B03753": {
-    "message": "Buxian Town",
+    "message": "Boxian Town",
     "description": "Table: Scene | Field: NAME@89"
   },
   "B03754": {
-    "message": "Buxian Town",
+    "message": "Boxian Town",
     "description": "Table: Scene | Field: NAME@90"
   },
   "B03755": {
-    "message": "Inn Guest Rm A",
+    "message": "Inn Guest Room A",
     "description": "Table: Scene | Field: NAME@91"
   },
   "B03756": {
@@ -3284,11 +3284,11 @@
     "description": "Table: Scene | Field: NAME@92"
   },
   "B03757": {
-    "message": "Inn Guest RmC",
+    "message": "Inn Guest Room C",
     "description": "Table: Scene | Field: NAME@93"
   },
   "B03758": {
-    "message": "Carriage MainHall",
+    "message": "Carriage Main Hall",
     "description": "Table: Scene | Field: NAME@94"
   },
   "B03759": {
@@ -3552,7 +3552,7 @@
     "description": "Table: Scene | Field: NAME@159"
   },
   "B03824": {
-    "message": "Xia's Lower",
+    "message": "Xia Yuanchen's Lower",
     "description": "Table: Scene | Field: NAME@160"
   },
   "B03825": {
@@ -3560,7 +3560,7 @@
     "description": "Table: Scene | Field: NAME@161"
   },
   "B03826": {
-    "message": "Xia's Upper",
+    "message": "Xia Yuanchen's Upper",
     "description": "Table: Scene | Field: NAME@162"
   },
   "B03827": {
@@ -3644,7 +3644,7 @@
     "description": "Table: Scene | Field: NAME@182"
   },
   "B03847": {
-    "message": "Soul Summoner",
+    "message": "Soul-Summoning Office",
     "description": "Table: Scene | Field: NAME@183"
   },
   "B03848": {
@@ -3652,7 +3652,7 @@
     "description": "Table: Scene | Field: NAME@184"
   },
   "B03849": {
-    "message": "Sifang Yi",
+    "message": "Sifang B",
     "description": "Table: Scene | Field: NAME@185"
   },
   "B03850": {
@@ -3664,7 +3664,7 @@
     "description": "Table: Scene | Field: NAME@187"
   },
   "B03852": {
-    "message": "Ghost  Room C",
+    "message": "Ghost Room C",
     "description": "Table: Scene | Field: NAME@188"
   },
   "B03853": {
@@ -3704,7 +3704,7 @@
     "description": "Table: Scene | Field: NAME@197"
   },
   "B03862": {
-    "message": "Wangcai's Tale",
+    "message": "Wangcai's Shop",
     "description": "Table: Scene | Field: NAME@198"
   },
   "B03863": {
@@ -3844,7 +3844,7 @@
     "description": "Table: Scene | Field: NAME@232"
   },
   "B03897": {
-    "message": "Liu Residence",
+    "message": "Liu Mansion",
     "description": "Table: Scene | Field: NAME@233"
   },
   "B03898": {
@@ -3852,7 +3852,7 @@
     "description": "Table: Scene | Field: NAME@234"
   },
   "B03899": {
-    "message": "NvLuo 1F",
+    "message": "Nvluo 1F",
     "description": "Table: Scene | Field: NAME@235"
   },
   "B03900": {
@@ -3912,7 +3912,7 @@
     "description": "Table: Scene | Field: NAME@249"
   },
   "B03914": {
-    "message": "Front Hall",
+    "message": "Front Chamber",
     "description": "Table: Scene | Field: NAME@250"
   },
   "B03915": {
@@ -3948,7 +3948,7 @@
     "description": "Table: Scene | Field: NAME@258"
   },
   "B03923": {
-    "message": "Tomb C",
+    "message": "Tomb Chamber C",
     "description": "Table: Scene | Field: NAME@259"
   },
   "B03924": {
@@ -3976,7 +3976,7 @@
     "description": "Table: Scene | Field: NAME@265"
   },
   "B03930": {
-    "message": "Pag. 8f",
+    "message": "Pag. 8F",
     "description": "Table: Scene | Field: NAME@266"
   },
   "B03931": {
@@ -3984,7 +3984,7 @@
     "description": "Table: Scene | Field: NAME@267"
   },
   "B03932": {
-    "message": "BaiHao Path",
+    "message": "Baihao Path",
     "description": "Table: Scene | Field: NAME@268"
   },
   "B03933": {
@@ -4036,11 +4036,11 @@
     "description": "Table: Scene | Field: NAME@280"
   },
   "B03945": {
-    "message": "Fengshen Outer",
+    "message": "Fengshen Tomb Outer",
     "description": "Table: Scene | Field: NAME@281"
   },
   "B03946": {
-    "message": "Fengshen Inner",
+    "message": "Fengshen Tomb",
     "description": "Table: Scene | Field: NAME@282"
   },
   "B03947": {
@@ -4056,7 +4056,7 @@
     "description": "Table: Scene | Field: NAME@285"
   },
   "B03950": {
-    "message": "Illusory Dream Outer",
+    "message": "Twilight Realm Outer",
     "description": "Table: Scene | Field: NAME@286"
   },
   "B03951": {
