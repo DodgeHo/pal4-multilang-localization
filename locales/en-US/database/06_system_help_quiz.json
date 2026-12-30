@@ -8,7 +8,7 @@
     "description": "Table: UI | Field: [条目#1]"
   },
   "B00127": {
-    "message": "Characters Attribute",
+    "message": "Character Attributes",
     "description": "Table: UI | Field: [条目#2]"
   },
   "B00128": {
@@ -60,7 +60,7 @@
     "description": "Table: GameString | Field: STRING@2"
   },
   "B00391": {
-    "message": "TotalSpirits: %d",
+    "message": "Total Spirits: %d",
     "description": "Table: GameString | Field: STRING@3"
   },
   "B00392": {
@@ -76,7 +76,7 @@
     "description": "Table: GameString | Field: STRING@6"
   },
   "B00395": {
-    "message": "Use learns spell %s with %d Spirit points",
+    "message": "Use %d Spirit points to learn spell %s",
     "description": "Table: GameString | Field: STRING@7"
   },
   "B00396": {
@@ -88,7 +88,7 @@
     "description": "Table: GameString | Field: STRING@9 | Tags: preserve all <...> markup tags exactly"
   },
   "B00398": {
-    "message": "EXP:     %d     EXP for Upgrade:  %d",
+    "message": "EXP:     %d     EXP to Next Level:  %d",
     "description": "Table: GameString | Field: STRING@10"
   },
   "B00399": {
@@ -248,7 +248,7 @@
     "description": "Table: GameString | Field: STRING@49 | Tags: preserve all <...> markup tags exactly"
   },
   "B00438": {
-    "message": "Smelt  <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "message": "Smelt <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@50 | Tags: preserve all <...> markup tags exactly"
   },
   "B00439": {
@@ -268,7 +268,7 @@
     "description": "Table: GameString | Field: STRING@54 | Tags: preserve all <...> markup tags exactly"
   },
   "B00443": {
-    "message": "Confirm Forge? <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>\n\nInsufficient Potential, forging may fail.</dc0>",
+    "message": "Confirm Forge? <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>\nInsufficient Potential, forging may fail.</dc0>",
     "description": "Table: GameString | Field: STRING@55 | Tags: preserve all <...> markup tags exactly"
   },
   "B00444": {
@@ -288,7 +288,7 @@
     "description": "Table: GameString | Field: STRING@59"
   },
   "B00448": {
-    "message": "Do you want to infuse \n\n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "message": "Do you want to infuse\n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@60 | Tags: preserve all <...> markup tags exactly"
   },
   "B00449": {
@@ -296,7 +296,7 @@
     "description": "Table: GameString | Field: STRING@61 | Tags: preserve all <...> markup tags exactly"
   },
   "B00450": {
-    "message": "Replace Confirm with <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> and overwrite its existing infusion?</dc0>",
+    "message": "Confirm replacing the existing infusion on <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@62 | Tags: preserve all <...> markup tags exactly"
   },
   "B00451": {
@@ -304,7 +304,7 @@
     "description": "Table: GameString | Field: STRING@63 | Tags: preserve all <...> markup tags exactly"
   },
   "B00452": {
-    "message": "Money spent on this infuse",
+    "message": "Money spent on this infusion",
     "description": "Table: GameString | Field: STRING@64"
   },
   "B00453": {
@@ -396,7 +396,7 @@
     "description": "Table: GameString | Field: STRING@86"
   },
   "B00475": {
-    "message": "Cause Money",
+    "message": "Lose Money",
     "description": "Table: GameString | Field: STRING@87"
   },
   "B00476": {
@@ -404,7 +404,7 @@
     "description": "Table: GameString | Field: STRING@88"
   },
   "B00477": {
-    "message": "Spirit-Essence",
+    "message": "Spirit Essence",
     "description": "Table: GameString | Field: STRING@89"
   },
   "B00478": {
@@ -420,7 +420,7 @@
     "description": "Table: GameString | Field: STRING@92 | Tags: preserve all <...> markup tags exactly"
   },
   "B00481": {
-    "message": "Forging requires 80 wen, %s Potential insufficient; forging may damage Equipment.",
+    "message": "Forging requires 80 Wen; %s has insufficient Potential, and forging may destroy the equipment.",
     "description": "Table: GameString | Field: STRING@93"
   },
   "B00482": {
@@ -456,7 +456,7 @@
     "description": "Table: GameString | Field: STRING@101"
   },
   "B00490": {
-    "message": "Spirit-Essence",
+    "message": "Spirit Essence",
     "description": "Table: GameString | Field: STRING@102"
   },
   "B00491": {
@@ -464,15 +464,15 @@
     "description": "Table: GameString | Field: STRING@103"
   },
   "B00492": {
-    "message": "Do you want to <colour red=255 green=187 blue=0 alpha=255>delete all %s</colour><dc0>?</dc0>",
+    "message": "Do you want to discard all <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@104 | Tags: preserve all <...> markup tags exactly"
   },
   "B00493": {
-    "message": "<colour red=0 green=255 blue=255 alpha=255>%s</colour><dc0>Used up</dc0>",
+    "message": "<colour red=0 green=255 blue=255 alpha=255>%s</colour><dc0> is used up</dc0>",
     "description": "Table: GameString | Field: STRING@105 | Tags: preserve all <...> markup tags exactly"
   },
   "B00494": {
-    "message": "Do you Confirm to Discard \n\n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
+    "message": "Do you want to discard \n<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@106 | Tags: preserve all <...> markup tags exactly"
   },
   "B00495": {
@@ -484,7 +484,7 @@
     "description": "Table: GameString | Field: STRING@108"
   },
   "B00497": {
-    "message": "Do you Confirm to \n\n<colour red=255 green=187 blue=0 alpha=255>overwrite this save file</colour><dc0>?</dc0>",
+    "message": "Do you want to \n<colour red=255 green=187 blue=0 alpha=255>overwrite this save file</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@109 | Tags: preserve all <...> markup tags exactly"
   },
   "B00498": {
@@ -496,7 +496,7 @@
     "description": "Table: GameString | Field: STRING@111"
   },
   "B00500": {
-    "message": "Does Confirm want Return to Title Interface?",
+    "message": "Do you want to return to the title screen?",
     "description": "Table: GameString | Field: STRING@112"
   },
   "B00501": {
@@ -528,7 +528,7 @@
     "description": "Table: GameString | Field: STRING@119"
   },
   "B00508": {
-    "message": "Sir, do you Confirm to buy these items?",
+    "message": "Sir, would you like to buy these items?",
     "description": "Table: GameString | Field: STRING@120"
   },
   "B00509": {
@@ -544,11 +544,11 @@
     "description": "Table: GameString | Field: STRING@123 | Tags: preserve all <...> markup tags exactly"
   },
   "B00512": {
-    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>Left the party</dc0>",
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> left the party</dc0>",
     "description": "Table: GameString | Field: STRING@124 | Tags: preserve all <...> markup tags exactly"
   },
   "B00513": {
-    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>joined the party</dc0>",
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> joined the party</dc0>",
     "description": "Table: GameString | Field: STRING@125 | Tags: preserve all <...> markup tags exactly"
   },
   "B00514": {
@@ -608,11 +608,11 @@
     "description": "Table: GameString | Field: STRING@156"
   },
   "B00528": {
-    "message": "Kill Monster type    %.2f%%",
+    "message": "Monster Types Defeated    %.2f%%",
     "description": "Table: GameString | Field: STRING@157"
   },
   "B00529": {
-    "message": "Gears Collect. Ratio    %.2f%%",
+    "message": "Gear Collection Ratio    %.2f%%",
     "description": "Table: GameString | Field: STRING@158"
   },
   "B00530": {
@@ -620,7 +620,7 @@
     "description": "Table: GameString | Field: STRING@159"
   },
   "B00531": {
-    "message": "Sp. chest  rate    %.2f%%",
+    "message": "Chest Open Rate    %.2f%%",
     "description": "Table: GameString | Field: STRING@160"
   },
   "B00532": {
@@ -716,7 +716,7 @@
     "description": "Table: GameString | Field: STRING@183"
   },
   "B00555": {
-    "message": "<dc0>Learned</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "message": "<dc0>Learned </dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
     "description": "Table: GameString | Field: STRING@184 | Tags: preserve all <...> markup tags exactly"
   },
   "B00556": {
@@ -728,7 +728,7 @@
     "description": "Table: GameString | Field: STRING@186"
   },
   "B00558": {
-    "message": "Possesses Money:",
+    "message": "Money Owned:",
     "description": "Table: GameString | Field: STRING@187"
   },
   "B00559": {
@@ -796,15 +796,15 @@
     "description": "Table: GameString | Field: STRING@203"
   },
   "B00575": {
-    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> already has infusion effect.</dc0>",
+    "message": "<colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0> already has this infusion effect.</dc0>",
     "description": "Table: GameString | Field: STRING@204 | Tags: preserve all <...> markup tags exactly"
   },
   "B00576": {
-    "message": "Amazing! All answered all correctly!",
+    "message": "Amazing! You answered them all correctly!",
     "description": "Table: GameString | Field: STRING@215"
   },
   "B00577": {
-    "message": "Unfortunately... none of All were answered correctly",
+    "message": "Unfortunately... not all were answered correctly.",
     "description": "Table: GameString | Field: STRING@216"
   },
   "B00578": {
@@ -848,7 +848,7 @@
     "description": "Table: GameString | Field: STRING@226"
   },
   "B00588": {
-    "message": "Supreme Mystery Interface description",
+    "message": "Supreme Heavenly Secret Interface Description",
     "description": "Table: GameString | Field: STRING@227"
   },
   "B00589": {
@@ -860,11 +860,11 @@
     "description": "Table: GameString | Field: STRING@229 | Tags: preserve all <...> markup tags exactly"
   },
   "B00591": {
-    "message": "Do you want Confirm to <colour red=255 green=187 blue=0 alpha=255>Save Progress</colour><dc0>?</dc0>",
+    "message": "Do you want to <colour red=255 green=187 blue=0 alpha=255>save your progress</colour><dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@231 | Tags: preserve all <...> markup tags exactly"
   },
   "B00592": {
-    "message": "Timing: %d s",
+    "message": "Time Left: %d s",
     "description": "Table: GameString | Field: STRING@233"
   },
   "B00593": {
@@ -888,7 +888,7 @@
     "description": "Table: GameString | Field: STRING@238"
   },
   "B00598": {
-    "message": "Steps: %d",
+    "message": "Steps Left: %d",
     "description": "Table: GameString | Field: STRING@245"
   },
   "B00599": {
@@ -904,7 +904,7 @@
     "description": "Table: GameString | Field: STRING@248 | Tags: preserve all <...> markup tags exactly"
   },
   "B00602": {
-    "message": "Obtained <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
+    "message": "Use <colour red=255 green=187 blue=0 alpha=255>%s</colour><dc0>*%d</dc0><br/>",
     "description": "Table: GameString | Field: STRING@249 | Tags: preserve all <...> markup tags exactly"
   },
   "B00603": {
@@ -996,7 +996,7 @@
     "description": "Table: GameString | Field: STRING@272"
   },
   "B00625": {
-    "message": "Herbalist",
+    "message": "Apothecary",
     "description": "Table: GameString | Field: STRING@273"
   },
   "B00626": {
@@ -1024,7 +1024,7 @@
     "description": "Table: GameString | Field: STRING@279 | Tags: preserve all <...> markup tags exactly"
   },
   "B00632": {
-    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0>Learned</dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
+    "message": "<colour red=141 green=201 blue=255 alpha=255>%s</colour><dc0> learned </dc0><colour red=255 green=187 blue=0 alpha=255>%s</colour>",
     "description": "Table: GameString | Field: STRING@280 | Tags: preserve all <...> markup tags exactly"
   },
   "B00633": {
@@ -1056,7 +1056,7 @@
     "description": "Table: GameString | Field: STRING@287 | Tags: preserve all <...> markup tags exactly"
   },
   "B00640": {
-    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Buxian Town</colour> <dc0>?</dc0>",
+    "message": "Go to <colour red=255 green=187 blue=0 alpha=255>Boxian Town</colour> <dc0>?</dc0>",
     "description": "Table: GameString | Field: STRING@288 | Tags: preserve all <...> markup tags exactly"
   },
   "B00641": {
@@ -1140,7 +1140,7 @@
     "description": "Table: GameString | Field: STRING@308"
   },
   "B00661": {
-    "message": "Xia Yuanchen's ",
+    "message": "Xia Yuanchen's House",
     "description": "Table: GameString | Field: STRING@312"
   },
   "B00662": {
@@ -1148,7 +1148,7 @@
     "description": "Table: GameString | Field: STRING@313"
   },
   "B00663": {
-    "message": "Elders'",
+    "message": "Elders' Quarters",
     "description": "Table: GameString | Field: STRING@314"
   },
   "B01387": {
@@ -1172,7 +1172,7 @@
     "description": "Table: HelpTips | Field: CLASS@1"
   },
   "B01392": {
-    "message": "If you want to take a break\n\nmid-game, remember to save your\n\nprogress first~ In the in-game\n\nsystem Interface, click <image set=maimai0 name=sy_xitong/><dc0> to\n\nsee the 'Save Game' option on\n\nthe right. Click it, then\n\nselect a corresponding save\n\nslot, left-click to save the\n\ncurrent progress there!\n\nAdditionally, you cannot Save\n\nGame Progress anytime in\n\ndungeons; only by seeing special\n\nglowing magic circles,\n\napproaching and investigating\n\nthem, can you enter the\n\nInterface for saving games.\n\nHowever, if your inventory\n\ncontains a magical snow cake\n\ncalled 'Prime Starry Sky', you\n\ncan Use it to Save anytime in\n\ndungeons. Of course, 'Prime\n\nStarry Sky' will be consumed,\n\nso please use it\n\ncarefully~</dc0>",
+    "message": "If you want to take a break\nmid-game, remember to save your\nprogress first~ In the in-game\nsystem interface, click <image set=maimai0 name=sy_xitong/><dc0> to\nsee the 'Save Game' option on\nthe right. Click it, then\nselect a corresponding save\nslot, and left-click to save\nyour current progress there!\nAdditionally, you cannot save\ngame progress anytime in\ndungeons; only by approaching\nand investigating special\nglowing magic circles can you\nopen the save interface.\nHowever, if your inventory\ncontains a magical snow cake\ncalled 'Prime Starry Sky', you\ncan use it to save anytime in\ndungeons. Of course, 'Prime\nStarry Sky' will be consumed,\nso please use it\ncarefully~</dc0>",
     "description": "Table: HelpTips | Field: TIPS@1 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01393": {
@@ -1196,15 +1196,15 @@
     "description": "Table: HelpTips | Field: CLASS@4"
   },
   "B01398": {
-    "message": "In the system Interface, click\nthe System Settings option to\ncustomize various aspects of the\ngame, including volume\nadjustment, whether to enable\nAuto Battle, whether to enable\nthe novice tutorial, and more.\nAdditionally, players can view\nrelevant statistical data of\ntheir hard-earned achievements\nin the game here! For example,\nthe completion rate of Plot, the\ntypes of Knock Down Monster,\nitem collection completion, and\nso on. If All reaches 100%,\nwouldn't that be a great sense\nof accomplishment?",
+    "message": "In the system interface, click\nthe System Settings option to\ncustomize various aspects of the\ngame, including volume\nadjustment, whether to enable\nAuto Battle, whether to enable\nthe novice tutorial, and more.\nAdditionally, players can view\nrelevant statistical data of\ntheir hard-earned achievements\nin the game here! For example,\nstory completion rate, the\ntypes of monsters defeated,\nitem collection completion, and\nso on. If all of them reach\n100%, wouldn't that be a great\nsense of accomplishment?",
     "description": "Table: HelpTips | Field: TIPS@4 | Newlines: preserve 1 line break(s)"
   },
   "B01399": {
-    "message": "PAL Series Intro.",
+    "message": "Chinese Paladin Series Intro.",
     "description": "Table: HelpTips | Field: CLASS@5"
   },
   "B01400": {
-    "message": "For players new to the 'Sword &\nFairy' series, various\nintroductory materials about the\ngame can be found in the <image set=maimai0 name=bt_tanmi/><dc0> on\nthe title screen. These may help\nyou quickly understand the game\nand immerse yourself in the\nadventure of becoming a great\nhero!</dc0>",
+    "message": "For players new to the 'Chinese\nPaladin' series, various\nintroductory materials about the\ngame can be found in the <image set=maimai0 name=bt_tanmi/><dc0> on\nthe title screen. These may help\nyou quickly understand the game\nand immerse yourself in the\nadventure of becoming a great\nhero!</dc0>",
     "description": "Table: HelpTips | Field: TIPS@5 | Tags: preserve all <...> markup tags exactly"
   },
   "B01401": {
@@ -1216,11 +1216,11 @@
     "description": "Table: HelpTips | Field: TIPS@6 | Tags: preserve all <...> markup tags exactly"
   },
   "B01403": {
-    "message": "Xianjian Quiz",
+    "message": "Chinese Paladin Quiz",
     "description": "Table: HelpTips | Field: CLASS@7"
   },
   "B01404": {
-    "message": "Click the <image set=maimai0 name=bt_wenda/><dc0> on the title screen\nto see three sets of Sword &\nFairy trivia questions, which\ncover extensive knowledge about\nthe series! Answering a full set\ncorrectly grants corresponding\nrewards when starting a new\ngame!</dc0>",
+    "message": "Click the <image set=maimai0 name=bt_wenda/><dc0> on the title screen\nto see three sets of Chinese\nPaladin trivia questions, which\ncover extensive knowledge about\nthe series! Answering a full set\ncorrectly grants corresponding\nrewards when starting a new\ngame!</dc0>",
     "description": "Table: HelpTips | Field: TIPS@7 | Tags: preserve all <...> markup tags exactly"
   },
   "B01405": {
@@ -1236,7 +1236,7 @@
     "description": "Table: HelpTips | Field: CLASS@9"
   },
   "B01408": {
-    "message": "In the upper right corner of the\ngame screen, the portrait of the\ncurrent party leader is\ndisplayed. Left-clicking the\nportrait enters the game's\nsystem interface. In the system\ninterface, you can view the\ncurrent party members, various\ncharacter statuses and\nattributes, equipped items,\nquest-related hints, as well as\nset various system options,\nsave/load games, exit the game,\netc. This is arguably the most\nfrequently used interface for\nplayers, so be sure to\nfamiliarize yourself with it!\nYou can directly access various\ntabs of the system interface\nusing the F1 to F7 keys on your\nkeyboard.",
+    "message": "In the upper right corner of the\ngame screen, the portrait of the\ncurrent party leader is\ndisplayed. Left-clicking the\nportrait enters the game's\nsystem interface. In the system\ninterface, you can view the\ncurrent party members, various\ncharacter statuses and\nattributes, carried equipment\nand items, quest-related hints,\nas well as set various system\noptions, save/load games, exit\nthe game, etc. This is arguably\nthe most frequently used\ninterface for players, so be\nsure to familiarize yourself\nwith it! You can directly access\nvarious tabs of the system\ninterface using the F1 to F7\nkeys on your keyboard.",
     "description": "Table: HelpTips | Field: TIPS@9 | Newlines: preserve 2 line break(s)"
   },
   "B01409": {
@@ -1244,7 +1244,7 @@
     "description": "Table: HelpTips | Field: CLASS@10"
   },
   "B01410": {
-    "message": "In town outdoors or in mazes,\npress the ＜ or ＞ keys to rotate\nthe view left/right; hold the\nCTRL key and move the mouse to\nadjust the view up/down,\nallowing you to easily enjoy\nscenery from different angles~",
+    "message": "Outdoors in towns or in mazes,\npress the < or > keys to rotate\nthe view left/right; hold the\nCTRL key and move the mouse to\nadjust the view up/down,\nallowing you to easily enjoy\nscenery from different angles~",
     "description": "Table: HelpTips | Field: TIPS@10"
   },
   "B01411": {
@@ -1268,7 +1268,7 @@
     "description": "Table: HelpTips | Field: CLASS@13"
   },
   "B01416": {
-    "message": "Being a hero inevitably involves\nclimbing hills and ladders. When\na bright yellow up/down arrow\nprompt appears in Scene, it\nmeans it's time for heroes to\nuse their agile limbs-remember\nto press the left mouse button or\nthe SPACE key. In areas with\nintricate terrain, sometimes\nonly Climb vines or ladders can\nreach the upper or lower level.",
+    "message": "Being a hero inevitably involves\nclimbing hills and ladders. When\na bright yellow up/down arrow\nprompt appears in the scene, it\nmeans it's time for heroes to\nuse their agile limbs-remember\nto press the left mouse button or\nthe SPACE key. In areas with\nintricate terrain, sometimes\nonly by climbing vines or ladders\ncan you reach the upper or lower\nlevel.",
     "description": "Table: HelpTips | Field: TIPS@13"
   },
   "B01417": {
@@ -1324,7 +1324,7 @@
     "description": "Table: HelpTips | Field: CLASS@20"
   },
   "B01430": {
-    "message": "Many players likely want to\ncapture those beautiful in-game\nmoments, right? The game\nnaturally includes this feature:\njust press F8 on your keyboard,\nand the current screen will be\nsaved automatically to\nthesnapshoot folder in the\ngame's installation directory.\nThis way, you can admire these\nexquisite images anytime~",
+    "message": "Many players likely want to\ncapture those beautiful in-game\nmoments, right? The game\nnaturally includes this feature:\njust press F8 on your keyboard,\nand the current screen will be\nsaved automatically to\nthe snapshoot folder in the\ngame's installation directory.\nThis way, you can admire these\nexquisite images anytime~",
     "description": "Table: HelpTips | Field: TIPS@20 | Newlines: preserve 2 line break(s)"
   },
   "B01431": {
@@ -1344,7 +1344,7 @@
     "description": "Table: HelpTips | Field: TIPS@22 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01435": {
-    "message": "HP  ",
+    "message": "Vitality",
     "description": "Table: HelpTips | Field: CLASS@23"
   },
   "B01436": {
@@ -1352,15 +1352,15 @@
     "description": "Table: HelpTips | Field: TIPS@23 | Newlines: preserve 2 line break(s)"
   },
   "B01437": {
-    "message": "TP  ",
+    "message": "Qi",
     "description": "Table: HelpTips | Field: CLASS@24"
   },
   "B01438": {
-    "message": "Qi is a character's vital\nenergy.In the game, using\nspecial skills and maze scene\nskills consumes Qi.Qi can only\nbe restored by attacking enemies\nor being attacked during\nbattles.",
+    "message": "Qi is a character's vital\nenergy. In the game, using\nspecial skills and maze scene\nskills consumes Qi. Qi can only\nbe restored by attacking enemies\nor being attacked during\nbattles.",
     "description": "Table: HelpTips | Field: TIPS@24 | Newlines: preserve 2 line break(s)"
   },
   "B01439": {
-    "message": "MP  ",
+    "message": "Spirit",
     "description": "Table: HelpTips | Field: CLASS@25"
   },
   "B01440": {
@@ -1408,11 +1408,11 @@
     "description": "Table: HelpTips | Field: TIPS@30 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01451": {
-    "message": "Physical  ",
+    "message": "Attack",
     "description": "Table: HelpTips | Field: CLASS@31"
   },
   "B01452": {
-    "message": "Physical is a character's basic\noffensive power. It is\nrepresented in the equipment\ninterface by <image set=maimai0 name=eq_wu/><dc0>. Characters\nwith high attack power deal\ngreater damage when using weapons\nor special skills against\nenemies.</dc0>",
+    "message": "Attack is a character's basic\noffensive power. It is\nrepresented in the equipment\ninterface by <image set=maimai0 name=eq_wu/><dc0>. Characters\nwith high attack power deal\ngreater damage when using weapons\nor special skills against\nenemies.</dc0>",
     "description": "Table: HelpTips | Field: TIPS@31 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01453": {
@@ -1444,7 +1444,7 @@
     "description": "Table: HelpTips | Field: CLASS@35"
   },
   "B01460": {
-    "message": "Will is a character's spiritual\npower, shown as <image set=maimai0 name=eq_ling/><dc0> in the\nequipment interface. Higher\nspirit boosts the power of\nimmortal arts!</dc0>",
+    "message": "Will is a character's spiritual\npower, shown as <image set=maimai0 name=eq_ling/><dc0> in the\nequipment interface. Higher\nWill boosts the power of\nimmortal arts!</dc0>",
     "description": "Table: HelpTips | Field: TIPS@35 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01461": {
@@ -1452,7 +1452,7 @@
     "description": "Table: HelpTips | Field: CLASS@36"
   },
   "B01462": {
-    "message": "Five Elements are primordial\nenergies: Water, Fire,\nThunder, Wind, and Earth,\ncountering each other in that\norder. A character's mastery is\nshown in the equipment interface\nvia <image set=maimai0 name=eq_shui/><dc0> </dc0><image set=maimai0 name=eq_huo/><dc0> </dc0><image set=maimai0 name=eq_lei/><dc0> </dc0><image set=maimai0 name=eq_feng/><dc0> </dc0><image set=maimai0 name=eq_tu/><dc0>. High\nWater mastery increases Water\nspell damage but also increases\nvulnerability to Earth\nspells.</dc0>",
+    "message": "Five Elements are primordial\nenergies: Water, Fire,\nThunder, Wind, and Earth,\ncountering each other in that\norder. A character's mastery is\nshown in the equipment interface\nvia <image set=maimai0 name=eq_shui/><dc0> </dc0><image set=maimai0 name=eq_huo/><dc0> </dc0><image set=maimai0 name=eq_lei/><dc0> </dc0><image set=maimai0 name=eq_feng/><dc0> </dc0><image set=maimai0 name=eq_tu/><dc0>. Higher\nWater mastery means a higher\nvalue after </dc0><image set=maimai0 name=eq_shui/><dc0>, boosting Water\nspell damage but increasing\nvulnerability to Earth\nspells.</dc0>",
     "description": "Table: HelpTips | Field: TIPS@36 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01463": {
@@ -1460,7 +1460,7 @@
     "description": "Table: HelpTips | Field: CLASS@37"
   },
   "B01464": {
-    "message": "Damage: Increases the power of\nattacks. Physical Damage boosts\nthe potency of normal attacks and\nspecial skills, while Five\nElements Attribute Damage adds\nelemental damage to normal\nattacks. Absorption: Includes\nabsorbing physical damage and\nFive Elements attribute damage.\nWhen the absorption rate exceeds\n100%, your party's Spirit will\nactually increase when hit by\nenemy attacks. Reflection:\nIncludes reflecting physical\ndamage and Five Elements\nattribute damage. The Reflection\nattribute does not reduce the\ndamage your party takes, but\nafter the damage is reflected,\nthe enemy will also suffer some\ndamage.",
+    "message": "Damage: Increases the power of\nattacks. Physical Damage boosts\nthe potency of normal attacks and\nspecial skills, while Five\nElements Attribute Damage adds\nelemental damage to normal\nattacks. Absorption: Includes\nabsorbing physical damage and\nFive Elements attribute damage.\nWhen the absorption rate exceeds\n100%, your party's Vitality will\nactually increase when hit by\nenemy attacks. Reflection:\nIncludes reflecting physical\ndamage and Five Elements\nattribute damage. The Reflection\nattribute does not reduce the\ndamage your party takes, but\nafter the damage is reflected,\nthe enemy will also suffer some\ndamage.",
     "description": "Table: HelpTips | Field: TIPS@37 | Newlines: preserve 2 line break(s)"
   },
   "B01465": {
@@ -1476,7 +1476,7 @@
     "description": "Table: HelpTips | Field: CLASS@39"
   },
   "B01468": {
-    "message": "In the system Interface, click\n\n<image set=maimai0 name=sy_xianshu/><dc0> to view the spells, special\n\nskills currently mastered by our\n\nCharacters, and to learn new\n\nspells. On the right side of the\n\npage, click different category\n\nIcon to enter separate Interface\n\nfor special skills or for a\n\ncertain category of spells within\n\nFive Elements. Players will find\n\nit very simple once they actually\n\ntry it~</dc0>",
+    "message": "In the system interface, click\n<image set=maimai0 name=sy_xianshu/><dc0> to view the spells and\nspecial skills currently mastered\nby your characters, and to learn\nnew spells. On the right side of\nthe page, click different\ncategory icons to open separate\ninterfaces for special skills or\nfor each elemental category of\nspells. Players will find it very\nsimple once they try it~</dc0>",
     "description": "Table: HelpTips | Field: TIPS@39 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01469": {
@@ -1484,7 +1484,7 @@
     "description": "Table: HelpTips | Field: CLASS@40"
   },
   "B01470": {
-    "message": "'Five Elements' refers to the\n\nprimordial spirits of heaven and\n\nearth, encompassing the five\n\nelements: Water, Fire,\n\nThunder, Wind, and Earth,\n\nwhich overcome each other in that\n\norder. In Battle, Use's spells\n\nare also divided into these five\n\nattributes. For example, if an\n\nenemy's Five Elements Attribute\n\nis Fire, then our Use\n\nWater-attribute spell Attack can\n\nachieve twice the result with\n\nhalf the effort~ Skillfully Use\n\nFive Elements spells can often\n\ngreatly determine the outcome of\n\na Battle.",
+    "message": "'Five Elements' refers to the\nprimordial spirits of heaven and\nearth, encompassing the five\nelements: Water, Fire,\nThunder, Wind, and Earth,\nwhich overcome each other in that\norder. Spells used in battle are\nalso divided into these five\nattributes. For example, if an\nenemy's element is Fire, then\nattacking with a Water-attribute\nspell achieves twice the result\nwith half the effort~ Skillfully\nusing Five Elements spells can\noften determine the outcome of a\nbattle.",
     "description": "Table: HelpTips | Field: TIPS@40 | Newlines: preserve 3 line break(s)"
   },
   "B01471": {
@@ -1508,7 +1508,7 @@
     "description": "Table: HelpTips | Field: CLASS@43"
   },
   "B01476": {
-    "message": "Note: Liu Mengli's Battle\nSpecial Skill requires special\n'incense' to perform. This\nincense can be bought at Pharmacy\nin towns. Don't forget to buy\nsome~",
+    "message": "Note: Liu Mengli's battle\nspecial skills require special\n'incense' to perform. This\nincense can be bought at\npharmacies in towns. Don't forget\nto buy some~",
     "description": "Table: HelpTips | Field: TIPS@43"
   },
   "B01477": {
@@ -1532,7 +1532,7 @@
     "description": "Table: HelpTips | Field: CLASS@46"
   },
   "B01482": {
-    "message": "In towns, unless there is a\nspecific Plot, Battle will never\noccur, so players can shop and\nrestock safely. In wilds,\ncaves, and other mazes, various\nMonster dwell; if encountered,\nit's a fight to the death...",
+    "message": "In towns, unless there is a\nspecific plot event, battles will\nnever occur, so players can shop\nand restock safely. In the wilds,\ncaves, and other mazes, various\nmonsters dwell; if encountered,\nit's a fight to the death...",
     "description": "Table: HelpTips | Field: TIPS@46"
   },
   "B01483": {
@@ -1540,7 +1540,7 @@
     "description": "Table: HelpTips | Field: CLASS@47"
   },
   "B01484": {
-    "message": "Monster refers to characters in\nthe maze who will Attack our\nparty. After encountering them,\nplayers must not hold back-give\nit your all to Battle! The\nBattle between Monster is a\nmatter of life and death~",
+    "message": "Monsters are creatures in mazes\nthat attack your party. Upon\nencountering them, do not hold\nback-give it your all in battle!\nBattles against monsters are a\nmatter of life and death~",
     "description": "Table: HelpTips | Field: TIPS@47"
   },
   "B01485": {
@@ -1568,11 +1568,11 @@
     "description": "Table: HelpTips | Field: TIPS@50 | Newlines: preserve 2 line break(s)"
   },
   "B01491": {
-    "message": "Select AttackTarget",
+    "message": "Select Attack Target",
     "description": "Table: HelpTips | Field: CLASS@51"
   },
   "B01492": {
-    "message": "After entering battle, once our\nside selects an attack method and\nchooses the enemy to target, the\nattack begins!When characters\nlearn specific skills or immortal\narts, they can also attack all\nenemies at once.",
+    "message": "After entering battle, once our\nside selects an attack method and\nchooses the enemy to target, the\nattack begins! When characters\nlearn specific skills or immortal\narts, they can also attack all\nenemies at once.",
     "description": "Table: HelpTips | Field: TIPS@51 | Newlines: preserve 1 line break(s)"
   },
   "B01493": {
@@ -1588,7 +1588,7 @@
     "description": "Table: HelpTips | Field: CLASS@53"
   },
   "B01496": {
-    "message": "After entering battle, click <image set=maimai0 name=co_shu/><dc0>\nto use the magic spells you have\nlearned to attack enemies. Magic\nspells are divided into five\nattributes, with Water, Fire,\nThunder, Wind, Earth following\na cycle of mutual restraint. If\nthe spell you use happens to\ncounter the enemy's attribute,\nyou can deal significant damage!\nCasting spells consumes your\ncharacter's Divine Power. At\nsuch times, remember to take\nelixirs that restore Divine Power\nto replenish what was consumed,\nor you might struggle in the next\nbattle.</dc0>",
+    "message": "After entering battle, click <image set=maimai0 name=co_shu/><dc0>\nto use the magic spells you have\nlearned to attack enemies. Magic\nspells are divided into five\nattributes, with Water, Fire,\nThunder, Wind, Earth following\na cycle of mutual restraint. If\nthe spell you use happens to\ncounter the enemy's attribute,\nyou can deal significant damage!\nCasting spells consumes your\ncharacter's Spirit. At such\ntimes, remember to take elixirs\nthat restore Spirit to replenish\nwhat was consumed, or you might\nstruggle in the next battle.</dc0>",
     "description": "Table: HelpTips | Field: TIPS@53 | Newlines: preserve 2 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01497": {
@@ -1612,7 +1612,7 @@
     "description": "Table: HelpTips | Field: CLASS@56"
   },
   "B01502": {
-    "message": "In battle, click <image set=maimai0 name=co_fang/><dc0> to reduce\nthe damage taken from the next\nenemy attack. When a\ncharacter's Spirit is low,\ndefending can buy time to use\nrecovery elixirs!</dc0>",
+    "message": "In battle, click <image set=maimai0 name=co_fang/><dc0> to reduce\nthe damage taken from the next\nenemy attack. When a\ncharacter's Vitality is low,\ndefending can buy time to use\nrecovery elixirs!</dc0>",
     "description": "Table: HelpTips | Field: TIPS@56 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01503": {
@@ -1648,7 +1648,7 @@
     "description": "Table: HelpTips | Field: TIPS@60 | Newlines: preserve 1 line break(s)"
   },
   "B01511": {
-    "message": "Battle in Death",
+    "message": "Death in Battle",
     "description": "Table: HelpTips | Field: CLASS@61"
   },
   "B01512": {
@@ -1676,7 +1676,7 @@
     "description": "Table: HelpTips | Field: CLASS@64"
   },
   "B01518": {
-    "message": "In battle, monsters can inflict\nharmful statuses like Silence or\nSleep on your party. Use items\nor skills to remove them, or\napply similar effects to enemies\nfor intertesting strategies.\nStatus effects include: Bondage\n(uncontrollable), Seal\n(can't use items/spells),\nForbid (can't use\nitems/skills), Sleep\n(uncontrollable until\ndamaged), Chaotics (attacks\nall with doubled power), Mad\n(uncontrollable actions except\nitems).",
+    "message": "In battle, monsters can inflict\nharmful statuses like Seal or\nSleep on your party. Use items\nor skills to remove them, or\napply similar effects to enemies\nfor interesting strategies.\nStatus effects include: Paralyze\n(uncontrollable), Seal\n(can't use items/spells),\nForbid (can't use\nitems/skills), Sleep\n(uncontrollable until\ndamaged), Mad (attacks friend or\nfoe with doubled power), Chaos\n(uncontrollable actions on friend\nor foe except using items).",
     "description": "Table: HelpTips | Field: TIPS@64 | Newlines: preserve 9 line break(s)"
   },
   "B01519": {
@@ -1692,7 +1692,7 @@
     "description": "Table: HelpTips | Field: CLASS@66"
   },
   "B01522": {
-    "message": "Five Poisons are five\nattribute-based toxins. While\nless flashy than spells, their\ntoxicity is potent. Poisoned\nallies lose Spirit each turn\nunless cured, hampering combat.\nYou can poison enemies, but many\nbosses are immune. Each poison\nreduces Spirit and has a unique\neffect: Water blocks Spirit\nrecovery; Fire reduces Spirit by\na percentage; Thunder drains\nSpirit on attack; Wind reduces\nDivinity by a percentage; Earth\nblocks Divinity recovery.",
+    "message": "Five Poisons are five\nattribute-based toxins. While\nless flashy than spells, their\ntoxicity is potent. Poisoned\nallies lose Vitality each turn\nunless cured, hampering combat.\nYou can poison enemies, but many\nbosses are immune. Each poison\nreduces Vitality and has a unique\neffect: Water blocks Vitality\nrecovery; Fire reduces Vitality\nby a percentage; Thunder drains\nown Vitality on normal attack;\nWind reduces Spirit by a\npercentage; Earth blocks Spirit\nrecovery.",
     "description": "Table: HelpTips | Field: TIPS@66 | Newlines: preserve 8 line break(s)"
   },
   "B01523": {
@@ -1724,7 +1724,7 @@
     "description": "Table: HelpTips | Field: CLASS@70"
   },
   "B01530": {
-    "message": "Pharmacy sells various Recover\nitems and secret incense. If\nyou're running low on Golden\nWound Medicine,\nSpirit-Returning Pill, or\nBorneol Incense, Clove, come\nshop here.",
+    "message": "Pharmacies sell various recovery\nitems and secret incense. If\nyou're running low on Golden\nWound Medicine,\nSpirit-Returning Pill, or\nBorneol Incense and Clove, come\nshop here.",
     "description": "Table: HelpTips | Field: TIPS@70"
   },
   "B01531": {
@@ -1732,7 +1732,7 @@
     "description": "Table: HelpTips | Field: CLASS@71"
   },
   "B01532": {
-    "message": "Food stalls in various regions\nsell local delicacies. Players\neager to sample the world's\nculinary delights can take this\nopportunity to indulge their\nappetites! Food can restore our\nparty's Health and Spirit.\nUnfortunately, there's no time\nto savor meals leisurely during\nbattle, so food cannot be used\nin combat.",
+    "message": "Food stalls in various regions\nsell local delicacies. Players\neager to sample the world's\nculinary delights can take this\nopportunity to indulge their\nappetites! Food can restore our\nparty's Vitality and Spirit.\nUnfortunately, there's no time\nto savor meals leisurely during\nbattle, so food cannot be used\nin combat.",
     "description": "Table: HelpTips | Field: TIPS@71 | Newlines: preserve 1 line break(s)"
   },
   "B01533": {
@@ -1740,7 +1740,7 @@
     "description": "Table: HelpTips | Field: CLASS@72"
   },
   "B01534": {
-    "message": "General Store naturally sells all\nsorts of items~ including Attack\nItem, Support Item, armor,\nEquip, and armor Smelting\nBlueprint. It's a must-visit\nplace for players after entering\na town!",
+    "message": "The General Store naturally sells\nall sorts of items~ including\nattack items, support items,\narmor, accessories, and armor\nsmelting blueprints. It's a\nmust-visit place for players\nafter entering a town!",
     "description": "Table: HelpTips | Field: TIPS@72"
   },
   "B01535": {
@@ -1748,7 +1748,7 @@
     "description": "Table: HelpTips | Field: CLASS@73"
   },
   "B01536": {
-    "message": "Blacksmith Shop sells various\nWeapon, Ore, and Smelting\nBlueprint for Weapon. When Plot\nreaches a certain point, you can\neven ask the owner to forge\nEquipment, highlighting its\nimportance.",
+    "message": "Blacksmith shops sell various\nweapons, ores, and weapon\nsmelting blueprints. When the\nplot reaches a certain point, you\ncan even ask the owner to forge\nequipment, highlighting their\nimportance.",
     "description": "Table: HelpTips | Field: TIPS@73"
   },
   "B01537": {
@@ -1756,7 +1756,7 @@
     "description": "Table: HelpTips | Field: CLASS@74"
   },
   "B01538": {
-    "message": "At Inn Stay at Inn, you can\nrestore party HP and MP. Always\ntraveling outside, roughing\nit-when back in town, you\ndeserve a good rest, right?",
+    "message": "Staying at an inn restores your\nparty's Vitality and Spirit.\nAlways traveling outside,\nroughing it-when back in town,\nyou deserve a good rest, right?",
     "description": "Table: HelpTips | Field: TIPS@74"
   },
   "B01539": {
@@ -1772,7 +1772,7 @@
     "description": "Table: HelpTips | Field: CLASS@76"
   },
   "B01542": {
-    "message": "As the name suggests, this\nsystem allows heroes to craft\nbetter weapons and equipment\nthemselves. The forging system\nis divided into three\nsubsystems: smelting, forging,\nand enchanting. At first\nglance, it may sound a bit\ncomplex, but it's actually not\nat all. Each subsystem has its\nown function, with clear\ndivision of labor and no\nconfusion. You'll get the hang\nof it as soon as you learn it!\nTo craft anything, you first\nneed blueprints. Save up enough\nmoney and buy them from shops!",
+    "message": "As the name suggests, this\nsystem allows heroes to craft\nbetter weapons and equipment\nthemselves. The forging system\nis divided into three\nsubsystems: smelting, tempering,\nand enchanting. At first\nglance, it may sound a bit\ncomplex, but it's actually not\nat all. Each subsystem has its\nown function, with clear\ndivision of labor and no\nconfusion. You'll get the hang\nof it as soon as you learn it!\nTo craft anything, you first\nneed blueprints. Save up enough\nmoney and buy them from shops!",
     "description": "Table: HelpTips | Field: TIPS@76 | Newlines: preserve 2 line break(s)"
   },
   "B01543": {
@@ -1780,7 +1780,7 @@
     "description": "Table: HelpTips | Field: CLASS@77"
   },
   "B01544": {
-    "message": "Forging involves using existing\nforging blueprints to create a\nbrand-new weapon or piece of\narmor from raw materials!\nEquipment obtained through\nforging is superior to gear sold\nin shops during the same period.\nAs long as players diligently\ncollect various ores as forging\nmaterials, they're sure to\ncraft excellent equipment!",
+    "message": "Smelting involves using existing\nsmelting blueprints to create a\nbrand-new weapon or piece of\narmor from raw materials!\nEquipment obtained through\nsmelting is superior to gear sold\nin shops during the same period.\nAs long as players diligently\ncollect various ores as smelting\nmaterials, they're sure to\ncraft excellent equipment!",
     "description": "Table: HelpTips | Field: TIPS@77 | Newlines: preserve 1 line break(s)"
   },
   "B01545": {
@@ -1788,11 +1788,11 @@
     "description": "Table: HelpTips | Field: CLASS@78"
   },
   "B01546": {
-    "message": "In blacksmith shops across\nvarious towns, players can\ncommission the owner to forge\nequipment for a modest fee of\njust 80 wen. As the game\nprogresses into the mid-to-late\nstages, after specific plot\nevents occur, you'll be able to\nforge equipment anytime from the\nsystem interface, allowing\nplayers to more conveniently\ncraft their own divine weapons\nand gear!",
+    "message": "In blacksmith shops across\nvarious towns, players can\ncommission the owner to smelt\nequipment for a modest fee of\njust 80 wen. As the game\nprogresses into the mid-to-late\nstages, after specific plot\nevents occur, you'll be able to\nsmelt equipment anytime from the\nsystem interface, allowing\nplayers to more conveniently\ncraft their own divine weapons\nand gear!",
     "description": "Table: HelpTips | Field: TIPS@78 | Newlines: preserve 1 line break(s)"
   },
   "B01547": {
-    "message": "Effect of Forging",
+    "message": "Effect of Tempering",
     "description": "Table: HelpTips | Field: CLASS@79"
   },
   "B01548": {
@@ -1800,7 +1800,7 @@
     "description": "Table: HelpTips | Field: TIPS@79 | Newlines: preserve 2 line break(s)"
   },
   "B01549": {
-    "message": "Forging Method",
+    "message": "Tempering Method",
     "description": "Table: HelpTips | Field: CLASS@80"
   },
   "B01550": {
@@ -1812,19 +1812,19 @@
     "description": "Table: HelpTips | Field: CLASS@81"
   },
   "B01552": {
-    "message": "Each piece of equipment has its\nown 'Potential'. Forging\nvarious effects onto it consumes\nthe equipment's potential\nvalue. When the potential\nrequired for forging exceeds the\nequipment's current potential,\nthe forging may fail, and the\nmaterials used will be consumed.\nPlayers must be cautious! When\nan equipment's potential value\nis equal to or less than 0, it\ncan no longer be forged.",
+    "message": "Each piece of equipment has its\nown 'Potential'. Tempering\nvarious effects onto it consumes\nthe equipment's potential\nvalue. When the potential\nrequired for tempering exceeds\nthe equipment's current\npotential, the tempering may\nfail, and the materials used will\nbe consumed. Players must be\ncautious! When an equipment's\npotential value is equal to or\nless than 0, it can no longer be\ntempered.",
     "description": "Table: HelpTips | Field: TIPS@81 | Newlines: preserve 1 line break(s)"
   },
   "B01553": {
-    "message": "Forging Scope",
+    "message": "Tempering Scope",
     "description": "Table: HelpTips | Field: CLASS@82"
   },
   "B01554": {
-    "message": "Different Forging effects apply\nto different Equipment. For\nexample, effects that add Attack\ncannot be used on clothing, and\neffects that add Defense cannot\nbe used on Weapon. The specific\napplicable range is clearly\nwritten on each Forging\nBlueprint, so just read\ncarefully~",
+    "message": "Different tempering effects apply\nto different equipment. For\nexample, effects that add Attack\ncannot be used on clothing, and\neffects that add Defense cannot\nbe used on weapons. The specific\napplicable range is clearly\nwritten on each tempering\nblueprint, so just read\ncarefully~",
     "description": "Table: HelpTips | Field: TIPS@82"
   },
   "B01555": {
-    "message": "Effect of Spirit Infusion",
+    "message": "Effect of Enchanting",
     "description": "Table: HelpTips | Field: CLASS@83"
   },
   "B01556": {
@@ -1836,7 +1836,7 @@
     "description": "Table: HelpTips | Field: CLASS@84"
   },
   "B01558": {
-    "message": "Each piece of equipment has its\nown Spiritual Essence.\nEnchanting can only be performed\nwhen the equipment's spiritual\nessence value is greater than or\nequal to the required amount for\nthe enchantment. Only one\nenchantment effect can exist on a\npiece of equipment at a time,\nbut it can be re-enchanted\nrepeatedly, with new effects\nreplacing previous ones. Players\nare encouraged to experiment with\ndifferent approaches!",
+    "message": "Each piece of equipment has its\nown Spirit Essence. Enchanting\ncan only be performed when the\nequipment's Spirit Essence value\nis greater than or equal to the\nrequired amount for the\nenchantment. Only one\nenchantment effect can exist on a\npiece of equipment at a time,\nbut it can be re-enchanted\nrepeatedly, with new effects\nreplacing previous ones. Players\nare encouraged to experiment with\ndifferent approaches!",
     "description": "Table: HelpTips | Field: TIPS@84 | Newlines: preserve 1 line break(s)"
   },
   "B01559": {
@@ -1844,7 +1844,7 @@
     "description": "Table: HelpTips | Field: CLASS@85"
   },
   "B01560": {
-    "message": "Different enchantment effects\napply to different equipment.\nFor example, effects that boost\nelemental defense can only be\nused on armor, not weapons.The\nspecific applicable range is\nclearly stated in each\nenchantment diagram-just read\ncarefully!",
+    "message": "Different enchantment effects\napply to different equipment.\nFor example, effects that boost\nelemental defense can only be\nused on armor, not weapons. The\nspecific applicable range is\nclearly stated in each\nenchantment blueprint-just read\ncarefully!",
     "description": "Table: HelpTips | Field: TIPS@85 | Newlines: preserve 1 line break(s)"
   },
   "B01561": {
@@ -1864,7 +1864,7 @@
     "description": "Table: PreviewInfo | Field: DESC@0"
   },
   "B01565": {
-    "message": "The ancestral sword transformed strangely. Tianhe swung it in shock. Its energy burst out, destroying the tomb chamber at once!\n",
+    "message": "The ancestral sword transformed strangely. Tianhe swung it in shock. Its energy burst out, destroying the tomb chamber at once!",
     "description": "Table: PreviewInfo | Field: DESC@1"
   },
   "B01566": {
@@ -1872,15 +1872,15 @@
     "description": "Table: PreviewInfo | Field: DESC@2"
   },
   "B01567": {
-    "message": "Ling Sha was injured. As Tianhe prepared to fight the Wind Evil Beast, a hero flew in on a sword and killed the beast instantly!\n",
+    "message": "Lingsha was injured. As Tianhe prepared to fight the Wind Evil Beast, a hero flew in on a sword and killed the beast instantly!",
     "description": "Table: PreviewInfo | Field: DESC@3"
   },
   "B01568": {
-    "message": "Tianhe and his friends follow Huaishuo, flying on swords and roaming the sky freely.\n",
+    "message": "Tianhe and his friends follow Huaishuo, flying on swords and roaming the sky freely.",
     "description": "Table: PreviewInfo | Field: DESC@4"
   },
   "B01569": {
-    "message": "Tianhe and friends drove off the evil fox. Jimo County hangs lanterns and celebrates joyfully together.\n",
+    "message": "Tianhe and friends drove off the evil fox. Jimo County hangs lanterns and celebrates joyfully together.",
     "description": "Table: PreviewInfo | Field: DESC@5"
   },
   "B01570": {
@@ -1888,11 +1888,11 @@
     "description": "Table: PreviewInfo | Field: DESC@6"
   },
   "B01571": {
-    "message": "Tianhe forced into the demon realm, suffered backlash and severe injury. Luckily Ziying arrived in time to avert disaster.\n",
+    "message": "Tianhe forced his way into the yao realm, suffered backlash and severe injury. Luckily Ziying arrived in time to avert disaster.",
     "description": "Table: PreviewInfo | Field: DESC@7"
   },
   "B01572": {
-    "message": "In the battle, Qionghua disciples betrayed Ziying. Huaishuo protected him and was mortally wounded.\n",
+    "message": "In the battle, Qionghua disciples betrayed Ziying. Huaishuo protected him and was mortally wounded.",
     "description": "Table: PreviewInfo | Field: DESC@8"
   },
   "B01573": {
@@ -1900,7 +1900,7 @@
     "description": "Table: PreviewInfo | Field: DESC@9"
   },
   "B01574": {
-    "message": "Tianhe defied heaven, drew his bow and fired the sword.With the power of Houyi's Bow, the Tianhe Sword destroyed Qionghua and ended the disaster!",
+    "message": "Tianhe defied heaven, drew his bow and fired the sword. With the power of Houyi's Bow, the Tianhe Sword destroyed Qionghua and ended the disaster!",
     "description": "Table: PreviewInfo | Field: DESC@10"
   },
   "B01575": {
@@ -1964,7 +1964,7 @@
     "description": "Table: Introduction | Field: NAME@1"
   },
   "B01590": {
-    "message": "<font name=systemBold>1988</font><dc0>Softstar Entertainment was founded in Taipei, becoming the first Chinese PC game developer with just two employees and NT 1 million capital.\n\n</dc0><font name= systemBold>1993</font><dc0>Softstar began developing Chinese Paladin, a wuxia RPG. Despite market decline, they saw potential. The team grew from 1 to 16 members over 2 years and 4 months.\n\n</dc0><font name= systemBold>1995</font><dc0>Chinese Paladin DOS version launched, topping charts and winning critical acclaim. It held #1 on New Game Era's PC rankings for 14 consecutive months.\n\n</dc0><font name= systemBold>2001</font><dc0>New Chinese Paladin and Chinese Paladin: The Inn released, winning player favor and multiple gold awards.\n\n</dc0><font name= systemBold>2003</font><dc0>Chinese Paladin 2 and 3 released. Paladin 3 won over 10 major industry awards, becoming another series milestone.\n\n</dc0><font name= systemBold>2004</font><dc0>Chinese Paladin 3: Quest for sentiments released, setting sales records and winning numerous awards.\n\n</dc0><font name= systemBold>2005</font><dc0>Shanghai Softstar began planning Chinese Paladin 4. After player feedback, development officially started, aiming for new visuals and an emotional Five Elements and Six Realms story.\n\n</dc0><font name= systemBold>Summer 2007</font><dc0>Join beloved characters in Chinese Paladin's world for a mystical Quest for Immortality, experiencing its timeless emotion and adventure!</dc0>",
+    "message": "<font name= systemBold>1988</font><dc0>\nSoftstar Entertainment was founded in Taipei, becoming the first Chinese PC game developer with just two employees and NT$1 million capital.\n\n</dc0><font name= systemBold>1993</font><dc0>\nSoftstar began developing Chinese Paladin, a wuxia RPG. Despite market decline, they saw potential. The team grew from 1 to 16 members over 2 years and 4 months.\n\n</dc0><font name= systemBold>1995</font><dc0>\nChinese Paladin DOS version launched, topping charts and winning critical acclaim. It held #1 on New Game Era's PC rankings for 14 consecutive months.\n\n</dc0><font name= systemBold>2001</font><dc0>\nNew Chinese Paladin and Chinese Paladin: The Inn released, winning player favor and multiple gold awards.\n\n</dc0><font name= systemBold>2003</font><dc0>\nChinese Paladin 2 and 3 released. Chinese Paladin 3 won over 10 major industry awards, becoming another series milestone.\n\n</dc0><font name= systemBold>2004</font><dc0>\nChinese Paladin 3: Quest for Sentiments released, setting sales records and winning numerous awards.\n\n</dc0><font name= systemBold>2005</font><dc0>\nShanghai Softstar began planning Chinese Paladin 4. After player feedback, development officially started, aiming for new visuals and an emotional Five Elements and Six Realms story.\n\n</dc0><font name= systemBold>Summer 2007</font><dc0>\nJoin beloved characters in Chinese Paladin's world for a mystical Quest for Immortality, experiencing its timeless emotion and adventure!</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@1 | Newlines: preserve 24 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01591": {
@@ -1972,7 +1972,7 @@
     "description": "Table: Introduction | Field: NAME@2"
   },
   "B01592": {
-    "message": "<font name= systemBold>July 1995 Chinese Paladin: Sword and Fairy DOS Version Awards:</font>\n\n<dc0>\n\n1996 3rd Multimedia KING TITLE Golden Bag Award – Golden Bag Award for Games\n\n1996 CEM STAR Computer Entertainment Multimedia Expo – Best Domestic Role-Playing Game\n\n</dc0>\n\n<font name= systemBold>1996 Chinese Paladin: Sword and Fairy WIN95 Version Awards:</font>\n\n<dc0>\n\n1997 Computer Player 1st Game Golden Statue Awards – Voted Best Domestic Game, Best Music, Best After-Sales Service\n\n1998 CEM STAR Computer Entertainment Multimedia Expo – Best Role-Playing Game Award\n\n</dc0>\n\n<font name= systemBold> 1999 Chinese Paladin: Sword and Fairy Sega Saturn Version</font>\n\n<font name= systemBold> July 2001  New Chinese Paladin: Sword and Fairy (Lunar Moon, Spirit Maiden Version) Awards:</font>\n\n<dc0>\n\n2002 GAME STAR Game of the Year – Domestic Role-Playing Game Award\n\n</dc0>\n\n<font name= systemBold> August 2001  Chinese Paladin Inn</font>\n\n<font name= systemBold> January 2002 Chinese Paladin: Sword and Fairy Eternal Memoir</font>\n\n<font name= systemBold> January 2003 Chinese Paladin: Sword and Fairy II (First Edition Anniversary Edition)</font>\n\n<font name= systemBold> July 2003 Chinese Paladin: Sword and Fairy III (Pre-order Edition First Batch Edition Deluxe Edition) Awards:</font>\n\n<dc0>\n\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular National Games\n\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular Single-Player Games\n\n2003 6th Computer Player Game Golden Statue Awards Best Domestic Game Award\n\n2003 6th Computer Player Game Golden Statue Awards Best Game Graphics Award\n\n2003 6th Computer Player Game Golden Statue Awards Readers' Choice Best Domestic Game Award\n\n2003 Annual Media Editors Joint Selection 2003 Best Local Original Work\n\n2003 Taiwan Digital Content Competition Expert Jury Digital Content Product Award\n\n2004 GAMESTAR Game of the Year Players Choice Best Single-Player Game Award\n\n2004 GAMESTAR Game of the Year Expert Jury Best Producer Award\n\nE-Sports World Program & GAMESPOT Joint Selection 2003 Best Domestic Game Award\n\nChina Publishers Association 2nd China Cup Multimedia Works Competition Technical Award\n\nComputer Business Information Game World World Storm Player Vote 2003 Best Domestic Game Award\n\n</dc0>\n\n<font name= systemBold>November 2003 Chinese Paladin: Sword and Fairy Mobile</font>\n\n<font name= systemBold> July 2004 Chinese Paladin: Sword and Fairy III Side Story—The Inquiring Heart (Traditional Chinese Standard Edition Deluxe Edition)</font>\n\n<font name= systemBold> November 2004 Chinese Paladin: Sword and Fairy III Side Story—The Inquiring Heart (Simplified Chinese Standard Edition Premium Edition) Awards:</font>\n\n<dc0>\n\n2005 GAMESTAR Game of the Year Expert Jury Best Producer Award\n\n2005 GAMESTAR Game of the Year Expert Jury Best Role-Playing Game Award\n\n2005 GAMESTAR Game of the Year Expert Jury Best Music and Sound Effects Award\n\n1st China Game Industry Annual Conference 2004 China's Top Ten Most Popular Single-Player Games Award\n\n</dc0>\n\n<font name= systemBold>2007 Chinese Paladin: Sword and Fairy IV</font>",
+    "message": "<font name= systemBold>July 1995\nChinese Paladin: Sword and Fairy DOS Version\nAwards:</font><dc0>\n1996 3rd Multimedia KING TITLE Golden Bag Award - Golden Bag Award for Games\n1996 CEM STAR Computer Entertainment Multimedia Expo - Best Domestic Role-Playing Game\n\n</dc0><font name= systemBold>1996\nChinese Paladin: Sword and Fairy WIN95 Version\nAwards:</font><dc0>\n1997 Computer Player 1st Game Golden Statue Awards - Voted Best Domestic Game, Best Music, Best After-Sales Service\n1998 CEM STAR Computer Entertainment Multimedia Expo - Best Role-Playing Game Award\n\n</dc0><font name= systemBold>1999\nChinese Paladin: Sword and Fairy Sega Saturn Version</font><font name= systemBold>\n\nJuly 2001\nNew Chinese Paladin: Sword and Fairy (Yueru/Ling'er Edition)\nAwards:</font><dc0>\n2002 GAME STAR Game of the Year - Domestic Role-Playing Game Award\n\n</dc0><font name= systemBold>August 2001\nChinese Paladin Inn</font><font name= systemBold>\n\nJanuary 2002\nChinese Paladin: Sword and Fairy Eternal Memoir</font><font name= systemBold>\n\nJanuary 2003\nChinese Paladin: Sword and Fairy II (First Edition/Anniversary Edition)</font><font name= systemBold>\n\nJuly 2003\nChinese Paladin: Sword and Fairy III (Pre-order Edition/First Batch Edition/Deluxe Edition)\nAwards:</font><dc0>\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular National Games\n2003 China Game Industry Report and Interstar 2003 China's Top Ten Most Popular Single-Player Games\n2003 6th Computer Player Game Golden Statue Awards Best Domestic Game Award\n2003 6th Computer Player Game Golden Statue Awards Best Game Graphics Award\n2003 6th Computer Player Game Golden Statue Awards Readers' Choice Best Domestic Game Award\n2003 Annual Media Editors Joint Selection 2003 Best Local Original Work\n2003 Taiwan Digital Content Competition Expert Jury Digital Content Product Award\n2004 GAMESTAR Game of the Year Players Choice Best Single-Player Game Award\n2004 GAMESTAR Game of the Year Expert Jury Best Producer Award\nE-Sports World Program & GAMESPOT Joint Selection 2003 Best Domestic Game Award\nChina Publishers Association 2nd China Cup Multimedia Works Competition Technical Award\nComputer Business Information Game World World Storm Player Vote 2003 Best Domestic Game Award\n\n</dc0><font name= systemBold>November 2003\nChinese Paladin: Sword and Fairy Mobile</font><font name= systemBold>\n\nJuly 2004\nChinese Paladin: Sword and Fairy III Side Story - The Inquiring Heart (Traditional Chinese Standard Edition/Deluxe Edition)</font><font name= systemBold>\n\nNovember 2004\nChinese Paladin: Sword and Fairy III Side Story - The Inquiring Heart (Simplified Chinese Standard Edition/Premium Edition)\nAwards:</font><dc0>\n2005 GAMESTAR Game of the Year Expert Jury Best Producer Award\n2005 GAMESTAR Game of the Year Expert Jury Best Role-Playing Game Award\n2005 GAMESTAR Game of the Year Expert Jury Best Music and Sound Effects Award\n1st China Game Industry Annual Conference 2004 China's Top Ten Most Popular Single-Player Games Award\n\n</dc0><font name= systemBold>2007\nChinese Paladin: Sword and Fairy IV</font>",
     "description": "Table: Introduction | Field: INTRODUCTION@2 | Newlines: preserve 60 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01593": {
@@ -1980,7 +1980,7 @@
     "description": "Table: Introduction | Field: NAME@3"
   },
   "B01594": {
-    "message": "The universe began as Chaos, from which Pangu emerged. As Pangu grew, Chaos split: clear qi formed Heaven, turbid qi formed Earth. Upon death, Pangu's essence became the Three Sovereigns-Fuxi, Shennong, Nüwa-and his dispersed power formed the Five Elements (water, fire, thunder, wind, earth). His heart remained between realms, linking Heaven and Earth. From this link and the mingling of qi, the Divine Tree grew, becoming Heaven's life source.    The Three Sovereigns created life. Fuxi used Divine Tree fruits and his energy to create gods-powerful but few, dwelling in Heaven's Divine Realm. Gods were forbidden to reproduce, as mating caused loss of power and death.    Shennong used earthly materials to create beasts (animals, insects)-numerous and varied, but mostly unenlightened.    Nüwa shaped humans from earth, water, her blood, and spirit, granting them intelligence and form but physical weakness.    Gods lived in Heaven; humans and beasts on Earth. The Ghost Realm handled reincarnation. Peace lasted millennia until conflicts arose from overpopulation of humans and beasts.",
+    "message": "The universe began as Chaos, from which Pangu emerged. As Pangu grew, Chaos split: clear qi formed Heaven, turbid qi formed Earth. Upon death, Pangu's essence, qi, and spirit became the Three Sovereigns - Fuxi, Shennong, Nuwa - and his dispersed power formed the Five Elements (water, fire, thunder, wind, earth). His heart remained between realms, linking Heaven and Earth. From this link and the mingling of qi, the Divine Tree grew, becoming Heaven's life source.\nThe Three Sovereigns created life. Fuxi used Divine Tree fruits and his energy to create gods - powerful but few, unable to bear Earth's turbid qi, dwelling in Heaven's celestial realm. Gods were forbidden to reproduce, as mating caused loss of power and death without increasing their numbers.\nShennong used earthly materials to create beasts (animals, insects) - numerous and varied, with differing lifespans and abilities, though mostly unenlightened.\nNuwa shaped humans in her own image from earth, water, her blood, and spirit with willow branches, granting them grace, intelligence, and great comprehension, though weaker bodies and no special powers.\nGods lived in Heaven; humans and beasts on Earth. The Ghost Realm served as the transit for reincarnation. Peace lasted tens of thousands of years until conflicts arose from overpopulation of humans and beasts.",
     "description": "Table: Introduction | Field: INTRODUCTION@3 | Newlines: preserve 7 line break(s)"
   },
   "B01595": {
@@ -1988,7 +1988,7 @@
     "description": "Table: Introduction | Field: NAME@4"
   },
   "B01596": {
-    "message": "Shennong, one of the Three Sovereigns, died in the mortal realm-some say from tasting poisonous herbs, others from mating with beasts. Soon after, the highly intelligent beast ruler Chiyou emerged.           \n\nChiyou led beasts to war against humanity. With divine aid, General Xuanyuan defeated him. With his last strength, Chiyou opened a portal to another realm, sending his remnants there.           \n\nThese remnants cultivated into demons, forming the Demon Realm. The portal became the Divine-Demon Well, the only passage between realms, now heavily guarded and barred.           \n\nAfter the conflict, Fuxi established a divine hierarchy, proclaiming himself Celestial Emperor. He decreed gods superior to humans, who must serve them.           \n\nTens of thousands of years later, corrupt gods sparked human rebellion. The Celestial Emperor ordered suppression, then commanded Nüwa to destroy humanity. She refused, descending to protect them. Stripped of divinity, she led human resistance against divine attacks, mending heaven and earth, saving humanity.           \n\nThe Celestial Emperor acknowledged fault, ordered gods back to heaven, sealed its gates, and isolated the realms. Nüwa died exhausted, but her descendants remained guarding humanity.           \n\nBeasts cultivating can awaken Shennong's inherited power, becoming yao (demons). Humans cultivating can awaken Nüwa's spiritual power, becoming xian (immortals).           \n\nTheir formation depends on talent, cultivation, and earth's energy. Thus, heavens have the Immortal Realm, and the mortal realm has grotto-heavens and blessed lands. Most famous are Mount Shu (with Pangu's Heart) and Mount Kunlun (below the celestial Immortal Realm).           \n\nDemons gather in the Yao Realm, closer to Pangu's Heart than Mount Shu, called Inner Shu. Smaller demon settlements exist but none rival its scale.",
+    "message": "Shennong, one of the Three Sovereigns, died in the mortal realm - some say from tasting poisonous herbs, others from mating with beasts. Soon after, the highly intelligent beast ruler Chiyou emerged.\nChiyou led beasts to war against humanity. With divine aid, General Xuanyuan defeated him. With his last strength, Chiyou opened a portal to another realm, sending his remnants there.\nThese remnants cultivated into demons, forming the Demon Realm. The portal became the Divine-Demon Well, the only passage between the celestial and demon realms, now heavily guarded and barred.\nAfter the conflict, Fuxi established a hierarchy in the celestial realm, proclaiming himself Celestial Emperor. He decreed gods superior to humans, who must serve them.\nTens of thousands of years later, corrupt gods sparked human rebellion. The Celestial Emperor ordered suppression, then commanded Nuwa to destroy humanity. She refused, descending to protect them. Stripped of divinity, she led human resistance against divine attacks, mending heaven and earth, stopping floods, and saving humanity.\nThe Celestial Emperor acknowledged fault, ordered gods back to heaven, sealed its gates, and isolated the realms. Nuwa died exhausted, but her descendants remained guarding humanity.\nBeasts cultivating can awaken Shennong's inherited power, becoming yao. Humans cultivating can awaken Nuwa's spiritual power, becoming xian (immortals).\nTheir formation depends on talent, cultivation, and earth's energy. Thus, heavens have the Immortal Realm, and the mortal realm has grotto-heavens and blessed lands. Most famous are Shu Mountain (with Pangu's Heart) and Mount Kunlun (below the celestial Immortal Realm).\nYao gather in the Yao Realm, closer to Pangu's Heart than Shu Mountain, called Inner Shu Mountain. Smaller yao settlements exist, but none rival its scale.",
     "description": "Table: Introduction | Field: INTRODUCTION@4 | Newlines: preserve 8 line break(s)"
   },
   "B01597": {
@@ -1996,23 +1996,23 @@
     "description": "Table: Introduction | Field: NAME@5"
   },
   "B01598": {
-    "message": "<font name=systemBold>Nuwa Clan</font><dc0> A race descended from Nuwa after she came to the mortal world and intermarried with human men. They pass down through generations as single heirs, and each generation consists solely of women. After marrying and giving birth, Nuwa clan members gradually die, with their spiritual power fully inherited by the next generation. The reason for this fate of the Nuwa clan is due to the intermarriage between gods and humans, though no one can fully explain it.\n\n\n\n</dc0>  <font name=systemBold>Divine Beasts</font><dc0> Certain beasts, through spells cast by immortals or by adopting cultivation methods to attain immortality, may become \"Divine Beasts\"—beings that exist between demons and immortals, leaning more toward the latter. Most Divine Beasts serve as mounts or servants for immortals, while a few are formed through self-cultivation and reproduction, such as the Five Poison Beasts clan.\n\n\n\n</dc0>  <font name=systemBold>Monstrous Beasts</font><dc0> Some beasts are born with powerful spiritual energy and intelligence akin to humans. Their abilities resemble those of demons but are not entirely demonic, hence they are called \"Monstrous Beasts.\" Legend has it that Monstrous Beasts are the descendants left behind by Chi You and his brothers in the mortal world. Most Monstrous Beasts mingle among demon hordes, often serving as leaders of certain demon groups. Others, however, avoid contact with demons and beasts, living alone in their own worlds.\n\n\n\n</dc0><font name=systemBold>Spirits</font><dc0> In the Six Realms, entities manipulated by various spells and lacking physical form are called \"Spirits.\" Examples include the \"Ghost Spirits\" of the Ghost Realm, the \"Immortal Spirits\" of the Immortal Realm, and the \"Talisman Spirits\" controlled by Taoist spells and charms in the mortal world. Once the caster's spells are broken, these \"Spirits\" dissipate into the void.\n\n\n\n</dc0><font name=systemBold>Secrets of the Six Realms</font><dc0> \n\n1. The Origin of Chi You: Chi You possessed the instincts of beasts, the intelligence of humans, and the power of gods, leading to speculation that he is the descendant of Shennong and a beast.  \n\n2. The Reason Gods Lose Spiritual Power After Mating: The Heavenly Emperor Fuxi has always been secretive about this, only issuing a decree forbidding gods from mating with one another.  \n\n3. The Reason Fuxi Ceased Military Campaigns Against Humans: Is it truly as rumors say—that Fuxi believed the actions of the Divine Realm were improper?  \n\n4. The Fate of the Nuwa Clan: The Nuwa Clan passes down through generations as single heirs, and each generation consists of deeply emotional women. What kind of fate do they truly bear?  \n\n5. The Path to Immortality on Mount Kunlun: On the peaks of Mount Kunlun, where celestial light shines down, lies the legendary path to immortality. Mortals who enter can ascend to immortality in their physical bodies. However, how to enter this path remains a topic of debate with no definitive answer.  \n\n6. The Secrets of the Demon Realm: Compared to the Divine Tree of the Divine Realm and the powerful Divine Realm ruled by Fuxi, how did the remnants of Chi You cultivate and become demons in another realm? Why did the Divine Realm not actively attack the newly formed Demon Realm, instead stationing heavy defenses at the Divine-Demon Well? And by what means can the Demon Realm continuously provoke the Divine Realm?  \n\n7. The Death and Descendants of Shennong: With Shennong's abilities, could he have died from tasting poisonous herbs? Or, like Nuwa and the Divine Realm's prohibition, did he die from reproducing descendants? The Nuwa Clan has guarded humanity for generations, burdened with a fate tied to love, but what about Shennong's descendants?  \n\n8. The Title of Demon Lord: In the mortal world, many demons and Monstrous Beasts falsely claim to be \"demons,\" and some arrogant ones even call themselves \"Demon Lord,\" highlighting the chaotic hierarchy among demons. But what about the Demon Realm? Fuxi established a hierarchy in the Divine Realm and proclaimed himself \"Heavenly Emperor.\" In contrast, the hierarchy and ruler of the Demon Realm have long remained a mystery. Legend has it that Demon Lord Chonglou and Divine General Feipeng engaged in private battles multiple times, ultimately leading to the Divine Realm's pursuit of Feipeng. The title \"Demon Lord\" is currently known as the highest rank in the Demon Realm.</dc0>",
+    "message": "<font name= systemBold>Nuwa Clan</font><dc0>\nA race descended from Nuwa after she came to the mortal world and intermarried with human men. They pass down through generations as single heirs, and each generation consists solely of women. After marrying and giving birth, Nuwa clan members gradually die, with their spiritual power fully inherited by the next generation. Whether this fate is due to the intermarriage between gods and humans, no one can explain.\n\n</dc0><font name= systemBold>Divine Beasts</font><dc0>\nCertain beasts, through spells cast by immortals or by adopting cultivation methods to attain immortality, may become \"\"Divine Beasts\"\" - beings that exist between yao and immortals, leaning more toward the latter. Most Divine Beasts serve as mounts or servants for immortals, while a few are formed through self-cultivation and reproduction, such as the Five Poison Beasts clan.\n\n</dc0><font name= systemBold>Monstrous Beasts</font><dc0>\nSome beasts are born with powerful spiritual energy and intelligence akin to humans. Their abilities resemble those of yao but are not entirely yao, hence they are called \"\"Monstrous Beasts.\"\" Legend has it that Monstrous Beasts are the descendants left behind by Chiyou and his brothers in the mortal world. Most Monstrous Beasts mingle among yao hordes, often serving as leaders of certain yao groups. Others, however, avoid contact with yao and beasts, living alone in their own worlds.\n\n</dc0><font name= systemBold>Spirits</font><dc0>\nIn the Six Realms, entities manipulated by various spells and lacking physical form are called \"\"Spirits.\"\" Examples include the \"\"Ghost Spirits\"\" of the Ghost Realm, the \"\"Immortal Spirits\"\" of the Immortal Realm, and the \"\"Talisman Spirits\"\" controlled by Taoist spells and charms in the mortal world. Once the caster's spells are broken, these \"\"Spirits\"\" dissipate into the void.\n\n</dc0><font name= systemBold>Secrets of the Six Realms</font><dc0>\n1. The Origin of Chiyou: Chiyou possessed the instincts of beasts, the intelligence of humans, and the power of gods, leading to speculation that he is the descendant of Shennong and a beast.\n2. The Reason Gods Lose Spiritual Power After Mating: The Celestial Emperor Fuxi has always been secretive about this, only issuing a decree forbidding gods from mating with one another.\n3. The Reason Fuxi Ceased Military Campaigns Against Humans: Is it truly as rumors say - that Fuxi believed the actions of the celestial realm were improper?\n4. The Fate of the Nuwa Clan: The Nuwa Clan passes down through generations as single heirs, and each generation consists of deeply devoted women. What kind of fate do they truly bear?\n5. The Path to Immortality on Mount Kunlun: On the peaks of Mount Kunlun, where radiance shines down, lies the legendary path to immortality. Mortals who enter can ascend to immortality in their physical bodies. However, how to enter this path remains a topic of debate with no definitive answer.\n6. The Secrets of the Demon Realm: Compared to the Divine Tree of the celestial realm and the powerful celestial realm ruled by Fuxi, how did the remnants of Chiyou cultivate and become demons in another realm? Why did the celestial realm not actively attack the newly formed Demon Realm, instead stationing heavy defenses at the Divine-Demon Well? And by what means can the Demon Realm continuously provoke the celestial realm?\n7. The Death and Descendants of Shennong: With Shennong's abilities, could he have died from tasting poisonous herbs? Or, like Nuwa and the celestial realm's prohibition, did he die from having descendants? The Nuwa Clan has guarded humanity for generations, burdened with a fate tied to love, but what about Shennong's descendants?\n8. The Title of Demon Lord: In the mortal world, many yao and Monstrous Beasts falsely claim to be \"\"demons,\"\" and some arrogant ones even call themselves \"\"Demon Lord,\"\" highlighting the chaotic hierarchy among yao. But what about the Demon Realm? Fuxi established a hierarchy in the celestial realm and proclaimed himself \"\"Celestial Emperor.\"\" In contrast, the hierarchy and ruler of the Demon Realm have long remained a mystery. Legend has it that Demon Lord Chonglou and Divine General Feipeng engaged in private battles multiple times, ultimately leading to the celestial realm's pursuit of Feipeng. The title \"\"Demon Lord\"\" is currently known as the highest rank in the Demon Realm.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@5 | Newlines: preserve 19 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01599": {
-    "message": "Immortal",
+    "message": "Immortal Realm",
     "description": "Table: Introduction | Field: NAME@6"
   },
   "B01600": {
-    "message": "<font name= systemBold>Shu Mountain</font><dc0>\nMillennia ago, a surge in divine realm energy caused the Divine Tree to erupt, its roots piercing Pangu's heart. This heart gathered earth, forming the floating Shu Mountain.\nCenturies later, alchemists sensed its unique aura, making it a legendary immortal peak. Solitary cultivators practiced here, with rare ascensions.\nInternal conflicts over methods raged for ages. Eventually, a philosophy of inner energy, swordsmanship, and virtue—not just ascension—prevailed, founding the Shu Mountain Sword Immortal Sect.\n\n</dc0><font name= systemBold>Demon Lock Tower</font><dc0>\nEmperor Wu of Liang, a Buddhist, denounced Shu Mountain as heretical. He sent monks to build a pagoda, but was defeated by the mountain's cultivators. The Sword Immortal Sect repurposed it as the Demon Lock Tower, a prison for demons.\nThe divine realm later granted Demon-Dissolving Water and a barrier, making escape nearly impossible. The tower became a symbol of Shu Mountain's divine mandate.\n\n</dc0><font name= systemBold>Earth Veins</font><dc0>\nThe earth, formed from Pangu's body, has energy channels called \"earth veins.\" Shu Mountain is a nexus connecting multiple realms and the convergence point of all twelve primary earth veins.\nThese veins are paired as yin and yang, balancing the mortal realm's energies and keeping Shu Mountain afloat. They align with the Five Elements, fluctuating with worldly energy to sustain the cycle of yin and yang.\n\n</dc0><font name= systemBold>Kunlun</font><dc0>\nThe celestial realm lies directly above Kunlun, stratified into nine layers over vast distances, each with celestial beings of different ranks.\nIt features majestic, cloud-wreathed peaks and eight grand palaces where celestials reside and work.\nThe Kunlun mountain range below is revered as a sacred path to immortality. Cultivators live there in seclusion, with little interaction.\nMany cultivation methods originate here, including \"unity of man and sword.\" Practitioners must forge their own sword; only when their cultivation harmonizes with the blade's spirit can they achieve this state.</dc0>",
+    "message": "<font name= systemBold>Shu Mountain</font><dc0>\nMillennia ago, a surge in celestial realm energy caused the Divine Tree to erupt, its roots piercing Pangu's heart. This heart gathered earth, forming the floating Shu Mountain.\n1,300 years later, alchemists sensed its unique aura, making it a legendary immortal peak. Solitary cultivators practiced here, with rare ascensions.\nInternal conflicts over methods raged for ages. Eventually, a philosophy of inner energy, swordsmanship, and virtue - not just ascension - prevailed, founding the Shu Mountain Sword Immortal Sect.\n\n</dc0><font name= systemBold>Demon-Locking Tower</font><dc0>\nEmperor Wu of Liang, a Buddhist, denounced Shu Mountain as heretical. He sent monks to build a pagoda, but was defeated by the mountain's cultivators. The Sword Immortal Sect repurposed it as the Demon-Locking Tower, a prison for yao.\nThe celestial realm later granted Demon-Dissolving Water and a barrier, making escape nearly impossible. The tower became a symbol of Shu Mountain's divine mandate.\n\n</dc0><font name= systemBold>Earth Veins</font><dc0>\nThe earth, formed from Pangu's body, has energy channels called \"\"earth veins.\"\" Shu Mountain is a nexus connecting multiple realms and the convergence point of all twelve primary earth veins.\nThese veins are paired as yin and yang, balancing the mortal realm's energies and keeping Shu Mountain afloat. They align with the Five Elements, fluctuating with worldly energy to sustain the cycle of yin and yang.\n\n</dc0><font name= systemBold>Kunlun</font><dc0>\nThe celestial Immortal Realm lies directly above Kunlun, stratified into nine layers over vast distances, each with celestial beings of different ranks.\nIt features majestic, cloud-wreathed peaks and eight grand palaces - Biyu Hall, Qionghua Palace, Xuanpu Palace, Langfeng Peak, Tianyong City, Zicui Alchemy Chamber, Yuying Palace, and Kunlun Palace - where celestials reside and work.\nThe Kunlun mountain range below is revered as a sacred path to immortality. Cultivators live there in seclusion, with little interaction.\nMany cultivation methods originate here, including \"\"unity of man and sword.\"\" Practitioners must forge their own sword; only when their cultivation harmonizes with the blade's spirit can they achieve this state.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@6 | Newlines: preserve 17 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01601": {
-    "message": "Yao",
+    "message": "Yao Realm",
     "description": "Table: Introduction | Field: NAME@7"
   },
   "B01602": {
-    "message": "<font name= systemBold>Inner Shu Mountain</font><dc0>　　Demons imprisoned in Shu Mountain's Demon Locking Pagoda found its base barrier weakest. At a specific cosmic alignment, powerful demons could breach it, escape the pagoda, and enter Shu Mountain's interior. There, they fed on Pangu's Heart's spiritual energy, accelerating their cultivation. Their numbers within Shu Mountain grew steadily.　　Inside, they established a vast domain called Inner Shu Mountain, the largest demon realm in the Six Realms. While breaching the pagoda's base is the primary entry, other methods exist, accessible only to mighty demons.\n\n\n\n</dc0><font name= systemBold>Mortal Realm Demon Worlds</font><dc0>　　Beyond Inner Shu Mountain, other demon-inhabited sites exist in the mortal realm, though none match its scale.　　Most demons are solitary, lacking racial or kinship bonds. Even in gathering places, they rarely form factions, relying on strength to survive in chosen habitats. However, some demons in the Six Realms are deeply attached to their own kind, living exclusively among them and seldom venturing into the mortal realm.</dc0>",
+    "message": "<font name= systemBold>Inner Shu Mountain</font><dc0>\nYao imprisoned in Shu Mountain's Demon-Locking Tower found its base barrier weakest. At a specific cosmic alignment, powerful yao could breach it, escape the tower, and enter Shu Mountain's interior. There, they fed on Pangu's Heart's spiritual energy, accelerating their cultivation. Their numbers within Shu Mountain grew steadily.\nInside, they established a vast domain called Inner Shu Mountain, the largest yao realm in the Six Realms. While breaching the tower's base is the primary entry, other methods exist, accessible only to mighty yao.\n\n</dc0><font name= systemBold>Mortal Realm Yao Worlds</font><dc0>\nBeyond Inner Shu Mountain, other yao-inhabited sites exist in the mortal realm, though none match its scale.\nMost yao are solitary, lacking racial or kinship bonds. Even in gathering places, they rarely form factions, relying on strength to survive in chosen habitats. However, some yao in the Six Realms are deeply attached to their own kind, living exclusively among them and seldom venturing into the mortal realm.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@7 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01603": {
@@ -2020,7 +2020,7 @@
     "description": "Table: Introduction | Field: NAME@8"
   },
   "B01604": {
-    "message": "Li Xiaoyao, an inn assistant, meets Zhao Ling'er, a Nüwa descendant. When her home is attacked, he escorts her to Miaojiang to find her mother. Along the way, they befriend Lin Yueru, a skilled martial artist, and A'nu, a clever Miao girl. Li Xiaoyao stays true to protecting Zhao Ling'er, facing hardships to reach Miaojiang. As Zhao Ling'er helps the Miao people, her origins and mother's fate are uncovered. The Moon Worship Cult's schemes emerge, but their battle against its leader leads to an eternal tragedy.",
+    "message": "Li Xiaoyao, an inn assistant, meets Zhao Ling'er, a Nuwa descendant. When Xianling Island is attacked, he escorts her to the Miao Lands to find her mother. Along the way, they befriend Lin Yueru, a skilled martial artist, and Anu, a clever Miao girl. Li Xiaoyao stays true to protecting Zhao Ling'er, facing hardships to reach the Miao Lands. As Zhao Ling'er helps the Miao people end drought and punish evil, her origins and mother's fate are uncovered. The Moon Worship Cult's schemes emerge, but their battle against its leader leads to an eternal tragedy.",
     "description": "Table: Introduction | Field: INTRODUCTION@8 | Newlines: preserve 2 line break(s)"
   },
   "B01605": {
@@ -2028,7 +2028,7 @@
     "description": "Table: Introduction | Field: NAME@9"
   },
   "B01606": {
-    "message": "Eight years after the first story, Shenzhou descends into chaos as the Demon Lock Tower collapses, releasing countless demons. Master Qianye emerges, preaching and aiding people, becoming a righteous leader like Li Xiaoyao of Shu Mountain. Meanwhile, demon forces exploit the turmoil to invade the mortal world. Wang Xiaohu, a village neighbor of Li Xiaoyao, ventures into the martial world, meets heroines, and gets drawn into plots, confronting a fearsome demon lord with Master Qianye's help.",
+    "message": "Eight years after the first story, Shenzhou descends into chaos as the Demon-Locking Tower collapses, releasing countless demons. Master Qianye emerges, preaching and aiding people, becoming a righteous leader like Sect Leader Li Xiaoyao of Shu Mountain. Meanwhile, demon forces exploit the turmoil to invade the mortal world. Wang Xiaohu, a village neighbor of Li Xiaoyao, ventures into the martial world, meets heroines, and gets drawn into plots, confronting a fearsome demon lord with Master Qianye's help.",
     "description": "Table: Introduction | Field: INTRODUCTION@9 | Newlines: preserve 1 line break(s)"
   },
   "B01607": {
@@ -2036,7 +2036,7 @@
     "description": "Table: Introduction | Field: NAME@10"
   },
   "B01608": {
-    "message": "The divine general Feipeng and demon lord Chonglou, locked in eternal conflict, developed mutual respect. Chonglou proposed a duel in a celestial realm. Feipeng reluctantly agreed. Their epic battle alarmed heaven. The Celestial Emperor sent troops. Distracted, Feipeng was disarmed by Chonglou and defeated.Feipeng was demoted to mortal life, reincarnating as Jing Tian, a pawnshop clerk. Chonglou, observing from the demon realm, pitied his humble existence. He accidentally destroyed the Demon-Sealing Pagoda, obtaining the Demon Sword forged by Long Yang-Feipeng's first mortal incarnation. Chonglou delivered the sword to Jing Tian.With the Demon Sword, Jing Tian met Tang Xuejian, altering his fate forever. He became entangled in clan conflicts, then joined exiled Mount Shu disciple Xu Changqing and his fiancée Zi Xuan. Their quest: find the Five Spirit Orbs to reseal the Demon-Sealing Pagoda. The sword's ghost emerged-Long Kui, sister to Jing Tian's past life.Amidst the sealing struggle, layered truths unfolded: tangled loves, Xuejian's origins, Zi Xuan's secrets, and Long Kui's long-held desires.",
+    "message": "The divine general Feipeng and demon lord Chonglou, locked in eternal conflict, developed mutual respect. Chonglou proposed a duel in a new immortal realm. Feipeng reluctantly agreed. Their epic battle alarmed the celestial realm. The Celestial Emperor sent troops. Distracted, Feipeng was disarmed by Chonglou and defeated. Feipeng was demoted to mortal life, reincarnating as Jing Tian, a pawnshop clerk. Chonglou, observing from the demon realm, pitied his humble existence. He accidentally destroyed the Demon-Locking Tower, obtaining the Fellblade forged by Long Yang - Feipeng's first mortal incarnation. Chonglou delivered the sword to Jing Tian. With the Fellblade, Jing Tian met Tang Xuejian, altering his fate forever. He became entangled in clan conflicts, then joined exiled Shu Mountain disciple Xu Changqing and his fiancée Zi Xuan. Their quest: find the Five Spirit Orbs to reseal the Demon-Locking Tower. The sword's ghost emerged - Long Kui, sister to Jing Tian's past life. Amidst the sealing struggle, layered truths unfolded: tangled loves, Xuejian's origins, Zi Xuan's secrets, and Long Kui's long-held desires.",
     "description": "Table: Introduction | Field: INTRODUCTION@10 | Newlines: preserve 5 line break(s)"
   },
   "B01609": {
@@ -2044,7 +2044,7 @@
     "description": "Table: Introduction | Field: NAME@11"
   },
   "B01610": {
-    "message": "The story is set a decade after the third game. Nan Gonghuang, a spirited youth raised on Shu Mountain by disciple Chang Ji but never formally accepted into the sect, faces ridicule. When the Fire Spirit Earth Vein opens, releasing miasma that counters Shu Mountain's arts, all who enter perish. Sect Leader Xu Changqing tasks the outsider Nan Gonghuang with clearing the earth veins to save the sect. His journey through the veins and between realms leads him to befriend bold Wen Hui, charming Wang Pengxu, reserved Lei Yuange, and the cold yet warm-hearted demon prince Xing Xuan, who is severely poisoned. Their intertwined youth brings complex entanglements of love, family, and friendship. As the veins are cleared, the hidden truths of creation and the tragic fate behind the crisis are unveiled.",
+    "message": "The story is set over a decade after the third game. Nangong Huang, a spirited youth raised on Shu Mountain by disciple Chang Ji but never formally accepted into the sect, faces ridicule. When the Fire Spirit Earth Vein opens, releasing miasma that counters Shu Mountain's arts, all who enter perish. Sect Leader Xu Changqing tasks the outsider Nangong Huang with clearing the earth veins to save the sect. His journey through the veins and between Outer and Inner Shu Mountain leads him to befriend bold Wen Hui, charming Wang Pengxu, reserved Lei Yuange, and the cold yet warm-hearted prince Xing Xuan of Inner Shu Mountain's yao realm, who is severely poisoned. Their intertwined youth brings complex entanglements of love, family, and friendship. As the veins are cleared, the hidden truths of creation and the tragic fate behind the crisis are unveiled.",
     "description": "Table: Introduction | Field: INTRODUCTION@11 | Newlines: preserve 3 line break(s)"
   },
   "B01611": {
@@ -2052,7 +2052,7 @@
     "description": "Table: Introduction | Field: NAME@12"
   },
   "B01612": {
-    "message": "Throughout the Sword and Fairy series, protagonists are deeply connected to their swords-like Li Xiaoyao's Dustless Sword-which carry profound legacies. In this world, immortal sects like Shu Mountain and Penglai revere the sword. The Emei Sect's Five Wonders also wield legendary blades.Swords are indispensable divine weapons, representing the core of xianxia culture. Hailed as the Gentleman of All Weapons, the sword's creation is attributed to Emperor Xuanyuan.Swordsmanship flourished in the Tang Dynasty, where literati like Li Bai used swords to express ambition. Poetry by Du Fu and Wang Wei reflects this martial culture.The sword is also integral to Taoism, seen as a sacred ritual instrument. In Sword and Fairy, it is more than a weapon-it embodies the righteous, unwavering spirit that defines the series and traverses the Six Realms.",
+    "message": "Throughout the Sword and Fairy series, protagonists are deeply connected to their swords - like Li Xiaoyao's Dustless Sword, Shen Qishuang's Ice Azure Sword, and Jing Tian's Fellblade and Demon-Suppressing Sword - which carry profound legacies. In this world, immortal sects like Shu Mountain and Penglai revere the sword. The Emei Sect's Five Wonders also wield legendary blades. Swords are indispensable divine weapons, representing the core of xianxia culture. Hailed as the Sovereign of All Weapons, the sword's creation is attributed to Emperor Xuanyuan. Swordsmanship flourished in the Tang Dynasty, where literati like Li Bai used swords to express ambition. Poetry by Du Fu and Wang Wei reflects this martial culture. The sword is also integral to Taoism, seen as a sacred ritual instrument. In Sword and Fairy, it is more than a weapon - it embodies the righteous, unwavering spirit that defines the series and traverses the Six Realms.",
     "description": "Table: Introduction | Field: INTRODUCTION@12 | Newlines: preserve 4 line break(s)"
   },
   "B01613": {
@@ -2060,7 +2060,7 @@
     "description": "Table: Introduction | Field: NAME@13"
   },
   "B01614": {
-    "message": "The sword is the sovereign of all weapons, historically symbolizing power, justice, and strength. Forging a sword demanded immense effort, often seen as a divine art, with master smiths earning imperial respect and lasting fame. Optimal forging occurs in spring and autumn; summer's heat and winter's cold harm materials, while the toxic fifth lunar month and evil seventh lunar month prohibit work. The Spring and Autumn Period's famed smith Ouyezi created legendary blades like Longyuan and Tai'a. In Chinese Paladin 4, the Kunlun Sect practices man-sword unity, featuring grand Sword Forging Platform and Sword Washing Pool sites that reflect ancient sword-making culture.",
+    "message": "The sword is the sovereign of all weapons, historically symbolizing power, justice, and strength. Forging a sword demanded immense effort, often seen as a divine art, with master smiths earning imperial respect and lasting fame. Optimal forging occurs in spring and autumn; summer's heat and winter's cold harm materials, while the toxic fifth lunar month and evil seventh lunar month prohibit work. The Spring and Autumn Period's famed smith Ouyezi created legendary blades like Longyuan, Tai'e, Gongbu, Zhanlu, and Chungou. In Chinese Paladin 4, the Kunlun Sect practices man-sword unity, featuring grand Sword Forging Platform and Sword Washing Pool sites that reflect ancient sword-making culture.",
     "description": "Table: Introduction | Field: INTRODUCTION@13 | Newlines: preserve 3 line break(s)"
   },
   "B01615": {
@@ -2068,7 +2068,7 @@
     "description": "Table: Introduction | Field: NAME@14"
   },
   "B01616": {
-    "message": "Swordsmanship encompasses sword techniques and methods. Ancient texts like 'Zhuangzi: On the Sword' and 'Book of Han' recorded sword arts. Among famous historical swordsmen, three stand out:\n\n<font name=systemBold>Yue Nü</font><dc0> A Spring and Autumn period master. When King Goujian of Yue prepared to attack Wu, Minister Fan Li recruited her to train soldiers. Her 'Discourse on Swordsmanship' outlined key principles. Legend says an old man challenged her en route to the capital; using branches as swords, she parried three strikes then countered once, forcing him to flee transformed as an ape.\n\n</dc0><font name=systemBold>Gongsun Daniang</font><dc0> Premier Tang dynasty court dancer during Kaiyuan era, famous for artistic sword dances that captivated the nation. Her performances embodied Tang grandeur. Poet Du Fu wrote about her artistry. Calligrapher Zhang Xu improved his brushwork by drawing inspiration from her dances.\n\n</dc0><font name=systemBold>Pei Min</font><dc0> Renowned Tang sword dance master. His swordsmanship, Li Bai's poetry, and Zhang Xu's calligraphy were called the 'Three Tang Wonders.' Records describe him riding at full gallop, throwing his sword sky-high then catching it in its scabbard as it fell like lightning, amazing thousands. Painter Wu Daozi created his proudest work after watching Pei Min perform.</dc0>",
+    "message": "Swordsmanship encompasses sword techniques and methods. Ancient texts like 'Zhuangzi: On the Sword' and 'Book of Han' recorded sword arts. Among famous historical sword masters, three stand out:\n\n<font name= systemBold>Yue Nu</font><dc0>\nA Spring and Autumn period master. When King Goujian of Yue prepared to attack Wu, Minister Fan Li recruited her to train soldiers. Her 'Discourse on Swordsmanship' outlined key principles. Legend says an old man challenged her en route to the capital; using branches as swords, she parried three strikes then countered once, forcing him to flee transformed as an ape.\n\n</dc0><font name= systemBold>Gongsun Daniang</font><dc0>\nPremier Tang dynasty court dancer during the Kaiyuan era, famous for artistic sword dances that captivated the nation. Her performances embodied Tang grandeur. Poet Du Fu wrote about her artistry. Calligrapher Zhang Xu improved his brushwork by drawing inspiration from her dances.\n\n</dc0><font name= systemBold>Pei Min</font><dc0>\nRenowned Tang sword dance master. His swordsmanship, Li Bai's poetry, and Zhang Xu's calligraphy were called the 'Three Tang Wonders.' Records describe him riding at full gallop, throwing his sword sky-high then catching it in its scabbard as it fell like lightning, amazing thousands. Painter Wu Daozi created his proudest work after watching Pei Min perform.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@14 | Newlines: preserve 9 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01617": {
@@ -2076,15 +2076,15 @@
     "description": "Table: Introduction | Field: NAME@15"
   },
   "B01618": {
-    "message": "Legendary Swords: Five Famous Blades\n\nSwords, symbols of power and justice, have inspired many legends. Here are five of the most celebrated.\n\n<font name= systemBold>Seven Star Sword</font><dc0>\n\nForged by masters Ou Yezi and Gan Jiang, who channeled streams into seven Dipper-shaped pools for its creation.\n\n</dc0><font name= systemBold>Chengying Sword</font><dc0>\n\nAn elegant, near-invisible blade owned by Kong Zhou, described as making sound without leaving a trace.\n\n</dc0><font name= systemBold>Chunjun Sword</font><dc0>\n\nCelebrated for its lotus-like brilliance, it was crafted by Ou Yezi with divine aid over ten years.\n\n</dc0><font name= systemBold>Tai’e Sword</font><dc0>\n\nAttributed to Ou Yezi and Gan Jiang, its legendary might helped the King of Chu defeat an invading army.\n\n</dc0><font name= systemBold>Zhanlu Sword</font><dc0>\n\nForged for the King of Yue, it later fled a tyrant to seek a virtuous ruler, becoming a symbol of righteousness.</dc0>",
+    "message": "Swords, symbols of power and justice, have inspired many legends. Here are five of the most celebrated:\n\n<font name= systemBold>Seven Star Sword</font><dc0>\nForged by masters Ouyezi and Gan Jiang, who channeled streams into seven Dipper-shaped pools for its creation.\n\n</dc0><font name= systemBold>Chengying Sword</font><dc0>\nAn elegant, near-invisible blade owned by Kong Zhou, described as making sound without leaving a trace.\n\n</dc0><font name= systemBold>Chunjun Sword</font><dc0>\nCelebrated for its lotus-like brilliance, it was crafted by Ouyezi with divine aid over ten years.\n\n</dc0><font name= systemBold>Tai'e Sword</font><dc0>\nAttributed to Ouyezi and Gan Jiang, its legendary might helped the King of Chu defeat an invading army.\n\n</dc0><font name= systemBold>Zhanlu Sword</font><dc0>\nForged for the King of Yue, it later fled a tyrant to seek a virtuous ruler, becoming a symbol of righteousness.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@15 | Newlines: preserve 15 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01619": {
-    "message": "Precious",
+    "message": "Six-Realm Swords",
     "description": "Table: Introduction | Field: NAME@16"
   },
   "B01620": {
-    "message": "In Chinese Paladin, legendary swords abound: Lin Tiannan's Dragon Spring Sword, Qi Nongxia's Ancient Jue Sword, Xu Changqing's Star Sword, and Xing Xuan's Five Thunder Suppression Sword. But the most legendary are:\n\n<font name= systemBold>Twin Dragon Sword</font><dc0> The sword's dragon patterns gained sentience, turned demonic, and were sealed in the Demon Lock Tower. Purified by Demon-Dissolving Water, it became a divine weapon. Li Xiaoyao retrieved it for Zhao Linger, who wields it.\n\n</dc0>\n\n<font name= systemBold>Ice Azure Sword</font><dc0> One of five swords gifted by Master Qingrou to her disciples. Wielded by Shen Qishuang, it's forged from ancient ice. Destroyed by Kong Lin, it was reforged in the Ice-Fire Cave.\n\n</dc0>\n\n<font name= systemBold>Demon-Suppressing Sword</font><dc0> Once wielded by divine general Feipeng, it fell to the mortal realm. A Shu Mountain disciple used it to suppress the Heavenly Demon Emperor in the Demon Lock Tower. Later retrieved by Jing Tian.\n\n</dc0>\n\n<font name= systemBold>Fellblade</font><dc0> Forged by Prince Long Yang to convert resentment into power. Unfinished when his kingdom fell, mass sacrifices in its furnace created it. It devastated the Yang Kingdom before vanishing. Resurfaced later, subdued and sealed by Shu Mountain's leader.</dc0>",
+    "message": "In Chinese Paladin, legendary swords abound: Lin Tiannan's Dragon Spring Sword, Qi Nongxia's Ancient Jue Sword, Xu Changqing's Star Sword, and Xing Xuan's Five Thunder Suppression Sword. But the most legendary are:\n\n<font name= systemBold>Twin Dragon Sword</font><dc0>\nThe sword's dragon patterns gained sentience, turned demonic, and were sealed in the Demon-Locking Tower. Purified by Demon-Dissolving Water, it became a divine weapon. Li Xiaoyao retrieved it for Zhao Ling'er, who wields it.\n\n</dc0><font name= systemBold>Ice Azure Sword</font><dc0>\nOne of five swords gifted by Master Qingrou to her disciples. Wielded by Shen Qishuang, it's forged from ancient ice. Destroyed by Kong Lin, it was reforged in the Ice-Fire Cave.\n\n</dc0><font name= systemBold>Demon-Suppressing Sword</font><dc0>\nOnce wielded by divine general Feipeng, it fell to the mortal realm. A Shu Mountain disciple used it to suppress the Heavenly Demon Emperor in the Demon-Locking Tower. Later retrieved by Jing Tian.\n\n</dc0><font name= systemBold>Fellblade</font><dc0>\nForged by Prince Long Yang to convert resentment into power. Unfinished when his kingdom fell, mass sacrifices in its furnace created it. It devastated the Yang Kingdom before vanishing. Resurfaced later, subdued and sealed atop the Demon-Locking Tower by Shu Mountain's Sect Leader.</dc0>",
     "description": "Table: Introduction | Field: INTRODUCTION@16 | Newlines: preserve 13 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01621": {
@@ -2092,7 +2092,7 @@
     "description": "Table: Introduction | Field: NAME@17"
   },
   "B01622": {
-    "message": "Producer: Li Yongjin, Yao Zhuangxian\nSupervisor: Zhang Yijun\nProducer: Zhang Xiaoquan\nPlanning Director: Zhang Yijun\nLead Planner: Shao Yun\nPlanning Executive Producer: Shao Yun\nExecutive Planner: Li Ning\nScript Production Planner: Lin Ling, Shi Yi\nBattle System Planner: Chen Yucong, Wei Qing, Hu Yihui\nPlanner: Zhang Yuntian\nTechnical Director: Dong Guanghao\nLead Programmer: Dong Guanghao\nBattle & Support System Programmer: Zhang Jinsong\nSpecial Effects System Programmer: Chen Zhiguo\nArt Director: Zhang Xiaoquan\nLead Artist: Jiang Junji\nArt Executive Producer: Jiang Junji\n2D Art Director: Zheng Wen\nOriginal Concept Art: Cheng Jie, Xie Yudan, Sancao Information\nExecutive Production Art: Zheng Wen, Li Shunde, Zhu Shijie, Liu Chenkai, Ma Lifang, Pu Minjuan, Cheng Ping, Zheng Jing\nCinematics & Animation Art: Xin Yun, Huang Yi, Liu Tiantian, Shangcai Digital\nPost-Production Director: Li Xiang\nPromotion Support: Li Xiang, Fu Sijian, Zeng Xingyu, Cai Jie, Xu Ming, Jia Zhuolun\nMusic: Luo Jiyi (Musit), Zhou Zhihua (Musit), Wu Xinrui, Zeng Zhihao, Lian Fangchen (Huqin)\nWang Ruoxin (Flute)\nOpening Animation Coordinator: Shen Yuxian\nAnimation & Post-Production Editing: Yama Image Technology, Shen Yuxian, Li Weicheng\nOpening Animation Music: Luo Jiyi\nOpening Animation Sound Effects: Yama Image Technology\nTesting: Zhang Lu, Ge Huiying, Li Yishuo, Cai Zhilong, Chen Liang, Ju Hui, Guo Xiaojing, Jin Shuncheng, Zhang Li, Chen Qianbin, Li Xuzhi\nChen Jing, Ge Lingyan, Yang Jiawei, Lin Dongrun, Shen Jingshun, Liu Xuanjun, Liu Wanqian, Guo Yanting, Yan Guozhong, Xu Huiying\nSpecial Thanks: Tangren Film International Co., Ltd. and Mr. Mai Zhenhong for providing background music from the Chinese Paladin TV series\nSpecial Thanks: Desiree, Wu Dongxing, silent_kid, Yu Ying Fen Piao, ZM, Xuan Yi, Pseudo. Senior\nThanks: Yihuan Space, Xiaoyao Zizai, Fenglingcao, Xiao Yao, Xiaoyao2001, Qing Yuan·Zui Yan, yeller, hehw250\nMei Nu'er·Cang Qiong, Jiang Xiaoyu, Xiao Li Zi, Shao Shuai, Dian Guo, Shushan Jianke, Bing Yao, wxh Tiger, Shiwei Baozi, Haibin Xiaozhu\nmasson, Kilua, Xue Luo Wu Sheng, Sake·Kira, (Just~*) Yu, Yu Ben De Mogu, Ju Shu, Chen Maosheng, Wu Yunyun\nShan Ling, Wu Xin, Yu Yao, Huang Yijuan, Zhang Zheng, Xie Hui, Tang Liang, Xiao Jie, He Xu, Rong Rong, Zhu Wei, Gu Zhenhua, Wang Feng\nQian Chen Yi Meng, Damo Wizard, Hong Fei Xiu",
+    "message": "Presenter: Li Yongjin, Yao Zhuangxian\n\nSupervisor: Zhang Yijun\n\nProducer: Zhang Xiaoquan\n\nPlanning Director: Zhang Yijun\nLead Planner: Shao Yun\nPlanning Executive Producer: Shao Yun\nExecutive Planner: Li Ning\nScript Production Planner: Lin Ling, Shi Yi\nBattle System Planner: Chen Yucong, Wei Qing, Hu Yihui\nPlanner: Zhang Yuntian\n\nTechnical Director: Dong Guanghao\nLead Programmer: Dong Guanghao\nBattle & Support System Programmer: Zhang Jinsong\nSpecial Effects System Programmer: Chen Zhiguo\n\nArt Director: Zhang Xiaoquan\nLead Artist: Jiang Junji\nArt Executive Producer: Jiang Junji\n2D Art Director: Zheng Wen\nOriginal Concept Art: Cheng Jie, Xie Yudan, Sancao Information\nExecutive Production Art: Zheng Wen, Li Shunde, Zhu Shijie, Liu Chenkai, Ma Lifang, Pu Minjuan, Cheng Ping, Zheng Jing\nCinematics & Animation Art: Xin Yun, Huang Yi, Liu Tiantian, Shangcai Digital\n\nPost-Production Director: Li Xiang\n\nPromotion Support: Li Xiang, Fu Sijian, Zeng Xingyu, Cai Jie, Xu Ming, Jia Zhuolun\n\nMusic: Luo Jiyi (Musit), Zhou Zhihua (Musit), Wu Xinrui, Zeng Zhihao, Lian Fangchen (Huqin)\nWang Ruoxin (Flute)\n\nOpening Animation Coordinator: Shen Yuxian\nAnimation & Post-Production Editing: Yama Image Technology, Shen Yuxian, Li Weicheng\nOpening Animation Music: Luo Jiyi\nOpening Animation Sound Effects: Yama Image Technology\n\nTesting: Zhang Lu, Ge Huiying, Li Yishuo, Cai Zhilong, Chen Liang, Ju Hui, Guo Xiaojing, Jin Shuncheng, Zhang Li, Chen Qianbin, Li Xuzhi\nChen Jing, Ge Lingyan, Yang Jiawei, Lin Dongrun, Shen Jingshun, Liu Xuanjun, Liu Wanqian, Guo Yanting, Yan Guozhong, Xu Huiying\n\nSpecial Thanks: Tangren Film International Co., Ltd. and Mr. Mai Zhenhong for providing background music from the Chinese Paladin TV series\n\nSpecial Thanks: Desiree, Wu Dongxing, silent_kid, Yu Ying Fen Piao, ZM, Xuan Yi, Pseudo. Senior\n\nThanks: Yihuan Space, Xiaoyao Zizai, Fenglingcao, Xiao Yao, Xiaoyao2001, Qing Yuan-Zui Yan, yeller, hehw250\nMei Nu'er-Cang Qiong, Jiang Xiaoyu, Xiao Li Zi, Shao Shuai, Dian Guo, Shushan Jianke, Bing Yao, wxh Tiger, Shiwei Baozi, Haibin Xiaozhu\nmasson, Kilua, Xue Luo Wu Sheng, Sake-Kira, (Just~*) Yu, Yu Ben De Mogu, Ju Shu, Chen Maosheng, Wu Yunyun\nShan Ling, Wu Xin, Yu Yao, Huang Yijuan, Zhang Zheng, Xie Hui, Tang Liang, Xiao Jie, He Xu, Rong Rong, Zhu Wei, Gu Zhenhua, Wang Feng\nQian Chen Yi Meng, Damo Wizard, Hong Fei Xiu",
     "description": "Table: Introduction | Field: INTRODUCTION@17 | Newlines: preserve 50 line break(s)"
   },
   "B01623": {
@@ -2100,7 +2100,7 @@
     "description": "Table: Introduction | Field: NAME@18"
   },
   "B01624": {
-    "message": "Softstar Technology (Shanghai) Co., Ltd. is a subsidiary of Taiwan's Da Yu Information, established in 2001. \n\nIt develops game and entertainment software. Shanghai Softstar has its own R&D management, focusing on cost/quality control. By 2007, it became Da Yu's most profitable subsidiary with strong 3D and online game tech. It uses the RenderWare and its own GameBox engine. Games developed include Han Dynasty and Rome, Chinese Paladin 3, Chinese Paladin 3: The Love of the Fairy, Cat and Dog 2, and the online game Cat and Dog Battle Online. Chinese Paladin 3 and its expansion sold over 1 million copies and won many awards.\n\nAfter Chinese Paladin 4 in 2007, the studio is focusing on Chinese Paladin Online 2, Chinese Paladin 5, and refining older titles. \n\nWebsites: \n\nSoftstar: http://www.softstar.sh.cn/; D\n\na Yu: http://www.joypark.com.tw/. \n\nRecruitment: job@softstar.sh.cn; softstarjob@yahoo.com.cn; softstarjob@hotmail.com. \n\nChinese Paladin 4 site: http://www.softstar.sh.cn/pal4; blog: http://blog.sina.com.cn/pal4.",
+    "message": "Softstar Technology (Shanghai) Co., Ltd. is a subsidiary of Taiwan's Da Yu Information, established in 2001.\nIt develops game and entertainment software. Shanghai Softstar has its own R&D management, focusing on cost/quality control. By 2007, it became Da Yu's most profitable subsidiary with strong 3D and online game tech. It uses the RenderWare and its own GameBox engine. Games developed include Han Dynasty and Rome, Chinese Paladin 3, Chinese Paladin 3 Side Story: Quest for Sentiments, Cat and Dog 2, and the online game Cat and Dog Battle Online. Chinese Paladin 3 and its side story sold over 1 million copies and won many awards.\nAfter Chinese Paladin 4 in 2007, the studio is focusing on Chinese Paladin Online 2, Chinese Paladin 5, and refining older titles.\nWebsites:\nSoftstar: http://www.softstar.sh.cn/; Da Yu: http://www.joypark.com.tw/.\nRecruitment: job@softstar.sh.cn; softstarjob@yahoo.com.cn; softstarjob@hotmail.com.\nChinese Paladin 4 site: http://www.softstar.sh.cn/pal4; blog: http://blog.sina.com.cn/pal4.",
     "description": "Table: Introduction | Field: INTRODUCTION@18 | Newlines: preserve 14 line break(s)"
   },
   "B01625": {
@@ -2124,7 +2124,7 @@
     "description": "Table: GameQuestion | Field: [列名]RIGHT_ANSWER"
   },
   "B01630": {
-    "message": "Question Bank Belongs To",
+    "message": "Question Bank",
     "description": "Table: GameQuestion | Field: [列名]WINDOW"
   },
   "B01631": {
@@ -2192,527 +2192,527 @@
     "description": "Table: GameQuestion | Field: ANSWER_3@4"
   },
   "B01647": {
-    "message": "5、《新仙剑奇侠传》分为哪两个版本？",
+    "message": "5. What are the two versions of 'The New \n\nSword and Fairy'?",
     "description": "Table: GameQuestion | Field: QUESTION@5"
   },
   "B01648": {
-    "message": "大米版/大麦版",
+    "message": "Rice Edition/Barley Edition",
     "description": "Table: GameQuestion | Field: ANSWER_1@5"
   },
   "B01649": {
-    "message": "中文版/英文版",
+    "message": "Chinese edition/English edition",
     "description": "Table: GameQuestion | Field: ANSWER_2@5"
   },
   "B01650": {
-    "message": "月如版/灵儿版",
+    "message": "Yueru Edition/Ling'er Edition",
     "description": "Table: GameQuestion | Field: ANSWER_3@5"
   },
   "B01651": {
-    "message": "6、《仙剑奇侠传DOS版》的研发人员最初有？",
+    "message": "6. How many original developers did Sword and Fairy DOS Version have?",
     "description": "Table: GameQuestion | Field: QUESTION@6"
   },
   "B01652": {
-    "message": "1人",
+    "message": "1 person",
     "description": "Table: GameQuestion | Field: ANSWER_1@6"
   },
   "B01653": {
-    "message": "100人",
+    "message": "100 People",
     "description": "Table: GameQuestion | Field: ANSWER_2@6"
   },
   "B01654": {
-    "message": "50人",
+    "message": "50 people",
     "description": "Table: GameQuestion | Field: ANSWER_3@6"
   },
   "B01655": {
-    "message": "7、1999年发售的仙剑系列作品是？",
+    "message": "7. Which PAL series title was released \n\nin 1999?",
     "description": "Table: GameQuestion | Field: QUESTION@7"
   },
   "B01656": {
-    "message": "《仙剑奇侠传三》",
+    "message": "The Legend of Sword and Fairy 3",
     "description": "Table: GameQuestion | Field: ANSWER_1@7"
   },
   "B01657": {
-    "message": "《仙剑奇侠传Sega Saturn》",
+    "message": "'The Legend of Sword and Fairy Sega Saturn'",
     "description": "Table: GameQuestion | Field: ANSWER_2@7"
   },
   "B01658": {
-    "message": "《仙剑奇侠传WIN95版》",
+    "message": "The Legend of Sword and Fairy WIN95 Edition",
     "description": "Table: GameQuestion | Field: ANSWER_3@7"
   },
   "B01659": {
-    "message": "8、仙剑系列最新作是？",
+    "message": "8. What is the latest work in The Legend of \n\nSword and Fairy series?",
     "description": "Table: GameQuestion | Field: QUESTION@8"
   },
   "B01660": {
-    "message": "《仙剑武斗纪——重楼传》",
+    "message": "Martial Arts Chronicle - Chonglou's Tale",
     "description": "Table: GameQuestion | Field: ANSWER_1@8"
   },
   "B01661": {
-    "message": "《仙剑大富翁》",
+    "message": "Paladin Monopoly",
     "description": "Table: GameQuestion | Field: ANSWER_2@8"
   },
   "B01662": {
-    "message": "《仙剑奇侠传四》",
+    "message": "The Legend of Sword and Fairy 4",
     "description": "Table: GameQuestion | Field: ANSWER_3@8"
   },
   "B01663": {
-    "message": "9、《仙剑奇侠传四》的研发者是？",
+    "message": "9. The developer of PAL 4 is?",
     "description": "Table: GameQuestion | Field: QUESTION@9"
   },
   "B01664": {
-    "message": "一颗星星",
+    "message": "A Star",
     "description": "Table: GameQuestion | Field: ANSWER_1@9"
   },
   "B01665": {
-    "message": "上海软星",
+    "message": "Shanghai Softstar",
     "description": "Table: GameQuestion | Field: ANSWER_2@9"
   },
   "B01666": {
-    "message": "磨鳟重楼",
+    "message": "Grinding Trout Heavy Tower",
     "description": "Table: GameQuestion | Field: ANSWER_3@9"
   },
   "B01667": {
-    "message": "10、仙剑系列最大的特点之一是？",
+    "message": "10. One of the biggest features of the PAL \n\nseries is?",
     "description": "Table: GameQuestion | Field: QUESTION@10"
   },
   "B01668": {
-    "message": "故事感人至深",
+    "message": "Deeply moving story",
     "description": "Table: GameQuestion | Field: ANSWER_1@10"
   },
   "B01669": {
-    "message": "风格奇诡多变",
+    "message": "Eccentric and varied style",
     "description": "Table: GameQuestion | Field: ANSWER_2@10"
   },
   "B01670": {
-    "message": "人物搞笑耍宝",
+    "message": "Characters' Funny Antics",
     "description": "Table: GameQuestion | Field: ANSWER_3@10"
   },
   "B01671": {
-    "message": "1、仙一中最令人揪心的是？",
+    "message": "1. What is the most heart-wrenching moment \n\nin Pal 1?",
     "description": "Table: GameQuestion | Field: QUESTION@11"
   },
   "B01672": {
-    "message": "李逍遥、赵灵儿、林月如之间的情爱痴缠",
+    "message": "Xiaoyao, Ling'er, and Yueru's love triangle.",
     "description": "Table: GameQuestion | Field: ANSWER_1@11"
   },
   "B01673": {
-    "message": "拜月教主的野心",
+    "message": "Ambition of the Moon Worship Cult Leader",
     "description": "Table: GameQuestion | Field: ANSWER_2@11"
   },
   "B01674": {
-    "message": "水魔兽最后被杀了",
+    "message": "The Water Demon was finally slain",
     "description": "Table: GameQuestion | Field: ANSWER_3@11"
   },
   "B01675": {
-    "message": "2、仙一中李逍遥护送赵灵儿启程是为了？",
+    "message": "2. In PAL1, why did Li Xiaoyao escort \n\nZhao Ling'er on her journey?",
     "description": "Table: GameQuestion | Field: QUESTION@12"
   },
   "B01676": {
-    "message": "婚后蜜月旅行",
+    "message": "Post-wedding honeymoon trip",
     "description": "Table: GameQuestion | Field: ANSWER_1@12"
   },
   "B01677": {
-    "message": "家乡饥荒，出来逃难",
+    "message": "Famine in hometown, fleeing as refugees",
     "description": "Table: GameQuestion | Field: ANSWER_2@12"
   },
   "B01678": {
-    "message": "寻找赵灵儿的母亲",
+    "message": "Find Zhao Ling'er's mother",
     "description": "Table: GameQuestion | Field: ANSWER_3@12"
   },
   "B01679": {
-    "message": "3、仙一中林家替林月如找夫婿的方法是？",
+    "message": "3. In PAL1, how did the Lin family find a \n\nhusband for Lin Yueru?",
     "description": "Table: GameQuestion | Field: QUESTION@13"
   },
   "B01680": {
-    "message": "抛绣球",
+    "message": "Toss the Embroidered Ball",
     "description": "Table: GameQuestion | Field: ANSWER_1@13"
   },
   "B01681": {
-    "message": "从林家家仆中选",
+    "message": "Select from Lin family servants",
     "description": "Table: GameQuestion | Field: ANSWER_2@13"
   },
   "B01682": {
-    "message": "比武招亲",
+    "message": "Marriage by Contest",
     "description": "Table: GameQuestion | Field: ANSWER_3@13"
   },
   "B01683": {
-    "message": "4、仙二中的李逍遥，已经？",
+    "message": "4. In Pal2, Li Xiaoyao has already...?",
     "description": "Table: GameQuestion | Field: QUESTION@14"
   },
   "B01684": {
-    "message": "成为蜀山仙剑派的掌门",
+    "message": "Become the sect leader of the Shu Mountain Sect",
     "description": "Table: GameQuestion | Field: ANSWER_1@14"
   },
   "B01685": {
-    "message": "和赵灵儿去仙灵岛上隐居",
+    "message": "Retired to Xianling Island with Zhao Ling'er",
     "description": "Table: GameQuestion | Field: ANSWER_2@14"
   },
   "B01686": {
-    "message": "将女儿李忆如培养成为一代女侠",
+    "message": "Raised daughter Yiru to be a renowned heroine.",
     "description": "Table: GameQuestion | Field: ANSWER_3@14"
   },
   "B01687": {
-    "message": "5、仙二结局中，女主角之一苏媚？",
+    "message": "5. In PAL2's ending, one heroine, Su Mei, __?",
     "description": "Table: GameQuestion | Field: QUESTION@15"
   },
   "B01688": {
-    "message": "嫁予王小虎",
+    "message": "Marry Wang Xiaohu",
     "description": "Table: GameQuestion | Field: ANSWER_1@15"
   },
   "B01689": {
-    "message": "变回狐狸的原形",
+    "message": "Revert to fox form",
     "description": "Table: GameQuestion | Field: ANSWER_2@15"
   },
   "B01690": {
-    "message": "香消玉陨",
+    "message": "Fragrance Fades, Jade Falls",
     "description": "Table: GameQuestion | Field: ANSWER_3@15"
   },
   "B01691": {
-    "message": "6、仙三故事的主题是？",
+    "message": "6. What is the theme of The Legend of Sword \n\nand Fairy 3 story?",
     "description": "Table: GameQuestion | Field: QUESTION@16"
   },
   "B01692": {
-    "message": "经商",
+    "message": "Commerce",
     "description": "Table: GameQuestion | Field: ANSWER_1@16"
   },
   "B01693": {
-    "message": "轮回",
+    "message": "Samsara",
     "description": "Table: GameQuestion | Field: ANSWER_2@16"
   },
   "B01694": {
-    "message": "神魔大战",
+    "message": "God-Demon War",
     "description": "Table: GameQuestion | Field: ANSWER_3@16"
   },
   "B01695": {
-    "message": "7、仙三片头动画中，被魔尊重楼毁坏的是？",
+    "message": "7. In the opening animation of Pal3, what was \n\ndestroyed by Demon Lord Chonglou?",
     "description": "Table: GameQuestion | Field: QUESTION@17"
   },
   "B01696": {
-    "message": "渝州澡堂",
+    "message": "Yuzhou Bathhouse",
     "description": "Table: GameQuestion | Field: ANSWER_1@17"
   },
   "B01697": {
-    "message": "唐家堡大门",
+    "message": "Tang Family Fort Gate",
     "description": "Table: GameQuestion | Field: ANSWER_2@17"
   },
   "B01698": {
-    "message": "蜀山锁妖塔",
+    "message": "Shu Mountain Demon-Locking Tower",
     "description": "Table: GameQuestion | Field: ANSWER_3@17"
   },
   "B01699": {
-    "message": "8、仙三中，和主角景天前世今生交缠的两柄剑是？",
+    "message": "8. In PAL3, which two swords are intertwined \n\nwith the protagonist Jing Tian across past \n\nand present lives?",
     "description": "Table: GameQuestion | Field: QUESTION@18"
   },
   "B01700": {
-    "message": "木剑、星辰剑",
+    "message": "Wooden Sword, Star Sword",
     "description": "Table: GameQuestion | Field: ANSWER_1@18"
   },
   "B01701": {
-    "message": "镇妖剑、魔剑",
+    "message": "Demon-Subduing Sword, Fellblade",
     "description": "Table: GameQuestion | Field: ANSWER_2@18"
   },
   "B01702": {
-    "message": "这是剑、天河剑",
+    "message": "It is a Sword, Tianhe Sword",
     "description": "Table: GameQuestion | Field: ANSWER_3@18"
   },
   "B01703": {
-    "message": "9、仙三外传中出现的妖界“里蜀山”，位于？",
+    "message": "9. In PAL3: Side Story, the yao realm 'Inner Shu Mountain' is located where?",
     "description": "Table: GameQuestion | Field: QUESTION@19"
   },
   "B01704": {
-    "message": "蜀山的中心",
+    "message": "Center of Shu Mountain",
     "description": "Table: GameQuestion | Field: ANSWER_1@19"
   },
   "B01705": {
-    "message": "上海浦东",
+    "message": "Shanghai Pudong",
     "description": "Table: GameQuestion | Field: ANSWER_2@19"
   },
   "B01706": {
-    "message": "九重天上",
+    "message": "Ninth Heaven",
     "description": "Table: GameQuestion | Field: ANSWER_3@19"
   },
   "B01707": {
-    "message": "10、仙三外传中，赤炎的悲剧始于？",
+    "message": "10. In PAL3: Side Story, where did Chiyan's \n\ntragedy begin?",
     "description": "Table: GameQuestion | Field: QUESTION@20"
   },
   "B01708": {
-    "message": "误食有毒食物",
+    "message": "Accidentally ate poisonous Food",
     "description": "Table: GameQuestion | Field: ANSWER_1@20"
   },
   "B01709": {
-    "message": "去当铺赊账太多",
+    "message": "Too many loans from the pawnshop",
     "description": "Table: GameQuestion | Field: ANSWER_2@20"
   },
   "B01710": {
-    "message": "相国小姐假嫁擒妖，赤炎被投入锁妖塔",
+    "message": "Minister's daughter faked a wedding to trap Chiyan and cast him into the Demon-Locking Tower.",
     "description": "Table: GameQuestion | Field: ANSWER_3@20"
   },
   "B01711": {
-    "message": "1、仙一主角李逍遥在故事刚开始时，给人的印象是？",
+    "message": "1. What is the initial impression of Li \n\nXiaoyao, the protagonist of PAL1, at the \n\nstory's beginning?",
     "description": "Table: GameQuestion | Field: QUESTION@21"
   },
   "B01712": {
-    "message": "腰缠万贯的土财主",
+    "message": "A wealthy, money-grubbing landlord",
     "description": "Table: GameQuestion | Field: ANSWER_1@21"
   },
   "B01713": {
-    "message": "觉得书中自有颜如玉的书呆",
+    "message": "A bookworm who believes beauty lies within books.",
     "description": "Table: GameQuestion | Field: ANSWER_2@21"
   },
   "B01714": {
-    "message": "被婶婶的锅子敲醒的发梦少年",
+    "message": "A youth woken by his aunt's cooking pot.",
     "description": "Table: GameQuestion | Field: ANSWER_3@21"
   },
   "B01715": {
-    "message": "2、仙一中苗女阿奴最擅长的是？",
+    "message": "2. In PAL1, what is the Miao girl Anu most \n\nskilled at?",
     "description": "Table: GameQuestion | Field: QUESTION@22"
   },
   "B01716": {
-    "message": "烤香喷喷的猪腿",
+    "message": "Roasted fragrant pig leg",
     "description": "Table: GameQuestion | Field: ANSWER_1@22"
   },
   "B01717": {
-    "message": "施放毒蛊",
+    "message": "Cast Poison Gu",
     "description": "Table: GameQuestion | Field: ANSWER_2@22"
   },
   "B01718": {
-    "message": "打扫房间",
+    "message": "Clean the Room",
     "description": "Table: GameQuestion | Field: ANSWER_3@22"
   },
   "B01719": {
-    "message": "3、仙一中的赵灵儿身份不同寻常，她是？",
+    "message": "3. In PAL1, Zhao Ling'er's identity is \n\nunusual, she is?",
     "description": "Table: GameQuestion | Field: QUESTION@23"
   },
   "B01720": {
-    "message": "女娲族后裔",
+    "message": "Nuwa Clan Descendant",
     "description": "Table: GameQuestion | Field: ANSWER_1@23"
   },
   "B01721": {
-    "message": "皇帝流落民间的女儿",
+    "message": "The emperor's daughter lost among the people",
     "description": "Table: GameQuestion | Field: ANSWER_2@23"
   },
   "B01722": {
-    "message": "心性冷酷的武林高手",
+    "message": "A cold-hearted martial arts master",
     "description": "Table: GameQuestion | Field: ANSWER_3@23"
   },
   "B01723": {
-    "message": "4、仙二中的沈欺霜和另外四个女子，被称为？",
+    "message": "4. In Pal2, Shen Qishuang and four other \n\nwomen are called what?",
     "description": "Table: GameQuestion | Field: QUESTION@24"
   },
   "B01724": {
-    "message": "广东五虎",
+    "message": "Guangdong Five Tigers",
     "description": "Table: GameQuestion | Field: ANSWER_1@24"
   },
   "B01725": {
-    "message": "仙霞五奇",
+    "message": "Five Wonders of Xianxia",
     "description": "Table: GameQuestion | Field: ANSWER_2@24"
   },
   "B01726": {
-    "message": "五灵猪",
+    "message": "Five-Element Pig",
     "description": "Table: GameQuestion | Field: ANSWER_3@24"
   },
   "B01727": {
-    "message": "5、仙二中的千叶禅师，其实是？",
+    "message": "5. In PAL2, what is Monk Qianye actually?",
     "description": "Table: GameQuestion | Field: QUESTION@25"
   },
   "B01728": {
-    "message": "正道领袖",
+    "message": "Righteous Path Leader",
     "description": "Table: GameQuestion | Field: ANSWER_1@25"
   },
   "B01729": {
-    "message": "乞帮帮主",
+    "message": "Beggar Gang Leader",
     "description": "Table: GameQuestion | Field: ANSWER_2@25"
   },
   "B01730": {
-    "message": "大反派",
+    "message": "The Great Villain",
     "description": "Table: GameQuestion | Field: ANSWER_3@25"
   },
   "B01731": {
-    "message": "6、仙三主角景天，其最强的技能是？",
+    "message": "6. The protagonist of PAL3, Jing Tian, what \n\nis his strongest skill?",
     "description": "Table: GameQuestion | Field: QUESTION@26"
   },
   "B01732": {
-    "message": "武斗",
+    "message": "Martial Arts",
     "description": "Table: GameQuestion | Field: ANSWER_1@26"
   },
   "B01733": {
-    "message": "敛财",
+    "message": "Money Grab",
     "description": "Table: GameQuestion | Field: ANSWER_2@26"
   },
   "B01734": {
-    "message": "撒娇",
+    "message": "Acting Cute",
     "description": "Table: GameQuestion | Field: ANSWER_3@26"
   },
   "B01735": {
-    "message": "7、仙三中的唐雪见，其容貌与神女夕瑶一样，是因为",
+    "message": "7. In PAL3, Tang Xuejian's appearance \n\nresembles the goddess Xiyao because ___",
     "description": "Table: GameQuestion | Field: QUESTION@27"
   },
   "B01736": {
-    "message": "夕瑶依自己容貌，以神树果实造出雪见",
+    "message": "Xiyao made Xuejian from Divine Tree fruit in her own image.",
     "description": "Table: GameQuestion | Field: ANSWER_1@27"
   },
   "B01737": {
-    "message": "其他人的幻觉",
+    "message": "Other People's Hallucinations",
     "description": "Table: GameQuestion | Field: ANSWER_2@27"
   },
   "B01738": {
-    "message": "两人是孪生姐妹",
+    "message": "The two are twin sisters",
     "description": "Table: GameQuestion | Field: ANSWER_3@27"
   },
   "B01739": {
-    "message": "8、仙三外传中，出现了一个极其悲情的Boss，他是？",
+    "message": "8. In PAL3: Side Story, an extremely tragic \n\nBoss appears. Who is he?",
     "description": "Table: GameQuestion | Field: QUESTION@28"
   },
   "B01740": {
-    "message": "虎皮精波罗大王",
+    "message": "Tiger Skin Spirit King Boluo",
     "description": "Table: GameQuestion | Field: ANSWER_1@28"
   },
   "B01741": {
-    "message": "火魔兽",
+    "message": "Fire Demon Beast",
     "description": "Table: GameQuestion | Field: ANSWER_2@28"
   },
   "B01742": {
-    "message": "里蜀山之主燎日",
+    "message": "Inner Shu Mountain Lord Liaori",
     "description": "Table: GameQuestion | Field: ANSWER_3@28"
   },
   "B01743": {
-    "message": "9、仙三外传主角南宫煌，在战斗中会变身成？",
+    "message": "9. In PAL3: Side Story, the protagonist \n\nNangong Huang transforms into what in Battle?",
     "description": "Table: GameQuestion | Field: QUESTION@29"
   },
   "B01744": {
-    "message": "青蛙",
+    "message": "Frog",
     "description": "Table: GameQuestion | Field: ANSWER_1@29"
   },
   "B01745": {
-    "message": "狼",
+    "message": "Wolf",
     "description": "Table: GameQuestion | Field: ANSWER_2@29"
   },
   "B01746": {
-    "message": "粉红猪",
+    "message": "Pink Pig",
     "description": "Table: GameQuestion | Field: ANSWER_3@29"
   },
   "B01747": {
-    "message": "10、五毒兽通过修炼，可以产生？",
+    "message": "10. Through cultivation, Five Poison Beast \n\ncan produce?",
     "description": "Table: GameQuestion | Field: QUESTION@30"
   },
   "B01748": {
-    "message": "五魔兽",
+    "message": "Five Demonic Beasts",
     "description": "Table: GameQuestion | Field: ANSWER_1@30"
   },
   "B01749": {
-    "message": "五毒珠",
+    "message": "Five Poison Pearl",
     "description": "Table: GameQuestion | Field: ANSWER_2@30"
   },
   "B01750": {
-    "message": "五灵珠",
+    "message": "Five Spirit Orbs",
     "description": "Table: GameQuestion | Field: ANSWER_3@30"
   },
   "B01751": {
-    "message": "内容",
+    "message": "Content",
     "description": "Table: Tutorial | Field: [列名]STRING"
   },
   "B01752": {
-    "message": "队列界面：\n　　在此界面中可以查看我方人物的基本状态，包括人物等级、五灵属性、经验值、精、气、神。\n　　同时玩家也可以在这个界面中，调整队伍的队列，将某个队员设置成迷宫里的领队人物！只要点击界面中的人物画像，然后再点击另一个人物画像，两个人在队伍中的位置就互换了。\n　　界面最左边的人，就是当前领队，在迷宫中，可以使用专属他（她）的迷宫场景技能。",
+    "message": "Party Formation Interface: In this interface, you can view the basic status of your characters, including character level, Five Elements attributes, EXP, HP, TP, and MP. At the same time, you can adjust the party formation here and set a member as the maze leader! Just click a character's portrait in the interface, then click another character's portrait to swap their positions in the party. The character on the far left of the interface is the current leader; in a maze, you can use his or her exclusive maze scene skill.",
     "description": "Table: Tutorial | Field: STRING@1 | Newlines: preserve 3 line break(s)"
   },
   "B01753": {
-    "message": "物品界面：\n　　在此界面可以查看当前所拥有的物品数量、种类、属性说明，并对物品进行使用或丢弃的操作。\n　　游戏中的物品，分为“新增”、“恢复”、“攻击”、“辅助”、“材料”以及“剧情” 6 个种类。\n　　在此页面右侧，可以点击不同的分类图标，进行查看。其中，“新增”类物品的列表中，只会显示最近获得的物品。\n　　想要使用或丢弃某个物品，只要在物品列表中单击它的名字，就会出现“使用”或“丢弃”的选项。\n　　选择“使用”之后，会弹出我方人物的头像，点击头像，可以对该人物使用物品。而选择了“丢弃”之后，该物品当然就会一去不复返了……所以丢弃东西之前，请玩家们一定要三思而后行～\n　　有一部分物品只能在战斗中使用，另外一些物品只能在平时用。“剧情”类物品较为特殊，是不可使用也不可丢弃的。",
+    "message": "Item Interface: View quantity, types, and attributes of owned items, and Use or\n\nDiscard them. Items are in six categories: New, Recover, Attack, Support, Material,\n\nand Plot. Click category icons on the right to view. New shows recently acquired\n\nitems. To Use or Discard, click an item's name for options. After Use, select a party\n\ncharacter's portrait to apply it. Discard removes the item permanently-be careful!\n\nSome items are for battle only, others for regular use. Plot items are special and\n\ncannot be used or discarded.",
     "description": "Table: Tutorial | Field: STRING@2 | Newlines: preserve 6 line break(s)"
   },
   "B01754": {
-    "message": "装备界面：\n　　在此界面中可以查看当前拥有的装备，以及更换我方人物身上的装备。\n　　游戏中的装备，分为“新增”、“武器”、“头部”、“身体”、“足部”以及“佩戴” 6 个种类。\n　　在页面右侧，可以点击不同的分类图标，进行查看。其中，“新增”类装备的列表中，只会显示最近获得的装备。\n　　在此界面还能查看人物的武、防、速等属性，这些属性都可以通过给人物穿戴不同的装备，而获得提高。\n　　单击列表中的某件装备，就可以选择为人物穿戴上该装备，或是丢弃该装备。穿戴好某件装备后，装备的名称会出现在列表下方、人物的装备栏位里。此时，如果单击装备栏位里的装备名称，就可以卸下已经穿戴好的装备，不过武器是不能卸下的。\n　　至于怎样在装备界面中切换不同的我方人物，也很简单～试试看点击列表最上方的<image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>吧！要是没有箭头可点，一定是因为当前队伍里只有一个人。</dc0>",
+    "message": "Equipment Interface: Manage your gear. Categories include New, Weapon, Head, Body, Foot, and Equip. Click icons on the right to switch; New shows only recently acquired gear. View character stats improved by equipment. Click an item to equip or discard. Equipped items appear in slots below; click to unequip (weapons cannot be unequipped). Switch characters by clicking <image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0> above the list! If there are no arrows to click, there is only one person in your party.</dc0>",
     "description": "Table: Tutorial | Field: STRING@3 | Newlines: preserve 6 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01755": {
-    "message": "特技界面：\n　　在此界面中可以查看我方人物当前掌握的特技，使用当前掌握的特技。\n　　随着我方人物等级的提升，或是情节的发展，人物能够学会各种各样的战斗特技。在“特技”页面中，可以很清楚地查看当前掌握的特技、以及特技的效果，熟知这些，对平时的战斗绝对是有益无害哦！想要在非战斗状态中使用特技，只要点击特技名称，再点击弹出的“使用”按键就行啦！不能使用的特技，其“使用”按键是灰色的。",
+    "message": "Special Skills Interface: In this interface, you can view and use the special skills your characters currently know. As your characters level up or the plot progresses, they can learn various battle skills. On the 'Special Skills' page, you can clearly view learned skills and their effects - knowing these is always helpful in battle! To use a skill outside of battle, just click the skill name, then click the 'Use' button that pops up! For skills that cannot be used, their 'Use' button is grayed out.",
     "description": "Table: Tutorial | Field: STRING@4 | Newlines: preserve 2 line break(s)"
   },
   "B01756": {
-    "message": "　　熔铸是根据已有的熔铸图谱，将原材料制作成一件全新的武器或防具！\n　　通过熔铸获得的装备，比同一时期店铺里卖的装备要好哦～不过熔铸需要图谱，图谱可以在各种商店里买到。\n　　在各个城镇的铁匠铺内，玩家可以委托老板帮忙熔铸装备，花费少少的 80 文钱就好啰～\n　　当游戏进行到中后期，发生过特定的剧情后，就能够在系统界面中随时熔铸了，让玩家更加便利地打造自己的神兵利器！",
+    "message": "Smelting uses existing blueprints to craft raw materials into a brand-new weapon or piece of armor! Equipment obtained through smelting is better than equipment sold in shops during the same period~ However, smelting requires blueprints, which can be purchased from various stores. In the blacksmith shop of each town, players can commission the shopkeeper to help smelt equipment for a small fee of 80 wen. Once the game reaches the mid-to-late stages and specific plot events have occurred, you can smelt anytime in the system interface, making it more convenient to craft your own divine weapons!",
     "description": "Table: Tutorial | Field: STRING@5 | Newlines: preserve 3 line break(s)"
   },
   "B01757": {
-    "message": "任务和剧情界面：\n　　在此界面中，能够看到当前要去完成的事件，以及已经完成的事件。\n　　清晰的说明文字，加上当时情景的截图，指示性相当明确，就算隔了一段时间再玩游戏，玩家也能迅速地进入状况吧？\n　　在此界面中，点击右侧的<image set=maimai0 name=ma_juqing/><dc0>，能够查看当前已经经历过的故事概述。如果想要回味一下以前的剧情，不妨来这里看一看～</dc0>",
+    "message": "Missions and Plot Interface: In this interface, you can view events currently to be completed, as well as events already completed. Clear description text, along with screenshots of the scene at the time, provides explicit guidance. Even if you return to the game after a while, you can quickly get back into the story, right? In this interface, click <image set=maimai0 name=ma_juqing/><dc0> on the right to view an overview of the story you have already experienced. If you want to reminisce about previous plot events, why not take a look here~</dc0>",
     "description": "Table: Tutorial | Field: STRING@6 | Newlines: preserve 3 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01758": {
-    "message": "系统界面：\n　　在此界面中可以读取游戏、储存游戏，对游戏的各方面进行个性设置，包括音量调节、是否打开自动战斗、是否开启新手教学等等。\n　　点击页面右侧的按键，即可进入储存游戏、读取游戏、系统设定界面，如果玩累了，再点一下右侧“离开游戏”的选项，则会回到标题界面。请玩家们一定要注意劳逸结合，合理安排自己的游戏时间～\n　　另外，玩家在游戏里辛苦打拼的成果，也能在这里看到相关的统计数据哦！譬如剧情的完成度、击倒怪物的种类、物品搜集完成度等等，要是全部达到了100% ，是不是很有成就感呢？",
+    "message": "System Interface: Here you can load games, save games, and customize various game\n\nsettings, including volume adjustment, Auto Battle toggle, and beginner tutorial\n\noptions. Click the buttons on the right side of the page to access the save, load,\n\nand System Settings interfaces. If you need a break, click the Leave Game option on\n\nthe right to return to the title screen. Remember to balance gaming with rest and\n\nmanage your playtime wisely~ Additionally, your in-game achievements are displayed\n\nhere through relevant statistics! For example, plot completion rate, monster types\n\ndefeated, item collection progress, and more. Reaching 100% in all categories is\n\nincredibly rewarding, isn't it?",
     "description": "Table: Tutorial | Field: STRING@7 | Newlines: preserve 3 line break(s)"
   },
   "B01759": {
-    "message": "　　游戏中，所有城镇都有店铺，也就是买卖装备和物品的场所。\n　　跋山涉水，到了一个新的地方，玩家也该犒劳一下自己了～身上吃的、用的，都在店铺里准备充足，才好对应今后更强的挑战啊。\n　　药店出售各种恢复物品和熏香；杂货店理所当然会出售各式各样的东西～包括攻击物品、辅助物品、防具、佩戴，以及防具的熔铸图谱；铁匠铺出售的是各种武器、矿石、以及武器的熔铸图谱，还能请老板帮忙铸造装备呢，重要性也就不言而喻了。\n　　在游戏中某个特殊的地方，会出现一位神秘商人，贩卖一些极其稀有的物品。诸位玩家若有心的话，就在游戏当中仔细找找吧～\n　　在购买物品的界面中，点击<image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0>可以在同一大类的商品中切换不同的小类，例如武器就分为“剑”和“双剑”，图谱也有不同的种类，记得要逛仔细些哟！\n　　另外，各店铺老板还会给予特定的委托任务，如能顺利完成委托，不仅仅能买到平时买不了的好东西，说不定还能得到意想不到的奖励呢！</dc0>",
+    "message": "All towns have shops to buy equipment and items. After a journey, stock up for\n\ntougher challenges ahead. Pharmacies sell recovery items and incense. General Stores\n\nsell attack/support items, armor, accessories, and blueprints. Blacksmiths sell\n\nweapons, ore, blueprints, and can forge equipment. A mysterious merchant in a special\n\nlocation sells rare items-search carefully! In the shop, click <image set=maimai0 name=arrowleft/><image set=maimai0 name=arrowright/><dc0> to switch item\n\nsubcategories (e. g., swords/twin swords). Browse carefully. Shop owners also offer\n\ncommission quests. Complete them to unlock special items and earn rewards!</dc0>",
     "description": "Table: Tutorial | Field: STRING@8 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01760": {
-    "message": "战斗界面：\n　　在迷宫中与怪物邂逅，之后便进入了战斗状态。\n　　游戏中的战斗是半即时制，进入战斗之后，我方和敌方的行动顺序都由界面右上的行动条表示。只有当行动条上人物的小头像达到最右端时，人物才可以行动。\n　　当人物可以行动时，画面中会出现一个指令盘，点击指令盘上的相应的指令按键，即可对当前行动人物下达战斗指令进行战斗。\n　　如果有玩家不喜欢打打杀杀，或是觉得战斗有点累，就尝试一下用“自动战斗”来偷懒吧～自动战斗是由系统控制人物战斗，直接计算出战斗结果。若是一定时间内无法分出胜负，则会自动逃跑。使用自动战斗可以大幅度加快游戏节奏！\n　　游戏开始时，自动战斗默认为关闭，玩家可以在系统界面的系统设定页面自行选择，包括是否打开自动战斗，或者是每次战斗前都询问是否自动战斗。\n　　当然，Boss战是不能用自动战斗偷懒的，而且自动战斗也有战斗失败的可能，所以要是玩家和怪物的实力相差太大，一定要谨慎使用这个功能啊。",
+    "message": "Battle Interface: Encounter monsters to enter semi-real-time combat. The upper-right Action Bar shows turn order. Act when a portrait reaches the bar's end, then use the command wheel. Use Auto Battle to let the system control fights and automatically flee if no victor is decided within a set time, speeding up gameplay. Enable Auto Battle in System Settings; it's off by default. Note: Not usable in boss fights and may fail if severely outmatched.",
     "description": "Table: Tutorial | Field: STRING@9 | Newlines: preserve 6 line break(s)"
   },
   "B01761": {
-    "message": "主界面：\n　　在游戏场景中，只要一直按住鼠标左键就可以控制人物向前移动，而按住鼠标右键，然后移动鼠标则可以改变人物的方向，使用键盘上的方向键或者“A”、“S”、“D”、“W”四个键，也能实现同样的功能。\n　　开始游戏时，默认的移动方式是跑步。按下<image set=maimai0 name=ma_zou2/><dc0>，或者使用键盘上的“R”键，就能很方便地切换不同的人物移动方式。玩家可以使用走、跑、快跑三种移动方式。\n　　在画面的右上角，显示着当前带队人物的头像，鼠标左键点击头像就进入了游戏的系统界面。\n　　玩家们冒险的时候，如果遇到任何疑难杂症，都可以点击画面右上角的</dc0><image set=maimai0 name=ma_bangzhu/><dc0>，其中的各种提示解答就相当于一本内置说明书，能帮忙解决各式各样的问题。 \n　　在系统界面中，可以查看当前队伍的成员、人物各种状态与属性、所携带的装备物品、任务相关提示，以及设置各种系统选项、储存读取存档、退出游戏等等，可以说是玩家们使用最频繁的一个界面了，绝对要去了解一下！\n　　另外，使用键盘上的“F1”～“F7”键可以直接进入系统界面的各个分页。\n　　在城镇的户外、或是在迷宫中，可以按键盘上的“＜”、“＞”键来左右转动视角；按下键盘“CTRL”键，同时移动鼠标，还可以上下调整视角，这样就能轻轻松松从不同的角度欣赏风景啦～</dc0>",
+    "message": "Main Interface: Hold left mouse to move forward; hold right mouse drag to turn. Arrow or WASD keys work similarly. Default movement is running. Press <image set=maimai0 name=ma_zou2/><dc0> or R key to toggle walk, run, or sprint. Top-right shows leader portrait - click to open system interface. For help, click </dc0><image set=maimai0 name=ma_bangzhu/><dc0> top-right for tips and manual. System interface includes party, status, equipment, quests, settings, save/load, and exit. Use F1-F7 to directly switch tabs. Outdoors/mazes: press < or > to rotate view; hold CTRL + mouse drag to adjust vertical angle for different perspectives.</dc0>",
     "description": "Table: Tutorial | Field: STRING@10 | Newlines: preserve 7 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01762": {
-    "message": "仙剑问答界面：\n　　在此界面中，是三套仙剑相关的知识问答题，其内容可是包含了仙剑系列相关的很多知识，每答对一整套题目，进入新的游戏后就会得到相应的奖励哟！",
+    "message": "Quiz Game: Here, you'll find three sets of quiz questions related to the Pal series.\n\nTheir content covers a wide range of knowledge about the Pal series. For each full\n\nset of questions answered correctly, you will receive a corresponding reward when\n\nstarting a new game!",
     "description": "Table: Tutorial | Field: STRING@11 | Newlines: preserve 1 line break(s)"
   },
   "B01763": {
-    "message": "　　这个机关好像得考考玩家的诗文功底了。\n　　看小游戏画面最下方，诗句缺了一个字哟，再看看上面凌乱的字块，应该是要找到缺失的那个字，并且把它移动到下方的缺口，机关就能打开了～",
+    "message": "This mechanism seems to test the player's poetry knowledge. Look at the bottom of the mini-game screen; a character is missing from the verse. Check the scattered character blocks above - you need to find the missing character and move it to the gap below to open the mechanism~",
     "description": "Table: Tutorial | Field: STRING@12 | Newlines: preserve 1 line break(s)"
   },
   "B01764": {
-    "message": "　　前方有一些散落在各处的石版，似乎带着很强的灵力，只有按照正确的方式将这些石版拼凑起来，才能打开新的通路。",
+    "message": "Ahead are scattered stone slabs with strong spiritual power. Only by arranging them\n\ncorrectly can a new path open.",
     "description": "Table: Tutorial | Field: STRING@13"
   },
   "B01765": {
-    "message": "　　前方有一些散落在各处的石版，似乎带着很强的灵力，只有按照正确的方式将这些石版拼凑起来，才能打开新的通路。",
+    "message": "Ahead are scattered stone slabs with strong spiritual power. Only by arranging them\n\ncorrectly can a new path open.",
     "description": "Table: Tutorial | Field: STRING@14"
   },
   "B01766": {
-    "message": "　　锻冶是根据已有的锻冶图谱，使用材料对装备进行强化，让该装备的基本属性变得更好。\n　　在各个城镇的铁匠铺内，玩家可以委托老板帮忙锻冶装备，花费少少的 80 文钱就好啰～\n　　当游戏进行到中后期，发生过特定的剧情后，就能够在系统界面中随时锻冶了，让玩家更加便利地打造自己的神兵利器！\n　　每件装备都有属于自己的“潜力”，锻冶会消耗装备的潜力值。当锻冶所需的潜力值大于装备现有潜力值的时候，锻冶有可能会失败，用来锻冶的材料也就被消耗了，玩家们千万要谨慎！当一件装备的潜力值等于、小于 0 时，就没有办法再对其进行锻冶了。",
+    "message": "Forging uses blueprints and materials to boost equipment's base stats. At town blacksmiths, pay 80 wen to forge. Later, after certain plot events, forge anytime via the system interface for convenience. Each piece of equipment has Potential. Forging consumes Potential. If required Potential exceeds current Potential, forging may fail, losing the materials. When Potential <= 0, forging is disabled.",
     "description": "Table: Tutorial | Field: STRING@15 | Newlines: preserve 3 line break(s)"
   },
   "B01767": {
-    "message": "　　注灵是根据已有的注灵图谱，将一些特殊物品中的灵力注入现有装备中，从而赋予装备特殊的属性。\n　　每件装备都有属于自己的“灵蕴”，必须在装备的灵蕴值大于、等于注灵所需灵蕴值时，才可以进行注灵。\n　　一件装备上只能存在一个注灵效果，但可以对其反复注灵，新的效果会取代以前的效果。玩家多多尝试不同的玩法吧～",
+    "message": "Enchanting uses existing enchantment blueprints to infuse spiritual power from special items into existing equipment, granting special attributes. Each piece of equipment has its own Spirit Essence. You can only perform spirit infusion when the equipment's Spirit Essence is greater than or equal to the required Spirit Essence. Only one infusion effect can exist on a piece of equipment, but you can re-infuse it, with new effects replacing old ones. Try different approaches!",
     "description": "Table: Tutorial | Field: STRING@16 | Newlines: preserve 2 line break(s)"
   },
   "B01768": {
-    "message": "　　现在，已经从平静安全的场所进入了不怎么太平的迷宫当中！各位初来乍到的大侠们，可要准备好手上的武器，教训那些随时会冲上来的怪物们！此事攸关生死，对怪物稍有手软，就可能“胜败乃兵家常事，大侠请重新来过”了哦！\n　　如果有大侠容易在迷宫中迷路……不必担心，可以点击画面左下角的<image set=maimai0 name=ma_lubiao/><dc0>，在当前站立的位置放置一个路标，在同一迷宫区域中，最多可以放10个路标，怎么样，不会再迷路了吧？\n　　在迷宫中看见特殊的发光法阵，靠近并调查它，就能进入储存游戏的界面。如果大侠的包裹里面有一种名叫“元祖星空”的神奇雪饼，就可以使用它在迷宫中随时存档。当然，“元祖星空”是会被消耗的，诸位大侠可要谨慎使用。\n　　每个怪物都有自己的守备范围，我方进入这个范围就会被怪物发现啰，怪物会尾随在身后想要攻击我方。如果不想被纠缠，要么和它拼了，要么就迈开脚步努力逃跑吧！有些时候，如果被多个怪物同时追踪，当其中一只怪物和我方开战后，一定范围内追踪的其他怪物也都会加入战斗！\n　　另外，我们的野人云天河，打猎的本事可是一等一的好～在迷宫中点击画面左下角的</dc0><image set=maimai0 name=ma_ji1/><dc0>，可以使用他的迷宫技能——放捕兽夹！一不小心踩上捕兽夹的怪物嘛，只有乖乖站在原地不能动喽！这时候，想逃想战想偷袭……随便怎样都可以啦！不过要注意，使用迷宫技能会消耗人物的“气”，“气”不足就无法使用。最后，放置的捕兽夹过一段时间就会消失。</dc0>",
+    "message": "You've entered a dangerous maze! Monsters strike anytime - go easy and you may hear: 'Win and lose, such is the way. Swordsman, rise and come what may.'\nLost? Click <image set=maimai0 name=ma_lubiao/><dc0> (lower left) to place a waymark (max 10 per area). Inspect glowing magic circles to save. A Prime Starry Sky snow cake saves anywhere in dungeons, but is consumed - use cautiously.\nEntering a monster's guard range triggers pursuit. Fight or flee! Engaging one chasing monster may pull other nearby pursuers into battle.\nBarbarian Yun Tianhe can set animal traps! Click </dc0><image set=maimai0 name=ma_ji1/><dc0> (lower left) to use his maze skill (costs TP; unusable if low). Trapped monsters can't move - flee, fight, or ambush! Traps vanish after a while.</dc0>",
     "description": "Table: Tutorial | Field: STRING@17 | Newlines: preserve 4 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01769": {
-    "message": "　　不同的人物拥有各自不同的特长绝活。相比云天河会放置捕兽夹，韩菱纱则能探索迷宫中的宝箱，将宝箱的位置在小地图上显示出来，并持续一定的时间。如果遇到上锁的宝箱，也只有韩菱纱才能打开！更厉害的是，有些地方还藏着看不见的隐藏宝箱，只有韩菱纱才能把它们找出来！\n　　想要使用韩菱纱的迷宫技能，就让她来带队走迷宫吧！可以在系统界面的队列页中指定当前带队的角色，也可以直接按下键盘上的“TAB”键来切换当前带队角色。",
+    "message": "Different characters possess their own unique specialties. Unlike Yun Tianhe who can set animal traps, Han Lingsha can detect treasure chests in dungeons, displaying their locations on the minimap for a certain duration. Only Han Lingsha can open locked treasure chests! Even more impressive, some places hide invisible secret treasure chests that only Han Lingsha can find!\nIf you want to use Han Lingsha's dungeon skills, let her lead the party through the maze! You can designate the current party leader on the queue page of the system interface, or press the TAB key to switch the current leader.",
     "description": "Table: Tutorial | Field: STRING@18 | Newlines: preserve 1 line break(s)"
   },
   "B01770": {
-    "message": "　　柳梦璃的迷宫技能是在场景中施放秘香，不慎被秘香影响的怪物，在陷入战斗时会处于“乱”的状态，对我方可是大大的有利呢！\n　　不过，要注意的是，无论是在迷宫中施放秘香，还是在战斗使用特技，都需要特殊的“香”才能施展，这些香可以在城镇中的药店买到，玩家们可别忘记去买～",
+    "message": "Liu Mengli's dungeon skill releases secret incense in the field. Enemies affected by the incense will enter a confused state when battle starts, greatly benefiting our party!\nHowever, note that both releasing incense in dungeons and using special skills in battle require special incenses to perform. These can be bought at apothecaries in towns - don't forget to purchase them~",
     "description": "Table: Tutorial | Field: STRING@19 | Newlines: preserve 1 line break(s)"
   },
   "B01771": {
-    "message": "　　慕容紫英擅铸剑养剑之道，只要有他在队伍里，就再也不用花钱请别人帮忙铸剑了～直接打开系统界面，点击<image set=maimai0 name=sy_zhuzao/><dc0>，随时随地都可根据已有的图谱，使用已有的材料进行各种铸造哦！\n　　另外，擅长铸剑的紫英当然也十分擅长辨识矿石，在迷宫中使用紫英的迷宫特技，可以把当前场景中矿石的位置在小地图上显示出来，并持续一定时间。另外，一些别人无法掘取的珍贵矿石，也只有紫英才能获得呢！</dc0>",
+    "message": "Murong Ziying excels in sword forging and maintenance. With him in the party, you'll never need to pay others for sword crafting again! Simply open the system interface, click <image set=maimai0 name=sy_zhuzao/><dc0>, and you can forge various items using existing materials and blueprints anytime, anywhere!\nAdditionally, Ziying is also adept at identifying ore. Using his maze skill displays the locations of ore in the current scene on the minimap for a certain duration. Moreover, some precious ore that others cannot excavate can only be obtained by Ziying!</dc0>",
     "description": "Table: Tutorial | Field: STRING@20 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01772": {
-    "message": "　　现在，要收集九十九坛“一口梦千年”，拿回来倒进仙翁爷爷背后的酒缶里头～看看这里四处都是酒葫芦，要找九十九坛酒，应该不难吧？\n　　只要按下键盘上的空格键，就会出现跳跃聚气条，聚气越多，跳得越远～即使是浮在空中的酒葫芦，也能轻松拿到哟！\n　　不过呢，也要小心一些，别在这儿转悠太久了，要是很长时间都没给仙翁爷爷带去足够的酒，仙翁爷爷可是会发脾气的……",
+    "message": "Now, collect 99 jars of 'Millennium Dream Wine' and bring them back to pour into the\n\nwine jar behind Immortal Elder Grandpa. Look around-there are wine gourds everywhere,\n\nso finding ninety-nine jars of wine shouldn't be too hard, right? Just press the\n\nspacebar on the keyboard, and a Jump power-gathering bar will appear; the more power\n\ngathered, the farther you jump. Even wine gourds floating in the air can be easily\n\nobtained! However, be careful not to linger here too long. If you don't bring enough\n\nwine to Immortal Elder for a long time, he might get angry...",
     "description": "Table: Tutorial | Field: STRING@21 | Newlines: preserve 2 line break(s)"
   },
   "B01773": {
-    "message": "　　现在，队伍中已经有四位同伴了哦！如果进入系统界面的队列页，可以看到全部四位同伴的状态。其中，位于界面中从左到右的前三名同伴，将会在战斗中出场作战。\n　　当然，大侠们可以根据自己的喜好，在队列界面中调整出场的三名伙伴。另外呢，在进入战斗以后，各个出场伙伴的头像下面都会有<image set=maimai0 name=co_huanren/><dc0>，当我方行动时，只要点击相应人物头像下的</dc0><image set=maimai0 name=co_huanren/><dc0>，就能把后备伙伴换上场啦！</dc0>",
+    "message": "Now, there are four companions in the party! On the queue page of the system interface, you can view the status of all four companions. The first three companions from left to right will fight in battle. Of course, you can adjust the three active partners on the queue page as you prefer.\nAdditionally, after entering battle, each active partner's portrait will have <image set=maimai0 name=co_huanren/><dc0> below it. When it's your turn to act, simply click </dc0><image set=maimai0 name=co_huanren/><dc0> under the corresponding character's portrait to swap in a reserve partner!</dc0>",
     "description": "Table: Tutorial | Field: STRING@22 | Newlines: preserve 1 line break(s) | Tags: preserve all <...> markup tags exactly"
   },
   "B01774": {
-    "message": "　　迷宫中有一种特殊的怪物，不小心撞上它的话，就要眼疾手快，在屏幕下方的浮标达到指示条正中央时，迅速按下键盘上的“SPACE”键，否则的话，可是会被雷劈的哦！",
+    "message": "In this dungeon, there is a special monster. If you accidentally bump into it, you must be quick! When the cursor at the bottom of the screen reaches the center of the indicator bar, quickly press the SPACE key on your keyboard. Otherwise, you'll be struck by lightning!",
     "description": "Table: Tutorial | Field: STRING@23"
   },
   "B01775": {
-    "message": "　　迷宫中有一种旋风般的怪物，不小心撞上它的话，就要眼疾手快，在屏幕下方的浮标达到指示条正中央的时，迅速按下键盘上的“SPACE”键，否则的话，可是会被旋风卷起来，跑不动路哦！",
+    "message": "In this dungeon, there is a whirlwind-like Monster. If you accidentally hit it, be\nquick: when the indicator at the bottom of the screen reaches the center of the bar,\nrapidly press the SPACE key. Otherwise, you'll be caught in the whirlwind and unable\nto move!",
     "description": "Table: Tutorial | Field: STRING@24"
   },
   "B01776": {
-    "message": "　　迷宫中有一种小冰刺般的怪物，不小心撞上了之后，整个人都会被冰起来！这个时候就要根据屏幕提示，不停按键盘的“SPACE”键，尽快让冰块融化，否则的话，会不停减少带队人物的“精”，而且还不能行动！",
+    "message": "In this dungeon, there are monsters that resemble small ice spikes. If you accidentally bump into one, you'll be frozen solid! Follow the on-screen prompt and repeatedly press the SPACE key to melt the ice quickly. Otherwise, the leading character's HP will continuously decrease, and you won't be able to act!",
     "description": "Table: Tutorial | Field: STRING@25"
   },
   "B01777": {
-    "message": "仙术界面：\n　　在即将弹出的仙术界面中，可以查看我方人物当前掌握的仙术、学习新的仙术，使用已学会的仙术。\n　　在页面右侧，点击不同的分类图标，分别是进入特技、或五灵中某一类仙术的单独界面，玩家实际用过就知道很简单了～\n　　当各位大侠通过不断战斗，提升自己的等级，就能够取得仙灵点数～积累够一定的仙灵点数之后，点击此页面中仙术名称后面的<image set=maimai0 name=mg_xuexi/><dc0>，可以学会相应的仙术哦！不过每学习一个仙术，就会消耗相应的仙灵点数。\n　　一定要记住的是，当人物等级达到 99 级上限之后，就不会再获得仙灵点数了，这也意味着，仙灵是有限的，请谨慎使用，不管是要把一种属性的仙术全部学会，还是每种属性的都学一些、多而不精，都完全由自己来决定，所以千万要想清楚～\n　　想要在非战斗状态时使用某个仙术，只要单击该仙术旁的</dc0><image set=maimai0 name=mg_shiyong/><dc0>就行了。不能在非战斗状态使用的仙术，没有对应的使用仙术按键。</dc0>",
+    "message": "Spells Interface:\nView, learn, and use spells here. On the right, click category icons for special skills or each of the five elements.\nLevel up in battle to earn Spirit Points; click <image set=maimai0 name=mg_xuexi/><dc0> beside a spell to learn it (costs points). At the level 99 cap, no more points are earned, so Spirit Points are limited - choose carefully whether to master one element or spread them out.\nTo use a spell outside battle, click </dc0><image set=maimai0 name=mg_shiyong/><dc0> beside it; spells unusable outside battle have no Use button.</dc0>",
     "description": "Table: Tutorial | Field: STRING@26 | Newlines: preserve 5 line break(s) | Tags: preserve all <...> markup tags exactly"
   }
 }
