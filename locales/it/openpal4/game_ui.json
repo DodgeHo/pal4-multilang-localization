@@ -1,0 +1,1362 @@
+{
+  "combat.enemy_prefix": {
+    "message": "Nemico ",
+    "description": "OpenPAL4 战斗行动序列"
+  },
+  "combat.term.assist": {
+    "message": "Assistenza",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.block": {
+    "message": "Parata",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.combo": {
+    "message": "Attacco combinato",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.crit_attack": {
+    "message": "Colpo critico",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.dead": {
+    "message": "KO",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.defend": {
+    "message": "Difesa",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.dodge": {
+    "message": "Schivata",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.elapsed": {
+    "message": "Tempo",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.exp": {
+    "message": "ESP",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.flee": {
+    "message": "Fuga",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.miss": {
+    "message": "Mancato",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.money": {
+    "message": "Denaro",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.normal_attack": {
+    "message": "Attacco normale",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.result": {
+    "message": "Risultato battaglia",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "combat.term.score": {
+    "message": "Valutazione",
+    "description": "OpenPAL4 战斗结算词条 (script_global_text_catalog.cpp)"
+  },
+  "enchant.status.cannot": {
+    "message": "Impossibile infondere.",
+    "description": "OpenPAL4 注灵界面 (rmlui_forge.cpp)"
+  },
+  "enchant.status.insufficient_magic": {
+    "message": "Essenza spirituale insufficiente.",
+    "description": "OpenPAL4 注灵界面 (rmlui_forge.cpp)"
+  },
+  "enchant.status.same_skill": {
+    "message": "L'oggetto ha già questa abilità.",
+    "description": "OpenPAL4 注灵界面 (rmlui_forge.cpp)"
+  },
+  "enchant.status.success": {
+    "message": "Infusione completata.",
+    "description": "OpenPAL4 注灵界面 (rmlui_forge.cpp)"
+  },
+  "equip.already_used": {
+    "message": "Già equipaggiato da un compagno.",
+    "description": "OpenPAL4 装备穿戴提示 (rmlui_equipment_page.cpp)"
+  },
+  "equip.cannot_use": {
+    "message": "Questo personaggio non può equipaggiarlo.",
+    "description": "OpenPAL4 装备穿戴提示 (rmlui_equipment_page.cpp)"
+  },
+  "equip.failed": {
+    "message": "Impossibile equipaggiare.",
+    "description": "OpenPAL4 装备穿戴提示 (rmlui_equipment_page.cpp)"
+  },
+  "equip.level_too_low": {
+    "message": "Livello insufficiente.",
+    "description": "OpenPAL4 装备穿戴提示 (rmlui_equipment_page.cpp)"
+  },
+  "equip.skill_unsupported": {
+    "message": "L'abilità bonus non è ancora supportata.",
+    "description": "OpenPAL4 装备穿戴提示 (rmlui_equipment_page.cpp)"
+  },
+  "feedback.close": {
+    "message": "Chiudi",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.description": {
+    "message": "Descrizione: ",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.failed": {
+    "message": "Invio fallito (riprova): {0}",
+    "description": "OpenPAL4 问题反馈界面 | Placeholders: {0} (must keep verbatim)"
+  },
+  "feedback.gamepad_hint": {
+    "message": "Croce muovi, A segna, B esci",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.hint": {
+    "message": "Clicca lo screenshot per aggiungere un segno",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.need_marker": {
+    "message": "Aggiungi o seleziona prima un segno.",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.nickname": {
+    "message": "Nickname: ",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.privacy_notice": {
+    "message": "L'invio trasmette screenshot, scena e testo al server di feedback.",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.submit": {
+    "message": "Invia",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.submit_server": {
+    "message": "Invia al server",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.submitted": {
+    "message": "Inviato. ID: {0}",
+    "description": "OpenPAL4 问题反馈界面 | Placeholders: {0} (must keep verbatim)"
+  },
+  "feedback.title": {
+    "message": "Feedback",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.undo": {
+    "message": "Annulla segno",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "feedback.uploading": {
+    "message": "Invio in corso…",
+    "description": "OpenPAL4 问题反馈界面"
+  },
+  "forge.confirm.enchant": {
+    "message": "Infondere \"{1}\" in \"{0}\"?\nCosto: {2}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0}, {1}, {2} (must keep verbatim)"
+  },
+  "forge.confirm.replace": {
+    "message": "L'oggetto ha già l'abilità #{0}. Sostituirla?",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.confirm.replace_equipped": {
+    "message": "\nSostituirà \"{0}\" equipaggiato",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.confirm.smelt": {
+    "message": "Fondere \"{0}\"?\nCosto: {1}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0}, {1} (must keep verbatim)"
+  },
+  "forge.confirm.strengthen": {
+    "message": "Forgiare \"{0}\"?\nProbabilità: {1}%\nCosto: {2}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0}, {1}, {2} (must keep verbatim)"
+  },
+  "forge.label.available": {
+    "message": " (Disponibili {0})",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.label.cost": {
+    "message": "Costo: {0}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.label.equipped": {
+    "message": " (Equipaggiato)",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.label.owned": {
+    "message": " (Posseduti {0})",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.label.potential": {
+    "message": "Potenziale: {0}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.label.spirit": {
+    "message": "Essenza: {0}",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp) | Placeholders: {0} (must keep verbatim)"
+  },
+  "forge.status.done": {
+    "message": "Fusione completata.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.failed": {
+    "message": "Impossibile fondere.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.insufficient_money": {
+    "message": "Denaro insufficiente.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.invalid_material": {
+    "message": "L'equipaggiamento scelto non è utilizzabile come materiale.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.missing_material": {
+    "message": "Materiali insufficienti.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.missing_product": {
+    "message": "Oggetto da creare non trovato.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.not_learned": {
+    "message": "Ricetta non ancora appresa.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.owner_unavailable": {
+    "message": "Il membro che indossa questo oggetto non è nel gruppo.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.product_limit": {
+    "message": "Limite quantità oggetti raggiunto.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.select_material": {
+    "message": "Seleziona l'equipaggiamento materiale a sinistra.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.skill_changed": {
+    "message": "L'abilità è cambiata; seleziona di nuovo.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.unknown_recipe": {
+    "message": "La ricetta non esiste.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "forge.status.wrong_type": {
+    "message": "Questa ricetta non è per la fusione.",
+    "description": "OpenPAL4 熔铸/铸造界面 (rmlui_forge.cpp)"
+  },
+  "main.err.db_generic": {
+    "message": "Impossibile leggere il database del gioco.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "main.err.db_missing": {
+    "message": "Impossibile leggere Pal4db.db in database.cpk.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "main.err.load_failed": {
+    "message": "Caricamento fallito. Riprova o cambia slot.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "main.err.media_init": {
+    "message": "Inizializzazione media fallita. Riprova.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "main.err.save_failed": {
+    "message": "Salvataggio fallito. Controlla lo spazio libero.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "main.err.save_list_refresh": {
+    "message": "Salvato, ma lista non aggiornata. Riaprila.",
+    "description": "OpenPAL4 启动与数据库错误提示 (main.cpp)"
+  },
+  "nav.cancel": {
+    "message": "Annulla",
+    "description": "OpenPAL4 路标/御剑/过图导航 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "nav.confirm": {
+    "message": "Conferma",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.confirm_fly": {
+    "message": "Volo su spada",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.confirm_warp": {
+    "message": "Entra nella scena",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.no_waypoint": {
+    "message": "Nessun punto storia disponibile.",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.pick_entrance": {
+    "message": "Scegli un ingresso",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.pick_waypoint": {
+    "message": "Scegli un punto storia",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.return_waypoint": {
+    "message": "Torna ai punti",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.sub_entrance": {
+    "message": "Ingresso sotto-scena",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.tap_move_off": {
+    "message": "Tap movimento: OFF",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.tap_move_on": {
+    "message": "Tap movimento: ON",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "nav.waypoint": {
+    "message": "Punto",
+    "description": "OpenPAL4 路标/御剑/过图导航"
+  },
+  "panel.add_gold": {
+    "message": "Denaro +1000",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.add_hp": {
+    "message": "HP +100",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.add_mp": {
+    "message": "MP +100",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.add_tp": {
+    "message": "TP +100",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.auto_advance": {
+    "message": "Avanzamento auto",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.auto_speed": {
+    "message": "Velocità 10× auto",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.collapse": {
+    "message": "Riduci",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.confirm_return": {
+    "message": "Conferma",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.fps_graph": {
+    "message": "Grafico FPS",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.god_off": {
+    "message": "Sblocca HP",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.god_on": {
+    "message": "Blocca HP 100",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.no_chase": {
+    "message": "Disattiva inseguimento",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.one_hit": {
+    "message": "Colpo letale",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.return_title": {
+    "message": "Torna al titolo",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.return_title_confirm": {
+    "message": "Tornare al menu? I progressi non salvati andranno persi.",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.show_fps": {
+    "message": "Mostra FPS",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "panel.skip_hold": {
+    "message": "Tieni per saltare",
+    "description": "OpenPAL4 移动端/Apple 悬浮菜单"
+  },
+  "puzzle.moves_left": {
+    "message": "Mosse rimaste: ",
+    "description": "OpenPAL4 小游戏提示"
+  },
+  "rml.cast.credits": {
+    "message": "Riconoscimenti",
+    "description": "OpenPAL4 游戏讯息 (CastWindow.rml) | Same source text as ui_labels.json: UI_0073"
+  },
+  "rml.cast.websites": {
+    "message": "Siti ufficiali",
+    "description": "OpenPAL4 游戏讯息 (CastWindow.rml) | Same source text as ui_labels.json: UI_0058"
+  },
+  "rml.combat.attack": {
+    "message": "Attacco",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0873, UI_1192"
+  },
+  "rml.combat.cmd.attack": {
+    "message": "Att.",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0800, UI_0917"
+  },
+  "rml.combat.cmd.defend": {
+    "message": "Dif.",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0798, UI_0897"
+  },
+  "rml.combat.cmd.flee": {
+    "message": "Fuga",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0802, UI_0909"
+  },
+  "rml.combat.cmd.item": {
+    "message": "Ogg.",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0804, UI_0864, UI_0913"
+  },
+  "rml.combat.cmd.skill": {
+    "message": "Abil.",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0803, UI_0863, UI_0901"
+  },
+  "rml.combat.cmd.spell": {
+    "message": "Inc.",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0801, UI_0862, UI_0905"
+  },
+  "rml.combat.defeat": {
+    "message": "Sconfitta",
+    "description": "OpenPAL4 战斗界面 (RmlUi)"
+  },
+  "rml.combat.ending.battle_time": {
+    "message": "Tempo battaglia",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.exp_gained": {
+    "message": "ESP ottenuti",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.exp_next": {
+    "message": "Prossimo livello",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.gold_total": {
+    "message": "Denaro totale",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.rank_1": {
+    "message": "A",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.rank_2": {
+    "message": "B",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.rank_3": {
+    "message": "C",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.rank_4": {
+    "message": "D",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.rank_s": {
+    "message": "S",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.ending.total_time": {
+    "message": "Tempo totale",
+    "description": "OpenPAL4 战斗结算 (CombatEndingWindow.rml)"
+  },
+  "rml.combat.gameover_1": {
+    "message": "Riprova, eroe.",
+    "description": "OpenPAL4 战斗界面 (RmlUi)"
+  },
+  "rml.combat.gameover_2": {
+    "message": "Vittoria e sconfitta fanno parte della battaglia.",
+    "description": "OpenPAL4 战斗界面 (RmlUi)"
+  },
+  "rml.combat.skill": {
+    "message": "Abilità",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_1178"
+  },
+  "rml.combat.special_short": {
+    "message": "Spec",
+    "description": "OpenPAL4 战斗界面 (RmlUi)"
+  },
+  "rml.combat.spell": {
+    "message": "Incantesimo",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_1182"
+  },
+  "rml.combat.spell_and_skill": {
+    "message": "Incantesimi e Abilità",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_1183"
+  },
+  "rml.combat.swap": {
+    "message": "Cambia",
+    "description": "OpenPAL4 战斗界面 (RmlUi) | Same source text as ui_labels.json: UI_0799, UI_0922, UI_0923, UI_0924"
+  },
+  "rml.combat.victory": {
+    "message": "Vittoria",
+    "description": "OpenPAL4 战斗界面 (RmlUi)"
+  },
+  "rml.common.ask": {
+    "message": "Chiedi",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0188"
+  },
+  "rml.common.back": {
+    "message": "Indietro",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.cancel": {
+    "message": "Annulla",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "rml.common.category": {
+    "message": "Tipo",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.compass_n": {
+    "message": "N",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0299, UI_0302, UI_0307, UI_0308"
+  },
+  "rml.common.gold_owned": {
+    "message": "Denaro",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.level": {
+    "message": "Livello",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.level_short": {
+    "message": "Lv",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.name": {
+    "message": "Nome",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.new": {
+    "message": "NUOVO",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.new_added": {
+    "message": "Nuovo",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_1184"
+  },
+  "rml.common.next_page": {
+    "message": "Succ.",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0022, UI_0086"
+  },
+  "rml.common.off": {
+    "message": "OFF",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0168"
+  },
+  "rml.common.ok": {
+    "message": "Conferma",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0102, UI_0105, UI_0165, UI_0749 (+1)"
+  },
+  "rml.common.on": {
+    "message": "ON",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0176"
+  },
+  "rml.common.prev_page": {
+    "message": "Prec.",
+    "description": "OpenPAL4 通用 UI 按钮/表头 | Same source text as ui_labels.json: UI_0018, UI_0082"
+  },
+  "rml.common.price": {
+    "message": "Prezzo",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.quantity": {
+    "message": "Quantità",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.rank_short": {
+    "message": "Grado",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.common.stock": {
+    "message": "Scorta",
+    "description": "OpenPAL4 通用 UI 按钮/表头"
+  },
+  "rml.elem.earth": {
+    "message": "Terra",
+    "description": "OpenPAL4 五灵属性 | Same source text as ui_labels.json: UI_0893"
+  },
+  "rml.elem.fire": {
+    "message": "Fuoco",
+    "description": "OpenPAL4 五灵属性 | Same source text as ui_labels.json: UI_0881"
+  },
+  "rml.elem.thunder": {
+    "message": "Tuono",
+    "description": "OpenPAL4 五灵属性 | Same source text as ui_labels.json: UI_0885"
+  },
+  "rml.elem.water": {
+    "message": "Acqua",
+    "description": "OpenPAL4 五灵属性 | Same source text as ui_labels.json: UI_0889"
+  },
+  "rml.elem.wind": {
+    "message": "Vento",
+    "description": "OpenPAL4 五灵属性 | Same source text as ui_labels.json: UI_0865"
+  },
+  "rml.equip.accessory": {
+    "message": "Accessorio",
+    "description": "OpenPAL4 装备部位与类型 | Same source text as ui_labels.json: UI_1173"
+  },
+  "rml.equip.body": {
+    "message": "Corpo",
+    "description": "OpenPAL4 装备部位与类型 | Same source text as ui_labels.json: UI_1177"
+  },
+  "rml.equip.body_armor": {
+    "message": "Armatura",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.dual_swords": {
+    "message": "Doppie spade",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.feet": {
+    "message": "Piedi",
+    "description": "OpenPAL4 装备部位与类型 | Same source text as ui_labels.json: UI_1188"
+  },
+  "rml.equip.foot_armor": {
+    "message": "Calzari",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.head": {
+    "message": "Testa",
+    "description": "OpenPAL4 装备部位与类型 | Same source text as ui_labels.json: UI_1179"
+  },
+  "rml.equip.head_armor": {
+    "message": "Elmo",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.qin": {
+    "message": "Guqin",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.sword": {
+    "message": "Spada",
+    "description": "OpenPAL4 装备部位与类型"
+  },
+  "rml.equip.weapon": {
+    "message": "Arma",
+    "description": "OpenPAL4 装备部位与类型 | Same source text as ui_labels.json: UI_1181"
+  },
+  "rml.intro.history": {
+    "message": "Cronologia",
+    "description": "OpenPAL4 仙剑探密 (IntroductionWindow.rml) | Same source text as ui_labels.json: UI_0064"
+  },
+  "rml.intro.story": {
+    "message": "Storia",
+    "description": "OpenPAL4 仙剑探密 (IntroductionWindow.rml) | Same source text as ui_labels.json: UI_0061"
+  },
+  "rml.intro.world": {
+    "message": "Mondo",
+    "description": "OpenPAL4 仙剑探密 (IntroductionWindow.rml) | Same source text as ui_labels.json: UI_0067"
+  },
+  "rml.item.attack_full": {
+    "message": "Oggetti attacco",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.food": {
+    "message": "Cibo",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.inn": {
+    "message": "Loc",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.iron": {
+    "message": "Fab",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.material": {
+    "message": "Materiali",
+    "description": "OpenPAL4 物品分类标签 | Same source text as ui_labels.json: UI_1194"
+  },
+  "rml.item.medicine": {
+    "message": "Med",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.misc": {
+    "message": "Var",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.plot": {
+    "message": "Trama",
+    "description": "OpenPAL4 物品分类标签 | Same source text as ui_labels.json: UI_1195"
+  },
+  "rml.item.recovery": {
+    "message": "Cura",
+    "description": "OpenPAL4 物品分类标签 | Same source text as ui_labels.json: UI_0877, UI_1191"
+  },
+  "rml.item.recovery_full": {
+    "message": "Oggetti cura",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.item.support": {
+    "message": "Supporto",
+    "description": "OpenPAL4 物品分类标签 | Same source text as ui_labels.json: UI_0869, UI_1193"
+  },
+  "rml.item.support_full": {
+    "message": "Oggetti supporto",
+    "description": "OpenPAL4 物品分类标签"
+  },
+  "rml.magic.invested_spirits": {
+    "message": "Spiriti investiti",
+    "description": "OpenPAL4 仙术窗口 (magicWindow.rml)"
+  },
+  "rml.magic.left_spirits": {
+    "message": "Spiriti rimasti",
+    "description": "OpenPAL4 仙术窗口 (magicWindow.rml)"
+  },
+  "rml.magic.name": {
+    "message": "Nome abilità",
+    "description": "OpenPAL4 仙术窗口 (magicWindow.rml)"
+  },
+  "rml.magic.total_spirits": {
+    "message": "Spiriti totali",
+    "description": "OpenPAL4 仙术窗口 (magicWindow.rml)"
+  },
+  "rml.main.about_pal": {
+    "message": "Segreti PAL",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0038, UI_0795, UI_2186"
+  },
+  "rml.main.exit": {
+    "message": "Esci dal gioco",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0032, UI_0180, UI_0793"
+  },
+  "rml.main.info": {
+    "message": "Informazioni",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0047, UI_0797, UI_2153"
+  },
+  "rml.main.load_game": {
+    "message": "Carica partita",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0029, UI_0791, UI_2192"
+  },
+  "rml.main.movie": {
+    "message": "Ricordi",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0035, UI_0794, UI_2198"
+  },
+  "rml.main.new_game": {
+    "message": "Nuova partita",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0044, UI_0792"
+  },
+  "rml.main.picture": {
+    "message": "Galleria",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0026, UI_2204"
+  },
+  "rml.main.quiz": {
+    "message": "Quiz PAL",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml) | Same source text as ui_labels.json: UI_0041, UI_0796, UI_2159"
+  },
+  "rml.main.settings": {
+    "message": "Impostazioni",
+    "description": "OpenPAL4 主菜单 (MainWindow.rml)"
+  },
+  "rml.mission.chapter": {
+    "message": "Capitolo",
+    "description": "OpenPAL4 任务窗口 (MissionWindow.rml)"
+  },
+  "rml.mission.hint": {
+    "message": "Indizio missione",
+    "description": "OpenPAL4 任务窗口 (MissionWindow.rml) | Same source text as ui_labels.json: UI_1175"
+  },
+  "rml.mission.story_overview": {
+    "message": "Riassunto storia",
+    "description": "OpenPAL4 任务窗口 (MissionWindow.rml) | Same source text as ui_labels.json: UI_1172"
+  },
+  "rml.mission.story_summary": {
+    "message": "Trama",
+    "description": "OpenPAL4 任务窗口 (MissionWindow.rml)"
+  },
+  "rml.num.one": {
+    "message": "1",
+    "description": "OpenPAL4 序数/数字标签"
+  },
+  "rml.num.three": {
+    "message": "3",
+    "description": "OpenPAL4 序数/数字标签"
+  },
+  "rml.num.two": {
+    "message": "2",
+    "description": "OpenPAL4 序数/数字标签"
+  },
+  "rml.poetry0.line1": {
+    "message": "Montagne d'onde fermano la nave dell'Imperatore Qin,",
+    "description": "OpenPAL4 章节诗词 0 (PoetryWindow0.rml)"
+  },
+  "rml.poetry0.line2": {
+    "message": "I palazzi Han reggono coppe d'oro tutta la notte.",
+    "description": "OpenPAL4 章节诗词 0 (PoetryWindow0.rml)"
+  },
+  "rml.poetry0.line3": {
+    "message": "La bella carne si muta invano in ossa bianche;",
+    "description": "OpenPAL4 章节诗词 0 (PoetryWindow0.rml)"
+  },
+  "rml.poetry0.line4": {
+    "message": "Meglio il grido di una spada sul gelo del fiume Yi.",
+    "description": "OpenPAL4 章节诗词 0 (PoetryWindow0.rml)"
+  },
+  "rml.poetry1.line1": {
+    "message": "Nessun fodero basso trattiene una lama preziosa;",
+    "description": "OpenPAL4 章节诗词 1 (PoetryWindow1.rml)"
+  },
+  "rml.poetry1.line2": {
+    "message": "La giada risplende anche celata nella pietra.",
+    "description": "OpenPAL4 章节诗词 1 (PoetryWindow1.rml)"
+  },
+  "rml.poetry1.line3": {
+    "message": "Il suo primo grido fende l'immenso cielo,",
+    "description": "OpenPAL4 章节诗词 1 (PoetryWindow1.rml)"
+  },
+  "rml.poetry1.line4": {
+    "message": "Dove le nubi di giada e la nebbia lontana si placano.",
+    "description": "OpenPAL4 章节诗词 1 (PoetryWindow1.rml)"
+  },
+  "rml.role.level_fmt": {
+    "message": "Lv.{0}",
+    "description": "OpenPAL4 角色等级显示模板 | Placeholders: {0} (must keep verbatim)"
+  },
+  "rml.smith.ancient_blade": {
+    "message": "Antiche lame",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml) | Same source text as ui_labels.json: UI_0054"
+  },
+  "rml.smith.celestial_secret": {
+    "message": "Segreti celesti",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.smith.enchant": {
+    "message": "Infusione",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml) | Same source text as ui_labels.json: UI_1189"
+  },
+  "rml.smith.enchant_recipe": {
+    "message": "Ricette infusione",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.smith.need_potential": {
+    "message": "Potenziale ric.",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.smith.need_spirit": {
+    "message": "Essenza ric.",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.smith.smelt": {
+    "message": "Fusione",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml) | Same source text as ui_labels.json: UI_1176"
+  },
+  "rml.smith.smelt_recipe": {
+    "message": "Ricette fusione",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.smith.strengthen": {
+    "message": "Forgiatura",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml) | Same source text as ui_labels.json: UI_1169"
+  },
+  "rml.smith.strengthen_recipe": {
+    "message": "Ricette forgiatura",
+    "description": "OpenPAL4 铸造/锻冶/注灵标签 (SmithWindow.rml)"
+  },
+  "rml.stat.atk": {
+    "message": "ATT",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.def": {
+    "message": "DIF",
+    "description": "OpenPAL4 基础属性缩写 | Same source text as ui_labels.json: UI_0798, UI_0897"
+  },
+  "rml.stat.hp": {
+    "message": "HP",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.luk": {
+    "message": "FOR",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.mp": {
+    "message": "MP",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.spd": {
+    "message": "VEL",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.tp": {
+    "message": "TP",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.stat.wil": {
+    "message": "VOL",
+    "description": "OpenPAL4 基础属性缩写"
+  },
+  "rml.system.apply_settings": {
+    "message": "Applica",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.audio": {
+    "message": "Audio",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.auto_battle": {
+    "message": "Battaglia auto",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.controller": {
+    "message": "Controller",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.display": {
+    "message": "Schermo",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.far": {
+    "message": "Lontano",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0192"
+  },
+  "rml.system.game": {
+    "message": "Gioco",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.load_game": {
+    "message": "Carica gioco",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0161, UI_0162, UI_1171"
+  },
+  "rml.system.music_sfx": {
+    "message": "Musica / Effetti",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0769"
+  },
+  "rml.system.near": {
+    "message": "Vicino",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0172"
+  },
+  "rml.system.save_game": {
+    "message": "Salva gioco",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0153, UI_0154, UI_1168"
+  },
+  "rml.system.save_progress": {
+    "message": "Salva progresso",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.settings": {
+    "message": "Impostazioni",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_0184, UI_0185, UI_1186"
+  },
+  "rml.system.show_all": {
+    "message": "Tutti",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_1081"
+  },
+  "rml.system.show_allies": {
+    "message": "Alleati",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_1085"
+  },
+  "rml.system.show_enemies": {
+    "message": "Nemici",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_1077"
+  },
+  "rml.system.title": {
+    "message": "Sistema",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml) | Same source text as ui_labels.json: UI_1185"
+  },
+  "rml.system.turn_order": {
+    "message": "Ordine turni",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.tutorial": {
+    "message": "Tutorial",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.system.view_distance": {
+    "message": "Distanza visiva",
+    "description": "OpenPAL4 系统菜单与设置 (SystemSetting.rml)"
+  },
+  "rml.toolbar.equip": {
+    "message": "Equip.",
+    "description": "OpenPAL4 顶部功能栏 (sysToolBar.rml) | Same source text as ui_labels.json: UI_1187"
+  },
+  "rml.toolbar.forge": {
+    "message": "Forgiatura",
+    "description": "OpenPAL4 顶部功能栏 (sysToolBar.rml)"
+  },
+  "rml.toolbar.formation": {
+    "message": "Gruppo",
+    "description": "OpenPAL4 顶部功能栏 (sysToolBar.rml)"
+  },
+  "rml.toolbar.item": {
+    "message": "Oggetti",
+    "description": "OpenPAL4 顶部功能栏 (sysToolBar.rml) | Same source text as ui_labels.json: UI_1180"
+  },
+  "rml.toolbar.mission": {
+    "message": "Missioni",
+    "description": "OpenPAL4 顶部功能栏 (sysToolBar.rml) | Same source text as ui_labels.json: UI_1174"
+  },
+  "rml.trade.buy": {
+    "message": "Compra",
+    "description": "OpenPAL4 交易按钮 (TradeWindow.rml) | Same source text as ui_labels.json: UI_0765"
+  },
+  "rml.trade.sell": {
+    "message": "Vendi",
+    "description": "OpenPAL4 交易按钮 (TradeWindow.rml) | Same source text as ui_labels.json: UI_0766"
+  },
+  "save.load_failed": {
+    "message": "Impossibile caricare questo salvataggio.",
+    "description": "OpenPAL4 存档读取提示"
+  },
+  "session.err.script_missing": {
+    "message": "Pacchetto script originale mancante: ",
+    "description": "OpenPAL4 脚本包加载错误"
+  },
+  "settings.empty.android": {
+    "message": "Schermo gestito da Android.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.empty.ios": {
+    "message": "Schermo gestito da iOS.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.empty.none": {
+    "message": "Nessuna impostazione su questa piattaforma.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.empty.switch": {
+    "message": "Schermo gestito da Nintendo Switch.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.mod.hint": {
+    "message": "In esplorazione: Ctrl+B borsa extra, Ctrl+M gestore.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.mod.lock": {
+    "message": "Lock attivo: ",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.mod.unknown": {
+    "message": "Stato MOD runtime sconosciuto.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.restart_hint": {
+    "message": "Limite FPS e filtro anisotropico richiedono il riavvio.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.anisotropy": {
+    "message": "Filtro anisotropico",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.auto_save": {
+    "message": "Salvataggio auto",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.clip_distance": {
+    "message": "Distanza scena",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.controller_backend": {
+    "message": "Connessione",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.controller_enabled": {
+    "message": "Gamepad moderno",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.field_music_resume": {
+    "message": "Extra: Riprendi musica mappa dopo battaglia",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.force_virtual_pad": {
+    "message": "Forza comandi touch",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.frame_rate_limit": {
+    "message": "Limite FPS",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.graphics_quality": {
+    "message": "Qualità grafica",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.invert_cam_x": {
+    "message": "Inverti camera X",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.invert_cam_y": {
+    "message": "Inverti camera Y",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.language": {
+    "message": "Lingua",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.left_deadzone": {
+    "message": "Zona morta leva sx",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.mod_manager": {
+    "message": "Gestione MOD",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.monitor": {
+    "message": "Monitor",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.music_volume": {
+    "message": "Volume musica",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.render_distance": {
+    "message": "Distanza rendering",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.resolution": {
+    "message": "Risoluzione",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.right_deadzone": {
+    "message": "Zona morta leva dx",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.sequence": {
+    "message": "Barra turni",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.sound_volume": {
+    "message": "Volume effetti",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.tutorial": {
+    "message": "Tutorial",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.voice_enabled": {
+    "message": "Voci dialoghi",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.vsync": {
+    "message": "V-Sync",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.row.window_mode": {
+    "message": "Modalità finestra",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.status.applied": {
+    "message": "Impostazioni applicate",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.status.applying": {
+    "message": "Applicazione…",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.status.failed": {
+    "message": "Applicazione fallita",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.all": {
+    "message": "Tutti",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.ally": {
+    "message": "Alleati",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.borderless": {
+    "message": "Senza bordi",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.current_monitor": {
+    "message": "Monitor attuale",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.currently_unavailable": {
+    "message": "Al momento non disponibile",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.enemy": {
+    "message": "Nemici",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.fullscreen": {
+    "message": "Schermo intero",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.no_controller": {
+    "message": "Nessun controller",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.off": {
+    "message": "Disattivo",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.on": {
+    "message": "Attivo",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.open_manager": {
+    "message": "Apri gestore offline",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.quality_fast": {
+    "message": "Distanza bilanciata",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.quality_full": {
+    "message": "Distanza completa",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.unavailable": {
+    "message": "Non disponibile",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.unlimited": {
+    "message": "Illimitato",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.unsupported": {
+    "message": "Non regolabile",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.use_offline_manager": {
+    "message": "Modifica nel gestore MOD offline.",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "settings.val.windowed": {
+    "message": "Finestra",
+    "description": "OpenPAL4 画质与系统设置"
+  },
+  "store.hint": {
+    "message": "\nA Conferma    B Annulla",
+    "description": "OpenPAL4 商店提示 (rmlui_store_presentation.cpp)"
+  },
+  "strengthen.status.cannot": {
+    "message": "Impossibile forgiare.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.equipped_target": {
+    "message": "Scegli un equipaggiamento non indossato.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.failed": {
+    "message": "Forgiatura fallita.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.invalid_material": {
+    "message": "Materiale non valido.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.invalid_target": {
+    "message": "Equipaggiamento non valido.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.no_potential": {
+    "message": "Potenziale insufficiente.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.success": {
+    "message": "Forgiatura riuscita.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "strengthen.status.wrong_category": {
+    "message": "Questa ricetta non è adatta a questo oggetto.",
+    "description": "OpenPAL4 锻冶界面 (rmlui_forge.cpp)"
+  },
+  "vkmod.bag.buy": {
+    "message": "Compra",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bag.cannot_buy": {
+    "message": "Non acquistabile",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bag.no_manager": {
+    "message": "Gestore MOD locale non configurato.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bag.title": {
+    "message": "Borsa extra · ",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bag.unavailable": {
+    "message": "Borsa extra non disponibile. Controlla spazio e salvataggi.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bridge.settled": {
+    "message": "Generazione attuale applicata.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.bridge.unknown": {
+    "message": "Stato chiamata sconosciuto.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.formation.bench": {
+    "message": "Riserva",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.formation.title": {
+    "message": "Gruppo attivo",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.rate.save_conflict": {
+    "message": "Velocità non salvata: conflitto",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.rate.save_err": {
+    "message": "Velocità non salvata: errore",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.rate.session_only": {
+    "message": " (Solo sessione)",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.room.create": {
+    "message": "Crea stanza",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.room.disconnected": {
+    "message": "Connessione chiusa",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.room.full": {
+    "message": "Stanza piena",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.room.join": {
+    "message": "Entra nella stanza",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.room.version_mismatch": {
+    "message": "Versione diversa",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.wardrobe.next": {
+    "message": "Succ.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.wardrobe.prev": {
+    "message": "Prec.",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.wardrobe.restore": {
+    "message": "Ripristina",
+    "description": "OpenPAL4 VK MOD 运行时面板 | Same source text as ui_labels.json: UI_0877, UI_1191"
+  },
+  "vkmod.wardrobe.save": {
+    "message": "Salva",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "vkmod.wardrobe.try": {
+    "message": "Prova",
+    "description": "OpenPAL4 VK MOD 运行时面板"
+  },
+  "win32.fast_forward": {
+    "message": "Avanti veloce ×",
+    "description": "OpenPAL4 剧情快进角标"
+  }
+}

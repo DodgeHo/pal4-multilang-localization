@@ -26,3 +26,7 @@ files:
     translation: /locales/%locale%/ui/ui_labels.json
     type: chrome
     languages_mapping: *lang_map
+  - source: /source/zh-CN/openpal4/*.json
+    translation: /locales/%locale%/openpal4/%original_file_name%
+    type: chrome
+    languages_mapping: *lang_map

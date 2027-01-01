@@ -2,7 +2,7 @@
 
 ## 1. Source vs. Reference Languages
 
-- **Source Language (locked)**: `zh-CN` (Simplified Chinese original game text, 14,538 canonical keys).
+- **Source Language (locked)**: `zh-CN` (Simplified Chinese original game text, 15,094 canonical keys: 14,538 PAL4 game script/DB/UI + 556 OpenPAL4 engine/launcher/tools).
 - **Recommended Reference**: Turn on **English (`en`)** as an intermediate/reference language in Crowdin if you prefer working from English alongside Chinese. Traditional Chinese (`zh-TW`) is also extracted directly from the original Traditional Chinese release for reference.
 
 > **Why is `zh-CN` the source instead of `en`?**  
@@ -37,6 +37,9 @@ A few UI sprites contain multiple labels separated by ` / `. Keep the exact same
 
 ### D. Character & Cultivation Glossary
 Check Crowdin's highlighted glossary terms (`glossary/pal4_glossary.csv`, 455 entries) before inventing new translations for character names, sects, realms, or skills.
+
+### E. OpenPAL4 Placeholders (`openpal4/*.json`)
+In `openpal4/launcher.json`, `openpal4/game_ui.json`, and `openpal4/tools.json`, preserve every positional placeholder (`{0}`, `{1}`, `{2}`, ...) and printf token (`%d`, `%s`) verbatim. You may reorder placeholders to match target-language grammar, but never remove or convert them to full-width braces.
 
 ## 4. Reviewing English 0.7.0 & AI Proofreading Notes
 

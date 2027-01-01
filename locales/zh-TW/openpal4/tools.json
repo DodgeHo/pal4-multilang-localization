@@ -1,0 +1,110 @@
+{
+  "datamaker.build_data": {
+    "message": "製作 .pal4data",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.build_save": {
+    "message": "製作 .pal4save",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.done": {
+    "message": "打包完成：{0}",
+    "description": "OpenPAL4 数据打包器 (tools/portable) | Placeholders: {0} (must keep verbatim)"
+  },
+  "datamaker.error": {
+    "message": "打包失敗：{0}",
+    "description": "OpenPAL4 数据打包器 (tools/portable) | Placeholders: {0} (must keep verbatim)"
+  },
+  "datamaker.include_saves": {
+    "message": "同時打包存檔",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.output_file": {
+    "message": "輸出檔案",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.progress": {
+    "message": "進度：{0}%",
+    "description": "OpenPAL4 数据打包器 (tools/portable) | Placeholders: {0} (must keep verbatim)"
+  },
+  "datamaker.select_game": {
+    "message": "選擇遊戲目錄",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.select_ui": {
+    "message": "選擇執行介面目錄",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "datamaker.title": {
+    "message": "OpenPAL4 資料打包器",
+    "description": "OpenPAL4 数据打包器 (tools/portable)"
+  },
+  "modmgr.btn.apply": {
+    "message": "驗證並套用",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.cancel": {
+    "message": "取消",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager) | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "modmgr.btn.check_base": {
+    "message": "檢查基礎更新",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.import_pkg": {
+    "message": "匯入包",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.import_work": {
+    "message": "匯入作品",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.refresh": {
+    "message": "重新整理",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.rollback_base": {
+    "message": "基礎回退",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.rollback_work": {
+    "message": "作品回退",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.storage": {
+    "message": "儲存統計",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.trust": {
+    "message": "信任作者",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.btn.uninstall": {
+    "message": "解除安裝包",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.decision.hint": {
+    "message": "取消不變更設定。全部檢查通過後生效；可用「回退」恢復上一組合。",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.status.disabled": {
+    "message": "未啟用",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.status.enabled": {
+    "message": "已啟用",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.status.error": {
+    "message": "狀態異常",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.status_ready": {
+    "message": "選取擴充後啟用或停用，返回啟動器開始遊戲",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  },
+  "modmgr.title": {
+    "message": "OpenPAL4 MOD 管理器 · 開發版",
+    "description": "OpenPAL4 PC 离线 MOD 管理器 (tools/mods/manager)"
+  }
+}

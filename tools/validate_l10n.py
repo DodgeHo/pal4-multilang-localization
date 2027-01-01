@@ -11,6 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 TAG_RE = re.compile(r"</?[a-zA-Z0-9_]+(?:\s+[^>]*)?>")
+PLACEHOLDER_RE = re.compile(r"\{[0-9]+\}|%[sdif]")
 
 
 def load_chrome_json(path: Path) -> dict[str, dict]:
@@ -47,6 +48,7 @@ def validate_locale(
     tag_mismatches = 0
     nl_mismatches = 0
     zone_mismatches = 0
+    placeholder_mismatches = 0
 
     for rel, src_entries in source_files.items():
         cat = rel.split("/", 1)[0]
@@ -99,6 +101,15 @@ def validate_locale(
                         f"[{locale}] UI_ZONES {rel}:{key} src={src_sep} loc={loc_sep}"
                     )
 
+            if cat == "openpal4":
+                src_ph = sorted(PLACEHOLDER_RE.findall(src_msg))
+                loc_ph = sorted(PLACEHOLDER_RE.findall(msg))
+                if src_ph != loc_ph:
+                    placeholder_mismatches += 1
+                    warnings.append(
+                        f"[{locale}] PLACEHOLDER {rel}:{key} src={src_ph} loc={loc_ph}"
+                    )
+
     # Check for stray JSON files in locale directory
     for p in sorted(locale_root.rglob("*.json")):
         rel = p.relative_to(locale_root).as_posix()
@@ -109,13 +120,16 @@ def validate_locale(
     total_loc = sum(counts.values())
     pct = (total_loc / total_src * 100.0) if total_src else 0.0
     print(f"=== Locale: {locale} ===")
-    for cat in ("dialogue", "database", "ui"):
+    for cat in ("dialogue", "database", "ui", "openpal4"):
         t = totals[cat]
         c = counts[cat]
         cp = (c / t * 100.0) if t else 0.0
         print(f"  {cat:<10}: {c:>5} / {t:<5} ({cp:5.1f}%)")
     print(f"  {'TOTAL':<10}: {total_loc:>5} / {total_src:<5} ({pct:5.1f}%)")
-    print(f"  tag_mismatches={tag_mismatches}, newline_mismatches={nl_mismatches}, ui_zone_mismatches={zone_mismatches}")
+    print(
+        f"  tag_mismatches={tag_mismatches}, newline_mismatches={nl_mismatches}, "
+        f"ui_zone_mismatches={zone_mismatches}, placeholder_mismatches={placeholder_mismatches}"
+    )
 
     if warnings:
         for w in warnings[:20]:
@@ -123,9 +137,10 @@ def validate_locale(
         if len(warnings) > 20:
             print(f"  ... ({len(warnings) - 20} more warnings)")
 
-    if strict_tags and (tag_mismatches or nl_mismatches or zone_mismatches):
+    if strict_tags and (tag_mismatches or nl_mismatches or zone_mismatches or placeholder_mismatches):
         errors.append(
-            f"[{locale}] strict-tags failed: tag={tag_mismatches}, newline={nl_mismatches}, ui_zones={zone_mismatches}"
+            f"[{locale}] strict-tags failed: tag={tag_mismatches}, newline={nl_mismatches}, "
+            f"ui_zones={zone_mismatches}, placeholder={placeholder_mismatches}"
         )
     return len(errors) == 0, errors
 
@@ -146,7 +161,7 @@ def main() -> None:
     for rel, entries in source_files.items():
         cat_totals[rel.split("/", 1)[0]] += len(entries)
     print("=== Source: zh-CN ===")
-    for cat in ("dialogue", "database", "ui"):
+    for cat in ("dialogue", "database", "ui", "openpal4"):
         print(f"  {cat:<10}: {cat_totals[cat]:>5}")
     print(f"  {'TOTAL':<10}: {sum(cat_totals.values()):>5} across {len(source_files)} files")
 
