@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.cpk
+*.zip
+*.key
+*.p4key
+*.pem
+*.log
+build/
+dist/
+payload/
+_stage_*/
+out_*/

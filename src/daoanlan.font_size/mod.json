@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "daoanlan.font_size",
+  "name": "Font Size Override / 字体字号调节",
+  "version": "1.0.0",
+  "author": "道安澜",
+  "description": "Overrides CEGUI logical font point sizes at runtime (dialog_simsun, system, systemBold) without modifying ui.cpk or signed widescreen archives. Hooks only the Font_xmlHandler call site at CEGUIBase.dll+0x0BA36D so it stacks cleanly with aither.dialogue_font. Set any size to 0 to keep the original size (20 / 13 / 13). Restart the game after changing sizes.",
+  "homepage": "",
+  "kind": "native",
+  "entry": "bin/font_size.dll",
+  "default_enabled": true,
+  "supports": [
+    "pal4_rw_11"
+  ],
+  "claims": [
+    "daoanlan.font_size.xml_callsite"
+  ],
+  "conflicts": [],
+  "panel": [
+    {
+      "title": "Font Size Override / 字体字号调节",
+      "help": "Set logical point sizes (6-48). Set 0 to keep original .font size (dialog=20, system=13, systemBold=13). Restart game after changes.",
+      "fields": [
+        {
+          "id": "enabled",
+          "label": "Enable font size override / 启用字号调节",
+          "help": "Master switch for runtime font point-size override.",
+          "type": "bool",
+          "default": true,
+          "live": true
+        },
+        {
+          "id": "dialog_size",
+          "label": "Dialog size (dialog_simsun) / 对白字号",
+          "help": "Original is 20. Recommended for Latin languages: 16 (or 15-17). Set 0 to keep original.",
+          "type": "int",
+          "min": 0,
+          "max": 48,
+          "default": 16,
+          "live": false
+        },
+        {
+          "id": "system_size",
+          "label": "UI size (system) / 普通UI字号",
+          "help": "Original is 13. Recommended for Latin languages: 12 (or 11-12). Set 0 to keep original.",
+          "type": "int",
+          "min": 0,
+          "max": 48,
+          "default": 12,
+          "live": false
+        },
+        {
+          "id": "system_bold_size",
+          "label": "Bold UI size (systemBold) / 粗体UI字号",
+          "help": "Original is 13. Recommended for Latin languages: 12 (or 11-12). Set 0 to keep original.",
+          "type": "int",
+          "min": 0,
+          "max": 48,
+          "default": 12,
+          "live": false
+        }
+      ]
+    }
+  ]
+}

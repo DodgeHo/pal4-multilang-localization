@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "order": [
+    "aither.widescreen_hd_redrawn",
+    "daoanlan.font_size",
+    "aither.dialogue_font",
+    "daoanlan.dialogue_speed"
+  ],
+  "entries": {
+    "aither.widescreen_hd_redrawn": {
+      "enabled": true,
+      "key": "9483afa680a8685dcc45a2f3287c7d732321e3b3a027aa16e1a1707d5d6575ee47c0cbd5de9f1dc3104d6b714fafe0efd5b685df5135bd6291ec5bf14b195e6f",
+      "previous": "",
+      "source": "https://gitee.com/aitherbunny/pal4-aither-widescreen-hd/raw/master/update-key-v2.json",
+      "version": "2.0.15"
+    },
+    "daoanlan.font_size": {
+      "enabled": true,
+      "key": "3a2dd8f8bb8fc05978c6e4825b8c0d34dd4d1efa36537b2c0e2063ef1b9f15e712d2fefdc5cb3f30f45bd4a34b59bab5640681e6c9129bb6e5cbccf91e7491bf",
+      "previous": "",
+      "source": "",
+      "version": "1.0.0"
+    },
+    "aither.dialogue_font": {
+      "enabled": true,
+      "key": "9483afa680a8685dcc45a2f3287c7d732321e3b3a027aa16e1a1707d5d6575ee47c0cbd5de9f1dc3104d6b714fafe0efd5b685df5135bd6291ec5bf14b195e6f",
+      "previous": "",
+      "source": "https://gitee.com/aitherbunny/pal4-dialogue-font/raw/main/update-key-v2.json",
+      "version": "0.1.30"
+    },
+    "daoanlan.dialogue_speed": {
+      "enabled": true,
+      "key": "3a2dd8f8bb8fc05978c6e4825b8c0d34dd4d1efa36537b2c0e2063ef1b9f15e712d2fefdc5cb3f30f45bd4a34b59bab5640681e6c9129bb6e5cbccf91e7491bf",
+      "previous": "",
+      "source": "https://gitee.com/asdsay/pal4_dialogue_speed/raw/master/feed.json",
+      "version": "1.0.1"
+    }
+  }
+}
