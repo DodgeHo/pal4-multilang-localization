@@ -330,11 +330,12 @@ def main() -> None:
                 print(f"  {lang}: NO PROGRESS RECORD")
                 all_ok = False
                 continue
-            tp = p.get("translationProgress", 0)
-            ap = p.get("approvalProgress", 0)
-            phrases = p.get("phrases", 0)
-            translated = p.get("translated", 0)
-            approved = p.get("approved", 0)
+            tp = int(p.get("translationProgress", 0))
+            ap = int(p.get("approvalProgress", 0))
+            phrases_obj = p.get("phrases") or {}
+            phrases = int(phrases_obj.get("total", 0)) if isinstance(phrases_obj, dict) else int(phrases_obj)
+            translated = int(phrases_obj.get("translated", 0)) if isinstance(phrases_obj, dict) else 0
+            approved = int(phrases_obj.get("approved", 0)) if isinstance(phrases_obj, dict) else 0
             print(f"  {lang}: translated={translated}/{phrases} ({tp}%), approved={approved}/{phrases} ({ap}%)")
             if translated != phrases or phrases == 0:
                 all_ok = False
