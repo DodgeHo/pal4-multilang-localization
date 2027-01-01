@@ -4,6 +4,7 @@
     "aither.widescreen_hd_redrawn",
     "daoanlan.font_size",
     "aither.dialogue_font",
+    "daoanlan.wordwrap",
     "daoanlan.dialogue_speed"
   ],
   "entries": {
@@ -34,6 +35,13 @@
       "previous": "",
       "source": "https://gitee.com/asdsay/pal4_dialogue_speed/raw/master/feed.json",
       "version": "1.0.1"
+    },
+    "daoanlan.wordwrap": {
+      "enabled": true,
+      "key": "3a2dd8f8bb8fc05978c6e4825b8c0d34dd4d1efa36537b2c0e2063ef1b9f15e712d2fefdc5cb3f30f45bd4a34b59bab5640681e6c9129bb6e5cbccf91e7491bf",
+      "previous": "",
+      "source": "",
+      "version": "1.0.0"
     }
   }
 }

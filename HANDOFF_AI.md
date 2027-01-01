@@ -1,11 +1,11 @@
 # PAL4 Translator Test & Handoff Package — AI Technical Handoff
 
-> 生成日期 / Date: 2027-01-01
+> 生成日期 / Date: 2027-01-02 (v1.1.0)
 > GitHub 分支 / Branch: <https://github.com/DodgeHo/pal4-multilang-localization/tree/translator-test-kit>
-> GitHub Release: <https://github.com/DodgeHo/pal4-multilang-localization/releases/tag/translator-test-kit-v1.0.0>
+> GitHub Release: <https://github.com/DodgeHo/pal4-multilang-localization/releases/tag/translator-test-kit-v1.1.0>
 > 三语说明 / Trilingual Docs: [README.md](README.md) · [README.it.md](README.it.md) · [README.en.md](README.en.md) · [README.zh-CN.md](README.zh-CN.md)
 > 本地镜像 / Local copy: `F:\pal4_multi_languages\PAL4_Italian_Test_Handoff_20270101\`
-> 适用范围: 《仙剑奇侠传四》Steam 版多语言（首发意语）翻译快速测试（无管理器、零 Steam 原版文件、16:9 高清 UI + Source Serif 4 + 运行时字号调节 + 对白加速 + CPK 打包工具）
+> 适用范围: 《仙剑奇侠传四》Steam 版多语言（首发意语）翻译快速测试（无管理器、零 Steam 原版文件、Crowdin CSV/JSON 一键转 `.csb`/`.db`、16:9 高清 UI + Source Serif 4 + 运行时字号调节 + 运行时自动按词换行 + 对白加速 + CPK 打包工具）
 
 ---
 
@@ -34,8 +34,11 @@
 | `game_overlay\mods\packages\aither.widescreen_hd_redrawn\versions\2.0.15\` | ~203 MB | Signed native MOD + `aither_widescreen.cpk` (requires **16:9** resolution!) |
 | `game_overlay\mods\packages\daoanlan.font_size\versions\1.0.0\` | 116 KB DLL (static `/MT`) | Custom signed native MOD overriding `dialog_simsun` / `system` / `systemBold` point sizes at runtime |
 | `game_overlay\mods\packages\aither.dialogue_font\versions\0.1.30\` | 321 KB DLL | Latest official signed release (SHA-256 `27a3e5a6...99d`) |
+| `game_overlay\mods\packages\daoanlan.wordwrap\versions\1.0.0\` | 86 KB DLL (static `/MT`) | Signed native MOD: live font-metric word wrapping for English/Italian/European Latin inside `OIRAMLOOK.dll` (`RichText::TextGlyph::splitByWidth`) — eliminates manual line wrapping |
 | `game_overlay\mods\packages\daoanlan.dialogue_speed\versions\1.0.1\` | 112 KB DLL | Signed native MOD (~4× dialogue typing speed) |
-| `game_overlay\mods\packages\state.json` | — | Enables all 4 MODs in priority order |
+| `game_overlay\mods\packages\state.json` | — | Enables all 5 MODs in priority order |
+| `game_overlay\Import_Crowdin_And_Sync.bat` / `mods\scripts\import_crowdin.ps1` | pure ASCII | 1-click Crowdin CSV/Chrome JSON/ZIP → `.csb`/`.db` converter + overlay sync |
+| `game_overlay\mods\scripts\crowdin_to_pal4.py` + `pal4_key_map.json` | pure Python stdlib + 713 KB pure ASCII map | Built-in read-only CPK+LZO1X extractor, maps **9,532/9,532** `D#####` & **4,875/4,875** `B#####` keys (zero copyrighted game text in key map), lossless `S1`/`S2` DB round-trip verification, safe Italian GBK encoding (`àèéìòù` native; `ÀÈÉÌÒÙ`→`A'E'E'I'O'U'`), NO manual line wrapping |
 | `game_overlay\Setup_And_Verify.bat` / `mods\scripts\setup_env.ps1` | pure ASCII | Writes absolute `SourceSerif4` paths, enforces 16:9 `config.cfg`, checks x86 `msvcp140.dll >= 14.40` |
 | `game_overlay\Switch_Resolution_16x9.bat` / `mods\scripts\switch_res.ps1` | pure ASCII | Replaces old 11 MB 4:3 `Config.exe`; supports 720p/900p/1080p/1440p + windowed/fullscreen |
 | `game_overlay\Sync_Test_Files.bat` / `mods\scripts\sync_test_files.ps1` | pure ASCII | Mirrors `my_italian_files\gamedata\` into unsigned `local.italian_test` at `state.json` `order[0]` |
