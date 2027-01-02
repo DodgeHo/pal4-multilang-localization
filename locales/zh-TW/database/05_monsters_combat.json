@@ -2412,7 +2412,7 @@
     "description": "Table: CombatTranslation | Field: [列名]Translation"
   },
   "B04652": {
-    "message": "无异常 ",
+    "message": "無異常 ",
     "description": "Table: CombatTranslation | Field: Translation@EASI_NONE"
   },
   "B04653": {
@@ -2420,27 +2420,27 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_BONDAGE_IMMUNITY"
   },
   "B04654": {
-    "message": "鬼族攻击参数",
+    "message": "鬼族攻擊參數",
     "description": "Table: CombatTranslation | Field: Translation@ERR_GHOST_RACE_ATK"
   },
   "B04655": {
-    "message": "异状H",
+    "message": "異狀H",
     "description": "Table: CombatTranslation | Field: Translation@EAST_H"
   },
   "B04656": {
-    "message": "头盔",
+    "message": "頭盔",
     "description": "Table: CombatTranslation | Field: Translation@EEC_HELMENT"
   },
   "B04657": {
-    "message": "AI类型",
+    "message": "AI類型",
     "description": "Table: CombatTranslation | Field: Translation@AI_TYPE"
   },
   "B04658": {
-    "message": "等级",
+    "message": "等級",
     "description": "Table: CombatTranslation | Field: Translation@CA_LEVEL"
   },
   "B04659": {
-    "message": "异状D",
+    "message": "異狀D",
     "description": "Table: CombatTranslation | Field: Translation@EAST_D"
   },
   "B04660": {
@@ -2448,27 +2448,27 @@
     "description": "Table: CombatTranslation | Field: Translation@%s fleed"
   },
   "B04661": {
-    "message": "火系攻击追加",
+    "message": "火系攻擊追加",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_FIRE_ADDITIONAL"
   },
   "B04662": {
-    "message": "老板2型",
+    "message": "老闆2型",
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS2"
   },
   "B04663": {
-    "message": "%s 复活！！",
+    "message": "%s 復活！！",
     "description": "Table: CombatTranslation | Field: Translation@%s is reviving"
   },
   "B04664": {
-    "message": "%s 已经死了",
+    "message": "%s 已經死了",
     "description": "Table: CombatTranslation | Field: Translation@%s become dead"
   },
   "B04665": {
-    "message": "老板6型",
+    "message": "老闆6型",
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS6"
   },
   "B04666": {
-    "message": "%s 施放仙术 %s 目标   [%s]  ",
+    "message": "%s 施放仙術 %s 目標   [%s]  ",
     "description": "Table: CombatTranslation | Field: Translation@%s castMagic %s to %s"
   },
   "B04667": {
@@ -2480,11 +2480,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_SLEEP_IMMUNITY"
   },
   "B04669": {
-    "message": "疯狂的AI",
+    "message": "瘋狂的AI",
     "description": "Table: CombatTranslation | Field: Translation@EAI_MAD"
   },
   "B04670": {
-    "message": "被水术命中",
+    "message": "被水術命中",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_HITTED_BY_WATER"
   },
   "B04671": {
@@ -2504,15 +2504,15 @@
     "description": "Table: CombatTranslation | Field: Translation@EPAR_NEAR"
   },
   "B04675": {
-    "message": "%s 施放特技  %s  目标   [%s]",
+    "message": "%s 施放特技  %s  目標   [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s stunt %s to %s"
   },
   "B04676": {
-    "message": "钱换命",
+    "message": "錢換命",
     "description": "Table: CombatTranslation | Field: Translation@CA_PAY_FOR_SPARE"
   },
   "B04677": {
-    "message": "老板型",
+    "message": "老闆型",
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS"
   },
   "B04678": {
@@ -2520,11 +2520,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASA_WATER"
   },
   "B04679": {
-    "message": "物理攻击追加",
+    "message": "物理攻擊追加",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_ADDITIONAL"
   },
   "B04680": {
-    "message": "%s 已经活了",
+    "message": "%s 已經活了",
     "description": "Table: CombatTranslation | Field: Translation@%s become alive"
   },
   "B04681": {
@@ -2532,7 +2532,7 @@
     "description": "Table: CombatTranslation | Field: Translation@ECP_SIXTH"
   },
   "B04682": {
-    "message": "%s 闪人",
+    "message": "%s 閃人",
     "description": "Table: CombatTranslation | Field: Translation@%s flee..."
   },
   "B04683": {
@@ -2544,11 +2544,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASG_DODGE"
   },
   "B04685": {
-    "message": "增加金钱 %d",
+    "message": "增加金錢 %d",
     "description": "Table: CombatTranslation | Field: Translation@Inventory Add Money %d"
   },
   "B04686": {
-    "message": "兽族攻击参数",
+    "message": "獸族攻擊參數",
     "description": "Table: CombatTranslation | Field: Translation@ERR_BEAST_RACE_ATK"
   },
   "B04687": {
@@ -2556,47 +2556,47 @@
     "description": "Table: CombatTranslation | Field: Translation@ePT_ZIYING_FAVOR"
   },
   "B04688": {
-    "message": "风系攻击反弹",
+    "message": "風系攻擊反彈",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_AIR_REACT"
   },
   "B04689": {
-    "message": "贱招四式",
+    "message": "賤招四式",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL4"
   },
   "B04690": {
-    "message": "土系攻击反弹",
+    "message": "土系攻擊反彈",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_EARTH_REACT"
   },
   "B04691": {
-    "message": "风毒",
+    "message": "風毒",
     "description": "Table: CombatTranslation | Field: Translation@EASA_AIR"
   },
   "B04692": {
-    "message": "气增加",
+    "message": "氣增加",
     "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_RAGE"
   },
   "B04693": {
-    "message": "格挡",
+    "message": "格擋",
     "description": "Table: CombatTranslation | Field: Translation@CA_FEND_OFF"
   },
   "B04694": {
-    "message": "虚弱",
+    "message": "虛弱",
     "description": "Table: CombatTranslation | Field: Translation@EASE_WEAK"
   },
   "B04695": {
-    "message": "可偷盗物品数",
+    "message": "可偷盜物品數",
     "description": "Table: CombatTranslation | Field: Translation@CA_THE_LOSABLE_NUMBER"
   },
   "B04696": {
-    "message": "无异常",
+    "message": "無異常",
     "description": "Table: CombatTranslation | Field: Translation@EASG_NONE"
   },
   "B04697": {
-    "message": "合击",
+    "message": "合擊",
     "description": "Table: CombatTranslation | Field: Translation@EASD_COMBO"
   },
   "B04698": {
-    "message": "护腿",
+    "message": "護腿",
     "description": "Table: CombatTranslation | Field: Translation@ERES_LEGHARNESS"
   },
   "B04699": {
@@ -2604,31 +2604,31 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_SEAL"
   },
   "B04700": {
-    "message": "乱免疫",
+    "message": "亂免疫",
     "description": "Table: CombatTranslation | Field: Translation@EASB_DISORDER_IMMUNITY"
   },
   "B04701": {
-    "message": "饰品1 ",
+    "message": "飾品1 ",
     "description": "Table: CombatTranslation | Field: Translation@ERES_ORNAMENT1"
   },
   "B04702": {
-    "message": "%s 使用道具 %s，目标  [%s]   ",
+    "message": "%s 使用道具 %s，目標  [%s]   ",
     "description": "Table: CombatTranslation | Field: Translation@%s use property %s to %s"
   },
   "B04703": {
-    "message": "%s 攻击  [%s]",
+    "message": "%s 攻擊  [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s attack %s"
   },
   "B04704": {
-    "message": "气",
+    "message": "氣",
     "description": "Table: CombatTranslation | Field: Translation@CA_RAGE"
   },
   "B04705": {
-    "message": "好感度-梦璃",
+    "message": "好感度-夢璃",
     "description": "Table: CombatTranslation | Field: Translation@ePT_MENGLI_FAVOR"
   },
   "B04706": {
-    "message": "%s 准备行动",
+    "message": "%s 準備行動",
     "description": "Table: CombatTranslation | Field: Translation@%s is ready to act"
   },
   "B04707": {
@@ -2636,23 +2636,23 @@
     "description": "Table: CombatTranslation | Field: Translation@EASB_MAD"
   },
   "B04708": {
-    "message": "妖族攻击参数",
+    "message": "妖族攻擊參數",
     "description": "Table: CombatTranslation | Field: Translation@ERR_DEMON_RACE_ATK"
   },
   "B04709": {
-    "message": "可偷盗物品ID",
+    "message": "可偷盜物品ID",
     "description": "Table: CombatTranslation | Field: Translation@CA_LOSABLE_PROPERTY"
   },
   "B04710": {
-    "message": "纹理",
+    "message": "紋理",
     "description": "Table: CombatTranslation | Field: Translation@RA_TEXTURE"
   },
   "B04711": {
-    "message": "全体",
+    "message": "全體",
     "description": "Table: CombatTranslation | Field: Translation@EPAT_TEAM"
   },
   "B04712": {
-    "message": "乱的AI",
+    "message": "亂的AI",
     "description": "Table: CombatTranslation | Field: Translation@EAI_DISORDER"
   },
   "B04713": {
@@ -2660,19 +2660,19 @@
     "description": "Table: CombatTranslation | Field: Translation@ERES_CORSELET"
   },
   "B04714": {
-    "message": "单体",
+    "message": "單體",
     "description": "Table: CombatTranslation | Field: Translation@EPAT_SINGLE"
   },
   "B04715": {
-    "message": "灵族攻击参数",
+    "message": "靈族攻擊參數",
     "description": "Table: CombatTranslation | Field: Translation@ERR_SPIRIT_RACE_ATK"
   },
   "B04716": {
-    "message": "战斗位置 ",
+    "message": "戰鬥位置 ",
     "description": "Table: CombatTranslation | Field: Translation@CombatPosition"
   },
   "B04717": {
-    "message": "镜",
+    "message": "鏡",
     "description": "Table: CombatTranslation | Field: Translation@EASC_REFLECTION"
   },
   "B04718": {
@@ -2680,11 +2680,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EAI_COWARDLY"
   },
   "B04719": {
-    "message": "精 回复参数",
+    "message": "精 回覆參數",
     "description": "Table: CombatTranslation | Field: Translation@CA_HP_REGAIN_PARAM"
   },
   "B04720": {
-    "message": "仙术点数",
+    "message": "仙術點數",
     "description": "Table: CombatTranslation | Field: Translation@CA_MAGIC_POINT"
   },
   "B04721": {
@@ -2692,11 +2692,11 @@
     "description": "Table: CombatTranslation | Field: Translation@EASF_ETERNAL"
   },
   "B04722": {
-    "message": "远程",
+    "message": "遠程",
     "description": "Table: CombatTranslation | Field: Translation@EPAR_FAR"
   },
   "B04723": {
-    "message": "%s  <狠狠地>攻击  [%s]",
+    "message": "%s  <狠狠地>攻擊  [%s]",
     "description": "Table: CombatTranslation | Field: Translation@%s critical Atk %s"
   },
   "B04724": {
@@ -2704,31 +2704,31 @@
     "description": "Table: CombatTranslation | Field: Translation@%s removeSkill %d"
   },
   "B04725": {
-    "message": "%s 逃跑失败",
+    "message": "%s 逃跑失敗",
     "description": "Table: CombatTranslation | Field: Translation@%s flee fail..."
   },
   "B04726": {
-    "message": "贱招五式",
+    "message": "賤招五式",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL5"
   },
   "B04727": {
-    "message": "图标",
+    "message": "圖標",
     "description": "Table: CombatTranslation | Field: Translation@RA_ICON"
   },
   "B04728": {
-    "message": "调用型",
+    "message": "調用型",
     "description": "Table: CombatTranslation | Field: Translation@ESTT_USE"
   },
   "B04729": {
-    "message": "贱招一式",
+    "message": "賤招一式",
     "description": "Table: CombatTranslation | Field: Translation@EASI_SKILL1"
   },
   "B04730": {
-    "message": "移动速度",
+    "message": "移動速度",
     "description": "Table: CombatTranslation | Field: Translation@MoveSpeed"
   },
   "B04731": {
-    "message": "名称",
+    "message": "名稱",
     "description": "Table: CombatTranslation | Field: Translation@RA_NAME"
   },
   "B04732": {
@@ -2736,19 +2736,19 @@
     "description": "Table: CombatTranslation | Field: Translation@ECP_THIRD"
   },
   "B04733": {
-    "message": "老板7型",
+    "message": "老闆7型",
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS7"
   },
   "B04734": {
-    "message": "神 回复参数",
+    "message": "神 回覆參數",
     "description": "Table: CombatTranslation | Field: Translation@CA_MP_REGAIN_PARAM"
   },
   "B04735": {
-    "message": "老板3型",
+    "message": "老闆3型",
     "description": "Table: CombatTranslation | Field: Translation@EAI_BOSS3"
   },
   "B04736": {
-    "message": "雷系攻击反弹",
+    "message": "雷系攻擊反彈",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_THUNDER_REACT"
   },
   "B04737": {
@@ -2756,11 +2756,11 @@
     "description": "Table: CombatTranslation | Field: Translation@%s immunity %s, skill:%d, caster: %s"
   },
   "B04738": {
-    "message": "新增队员 %s",
+    "message": "新增隊員 %s",
     "description": "Table: CombatTranslation | Field: Translation@add new actor %s"
   },
   "B04739": {
-    "message": "无异常",
+    "message": "無異常",
     "description": "Table: CombatTranslation | Field: Translation@EASB_NONE"
   },
   "B04740": {
@@ -2772,23 +2772,23 @@
     "description": "Table: CombatTranslation | Field: Translation@EASA_THUNDER"
   },
   "B04742": {
-    "message": "攻击方式",
+    "message": "攻擊方式",
     "description": "Table: CombatTranslation | Field: Translation@PHYSICAL_ATK_RANGE"
   },
   "B04743": {
-    "message": "物理攻击吸收",
+    "message": "物理攻擊吸收",
     "description": "Table: CombatTranslation | Field: Translation@CA_ATTACK_PHYSICAL_EXTRACT"
   },
   "B04744": {
-    "message": "危险",
+    "message": "危險",
     "description": "Table: CombatTranslation | Field: Translation@EASE_DANGEROUS"
   },
   "B04745": {
-    "message": "%s 离开战斗",
+    "message": "%s 離開戰鬥",
     "description": "Table: CombatTranslation | Field: Translation@%s has leaved stage"
   },
   "B04746": {
-    "message": "爆击追加",
+    "message": "爆擊追加",
     "description": "Table: CombatTranslation | Field: Translation@CA_ADDITIONAL_CRITICAL"
   },
   "B04747": {
