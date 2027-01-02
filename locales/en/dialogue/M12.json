@@ -1,6 +1,6 @@
 {
   "D01802": {
-    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> We need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
+    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> we need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
     "description": "Script: M12.csb (#1/52) | Next: 云天河：现在不能去琼华派…… | Tags: preserve all <...> markup tags exactly"
   },
   "D01803": {
@@ -8,7 +8,7 @@
     "description": "Script: M12.csb (#2/52) | Prev: 云天河：菱纱说<colour red=255 green=187 blue=0 alpha=255>要在封神陵 | Next: 云天河：<colour red=255 green=187 blue=0 alpha=255>琼华派</col"
   },
   "D01804": {
-    "message": "Yun Tianhe:<colour red=255 green=187 blue=0 alpha=255> Qionghua Sect</colour><dc0> has already ascended into the sky. To get there, you must</dc0><colour red=255 green=187 blue=0 alpha=255> fly by sword</colour><dc0>.</dc0>",
+    "message": "Yun Tianhe:<colour red=255 green=187 blue=0 alpha=255> Qionghua Sect</colour><dc0> has already ascended into the sky. To get there, you must</dc0><colour red=255 green=187 blue=0 alpha=255> use Sword Flight</colour><dc0>.</dc0>",
     "description": "Script: M12.csb (#3/52) | Prev: 云天河：现在不能去琼华派…… | Next: 玄霄：夙玉，你果然在此。 | Tags: preserve all <...> markup tags exactly"
   },
   "D01805": {
@@ -48,7 +48,7 @@
     "description": "Script: M12.csb (#12/52) | Prev: 玄霄：……万劫无期，何时来飞？ | Next: 夙玉：夙玉哪里会，这不过是源自书中的一个故事，倒让师兄你见笑了。"
   },
   "D01814": {
-    "message": "Suyu: Suyu wouldn't skill in it. This is just a story from a book, making you laugh, Martial Brother.",
+    "message": "Suyu: Suyu is hardly skilled at it. This is just a story from a book, making you laugh, Martial Brother.",
     "description": "Script: M12.csb (#13/52) | Prev: 玄霄：同门两年，我却不知夙玉你也擅诗赋。 | Next: 玄霄：哦？是怎样的故事，竟会如此伤情？"
   },
   "D01815": {
@@ -160,7 +160,7 @@
     "description": "Script: M12.csb (#40/52) | Prev: 沐风：我不知道……我连他叫什么名字都不清楚……那个时候，他和他的师妹常常来这儿赏花，我总是远远地、静静地看着… | Next: 云天河：我不懂……要是你很想和那个人说话，干嘛不让他看见你呢？"
   },
   "D01842": {
-    "message": "Yun Tianhe: I don't get it... if you really want to talk to that person, why not let he see you?",
+    "message": "Yun Tianhe: I don't get it... if you really want to talk to that person, why not let him see you?",
     "description": "Script: M12.csb (#41/52) | Prev: 沐风：他虽是凡人，修为却意外地和我这个地仙相差无几，我不敢……不敢让他察觉我的气息…… | Next: 沐风：……近君情怯，无以能言……何况，即便他看见我，又能如何？他的眼中只有自己的师妹，只有目光投向她时，神情才"
   },
   "D01843": {
@@ -204,7 +204,7 @@
     "description": "Script: M12.csb (#51/52) | Prev: 沐风：就此别过—— | Next: 云天河：哎，不想了，<colour red=255 green=187 blue=0 alpha=255>快点"
   },
   "D01853": {
-    "message": "Yun Tianhe: Ah, never mind,<colour red=255 green=187 blue=0 alpha=255> Let's hurry back to find Big Brother~</colour><dc0> He'll be very happy to see this flower, hehe.</dc0>",
+    "message": "Yun Tianhe: Ah, never mind.<colour red=255 green=187 blue=0 alpha=255> Let's hurry back to find Big Brother~</colour><dc0> He'll be very happy to see this flower, hehe.</dc0>",
     "description": "Script: M12.csb (#52/52) | Prev: 云天河：（这个人……不知为什么，和大哥有点像……虽然偶尔也会笑，可是好像过得不快活，让人有点替她难过……） | Tags: preserve all <...> markup tags exactly"
   }
 }

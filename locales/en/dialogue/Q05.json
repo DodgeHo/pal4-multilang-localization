@@ -12,7 +12,7 @@
     "description": "Script: Q05.csb (#3/367) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去太一仙径</col"
   },
   "D05408": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Taiyi Immortal Path</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q05.csb (#4/367) | Prev: 3.什么都不做 | Next: 1.御剑飞行 | Tags: preserve all <...> markup tags exactly"
   },
   "D05409": {
@@ -140,7 +140,7 @@
     "description": "Script: Q05.csb (#35/367) | Prev: 柳梦璃：我看别争了，就按云公子说的吧。 | Next: 韩菱纱：……好、好嘛。"
   },
   "D05440": {
-    "message": "Han Lingsha: ..., alright, alright.",
+    "message": "Han Lingsha: ...Alright, alright.",
     "description": "Script: Q05.csb (#36/367) | Prev: 柳梦璃：我也会担心你啊～菱纱。 | Next: 云天河：呵呵，<colour red=255 green=187 blue=0 alpha=255>那还是先去"
   },
   "D05441": {
@@ -244,7 +244,7 @@
     "description": "Script: Q05.csb (#61/367) | Prev: 韩菱纱：我……我又头晕了……难道真的中暑了吗？ | Next: 柳梦璃：云公子，你怎么不太有精神的样子？"
   },
   "D05466": {
-    "message": "Liu Mengli: Yun, why do you seem a bit down?",
+    "message": "Liu Mengli: Yun, why do you look a bit tired?",
     "description": "Script: Q05.csb (#62/367) | Prev: 云天河：（……呃……睏死了，晚上没睡好……） | Next: 云天河：啊？是、是吗？"
   },
   "D05467": {
@@ -324,7 +324,7 @@
     "description": "Script: Q05.csb (#81/367) | Prev: 韩菱纱：大叔，请问镇上的人都去了哪里？为什么一下子这样冷清？ | Next: 慕容紫英：……！请问到底是什么事？！"
   },
   "D05486": {
-    "message": "Murong Ziying: May I ask what exactly is the matter?!",
+    "message": "Murong Ziying: ...! May I ask what exactly happened?!",
     "description": "Script: Q05.csb (#82/367) | Prev: 库莫若：唉……姑娘你不知道，就在一天以前，仙山上出了天大的事啊，吓得老人孩子都不敢出门了…… | Next: 库莫若：是神仙……神仙发怒了……忽然之间，大地轰鸣、河水沸腾，天空也变得暗沉沉，等到一切平息下来，绿洲的水已经"
   },
   "D05487": {
@@ -340,7 +340,7 @@
     "description": "Script: Q05.csb (#85/367) | Prev: 韩菱纱：啊？！ | Next: 库莫若：受伤倒是没有，但是水里混了沙土，不再清澈，这是以前从来没有过的事情，老人们都说这不吉利，水会渐渐枯竭的"
   },
   "D05490": {
-    "message": "Kumoru: No one injured, but the water is mixed with sand and mud, no longer clear. This has never happened before. The elders say it's inauspicious; the water will gradually dry up, and then a great disaster will occur...",
+    "message": "Kumoru: No one was injured, but the water is mixed with sand and mud, no longer clear. This has never happened before. The elders say it's inauspicious; the water will gradually dry up, and then a great disaster will occur...",
     "description": "Script: Q05.csb (#86/367) | Prev: 慕容紫英：那镇上的人有没有受伤？！ | Next: 韩菱纱：那后来呢？还发生了其他事吗？"
   },
   "D05491": {
@@ -364,7 +364,7 @@
     "description": "Script: Q05.csb (#91/367) | Prev: 韩菱纱：浮着的山峰？会不会是…… | Next: 库莫若：唉，天神保佑……你们不是镇上的人，快点离开吧，如果真有灾难发生，不要留下受苦……"
   },
   "D05496": {
-    "message": "Kumoru: Sigh, may the celestials bless... You're not from the town, leave quickly. If a disaster really happens, don't stay and suffer...",
+    "message": "Kumoru: Sigh, may the celestials bless us... You're not from the town, leave quickly. If a disaster really happens, don't stay and suffer...",
     "description": "Script: Q05.csb (#92/367) | Prev: 库莫若：听说那是神仙住的地方，他们要回天上去了，要遗弃我们、遗弃这个镇子了，再也不会像以前一样赐给我们干净的水 | Next: 韩菱纱：…………"
   },
   "D05497": {
@@ -404,11 +404,11 @@
     "description": "Script: Q05.csb (#101/367) | Prev: 韩菱纱：……嗯，暖暖的，谢谢你。 | Next: 云天河：现在不要出城了，<colour red=255 green=187 blue=0 alpha=255>"
   },
   "D05506": {
-    "message": "Yun Tianhe: Let's not leave the city now.<colour red=255 green=187 blue=0 alpha=255> First, go rest at the inn.</colour><dc0>.</dc0>",
+    "message": "Yun Tianhe: Let's not leave the city now. <colour red=255 green=187 blue=0 alpha=255>First, go rest at the inn</colour><dc0>.</dc0>",
     "description": "Script: Q05.csb (#102/367) | Prev: 云天河：走！去找玄霄！ | Next: 赫依里：精铁铸老板造兵器的手艺不错！播仙镇上的小伙子，几乎都有一把他打的刀。 | Tags: preserve all <...> markup tags exactly"
   },
   "D05507": {
-    "message": "Kheiri: Master Jingtie Zhu's weapon-making skills are excellent! Almost every young man in Boxian Town has a knife forged by him.",
+    "message": "Kheiri: The owner of Jingtiezhu has excellent weapon-making skills! Almost every young man in Boxian Town has a knife forged by him.",
     "description": "Script: Q05.csb (#103/367) | Prev: 云天河：现在不要出城了，<colour red=255 green=187 blue=0 alpha=255> | Next: 赫依里：西域风沙大，雨下得少，如果不是有了仙山上流下的河水，播仙镇一定会变成一片荒漠。"
   },
   "D05508": {
@@ -448,7 +448,7 @@
     "description": "Script: Q05.csb (#112/367) | Prev: 乌依古尔：天神保佑～官府会来管马贼的事，一定也是天神安排的，这段日子总算平静很多了。 | Next: 艾沙：镇南药铺伊哈桑老板的药可千万别去买！上回我阿爸跌伤，擦了他的跌打药酒，膝盖肿得像个大包！"
   },
   "D05517": {
-    "message": "Eysa: Never buy medicine from Ihasan, the boss of Zhennan Medicine Shop! Last time my dad fell and got injured, applied his bruise wine, and his knee swelled up like a big lump!",
+    "message": "Eysa: Never buy medicine from Ihasan, the boss of Zhennan Apothecary! Last time my dad fell and got injured, he applied his bruise wine, and his knee swelled up like a big lump!",
     "description": "Script: Q05.csb (#113/367) | Prev: 乌依古尔：唉……以前听说沙漠里有个村落的人触怒了天神，天神发怒惩罚他们，我还不怎么信，现在，惩罚就要降到我们头 | Next: 艾沙：看你的打扮，是不是要去仙山呢？其实我也去过，不过那实在太危险了，我半路就跑了回来……"
   },
   "D05518": {
@@ -464,7 +464,7 @@
     "description": "Script: Q05.csb (#116/367) | Prev: 艾沙：以前上山想要见神仙的人，这段日子都下山了，沙依木告诉我，仙人不见他们，让所有人都离开。 | Next: 阿丹：有很多中原人会到播仙镇来做买卖，车马驿的生意好得不得了，老板娘从早忙到晚，整天乐呵呵～"
   },
   "D05521": {
-    "message": "Adan: Many people from the Central Plains come to Boxian Town to trade. The carriage inn's business is incredibly good. The proprietress is busy from morning till night, always cheerful~",
+    "message": "Adan: Many people from the Central Plains come to Boxian Town to trade. The Carriage Post's business is incredibly good. The proprietress is busy from morning till night, always cheerful~",
     "description": "Script: Q05.csb (#117/367) | Prev: 艾沙：……是不是要有什么大事发生了？我总觉得……心里很慌…… | Next: 阿丹：马贼打劫往来商客，受了伤的人都快把药店的大门给挤破了……"
   },
   "D05522": {
@@ -568,7 +568,7 @@
     "description": "Script: Q05.csb (#142/367) | Prev: 萨迪克：天神啊！只要您收回您的惩罚，再次赐给我们清澈的河水，我愿意每天都做很多很多的事，再也不偷懒！ | Next: 塔依夫：本来，这也没什么，可那男人一年到头出门在外，从没好好陪伴过狄丽拜尔！我就是看不下去！<colour r"
   },
   "D05547": {
-    "message": "Tayif: Normally, it wouldn't matter, but that man is away all year, never spending time with Dilbar! I can't stand it! Go tell her for me: if she's willing, I can take her away anytime!",
+    "message": "Tayif: Normally, it wouldn't matter, but that man is away all year, never spending time with Dilbar! I can't stand it! <colour red=255 green=187 blue=0 alpha=255>Go tell her for me</colour><dc0>, if she's willing, I can take her away anytime!</dc0>",
     "description": "Script: Q05.csb (#143/367) | Prev: 塔依夫：没错，就是我要娶狄丽拜尔！想当年，这播仙镇上多少好男儿争着想娶她？没想到她竟然嫁给一个中原来的男人！ | Next: 塔依夫：这里几乎不下雨，全靠仙山上的河水流下，我们才能住下来。 | Tags: preserve all <...> markup tags exactly"
   },
   "D05548": {
@@ -612,7 +612,7 @@
     "description": "Script: Q05.csb (#153/367) | Prev: 张远山：要在中原买葡萄酒，几两银子才一点点，这儿的葡萄酒几十文钱就能买一大桶，哈哈！今天我一定要喝个够！ | Next: 张远山：经商难、难于上青天！本来千里迢迢往返中原和西域之间已经够受的了！偏偏路上又被马贼给抢了，真是老天无眼啊"
   },
   "D05558": {
-    "message": "Zhang Yuanshan: Doing business is harder than climbing to the sky! It's already tough enough traveling back and forth between the Central Plains and the Western Regions! And then to be robbed by mounted bandit on the road-it's just heaven turning a blind eye...",
+    "message": "Zhang Yuanshan: Doing business is harder than climbing to the sky! It's already tough enough traveling back and forth between the Central Plains and the Western Regions! And then to be robbed by mounted bandits on the road-it's just heaven turning a blind eye...",
     "description": "Script: Q05.csb (#154/367) | Prev: 张远山：把中原的丝绸卖到西域，再把西域的葡萄酒、和阗玉带回中原去卖，虽然路上要花的时间不少，但怎么瞧也是一本万 | Next: 张远山：播仙镇的人是不是喝酒喝糊涂了？昆仑山上住的哪里是什么天神，明明就是修道的剑仙～那天我亲眼所见，几个人御"
   },
   "D05559": {
@@ -632,7 +632,7 @@
     "description": "Script: Q05.csb (#158/367) | Prev: 泽依同：中原来的人总说我们的名字怪，哪里怪了？“泽依同”的意思其实就是你们中原人说的“青果”啊～ | Next: 泽依同：哼，那些马贼自以为了不起吗？总有一天我会带着明晃晃的弯刀，跟着哥哥去把他们杀个片甲不留！"
   },
   "D05563": {
-    "message": "Zeytun: Hmph, those mounted bandit think they're so great? Someday I'll take a shiny scimitar and follow my brother to slaughter them until not a single piece of armor remains!",
+    "message": "Zeytun: Hmph, those mounted bandits think they're so great? Someday I'll take a shiny scimitar and follow my brother to slaughter them until not a single piece of armor remains!",
     "description": "Script: Q05.csb (#159/367) | Prev: 泽依同：中原人也许不能明白，马匹对我们来说就是像兄弟手足般的亲人～“年少时离开父亲、旅途中失去马匹”对我们来说 | Next: 泽依同：我……我上回遇见那个马贼的首领了，他长得好英俊，也没我想的那么凶，武艺却比哥哥还好得多！可是……他……"
   },
   "D05564": {
@@ -652,7 +652,7 @@
     "description": "Script: Q05.csb (#163/367) | Prev: 阿克木：泽依同那丫头从小就跟着我一起骑马射箭，练就一身好武艺，镇上武艺比她好的小伙子都没几个。 | Next: 阿克木：这几天大漠里马贼闹得很凶，我和镇上几个武艺不错的兄弟商量了一下，决定跟着商队一起从镇上出发，遇到马贼时"
   },
   "D05568": {
-    "message": "Akim: These past few days, the desert bandits have been causing a lot of trouble. I discussed with a few skilled brothers in town and decided to set out with the merchant caravan. If we encounter mounted bandit, we can take them out!",
+    "message": "Akim: These past few days, the desert bandits have been causing a lot of trouble. I talked it over with a few skilled brothers in town and decided to set out with the merchant caravan. If we encounter mounted bandits, we can take them out!",
     "description": "Script: Q05.csb (#164/367) | Prev: 阿克木：我的武艺也算不错了，但那次在大漠里遇到一只凶恶的妖怪，我使出全部本事都打不倒它，还好有仙人飞过，几招就 | Next: 阿克木：我和那个马贼首领交过手了，他的武艺实在太高强，我都以为自己死定了，没想到他竟然没杀我，还下令放我们所有"
   },
   "D05569": {
@@ -676,7 +676,7 @@
     "description": "Script: Q05.csb (#169/367) | Prev: 尼露拜尔：呵呵，我只有泽依同这一个孙女啊～她只喜欢刀剑，不喜欢首饰。 | Next: 阿娜尔：真不知道那些强盗什么时候才能被抓住……这几天来镇上的商人大都被马贼打劫过，我这儿的首饰也好久没新的了…"
   },
   "D05574": {
-    "message": "Anar: I really don't know when those barobbersdits will be caught... Most merchants coming to town these days have been robbed by mounted bandit, and I haven't had new jewelry here in a long time...",
+    "message": "Anar: I really don't know when those robbers will be caught... Most merchants coming to town these days have been robbed by mounted bandits, and I haven't had new jewelry here in a long time...",
     "description": "Script: Q05.csb (#170/367) | Prev: 阿娜尔：常有小伙子来我这儿买了首饰送到姑娘家当聘礼，不过也有买不起的，那就只有趁天黑时去把心爱的姑娘偷回家啦～ | Next: 阿娜尔：……有个商人给了阿爸很多钱，说要带我去中原，幸好阿爸看出他的眼神不正直，没有答应。"
   },
   "D05575": {
@@ -696,7 +696,7 @@
     "description": "Script: Q05.csb (#174/367) | Prev: 尼露拜尔：最近马贼闹得凶，我孙子孙女都说要去打马贼，就只凭他们俩，武艺再强也不行呐…… | Next: 尼露拜尔：一定是镇上有人惹怒了天神，天神才会降罪惩罚我们的！只要是这个镇上的人，就算跑得再远，也逃不过天神的惩"
   },
   "D05579": {
-    "message": "Nilufar: Someone in town must have angered the celestials, so they're punishing us! As long as you're from this town, no matter how far you run, you can't escape celestials' punishment!",
+    "message": "Nilufar: Someone in town must have angered the celestials, so they're punishing us! As long as you're from this town, no matter how far you run, you can't escape the celestials' punishment!",
     "description": "Script: Q05.csb (#175/367) | Prev: 尼露拜尔：我孙女说了，她只嫁武艺比她更好的小伙子……唉，我看今年家里是没喜事了。 | Next: 高琴芬：阿娜尔，我喜欢这条新项链～你是从哪里弄来的？"
   },
   "D05580": {
@@ -728,7 +728,7 @@
     "description": "Script: Q05.csb (#182/367) | Prev: 沙吾提：阿吉达在我这儿买了把弯刀，就上仙山去了，天神保佑！他千万别被山上的怪物伤了…… | Next: 铁木尔：有个波斯商人经常会来播仙镇，我卖的金器银具都是从他那儿来的。听说中原也有人做类似的东西，但价钱比我这里"
   },
   "D05587": {
-    "message": "Tomur: A Persian merchant often comes to Boxian Town. The gold and silverware I sell are from him. I hear Central Plains also makes similar items, but much more expensive than mine.",
+    "message": "Tomur: A Persian merchant often comes to Boxian Town. The gold and silverware I sell are from him. I hear the Central Plains also makes similar items, but they're much more expensive than mine.",
     "description": "Script: Q05.csb (#183/367) | Prev: 沙吾提：上回有个汉人问我买了很多方毯，我猜他是要带回中原去卖，听说这在中原卖得很好、很值钱。 | Next: 铁木尔：别嫌我的银壶贵，告诉你，这样的壶，到了中原你出十两黄金都买不到！"
   },
   "D05588": {
@@ -748,7 +748,7 @@
     "description": "Script: Q05.csb (#187/367) | Prev: 阿依汗：听说在更远的西边呐，有种魔毯可以让人在天上飞，可惜我们播仙镇却没有这样的东西。 | Next: 阿依汗：前几天，天神的仆人从仙山上下来，告诉我们河水快要干了，连神的仆人都帮不了我们，劝我们离开这里……可是我"
   },
   "D05592": {
-    "message": "Ayhan: A few days ago, celestials' servants came down from the immortal mountain and told us the river is about to dry up. Even they cannot help us and advised us to leave... But I've lived here my whole life, how can I just leave!",
+    "message": "Ayhan: A few days ago, the celestials' servants came down from the immortal mountain and told us the river is about to dry up. Even they cannot help us and advised us to leave... But I've lived here my whole life, how can I just leave!",
     "description": "Script: Q05.csb (#188/367) | Prev: 阿依汗：我年轻的时候啊，见过仙山上神的仆人，他们都是穿长长的袍子，带着一把剑……我被沙漠里的妖怪追，幸亏他们救 | Next: 骆远图：这家的毛毯是我看过用料最好、做工最细的，可惜老板娘说这毯子都是她自己家里织出来的，一个月也只能织一条…"
   },
   "D05593": {
@@ -780,7 +780,7 @@
     "description": "Script: Q05.csb (#195/367) | Prev: 萨比尔：阿依慕是镇上舞跳得最好的姑娘，我喜欢她很久了！可她说如果我不学会吹笛子，以后就再也不理我！ | Next: 萨比尔：阿依慕好不容易答应嫁给我了，可是天神的惩罚就要降临，阿爹说大家都会死的……我、我不想阿依慕死，不想大家"
   },
   "D05600": {
-    "message": "Sabir: Ayim finally agreed to marry me, but the punishment of celestials is about to fall. Father says everyone will die... I, I don't want Ayim to die, I don't want everyone to die!",
+    "message": "Sabir: Ayim finally agreed to marry me, but the punishment of the celestials is about to fall. Father says everyone will die... I, I don't want Ayim to die, I don't want everyone to die!",
     "description": "Script: Q05.csb (#196/367) | Prev: 萨比尔：我好不容易学会吹笛子，阿依慕却又叫我学吹筚篥，说是只要我用筚篥吹出好听的曲子，她就答应嫁给我！ | Next: 阿布都：这里的小伙子个个都能吹能唱！要是谁家的孩子不会拍手鼓吹筚篥，是没有姑娘愿意嫁他的～"
   },
   "D05601": {
@@ -804,7 +804,7 @@
     "description": "Script: Q05.csb (#201/367) | Prev: 阿依慕：镇上人人都会吹牛角笛，只有萨比尔那个大笨蛋不会！要是让别人知道我喜欢的人这么笨，我一定会被笑话！ | Next: 阿依慕：萨比尔学吹牛角笛终于能吹出调子来了，这回我叫他去学吹筚篥，要是他能练好，我就嫁给他～"
   },
   "D05606": {
-    "message": "Ayim: Sabir has finally learned to play a tune on the bullhorn flute. This time I told him to learn the bili. If he can master it, I'll marry him~",
+    "message": "Ayim: Sabir has finally learned to play a tune on the horn flute. This time I told him to learn the bili. If he can master it, I'll marry him~",
     "description": "Script: Q05.csb (#202/367) | Prev: 阿依慕：你看起来不像商人，那就是要去仙山啰？那里的路不好走，有勇气去的人，都是我心目中的英雄！ | Next: 穆哈希木：沙木沙克成天嚷着要上山去拜天神，可他从来没有去过，这种光说不做的人，是会受到惩罚的！"
   },
   "D05607": {
@@ -872,7 +872,7 @@
     "description": "Script: Q05.csb (#218/367) | Prev: 塔吉古丽：阿娘说她曾经见过一次仙山上下来的人，是个非常英俊的男人～ | Next: 阿库：我长大了一定要去山上见天神，请他教我怎么飞，这样我就能带着夏提飞到很远很远的地方去玩！"
   },
   "D05623": {
-    "message": "Aku: When I grow up, I will definitely go up the mountain to see celestials and ask they to teach me how to fly. Then I can take Xat to fly to very far, faraway places to play!",
+    "message": "Aku: When I grow up, I will definitely go up the mountain to see the celestials and ask them to teach me how to fly. Then I can take Xat to fly to very far, faraway places to play!",
     "description": "Script: Q05.csb (#219/367) | Prev: 塔吉古丽：这回我也见到仙山上下来的人了，他们不肯说仙山上到底发生了什么事，只告诉我们河水也许快要干了，让我们快 | Next: 阿库：咦？你穿的衣服好奇怪，不像商人，也不像中原来的其他人～"
   },
   "D05624": {
@@ -924,7 +924,7 @@
     "description": "Script: Q05.csb (#231/367) | Prev: 崔贵：虽然我不信什么天神，但是镇上的人都很不安心的样子，难道播仙镇真的会出什么大事？ | Next: 崔巧娘：播仙镇再好，到底不是自己的家乡，我做梦都想回中原看看！阿贵怎么就不明白呢！"
   },
   "D05636": {
-    "message": "Cui Qiaoniang: No matter how nice Boxian Town is, it's not our hometown. I dream of returning to the Central Plains to see! Why doesn't A Gui understand!",
+    "message": "Cui Qiaoniang: No matter how nice Boxian Town is, it's not our hometown. I dream of returning to the Central Plains to visit! Why doesn't Ah Gui understand!",
     "description": "Script: Q05.csb (#232/367) | Prev: 崔巧娘：我几次三番跟阿贵说要回中原去，他都不理我，还说要走叫我自己走！真是气死我了！要是我真的回去了，谁给他做 | Next: 崔巧娘：吓死我了……阿贵他差点在沙漠里被怪虫子吃了，我、我以后再也不和他吵架了，他平安回来就好……"
   },
   "D05637": {
@@ -956,7 +956,7 @@
     "description": "Script: Q05.csb (#239/367) | Prev: 应玛：这几天镇上人心惶惶，来这里做生意的汉人跑得差不多了，其实大伙儿也没什么心思招呼他们，唉…… | Next: 赵九贯：上等的海青？我说任屏啊，你该不会是上当了吧？我看这几匹马普通的很，好不到哪儿去嘛！"
   },
   "D05644": {
-    "message": "Zhao Jiuguan: Top-quality Haiqing horses? I say, Renping, you couldn't have been fooled, could you? These horses look quite ordinary to me, not particularly good!",
+    "message": "Zhao Jiuguan: Top-quality sea-green horses? I say, Renping, you couldn't have been fooled, could you? These horses look quite ordinary to me, not particularly good!",
     "description": "Script: Q05.csb (#240/367) | Prev: 贾任屏：这次从尼雅带来的这些，可都是上等的海青马，花了我不少银子才搞到的，如果不是熟人，我还不想卖呢！ | Next: 贾任屏：最近沙漠里不太平，听说是出了凶狠的马贼，而且只挑汉人的商队动手，杀人越货，手段凶残！我看我还是等过了这"
   },
   "D05645": {
@@ -976,7 +976,7 @@
     "description": "Script: Q05.csb (#244/367) | Prev: 贾任屏：这里地动山摇，水也快要不能喝了，不管沙漠里有多危险，我也一定要离开！ | Next: 赵九贯：不是说昆仑山上的神仙保佑着这个镇吗？马贼那么猖獗，那些神仙怎么不下山帮忙杀马贼？"
   },
   "D05649": {
-    "message": "Zhao Jiuguan: Isn't it said that the immortals on Kunlun Mountain protect this town? The horse thieves are so rampant, why don't those immortals come down to help kill the horse thieves?",
+    "message": "Zhao Jiuguan: Isn't it said that the immortals on Kunlun Mountain protect this town? The mounted bandits are so rampant, why don't those immortals come down to help kill the mounted bandits?",
     "description": "Script: Q05.csb (#245/367) | Prev: 赵九贯：播仙镇是个好地方，南来北往的商贩都会路过这里，什么货想要出手，在这儿最容易找到买家。 | Next: 赵九贯：我经商多年，来这播仙镇不下数十次，还是头一回看到天上那个黑影！听这里的老人说，这黑影十几年前也见过一次"
   },
   "D05650": {
@@ -1028,15 +1028,15 @@
     "description": "Script: Q05.csb (#257/367) | Prev: 兰蒂：你这个混蛋，叫你不许喝酒，又偷偷跑来酒肆！骑马射箭就喊累，整天喝得烂醉你能不累吗？！ | Next: 兰蒂：天神啊！求您发发慈悲，让我家这男人少喝几口酒，多做点正经事情吧！"
   },
   "D05662": {
-    "message": "Lanti: Oh heavens! Please have mercy, make my man drink less wine and do more proper work!",
+    "message": "Lanti: Oh celestials! Please have mercy, make my man drink less wine and do more proper work!",
     "description": "Script: Q05.csb (#258/367) | Prev: 吾其昆：我我我……我已经六个时辰没有喝酒了，兰蒂你行行好，就让我喝几口吧！ | Next: 兰蒂：看看你的样子！喝成这样……要是现在马贼杀进来了，别说拿起弯刀和他们斗，就是让你跨上马立刻逃跑都没力气！"
   },
   "D05663": {
-    "message": "Lanti: Look at you! Drunk like this... If bandits attacked now, forget about picking up a scimitar to fight them; you wouldn't even have the strength to mount a horse and flee immediately!",
+    "message": "Lanti: Look at you! Drunk like this... If mounted bandits attacked now, forget about picking up a scimitar to fight them; you wouldn't even have the strength to mount a horse and flee immediately!",
     "description": "Script: Q05.csb (#259/367) | Prev: 兰蒂：天神啊！求您发发慈悲，让我家这男人少喝几口酒，多做点正经事情吧！ | Next: 吾其昆：嗝～～～说、说什么哪～如果马贼～嗝～～真的来了，我又怎么、怎么能丢下你～嗝～不管？"
   },
   "D05664": {
-    "message": "Wu Qikun: Hic~~ Wha-what are you saying~ If bandits~ hic~~ really come, how could I, how could I~ hic~ leave you behind?",
+    "message": "Wu Qikun: Hic~~ Wha-what are you saying~ If mounted bandits~ hic~~ really come, how could I, how could I~ hic~ leave you behind?",
     "description": "Script: Q05.csb (#260/367) | Prev: 兰蒂：看看你的样子！喝成这样……要是现在马贼杀进来了，别说拿起弯刀和他们斗，就是让你跨上马立刻逃跑都没力气！ | Next: 兰蒂：那天的风特别大，特别冷！然后天上就飞来一个黑乎乎的大东西，一直飞上了仙山！希望天神保佑，千万不要有什么妖"
   },
   "D05665": {
@@ -1060,7 +1060,7 @@
     "description": "Script: Q05.csb (#265/367) | Prev: 阿比旦：我们酒肆有西域最好的葡萄酒，还有西域最漂亮的姑娘为您斟酒，客人您要不要来坐坐？ | Next: 阿比旦：前几天，有个英俊的男人来我们酒肆，他带着一匹好马，披着黑色的斗篷，只在镇上停留了一小会就走了，官爷说，"
   },
   "D05670": {
-    "message": "Abida: A few days ago, a handsome man came to our winery. He had a fine horse and wore a black cloak. He only stayed in town for a short while before leaving. The officials say that man is likely the bandit leader! But to me, he didn't quite seem like it...",
+    "message": "Abida: A few days ago, a handsome man came to our winery. He had a fine horse and wore a black cloak. He only stayed in town for a short while before leaving. The officials say that man is likely the mounted bandit leader! But to me, he didn't quite seem like it...",
     "description": "Script: Q05.csb (#266/367) | Prev: 阿比旦：我们老板娘酿的葡萄酒连驻守龟兹镇的将军都知道，上次还专门派了官兵来买呢！ | Next: 西琳：你们中原人有句话说“三分长相，七分打扮”，这话说的好！姑娘戴上这店里的帽子，看起来会更像一朵漂亮的花！"
   },
   "D05671": {
@@ -1072,7 +1072,7 @@
     "description": "Script: Q05.csb (#268/367) | Prev: 西琳：你们中原人有句话说“三分长相，七分打扮”，这话说的好！姑娘戴上这店里的帽子，看起来会更像一朵漂亮的花！ | Next: 西琳：这段日子马贼作乱，真是太危险了，商人都来买这儿的护身符，保佑平安，我相信天神一定会来帮我们的。"
   },
   "D05673": {
-    "message": "Shirin: With bandits causing trouble lately, it's so dangerous. Merchants come to buy protective charms here for safety. I believe the celestials will surely help us.",
+    "message": "Shirin: With mounted bandits causing trouble lately, it's so dangerous. Merchants come to buy protective charms here for safety. I believe the celestials will surely help us.",
     "description": "Script: Q05.csb (#269/367) | Prev: 西琳：小伙子，瞧你的装扮，是不是想去仙山？那里很危险，一般人没有办法靠近，我劝你打消这个念头吧。 | Next: 西琳：有一些上了仙山的人，最近都回到了播仙镇上，原来他们还没有见过天神，天神也不许他们继续住在仙山山腰，唉，那"
   },
   "D05674": {
@@ -1084,11 +1084,11 @@
     "description": "Script: Q05.csb (#271/367) | Prev: 西琳：有一些上了仙山的人，最近都回到了播仙镇上，原来他们还没有见过天神，天神也不许他们继续住在仙山山腰，唉，那 | Next: 王万：有人说那些马贼生性凶残，什么人都杀，又有人说那些马贼只抢中原的商人，从来不抢西域人——到底哪个传闻才是真"
   },
   "D05676": {
-    "message": "Wang Wan: Some say those bandits are inherently vicious and kill anyone, while others say they only rob merchants from the Central Plains and never target Westerners-which rumor is actually true?",
+    "message": "Wang Wan: Some say those mounted bandits are inherently vicious and kill anyone, while others say they only rob merchants from the Central Plains and never target Westerners-which rumor is actually true?",
     "description": "Script: Q05.csb (#272/367) | Prev: 王万：沙吾提大叔这儿有的就是各式各样的小东西，看看这些弯刀，最多只能给小孩子玩玩，没有什么大用处。 | Next: 王万：马贼刚刚被官府打跑，太平日子还没过上几天，就刮起了一阵怪风，吹倒了好几个葡萄架子！要不是那些老人说没事，"
   },
   "D05677": {
-    "message": "Wang Wan: The bandits were just driven off by the authorities, and before we could enjoy a few days of peace, a strange wind blew, knocking over several grape trellises! If the elders hadn't said it's fine, I'd have thought the celestials sent disaster!",
+    "message": "Wang Wan: The mounted bandits were just driven off by the authorities, and before we could enjoy a few days of peace, a strange wind blew, knocking over several grape trellises! If the elders hadn't said it's fine, I'd have thought the celestials sent disaster!",
     "description": "Script: Q05.csb (#273/367) | Prev: 王万：有人说那些马贼生性凶残，什么人都杀，又有人说那些马贼只抢中原的商人，从来不抢西域人——到底哪个传闻才是真 | Next: 夏拉：我家沙依木以前常给吉顺大叔捣蛋，这回赔偿他些银钱也是应该的，没想到他又退回来了，真是太客气啦！<colo"
   },
   "D05678": {
@@ -1132,7 +1132,7 @@
     "description": "Script: Q05.csb (#283/367) | Prev: 吾日耶提：那时候，地也动、山也摇，震得我这把老骨头都快散了……可是我们到底做错了什么事情，让天神发怒、抛弃我们 | Next: 则南蒂：大漠里的人过得已经很辛苦了，那些马贼还要打劫往来的客商，这伙没有良心的人，天神会惩罚他们的！"
   },
   "D05688": {
-    "message": "Zenati: Life in the desert is already hard enough, yet those bandits still rob traveling merchants. These heartless people will be punished by celestials!",
+    "message": "Zenati: Life in the desert is already hard enough, yet those mounted bandits still rob traveling merchants. These heartless people will be punished by the celestials!",
     "description": "Script: Q05.csb (#284/367) | Prev: 则南蒂：播仙镇的河水是仙山上流下来的，永远都不会干，不像我的家乡，现在大概已经变成一片荒漠了…… | Next: 则南蒂：前几天，天上飞过去一个黑乎乎的东西，镇上还刮了大风——不过这没什么好怕的，我小时候就见过一次。"
   },
   "D05689": {
@@ -1144,15 +1144,15 @@
     "description": "Script: Q05.csb (#286/367) | Prev: 则南蒂：前几天，天上飞过去一个黑乎乎的东西，镇上还刮了大风——不过这没什么好怕的，我小时候就见过一次。 | Next: 妲蒂：说什么都是假的，有本事你就去把那些可恶的马贼都打跑！"
   },
   "D05691": {
-    "message": "Dati: Talk is cheap. If you have the skill, go drive off those hateful bandits!",
+    "message": "Dati: Talk is cheap. If you have the skill, go drive off those hateful mounted bandits!",
     "description": "Script: Q05.csb (#287/367) | Prev: 妲蒂：喀玛勒长得是英俊，牛角笛吹的也很棒，就是武艺差，胆子小，骑术也不怎么样，我、我才不要喜欢这样的人呢！ | Next: 喀玛勒：去就去！难道我还怕马贼吗？！看着吧，我杀的马贼，一定会比阿克木杀的多！"
   },
   "D05692": {
-    "message": "Kamal: Go then! As if I'm afraid of horse bandits?! Watch, I'll kill more horse bandits than Akim!",
+    "message": "Kamal: Go then! As if I'm afraid of mounted bandits?! Watch, I'll kill more mounted bandits than Akim!",
     "description": "Script: Q05.csb (#288/367) | Prev: 妲蒂：说什么都是假的，有本事你就去把那些可恶的马贼都打跑！ | Next: 妲蒂：喀玛勒上次真的跟阿克木他们去杀马贼了！我……我一直都以为他是个只说不干的胆小鬼，原来是错怪他了……"
   },
   "D05693": {
-    "message": "Dati: Kamal really went with Akim and the others to kill the horse bandits last time! I... I always thought he was a coward who only talked, but I was wrong about him...",
+    "message": "Dati: Kamal really went with Akim and the others to kill the mounted bandits last time! I... I always thought he was a coward who only talked, but I was wrong about him...",
     "description": "Script: Q05.csb (#289/367) | Prev: 喀玛勒：去就去！难道我还怕马贼吗？！看着吧，我杀的马贼，一定会比阿克木杀的多！ | Next: 喀玛勒：妲蒂，为什么你总是不愿意喜欢我？我到底哪里不好？你说，你说给我听，我马上就改！"
   },
   "D05694": {
@@ -1164,7 +1164,7 @@
     "description": "Script: Q05.csb (#291/367) | Prev: 喀玛勒：妲蒂，为什么你总是不愿意喜欢我？我到底哪里不好？你说，你说给我听，我马上就改！ | Next: 喀玛勒：哼！就算我武艺比不上阿克木，骑术也、也普通了点，但这并不代表我会害怕！我们得到天神的保佑，去打马贼，一"
   },
   "D05696": {
-    "message": "Kamal: Hmph! Even if my martial arts aren't as good as Akim's, and my riding is... average, that doesn't mean I'm afraid! With the celestials' blessing, we'll defeat the horse bandits for sure!",
+    "message": "Kamal: Hmph! Even if my martial arts aren't as good as Akim's, and my riding is... average, that doesn't mean I'm afraid! With the celestials' blessing, we'll defeat the mounted bandits for sure!",
     "description": "Script: Q05.csb (#292/367) | Prev: 妲蒂：我说了你就能改吗？那就等你把武艺练得比阿克木更好，马儿骑得比阿克木更快的时候，再来找我吧！ | Next: 喀玛勒：呵呵，自从上次去打马贼回来，妲蒂对我就和以前不一样了，再也不会不理我，而且常常对我笑呢！"
   },
   "D05697": {
@@ -1196,11 +1196,11 @@
     "description": "Script: Q05.csb (#299/367) | Prev: 卓合拉：仙山上下来很多神的仆人，他们叫镇上的人早点离开这里，免得日后遭殃……我们、我们到底要怎么做才能平息天神 | Next: 帕塔木：其实我想跟阿克木大哥还有泽依同他们一起出去打马贼！可是姐姐说我武艺不够好，硬是不许我去，还一定要我跟在"
   },
   "D05704": {
-    "message": "Patam: Actually, I want to go fight the horse bandits with Big Brother Akim and Zeytun! But my sister says my martial arts aren't good enough and won't let me go, insisting I stay by her side...",
+    "message": "Patam: Actually, I want to go fight the mounted bandits with Big Brother Akim and Zeytun! But my sister says my martial arts aren't good enough and won't let me go, insisting I stay by her side...",
     "description": "Script: Q05.csb (#300/367) | Prev: 帕塔木：姐姐总想些奇怪的事情来为难艾里西尔，不过谁叫艾里西尔要喜欢我姐姐呢？嘻嘻！ | Next: 帕塔木：听泽依同说，那个马贼的首领长得很英俊，还打赢了阿克木大哥，但是却并没有伤害他们，看来那些马贼也并不像别"
   },
   "D05705": {
-    "message": "Patam: According to Zeytun, that bandit leader is very handsome and even beat Brother Akim, but didn't harm them. It seems those bandits aren't as bad as others say...",
+    "message": "Patam: According to Zeytun, that mounted bandit leader is very handsome and even beat Brother Akim, but didn't harm them. It seems those mounted bandits aren't as bad as others say...",
     "description": "Script: Q05.csb (#301/367) | Prev: 帕塔木：其实我想跟阿克木大哥还有泽依同他们一起出去打马贼！可是姐姐说我武艺不够好，硬是不许我去，还一定要我跟在 | Next: 帕塔木：老人们都说一定是镇上有人惹怒了天神，天神要降祸惩罚我们！可是、可是大多数人都没有做错事，也没有不尊敬天"
   },
   "D05706": {
@@ -1232,7 +1232,7 @@
     "description": "Script: Q05.csb (#308/367) | Prev: 艾里西尔：不管发生什么事，我也一定会留在播仙镇保护大家，保护卓合拉的！ | Next: 昆仑神丐：哼！那群马贼如此猖獗，真是太不给我“昆仑神丐”面子了！看我亲自出马，三天之内就叫他们从西域消失！"
   },
   "D05713": {
-    "message": "Kunlun Divine Beggar: Hmph! Those horse bandits are so rampant, they really don't give any face to this 'Kunlun Divine Beggar'! Watch me take matters into my own hands-I'll make them vanish from the Western Regions within three days!",
+    "message": "Kunlun Divine Beggar: Hmph! Those mounted bandits are so rampant, they really don't give any face to this 'Kunlun Divine Beggar'! Watch me take matters into my own hands-I'll make them vanish from the Western Regions within three days!",
     "description": "Script: Q05.csb (#309/367) | Prev: 昆仑神丐：老夫乃是大名鼎鼎的“昆仑神丐”，西至精绝古城、东至雁门关，天山南麓各条道上的朋友，谁都要给老夫三分面 | Next: 昆仑神丐：据说十几年前，昆仑山上曾经出现过一个庞然大物，只不过那庞然大物过了一阵子就又飞走了，不知道这次飞到仙"
   },
   "D05714": {
@@ -1244,15 +1244,15 @@
     "description": "Script: Q05.csb (#311/367) | Prev: 昆仑神丐：据说十几年前，昆仑山上曾经出现过一个庞然大物，只不过那庞然大物过了一阵子就又飞走了，不知道这次飞到仙 | Next: 莱丽：播仙镇来来往往的客商很多，我和阿娘从早忙到晚，偏偏店里帮忙的人又爱偷懒……唉，真是没办法……"
   },
   "D05716": {
-    "message": "Leyli: There are many merchants coming and going in Boxian Town. My mother and I are busy from morning till night, and the helpers in the shop are lazy... Sigh, there's just no way...",
+    "message": "Leyli: There are many merchants coming and going in Boxian Town. My mother and I are busy from morning till night, and the helpers in the shop are lazy... Sigh, there's nothing I can do...",
     "description": "Script: Q05.csb (#312/367) | Prev: 昆仑神丐：我“昆仑神丐”和昆仑山碧玉、紫翠两派的掌门都有点交情，不过他们也都不知道这山顶上突然飞起的东西到底是 | Next: 莱丽：最近这几天附近马贼猖獗，不少中原商人都被抢了，你们来来往往的，可都要小心些。愿天神保佑你们！"
   },
   "D05717": {
-    "message": "Leyli: Recently, bandits have been rampant nearby, and many merchants from the Central Plains have been robbed. You all coming and going must be careful. May the celestials protect you!",
+    "message": "Leyli: Recently, mounted bandits have been rampant nearby, and many merchants from the Central Plains have been robbed. You all coming and going must be careful. May the celestials protect you!",
     "description": "Script: Q05.csb (#313/367) | Prev: 莱丽：播仙镇来来往往的客商很多，我和阿娘从早忙到晚，偏偏店里帮忙的人又爱偷懒……唉，真是没办法…… | Next: 莱丽：天神保佑！那些马贼终于被赶跑了，但要是不抓到他们，谁知道接下来哪里会遭殃呢……"
   },
   "D05718": {
-    "message": "Leyli: Heaven bless! Those horse bandits are finally driven away, but if they aren't caught, who knows which place will suffer next...",
+    "message": "Leyli: May the celestials bless us! Those mounted bandits are finally driven away, but if they aren't caught, who knows which place will suffer next...",
     "description": "Script: Q05.csb (#314/367) | Prev: 莱丽：最近这几天附近马贼猖獗，不少中原商人都被抢了，你们来来往往的，可都要小心些。愿天神保佑你们！ | Next: 萧康：史兄弟，听说上了太一仙径的人，很少有能回来的……这，听起来怪邪门，如果山上住的不是仙人是妖怪，那不是大大"
   },
   "D05719": {
@@ -1280,7 +1280,7 @@
     "description": "Script: Q05.csb (#320/367) | Prev: 萧康：道门中人得道飞升的事情我也不是没听说过，不过要说像前几天看到的那样，整座山都往上飞的，还真是闻所未闻！ | Next: 史默遥：说起“剑南双侠”，以前在江南一带行走时倒有听说过，他们虽然没有什么大作为，但也不至于沦落成打家劫舍的盗"
   },
   "D05725": {
-    "message": "Shi Moyao: Speaking of the 'Two Heroes of Jiannan', I've heard of them while traveling in the Jiangnan region before. Although they haven't achieved any great feats, they certainly wouldn't stoop to becoming bandits who rob homes and loot houses...",
+    "message": "Shi Moyao: Speaking of the 'Twin Heroes of Jiannan', I've heard of them while traveling in the Jiangnan region before. Although they haven't achieved any great feats, they certainly wouldn't stoop to becoming bandits who rob homes and loot houses...",
     "description": "Script: Q05.csb (#321/367) | Prev: 史默遥：我们兄弟两人从中原来，昨天刚到播仙镇，总得歇息几天，打听清楚仙山的事情再动身去求仙。 | Next: 史默遥：山顶上那群道士干嘛那么霸道？昆仑山又不是他们的，住在半山腰都不行？"
   },
   "D05726": {
@@ -1292,15 +1292,15 @@
     "description": "Script: Q05.csb (#323/367) | Prev: 史默遥：山顶上那群道士干嘛那么霸道？昆仑山又不是他们的，住在半山腰都不行？ | Next: 易仁：龟兹镇邢大人的公子被刺客掳走，我奉命调查此案多日，终于找到一些蛛丝马迹，追至此地后，线索却又断了，唉……"
   },
   "D05728": {
-    "message": "Yi Ren: The son of Magistrate Xing in Guizi Town was kidnapped by assassins. I've been investigating for days and found some clues, but they vanished after I tracked them here. Sigh...",
+    "message": "Yi Ren: The son of Magistrate Xing in Kucha Town was kidnapped by assassins. I've been investigating for days and found some clues, but they vanished after I tracked them here. Sigh...",
     "description": "Script: Q05.csb (#324/367) | Prev: 史默遥：听说昆仑山上还有别的修仙门派，我和萧兄弟打算过几天就去别处找找，看看有没有别的地方能上山修仙的～ | Next: 易仁：听往来的商人提起，那马贼首领的相貌，似乎和月前掳走邢公子的刺客有些相似，难道沙漠中的马贼和那刺客有所牵连"
   },
   "D05729": {
-    "message": "Yi Ren: I heard from traveling merchants that the bandit leader's appearance seems similar to the assassin who kidnapped Young Master Xing last month. Could the desert bandits be connected to that assassin?",
+    "message": "Yi Ren: I heard from traveling merchants that the mounted bandit leader's appearance seems similar to the assassin who kidnapped Young Master Xing last month. Could the mounted bandits in the desert be connected to that assassin?",
     "description": "Script: Q05.csb (#325/367) | Prev: 易仁：龟兹镇邢大人的公子被刺客掳走，我奉命调查此案多日，终于找到一些蛛丝马迹，追至此地后，线索却又断了，唉…… | Next: 易仁：那些马贼狡猾地很，朝廷的人马跟他们交手几次，双方都没占到便宜，好在如今他们终于收敛一些，只不过被马贼掳走"
   },
   "D05730": {
-    "message": "Yi Ren: Those horse bandits are very cunning. The imperial troops have clashed with them several times, neither side gaining advantage. Fortunately, they've finally toned down a bit now, but Young Master Xing, who was kidnapped by them, is still missing...",
+    "message": "Yi Ren: Those mounted bandits are very cunning. The imperial troops have clashed with them several times, neither side gaining advantage. Fortunately, they've finally toned down a bit now, but Young Master Xing, who was kidnapped by them, is still missing...",
     "description": "Script: Q05.csb (#326/367) | Prev: 易仁：听往来的商人提起，那马贼首领的相貌，似乎和月前掳走邢公子的刺客有些相似，难道沙漠中的马贼和那刺客有所牵连 | Next: 易仁：播仙镇最近接连发生奇怪的事情，看镇上的人都这么紧张，难道真的会出什么大事？"
   },
   "D05731": {
@@ -1308,15 +1308,15 @@
     "description": "Script: Q05.csb (#327/367) | Prev: 易仁：那些马贼狡猾地很，朝廷的人马跟他们交手几次，双方都没占到便宜，好在如今他们终于收敛一些，只不过被马贼掳走 | Next: 莫夫人：前几次，相公是一个人来西域做买卖的，一趟来回一年多，留下我们孤儿寡母住在京里，还不如像现在这样跟相公一"
   },
   "D05732": {
-    "message": "Madam Mo: The previous times, my husband came to the Western Regions alone for trade, a round trip taking over a year, leaving us orphans and widows in the capital. It's better to travel with him like now.",
+    "message": "Madam Mo: The previous times, my husband came to the Western Regions alone for trade, a round trip taking over a year, leaving us-a mother and child alone-in the capital. It's better to travel with him like now.",
     "description": "Script: Q05.csb (#328/367) | Prev: 易仁：播仙镇最近接连发生奇怪的事情，看镇上的人都这么紧张，难道真的会出什么大事？ | Next: 莫夫人：相公去了更西边的城里，说是办货，已经好几天了，最近沙漠里又在闹马贼，真是担心死人了！"
   },
   "D05733": {
-    "message": "Madam Mo: My husband went to the city further west to purchase goods, and it's been several days already. With the bandits causing trouble in the desert again recently, I'm worried sick!",
+    "message": "Madam Mo: My husband went to the city further west to purchase goods, and it's been several days already. With the mounted bandits causing trouble in the desert again recently, I'm worried sick!",
     "description": "Script: Q05.csb (#329/367) | Prev: 莫夫人：前几次，相公是一个人来西域做买卖的，一趟来回一年多，留下我们孤儿寡母住在京里，还不如像现在这样跟相公一 | Next: 莫夫人：听说马贼已经被官兵给除去了，可是相公却还没回来……要是相公他有什么三长两短，可叫我们孤儿寡母怎么活呀！"
   },
   "D05734": {
-    "message": "Madam Mo: I heard the bandits were eliminated by the soldiers, but my husband still hasn't returned... If anything happens to him, how will we orphans and widows survive!",
+    "message": "Madam Mo: I heard the bandits were eliminated by the soldiers, but my husband still hasn't returned... If anything happens to him, how will my child and I survive!",
     "description": "Script: Q05.csb (#330/367) | Prev: 莫夫人：相公去了更西边的城里，说是办货，已经好几天了，最近沙漠里又在闹马贼，真是担心死人了！ | Next: 莫小福：阿娘说，爹爹去了别的地方，很快就会回来，还会送小福一支新笛子！"
   },
   "D05735": {
@@ -1336,11 +1336,11 @@
     "description": "Script: Q05.csb (#334/367) | Prev: 莫小福：小福天天在等爹爹，娘说只要爹爹一来，我们就回家！ | Next: 粱大刚：那群胆小的商人把那些马贼说的像妖怪一样，我看不过就是一群小毛贼！老板娘！再来三斤葡萄酒！等我喝够了，立"
   },
   "D05739": {
-    "message": "Liang Dagang: Those timid merchants describe the bandits like monsters. I think they're just a bunch of petty thieves! Boss lady! Another three catties of grape wine! Once I've drunk enough, I'll go chop those little thieves right away!",
+    "message": "Liang Dagang: Those timid merchants describe the mounted bandits like monsters. I think they're just a bunch of petty thieves! Boss lady! Another three catties of grape wine! Once I've drunk enough, I'll go chop those little thieves right away!",
     "description": "Script: Q05.csb (#335/367) | Prev: 粱大刚：哈哈哈！这酒肆的姑娘长得漂亮，葡萄酒也好喝的不得了，最要紧的是——这酒钱也便宜的很！ | Next: 粱大刚：上回我喝醉了酒，不知怎么就睡到十里外的荒郊，幸好有朝廷的兵马路过把我救了，否则就算不遇到马贼，也得让野"
   },
   "D05740": {
-    "message": "Liang Dagang: Last time I got drunk, I somehow ended up sleeping in the wilderness ten li away. Luckily, imperial troops passed by and saved me. Otherwise, even if I didn't run into bandits, I'd have been eaten by wolves...",
+    "message": "Liang Dagang: Last time I got drunk, I somehow ended up sleeping in the wilderness ten li away. Luckily, imperial troops passed by and saved me. Otherwise, even if I didn't run into mounted bandits, I'd have been eaten by wolves...",
     "description": "Script: Q05.csb (#336/367) | Prev: 粱大刚：那群胆小的商人把那些马贼说的像妖怪一样，我看不过就是一群小毛贼！老板娘！再来三斤葡萄酒！等我喝够了，立 | Next: 粱大刚：仙山上的仙人要回天上去了，以后没有水从山上流下来，就再也喝不到这么好的葡萄酒啦……"
   },
   "D05741": {
@@ -1348,15 +1348,15 @@
     "description": "Script: Q05.csb (#337/367) | Prev: 粱大刚：上回我喝醉了酒，不知怎么就睡到十里外的荒郊，幸好有朝廷的兵马路过把我救了，否则就算不遇到马贼，也得让野 | Next: 罗熙：我在龟兹的时候就听人说起过播仙镇的绿洲酒肆，说是连邢大人的公子都对这里的葡萄酒赞不绝口，今日一尝，果然名"
   },
   "D05742": {
-    "message": "Luo Xi: Back in Kucha, I heard people talk about the Oasis winery in Boxian Town, saying even Lord Xing's son praised the wine here. Tasting it today, it truly lives up to its reputation!",
+    "message": "Luo Xi: Back in Kucha, I heard people talk about the Oasis winery in Boxian Town, saying even Magistrate Xing's son praised the wine here. Tasting it today, it truly lives up to its reputation!",
     "description": "Script: Q05.csb (#338/367) | Prev: 粱大刚：仙山上的仙人要回天上去了，以后没有水从山上流下来，就再也喝不到这么好的葡萄酒啦…… | Next: 罗熙：告诉你，邢大人的公子根本就不是被马贼掳走的，而是自愿投奔那群马贼的！至于这其中的蹊跷嘛～～当然是不能告诉"
   },
   "D05743": {
-    "message": "Luo Xi: Let me tell you, Magistrate Xing's son wasn't kidnapped by horse bandits at all-he willingly joined them! As for the strangeness behind it... of course, I can't tell you.",
+    "message": "Luo Xi: Let me tell you, Magistrate Xing's son wasn't kidnapped by mounted bandits at all-he willingly joined them! As for the strangeness behind it... of course, I can't tell you.",
     "description": "Script: Q05.csb (#339/367) | Prev: 罗熙：我在龟兹的时候就听人说起过播仙镇的绿洲酒肆，说是连邢大人的公子都对这里的葡萄酒赞不绝口，今日一尝，果然名 | Next: 罗熙：听说那马贼头头武功很高，朝廷的兵马也在他手里吃了暗亏！如果有机会，我一定要会会那家伙！"
   },
   "D05744": {
-    "message": "Luo Xi: I hear that bandit leader has formidable martial arts-even the imperial troops suffered setbacks against him! If I get the chance, I must meet that fellow!",
+    "message": "Luo Xi: I hear that mounted bandit leader has formidable martial arts-even the imperial troops suffered setbacks against him! If I get the chance, I must meet that fellow!",
     "description": "Script: Q05.csb (#340/367) | Prev: 罗熙：告诉你，邢大人的公子根本就不是被马贼掳走的，而是自愿投奔那群马贼的！至于这其中的蹊跷嘛～～当然是不能告诉 | Next: 罗熙：我走南闯北数十年，却从来没遇到过这样的事！好好的河水一夜之间变浑浊，天上还飞起一座山！真是个鬼地方，看来"
   },
   "D05745": {
@@ -1368,11 +1368,11 @@
     "description": "Script: Q05.csb (#342/367) | Prev: 罗熙：我走南闯北数十年，却从来没遇到过这样的事！好好的河水一夜之间变浑浊，天上还飞起一座山！真是个鬼地方，看来 | Next: 西丁：自从附近闹马贼，泽依同就嚷着要去杀马贼……马贼那么凶悍，她一个小姑娘，出了事怎么办啊！"
   },
   "D05747": {
-    "message": "Xidin: Ever since the bandits started causing trouble nearby, Zeytun has been clamoring to go kill them... The bandits are so fierce. What if something happens to a young girl like her!",
+    "message": "Xidin: Ever since the mounted bandits started causing trouble nearby, Zeytun has been clamoring to go kill them... The mounted bandits are so fierce. What if something happens to a young girl like her!",
     "description": "Script: Q05.csb (#343/367) | Prev: 西丁：唉……我喜欢泽依同很久了，可是她看也不看我一眼，上次我去她家想带她走，还被她揍了一顿，为什么她要这么待我 | Next: 西丁：上次泽依同和镇上几个小伙子骑马出去找马贼，过了十几天才回来，还好没有人受重伤，真是天神保佑！"
   },
   "D05748": {
-    "message": "Xidin: Last time, Zeytun and some young men from town rode out to find the bandits and came back after over ten days. Thankfully, no one was seriously hurt. Truly blessed by the celestials!",
+    "message": "Xidin: Last time, Zeytun and some young men from town rode out to find the mounted bandits and came back after over ten days. Thankfully, no one was seriously hurt. Truly blessed by the celestials!",
     "description": "Script: Q05.csb (#344/367) | Prev: 西丁：自从附近闹马贼，泽依同就嚷着要去杀马贼……马贼那么凶悍，她一个小姑娘，出了事怎么办啊！ | Next: 西丁：完了，完了！天神已经飞到天上去，再也不会管我们了！河里的水很快就会变成黄沙，大家都会死的！！"
   },
   "D05749": {
@@ -1392,7 +1392,7 @@
     "description": "Script: Q05.csb (#348/367) | Prev: 奈蒂尔：我的家乡原来也有一条清澈的河流，后来村子里的人做了错事，天神惩罚我们，收回了恩赐给我们的河水，日子实在 | Next: 奈蒂尔：天神抛弃我们了，难道播仙镇也要和我的家乡月牙村一样，变成一片黄沙吗……"
   },
   "D05753": {
-    "message": "Nadir: The celestials have abandoned us. Will Boxian Town end up like my hometown, Crescent Crescent Village, turning into yellow sand?...",
+    "message": "Nadir: The celestials have abandoned us. Will Boxian Town end up like my hometown, Crescent Village, turning into yellow sand...?",
     "description": "Script: Q05.csb (#349/367) | Prev: 奈蒂尔：天上飞过那么大一个黑影，虽然说没有发生什么别的事情，但我心里总觉得不安宁，好像要有不好的事情发生了…… | Next: 古兰慕：曼丽大姐酿的葡萄酒是整个西域的人都知道的，我要跟着她，把她酿酒的手艺好好地学一学。"
   },
   "D05754": {
@@ -1400,7 +1400,7 @@
     "description": "Script: Q05.csb (#350/367) | Prev: 奈蒂尔：天神抛弃我们了，难道播仙镇也要和我的家乡月牙村一样，变成一片黄沙吗…… | Next: 古兰慕：听说附近又有一个村子被黄沙吞没了，天神保佑！幸好我们播仙镇一直平安无事……"
   },
   "D05755": {
-    "message": "Gulam: I heard another nearby village was swallowed by the yellow sand. Heaven bless us! Thankfully, our Boxian Town has remained safe and sound...",
+    "message": "Gulam: I heard another nearby village was swallowed by the yellow sand. May the celestials bless us! Thankfully, our Boxian Town has remained safe and sound...",
     "description": "Script: Q05.csb (#351/367) | Prev: 古兰慕：曼丽大姐酿的葡萄酒是整个西域的人都知道的，我要跟着她，把她酿酒的手艺好好地学一学。 | Next: 古兰慕：我、我不是故意把装酒的木桶打开的！我只是想闻闻酒酿好了没有，根本不知道这样做会让酒的香味散掉啊……"
   },
   "D05756": {
@@ -1408,11 +1408,11 @@
     "description": "Script: Q05.csb (#352/367) | Prev: 古兰慕：听说附近又有一个村子被黄沙吞没了，天神保佑！幸好我们播仙镇一直平安无事…… | Next: 古兰慕：天神保佑了播仙镇几百年了，老人们都说天神是永远也不会抛弃我们的……可是为什么现在河里的水变浑浊，而且一"
   },
   "D05757": {
-    "message": "Gulam: The celestials has blessed Boxian Town for centuries. The elders say the celestials will never abandon us... But why has the river water turned muddy and decreased day by day...",
+    "message": "Gulam: The celestials have blessed Boxian Town for centuries. The elders say the celestials will never abandon us... But why has the river water turned muddy and decreased day by day...",
     "description": "Script: Q05.csb (#353/367) | Prev: 古兰慕：我、我不是故意把装酒的木桶打开的！我只是想闻闻酒酿好了没有，根本不知道这样做会让酒的香味散掉啊…… | Next: 吉顺：卖大饼啦～香喷喷的大饼出炉啦！不香不收钱啦！"
   },
   "D05758": {
-    "message": "Jishun: Selling big cakes~ Freshly baked, fragrant big cakes! Not fragrant, no charge!",
+    "message": "Jishun: Selling big flatbread~ Freshly baked, fragrant big flatbread! Not fragrant, no charge!",
     "description": "Script: Q05.csb (#354/367) | Prev: 古兰慕：天神保佑了播仙镇几百年了，老人们都说天神是永远也不会抛弃我们的……可是为什么现在河里的水变浑浊，而且一 | Next: 阿克：哇！太好了！大叔～来十个不香的！"
   },
   "D05759": {
@@ -1424,7 +1424,7 @@
     "description": "Script: Q05.csb (#356/367) | Prev: 阿克：哇！太好了！大叔～来十个不香的！ | Next: 阿克：吉顺大叔你老那么严肃，真没意思！看在我每天都来买饼的份上～便宜点卖我几个吧，好不好？"
   },
   "D05761": {
-    "message": "Ake: Uncle Jishun, you're always so serious, how boring! Considering I come to buy cakes every day~ sell me a few cheaper, okay?",
+    "message": "Ake: Uncle Jishun, you're always so serious, how boring! Considering I come to buy flatbread every day~ sell me a few cheaper, okay?",
     "description": "Script: Q05.csb (#357/367) | Prev: 吉顺：阿克你又来捣蛋！再胡闹我就告诉你娘！ | Next: 吉顺：好说好说，你别胡闹就成～"
   },
   "D05762": {
@@ -1460,7 +1460,7 @@
     "description": "Script: Q05.csb (#365/367) | Prev: 狄丽拜尔：谢谢你帮我这个忙，这件衣裳给你，送给喜欢的姑娘吧！塔依夫的事情，我自己去找他说就行。 | Next: 沙依木那姑娘上山求仙去啦！临走还特地买了我摊上的大饼，真是……认识她那么久了，我怎么好意思收这么多银钱？小兄弟"
   },
   "D05770": {
-    "message": "That girl ShAyimna has gone up the mountain to seek immortality! Before leaving, she even specially bought the big flatbread from my stall, really... Having known her for so long, how could I accept so much money? Young man, help me return this money to ShAyimna's mother, she's<colour red=255 green=187 blue=0 alpha=255> near the grape trellis above the carriage post</colour><dc0>.</dc0><br/><dc0>Will you help me deliver it?</dc0>",
+    "message": "That girl Shayimuna has gone up the mountain to seek immortality! Before leaving, she even specially bought the big flatbread from my stall, really... Having known her for so long, how could I accept so much money? Young man, help me return this money to Shayimuna's mother, she's<colour red=255 green=187 blue=0 alpha=255> near the grape trellis above the carriage post</colour><dc0>.</dc0><br/><dc0>Will you help me deliver it?</dc0>",
     "description": "Script: Q05.csb (#366/367) | Prev: 陈天远：我从中原千里迢迢赶来西域，专为收集到奇珍异宝，没想到播仙镇竟然出了此等大事，到如今只能设法变卖一些东西 | Next: 真不知道是哪家的小伙子，竟然送来一份这么贵重的礼物，还留书说月圆之夜就来“窃婚”？<br/><dc0>我出嫁前 | Tags: preserve all <...> markup tags exactly"
   },
   "D05771": {

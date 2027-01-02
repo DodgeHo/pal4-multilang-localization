@@ -24,7 +24,7 @@
     "description": "Script: Q11.csb (#6/196) | Prev: 慕容紫英：悬浮在空中的，应该就是无常殿吧？ | Next: 韩菱纱：哎！等一下，我们连<colour red=255 green=187 blue=0 alpha=255 | Tags: preserve all <...> markup tags exactly"
   },
   "D08602": {
-    "message": "Han Lingsha: Hey! Wait a moment, we don't even know<colour red=255 green=187 blue=0 alpha=255> where Shadowveil Sprig grows</colour><dc0>. If we find a clue later, don't act first, let me go. I'm light on my feet and won't alert the surroundings!</dc0>",
+    "message": "Han Lingsha: Hey! Wait a moment, we don't even know where <colour red=255 green=187 blue=0 alpha=255>Shadowveil Sprig</colour><dc0> grows. If we find a clue later, don't act first, let me go. I'm light on my feet and won't alert the surroundings!</dc0>",
     "description": "Script: Q11.csb (#7/196) | Prev: 云天河：快点！我们这就去取<colour red=255 green=187 blue=0 alpha=255 | Next: 云天河：好！ | Tags: preserve all <...> markup tags exactly"
   },
   "D08603": {
@@ -68,7 +68,7 @@
     "description": "Script: Q11.csb (#17/196) | Prev: 鬼卒甲：唉……每天守着这翳影枝，真是无聊死了，这东西在鬼界又不稀奇，谁会想偷拿…… | Next: 鬼卒乙：别抱怨了～你嫌这差事不好，难道想被调进无常殿当差，那可是累到不行！"
   },
   "D08613": {
-    "message": "Ghost Guard B: Stop complaining~ You dislike this duty, but would you rather be transferred to the Impermanence Hall? That's exhausting!",
+    "message": "Ghost Guard B: Stop complaining~ You dislike this duty, but would you rather be transferred to the Hall of Impermanence? That's exhausting!",
     "description": "Script: Q11.csb (#18/196) | Prev: 鬼卒乙：这翳影枝确实一点都不稀奇，但能让我们鬼卒任意往来六界，对他界生灵来说，应该是求也求不到的宝贝吧！ | Next: 鬼卒甲：累的差事我才不干……我只是常常想，我们离转轮镜台那么近，却一次也没溜去看过……"
   },
   "D08614": {
@@ -108,7 +108,7 @@
     "description": "Script: Q11.csb (#27/196) | Prev: 鬼卒甲：是吗？我活着的时候耳朵是不太灵光，想不到死了也还是不灵…… | Next: 韩菱纱：看，三根翳影枝到手！"
   },
   "D08623": {
-    "message": "Han Lingsha: Look, three Shadowveil Spriges obtained!",
+    "message": "Han Lingsha: Look, three Shadowveil Sprigs obtained!",
     "description": "Script: Q11.csb (#28/196) | Prev: 鬼卒乙：这不就得了…… | Next: 韩菱纱：幸好那两个看守鬼卒呆呆的，反应又慢，不过我不敢拿太多，真被发现就惨了。"
   },
   "D08624": {
@@ -140,7 +140,7 @@
     "description": "Script: Q11.csb (#35/196) | Prev: 韩菱纱：刚才……我听那两个鬼卒说，<colour red=255 green=187 blue=0 alpha | Next: 云天河：可以见到死去的亲人？是真的吗？"
   },
   "D08631": {
-    "message": "Yun Tianhe: Can see the deceased? Is that true?",
+    "message": "Yun Tianhe: We can see deceased loved ones? Is that true?",
     "description": "Script: Q11.csb (#36/196) | Prev: 韩菱纱：我……很想见一见伯父…… | Next: 云天河：那我也想见爹，我有好多话想问他！"
   },
   "D08632": {
@@ -228,7 +228,7 @@
     "description": "Script: Q11.csb (#57/196) | Prev: 云天河：……好吧。 | Next: ？？：野小子？！是你？！"
   },
   "D08653": {
-    "message": "???: Wild kid?! Is it you?!",
+    "message": "??: Wild kid?! Is it you?!",
     "description": "Script: Q11.csb (#58/196) | Prev: 云天河：（……爹真的投胎去了？还是他气我把墓室弄坏了，所以不想见我？） | Next: 云天河：……！！"
   },
   "D08654": {
@@ -280,7 +280,7 @@
     "description": "Script: Q11.csb (#70/196) | Prev: 云天河：爹你别走！孩儿有好多事想问你！ | Next: 云天青：……果然，我就知道你这小子出现，一定没好事，这么久以前的陈年旧事，都被扯出来了。"
   },
   "D08666": {
-    "message": "Yun Tianqing: ...As expected, I knew your appearance meant trouble. Such old matters from long ago dragged out again.",
+    "message": "Yun Tianqing: ...As expected, I knew your appearance meant trouble. Such old matters from long ago are dragged out again.",
     "description": "Script: Q11.csb (#71/196) | Prev: 云天河：你和娘……你们当初为什么要离开琼华派？害得大哥、不，玄霄，害他被冰封在禁地十九年？ | Next: 云天河：爹，你告诉孩儿吧！"
   },
   "D08667": {
@@ -412,7 +412,7 @@
     "description": "Script: Q11.csb (#103/196) | Prev: 云天青：我们趁夜逃出门派……后来的事你多少也知道一些，夙玉没有羲和之力的支撑，渐渐被冰寒侵体，我运功替她抵御寒 | Next: 韩菱纱：呀！阴阳紫阕！"
   },
   "D08699": {
-    "message": "Han Lingsha: Yikes! Yin-Yang Celestial Jades!",
+    "message": "Han Lingsha: Oh! The Yin-Yang Celestial Jades!",
     "description": "Script: Q11.csb (#104/196) | Prev: 云天青：我不死心，在黄山诸峰之间，寻找传说中的阴阳紫阙—— | Next: 云天青：原来姑娘你也知道那件宝物啊，难得！我少年时游历江湖，听说过许多奇珍异宝，阴阳紫阙就是其中之一。"
   },
   "D08700": {
@@ -452,7 +452,7 @@
     "description": "Script: Q11.csb (#113/196) | Prev: 云天河：嗯…… | Next: 云天河：孩儿一切都好，并不会像爹和娘那样……"
   },
   "D08709": {
-    "message": "Yun Tianhe: Your son is doing fine, won't be like Father and Mother...",
+    "message": "Yun Tianhe: Your son is doing fine, and won't end up like Father and Mother...",
     "description": "Script: Q11.csb (#114/196) | Prev: 云天青：天河，你如今身体可有不适？会不会怕冷？ | Next: 云天青：这就太好了，就算你小时候看来没什么，我也还是放心不下。"
   },
   "D08710": {
@@ -468,11 +468,11 @@
     "description": "Script: Q11.csb (#117/196) | Prev: 韩菱纱：前辈，您说、您说天河的娘爱慕着玄霄，那她…… | Next: 云天青：至少，在她刚入师门时，眼里根本没有我，只有玄霄师兄……"
   },
   "D08713": {
-    "message": "Yun Tianqing: At least, when she first joined the sect, her eyes didn't have me in mind at all, only Martial Brother Xuanxiao...",
+    "message": "Yun Tianqing: At least, when she first joined the sect, she didn't have eyes for me at all, only Martial Brother Xuanxiao...",
     "description": "Script: Q11.csb (#118/196) | Prev: 云天青：……我知道你想问什么……不过，夙玉她深心里究竟爱着谁、亦或怨着谁，怕是只有她自己才知晓…… | Next: 云天青：那一天在剑舞坪，当我和师兄第一次见到夙玉……她那时的模样，我永远都忘不了，她就好像后山的凤凰花一样美，"
   },
   "D08714": {
-    "message": "Yun Tianqing: That day on Sword Dance Terrace, when my Martial Brother and I first saw Suyu... I'll never forget how she looked. She was as beautiful as the phoenix flowers on rear mountain. Though her expression was cool, her eyes shone with clarity and wisdom...",
+    "message": "Yun Tianqing: That day on Sword Dance Terrace, when my Martial Brother and I first saw Suyu... I'll never forget how she looked. She was as beautiful as the phoenix flowers on the rear mountain. Though her expression was cool, her eyes shone with clarity and wisdom...",
     "description": "Script: Q11.csb (#119/196) | Prev: 云天青：至少，在她刚入师门时，眼里根本没有我，只有玄霄师兄…… | Next: 云天青：虽然我和夙玉都是不信天命之人，但是如今回想起来，或许从那一刻起，我们三人之间的某些东西，已是不可更改了"
   },
   "D08715": {
@@ -496,7 +496,7 @@
     "description": "Script: Q11.csb (#124/196) | Prev: 云天青：我知道，灵光藻玉这世上只有两块，是打开琼华派禁地大门的秘钥，她与师兄于禁地修炼双剑时各持一块，对她来说 | Next: 云天青：无妨，夙玉她已转世去了，再也不会为任何人伤心。"
   },
   "D08720": {
-    "message": "Yun Tianqing: It's fine. Suyu has already reincarnated, will never be sad for anyone again.",
+    "message": "Yun Tianqing: It's fine. Suyu has already reincarnated, and will never be sad for anyone again.",
     "description": "Script: Q11.csb (#125/196) | Prev: 云天河：……那，孩儿把那块玉带出墓室，不是会让娘很伤心？ | Next: 云天河：……为什么？娘不像你一样，等着玄霄呢？"
   },
   "D08721": {
@@ -504,7 +504,7 @@
     "description": "Script: Q11.csb (#126/196) | Prev: 云天青：无妨，夙玉她已转世去了，再也不会为任何人伤心。 | Next: 云天青：……夙玉曾告诉我，她这一世活得太累，耗了太多心力，若是死了，一定会很快投胎，让一切重新开始，把这一世的"
   },
   "D08722": {
-    "message": "Yun Tianqing: ...Suyu once told me she lived this life too tired, expended too much mental efforts. If she died, she would reincarnate quickly, start everything anew, forget all the joys and sorrows of this life. She was a woman of her word, probably already entered the cycle of rebirth...",
+    "message": "Yun Tianqing: ...Suyu once told me she was too tired in this life and had expended too much mental effort. If she died, she would reincarnate quickly, start everything anew, and forget all the joys and sorrows of this life. She was a woman of her word and has probably already entered the cycle of rebirth...",
     "description": "Script: Q11.csb (#127/196) | Prev: 云天河：……为什么？娘不像你一样，等着玄霄呢？ | Next: 云天河：……"
   },
   "D08723": {
@@ -516,7 +516,7 @@
     "description": "Script: Q11.csb (#129/196) | Prev: 云天河：…… | Next: 云天青：不错，你们……竟也认识璃儿？"
   },
   "D08725": {
-    "message": "Yun Tianqing: Well, you... actually know Lili too?",
+    "message": "Yun Tianqing: Yes, you... actually know Lili too?",
     "description": "Script: Q11.csb (#130/196) | Prev: 慕容紫英：云前辈……你刚才所说，曾经救下一个年幼的妖，指的可是柳梦璃？ | Next: 慕容紫英：她是妖！？但是为何她……"
   },
   "D08726": {
@@ -620,7 +620,7 @@
     "description": "Script: Q11.csb (#155/196) | Prev: 雅：有事的是你们！ | Next: ？？：风雅颂，你们这三只笨鸟，还不快离开！被发现我可不救你们！"
   },
   "D08751": {
-    "message": "???: Feng, Ya, Song, you three dumb birds, hurry up and leave! If you're discovered, I won't save you!",
+    "message": "??: Feng, Ya, Song, you three dumb birds, hurry up and leave! If you're discovered, I won't save you!",
     "description": "Script: Q11.csb (#156/196) | Prev: 风：对啊，我们可是一番好心，才来示警的，要是被发现，这个月的俸禄又没了。 | Next: 颂：闪了、闪了……"
   },
   "D08752": {
@@ -644,7 +644,7 @@
     "description": "Script: Q11.csb (#161/196) | Prev: 壬癸：你们快走吧，马上就会有大批的鬼卒追过来了，转轮镜台是不许私会鬼魂的。 | Next: 壬癸：别但是了！抓紧时间，<colour red=255 green=187 blue=0 alpha=255"
   },
   "D08757": {
-    "message": "Rengui: No buts! Hurry up, head south through the exit to reach Exile Abyss. It's where lost souls gather, and ghost guards rarely search there. Come quickly! I'll wait for you!",
+    "message": "Rengui: No buts! Hurry up, <colour red=255 green=187 blue=0 alpha=255>head south through the exit to reach Exile Abyss</colour><dc0>. It's where lost souls gather, and ghost guards rarely search there. Come quickly! I'll wait for you there!</dc0>",
     "description": "Script: Q11.csb (#162/196) | Prev: 云天河：但是…… | Next: 韩菱纱：现在怎么办……？ | Tags: preserve all <...> markup tags exactly"
   },
   "D08758": {
@@ -652,7 +652,7 @@
     "description": "Script: Q11.csb (#163/196) | Prev: 壬癸：别但是了！抓紧时间，<colour red=255 green=187 blue=0 alpha=255 | Next: 云天河：那个人……不是让我们去南边找他吗？"
   },
   "D08759": {
-    "message": "Yun Tianhe: That person... didn't he tell us to catch him in the south?",
+    "message": "Yun Tianhe: That person... didn't he tell us to look for him in the south?",
     "description": "Script: Q11.csb (#164/196) | Prev: 韩菱纱：现在怎么办……？ | Next: 韩菱纱：可是……我都没有见到大伯……"
   },
   "D08760": {
@@ -672,11 +672,11 @@
     "description": "Script: Q11.csb (#168/196) | Prev: 云天河：……走吧……爹好像还有很重要的话想说，最后也没有说，就不见了…… | Next: 甲丑：你们是新鬼？既然无人拘束，应该已经是要跳轮回井了，怎么还跑来无常殿！快滚！小心秦广王发怒，问你们的罪！"
   },
   "D08764": {
-    "message": "Jia Chou: New ghosts? Since no one's restraining you, you should be heading to the Reincarnation Well. Why come to Impermanence Hall! Scram! Be careful King Qinguang gets angry and punishes you!",
+    "message": "Jia Chou: New ghosts? Since no one's restraining you, you should be heading to the Reincarnation Well. Why come to the Hall of Impermanence! Scram! Be careful King Qinguang gets angry and punishes you!",
     "description": "Script: Q11.csb (#169/196) | Prev: 韩菱纱：大伯…… | Next: 书勤：咦？！迷路的新鬼吗？快逃！快逃！！要是被无常殿的秦广王发现，那就完了……"
   },
   "D08765": {
-    "message": "Shu Qin: Huh?! A lost new ghost? Run! Run!! If discovered by King Qinguang of Impermanence Hall, it's over...",
+    "message": "Shu Qin: Huh?! A lost new ghost? Run! Run!! If discovered by King Qinguang of the Hall of Impermanence, it's over...",
     "description": "Script: Q11.csb (#170/196) | Prev: 甲丑：你们是新鬼？既然无人拘束，应该已经是要跳轮回井了，怎么还跑来无常殿！快滚！小心秦广王发怒，问你们的罪！ | Next: 夏小永：……我在这里待了好久……可还是不敢靠近无常殿后面的转轮镜台……怎么办……我只是想见一见亲人的魂魄，轮回"
   },
   "D08766": {
@@ -700,7 +700,7 @@
     "description": "Script: Q11.csb (#175/196) | Prev: 戊未：最近轮回井那儿要投胎的～壁山河边从左往右第三棵树下第六棵止血草、死在黄河边的公牛一只、太平村宋氏母鸡小花 | Next: 戊未：这人呢，该死的时候不肯死，只能由无常殿的鬼卒去招魂，到了该转生的时候呢，又不想活，没事就在阴间飘来飘去，"
   },
   "D08771": {
-    "message": "Wu Wei: People! When it's time to die, they refuse, forcing the ghost officers of Impermanence Hall to summon their souls. When it's time to be reborn, they don't want to live, just drifting around the Netherworld for no reason-each more troubled than the last!",
+    "message": "Wu Wei: People! When it's time to die, they refuse, forcing the ghost guards of the Hall of Impermanence to summon their souls. When it's time to be reborn, they don't want to live, just drifting around the Netherworld for no reason-each more troubled than the last!",
     "description": "Script: Q11.csb (#176/196) | Prev: 戊未：哈哈，这就是转生名册了！趁大人不在，我偷偷看一下，你这种小鬼可不能多嘴啊！ | Next: 丁寅：六界之中，仙和妖也就是比人活久一点，死了一样是鬼嘛，可他们总住在奇奇怪怪的地方，要是没有翳影枝，还真勾不"
   },
   "D08772": {
@@ -708,7 +708,7 @@
     "description": "Script: Q11.csb (#177/196) | Prev: 戊未：这人呢，该死的时候不肯死，只能由无常殿的鬼卒去招魂，到了该转生的时候呢，又不想活，没事就在阴间飘来飘去， | Next: 丁寅：鬼卒勾了人的魂魄，先带回这无常殿听候发落，再决定送那些鬼去哪儿，像你这样迷了路的，最好快快离开，不然一不"
   },
   "D08773": {
-    "message": "Ding Yin: Ghost minions capture human souls, first bring them to this Impermanence Hall for judgment, then decide where to send those ghosts. For someone like you who's lost, better leave quickly. Otherwise, if you accidentally enter some level of hell, it'd be a great injustice.",
+    "message": "Ding Yin: Ghost guards capture human souls, first bring them to this Hall of Impermanence for judgment, then decide where to send those ghosts. For someone like you who's lost, better leave quickly. Otherwise, if you accidentally enter some level of hell, it'd be a great injustice.",
     "description": "Script: Q11.csb (#178/196) | Prev: 丁寅：六界之中，仙和妖也就是比人活久一点，死了一样是鬼嘛，可他们总住在奇奇怪怪的地方，要是没有翳影枝，还真勾不 | Next: 张鸳渊：人界有人界的生意，鬼界有鬼界的生意，只要有钱，都能做买卖，没听过“有钱能使鬼推磨”吗～"
   },
   "D08774": {
@@ -732,7 +732,7 @@
     "description": "Script: Q11.csb (#183/196) | Prev: 小怜：难为相公还记得小怜，我还以为你心里只有长生不老，早就忘记小怜了……你当年为炼丹药，逼着身怀六甲的我跳入丹 | Next: 小怜：这些都是因果业报……小怜此来，只是为了看你的报应，相公你好自为之吧。"
   },
   "D08779": {
-    "message": "Xiaolian: All of this is karmic retribution... Xiaolian came only to witness your punishment. Husband, you'd better take care of yourself.",
+    "message": "Xiaolian: All of this is karmic retribution... Xiaolian came only to witness your punishment. Husband, you're on your own now.",
     "description": "Script: Q11.csb (#184/196) | Prev: 刘宝庆：我知道，都是我的错，都是我的错！小怜！你就念在我们夫妻一场的份上，快想办法救我吧！ | Next: 刘宝庆：小怜！！救救我啊！！！"
   },
   "D08780": {
@@ -752,11 +752,11 @@
     "description": "Script: Q11.csb (#188/196) | Prev: 庚卯：不久前才从陈州带回来的那个女鬼，在阴间找不到她相公，就急着投胎去了……呵呵，我看过她的生死簿，她和她相公 | Next: 辛酉：你是新来的？不用害怕，我看你一脸正气，无甚罪孽，这无常殿便是十殿中的第一殿，若是生前善恶相抵之人，过了无"
   },
   "D08784": {
-    "message": "Xin You: New here? Don't fear. You seem upright, with little sin. This Impermanence Hall is the first of the Ten Courts. Those whose good and evil balance in life pass through to the Tenth Court, King of Reincarnation, for rebirth arrangements.",
+    "message": "Xin You: New here? Don't fear. You seem upright, with little sin. This Hall of Impermanence is the first of the Ten Courts. Those whose good and evil balance in life pass through to the Tenth Court, King of Reincarnation, for rebirth arrangements.",
     "description": "Script: Q11.csb (#189/196) | Prev: 庚卯：再过去便是转轮镜台了，那地方很神秘，就算是鬼卒也不允许靠近，其实，我一直很想溜过去看看呢。 | Next: 幽骑：你们是新鬼？以前怎么没见过？难道是无常殿的大人召你们去？"
   },
   "D08785": {
-    "message": "Ghost Rider: Are you new ghosts? I haven't seen you before. Could it be that the lords of Impermanence Hall summoned you?",
+    "message": "Ghost Rider: Are you new ghosts? I haven't seen you before. Could it be that the lords of the Hall of Impermanence summoned you?",
     "description": "Script: Q11.csb (#190/196) | Prev: 辛酉：你是新来的？不用害怕，我看你一脸正气，无甚罪孽，这无常殿便是十殿中的第一殿，若是生前善恶相抵之人，过了无 | Next: 白额：那翳影枝可是个好东西，有了它，天底下什么被法力封住的地方都能进去，可惜不能采几枝来卖，可惜啊可惜……"
   },
   "D08786": {

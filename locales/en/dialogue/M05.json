@@ -12,7 +12,7 @@
     "description": "Script: M05.csb (#3/182) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去寿阳城</colo"
   },
   "D00811": {
-    "message": "Proceed to?",
+    "message": "Prepare to <colour red=255 green=102 blue=0 alpha=255>go to Shouyang City</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M05.csb (#4/182) | Prev: 3.什么都不做 | Next: 卫兵丙：前方官道被山上大石阻塞！绕道、绕道！ | Tags: preserve all <...> markup tags exactly"
   },
   "D00812": {
@@ -76,7 +76,7 @@
     "description": "Script: M05.csb (#19/182) | Prev: 柳梦璃：……我知道了，菱纱。 | Next: 韩菱纱：好了，不用多说，<colour red=255 green=187 blue=0 alpha=255>"
   },
   "D00827": {
-    "message": "Han Lingsha: Alright, no need to say more, <colour red=255 green=187 blue=0 alpha=255>Let's hurry to Nvluo Rock!</colour>",
+    "message": "Han Lingsha: Alright, no need to say more. <colour red=255 green=187 blue=0 alpha=255>Let's hurry to Nvluo Rock!</colour>",
     "description": "Script: M05.csb (#20/182) | Prev: 韩菱纱：这才是嘛，别这么拘谨～ | Next: 韩菱纱：太棒了，土灵珠果然不同凡响！ | Tags: preserve all <...> markup tags exactly"
   },
   "D00828": {
@@ -176,7 +176,7 @@
     "description": "Script: M05.csb (#44/182) | Prev: 怀朔：听这位姑娘所言，如此凌厉的手法，恐怕不做第二人想。 | Next: 怀朔：谨慎起见，你我还是进入女萝岩，再看看有无妖类余孽。"
   },
   "D00852": {
-    "message": "Huaishuo: To be cautious, let's enter Nvluo Rock and see if any yaoguai remnants.",
+    "message": "Huaishuo: To be cautious, let's enter Nvluo Rock and see if there are any yaoguai remnants.",
     "description": "Script: M05.csb (#45/182) | Prev: 璇玑：嗯嗯～这就难怪了，紫英师叔就是厉害，他的剑法在同辈弟子中可是无人能及！ | Next: 云天河：……哈哈～哈哈哈～"
   },
   "D00853": {
@@ -308,7 +308,7 @@
     "description": "Script: M05.csb (#77/182) | Prev: 韩菱纱：（……原来如此，再怎么厉害稳重，也还是个养在深闺的大小姐，她连个朋友都没有……） | Next: 韩菱纱：…………对、对啊，连我的亲人都画不到那么传神呢！"
   },
   "D00885": {
-    "message": "Han Lingsha: ...... Yes, yes! Even my own relatives couldn't be painted that vividly!",
+    "message": "Han Lingsha: ...... Yes, yes! Even my own relatives couldn't paint me that vividly!",
     "description": "Script: M05.csb (#78/182) | Prev: 云天河：梦璃你对我们很好啊，把菱纱画得那么像，还夸我爹是大英雄，爹要是知道，肯定开心死了！ | Next: 韩菱纱：再说你还帮了我一个大忙！虽然我长得也挺好看，但是我可不想一直被四处贴头像缉拿，俗话说“民不与官斗”嘛！"
   },
   "D00886": {
@@ -340,7 +340,7 @@
     "description": "Script: M05.csb (#85/182) | Prev: 韩菱纱：（这猪头，看得发痴了……） | Next: 柳梦璃：<colour red=255 green=187 blue=0 alpha=255>我们回寿阳吧，<"
   },
   "D00893": {
-    "message": "Liu Mengli:<colour red=255 green=187 blue=0 alpha=255> Let's return to Shouyang,</colour><dc0>and inform father and mother about the situation here.</dc0>",
+    "message": "Liu Mengli:<colour red=255 green=187 blue=0 alpha=255> Let's return to Shouyang,</colour><dc0> and inform father and mother about the situation here.</dc0>",
     "description": "Script: M05.csb (#86/182) | Prev: 韩菱纱：（可恶……有种被比下去的感觉……我的眉毛、鼻子、眼睛应该也不差吧……） | Next: 韩菱纱：发什么呆！哼，男人都是见色心起！ | Tags: preserve all <...> markup tags exactly"
   },
   "D00894": {
@@ -356,7 +356,7 @@
     "description": "Script: M05.csb (#89/182) | Prev: 云天河：什么意思？ | Next: 韩菱纱：说起来，连我都被你的外表给蒙住了，你这家伙竟然也会骗人，还跟怀朔他们说女萝岩里没妖怪了……"
   },
   "D00897": {
-    "message": "Han Lingsha: Speaking of which, even I was fooled by your appearance. You actually know how to lie, telling Huaishuo and the other that there were no yaoguais in Nvluo Rock...",
+    "message": "Han Lingsha: Speaking of which, even I was fooled by your appearance. You actually know how to lie, telling Huaishuo and the others that there were no yaoguais in Nvluo Rock...",
     "description": "Script: M05.csb (#90/182) | Prev: 韩菱纱：不懂算了。 | Next: 云天河：我没说错啊，那几只小妖怪都已经离开了，不、不算骗人！"
   },
   "D00898": {
@@ -396,7 +396,7 @@
     "description": "Script: M05.csb (#99/182) | Prev: 卫兵甲：再漂亮也就是个女人，难不成她还是天仙？ | Next: 卫兵甲：我就说嘛，真是天仙还能来这鬼地方！"
   },
   "D00907": {
-    "message": "Guard A: I said so, if she were a real fairy, would she come to this ghost place!",
+    "message": "Guard A: I said so, if she were a real fairy, would she come to this godforsaken place!",
     "description": "Script: M05.csb (#100/182) | Prev: 韩菱纱：哼，这位姑娘乃是寿阳县令的千金，代父巡查此地，你们两个有眼不识泰山的家伙，还不快快让开！ | Next: 卫兵乙：走开走开！长得再漂亮，这儿也不能让你过！还是说……你想留下来陪大爷玩儿～"
   },
   "D00908": {
@@ -568,7 +568,7 @@
     "description": "Script: M05.csb (#142/182) | Prev: 云天河：那，要怎么做……？ | Next: 云天河：……！！这个好玩～我也要！"
   },
   "D00950": {
-    "message": "Yun Tianhe: ...!!This looks fun~ I want it too!",
+    "message": "Yun Tianhe: ...!! This looks fun~ I want to do it too!",
     "description": "Script: M05.csb (#143/182) | Prev: 韩菱纱：看我的！ | Next: 韩菱纱：哈哈，来来来！见者有份！"
   },
   "D00951": {
@@ -640,7 +640,7 @@
     "description": "Script: M05.csb (#160/182) | Prev: 卫兵甲：光天化日！你别自己吓自己！ | Next: 卫兵甲：妈呀～～～有鬼！！我们快走，去报告大人！"
   },
   "D00968": {
-    "message": "Guard A: Oh my god! ~~~ A ghost!! Let's go quickly, report to the magistrate!",
+    "message": "Guard A: Oh my god~~~ A ghost!! Let's go quickly and report to our lord!",
     "description": "Script: M05.csb (#161/182) | Prev: 卫兵乙：可、可是……前天夜里你不也听见王陵里传出的鬼叫！那、那个时候你还说我听错了…… | Next: 卫兵乙：你别跑那么快呀！等我！"
   },
   "D00969": {

@@ -1,0 +1,5030 @@
+{
+  "B00063": {
+    "message": "Recipe Type",
+    "description": "Table: PrescriptionType | Field: [表说明]"
+  },
+  "B00064": {
+    "message": "Smelting Blueprint",
+    "description": "Table: PrescriptionType | Field: [条目#0]"
+  },
+  "B00065": {
+    "message": "Forging Blueprint",
+    "description": "Table: PrescriptionType | Field: [条目#1]"
+  },
+  "B00066": {
+    "message": "Infusion Blueprint",
+    "description": "Table: PrescriptionType | Field: [条目#2]"
+  },
+  "B00067": {
+    "message": "Item Category",
+    "description": "Table: PropertyClass | Field: [表说明]"
+  },
+  "B00068": {
+    "message": "Recover",
+    "description": "Table: PropertyClass | Field: [条目#0]"
+  },
+  "B00069": {
+    "message": "Attack",
+    "description": "Table: PropertyClass | Field: [条目#1]"
+  },
+  "B00070": {
+    "message": "Support",
+    "description": "Table: PropertyClass | Field: [条目#2]"
+  },
+  "B00071": {
+    "message": "Material",
+    "description": "Table: PropertyClass | Field: [条目#3]"
+  },
+  "B00072": {
+    "message": "Plot",
+    "description": "Table: PropertyClass | Field: [条目#4]"
+  },
+  "B00073": {
+    "message": "None",
+    "description": "Table: PropertyLevel | Field: [条目#0]"
+  },
+  "B00074": {
+    "message": "Tier 4 Rec Item",
+    "description": "Table: PropertyLevel | Field: [条目#1]"
+  },
+  "B00075": {
+    "message": "Tier 3 Rec Item",
+    "description": "Table: PropertyLevel | Field: [条目#2]"
+  },
+  "B00076": {
+    "message": "Tier 2 Rec Item",
+    "description": "Table: PropertyLevel | Field: [条目#3]"
+  },
+  "B00077": {
+    "message": "Tier 1 Rec Item",
+    "description": "Table: PropertyLevel | Field: [条目#4]"
+  },
+  "B00078": {
+    "message": "Adv. Forging Material",
+    "description": "Table: PropertyLevel | Field: [条目#5]"
+  },
+  "B00079": {
+    "message": "Basic Forging Material",
+    "description": "Table: PropertyLevel | Field: [条目#6]"
+  },
+  "B00257": {
+    "message": "Battle Rating random reward attribute table",
+    "description": "Table: DropProperty | Field: [表说明]"
+  },
+  "B00258": {
+    "message": "Item ID",
+    "description": "Table: DropProperty | Field: [列名]ITEM_ID"
+  },
+  "B01778": {
+    "message": "Recipe ID",
+    "description": "Table: Prescription | Field: [列名]ID"
+  },
+  "B01779": {
+    "message": "Recipe Name",
+    "description": "Table: Prescription | Field: [列名]PRA_NAME"
+  },
+  "B01780": {
+    "message": "Recipe Description",
+    "description": "Table: Prescription | Field: [列名]PRA_DESCRIPTION"
+  },
+  "B01781": {
+    "message": "Recipe attribute description",
+    "description": "Table: Prescription | Field: [列名]PRA_PROPERTY"
+  },
+  "B01782": {
+    "message": "Recipe Type",
+    "description": "Table: Prescription | Field: [列名]TYPE"
+  },
+  "B01783": {
+    "message": "Can Use on Sword-type Weapon",
+    "description": "Table: Prescription | Field: [列名]EET_SWORD"
+  },
+  "B01784": {
+    "message": "Can Use on Twin Swords-type Weapon",
+    "description": "Table: Prescription | Field: [列名]EET_DSWORD"
+  },
+  "B01785": {
+    "message": "Can Use on Instrument-type Weapon",
+    "description": "Table: Prescription | Field: [列名]EET_INSTRUMENT"
+  },
+  "B01786": {
+    "message": "Can Use on Head Armor",
+    "description": "Table: Prescription | Field: [列名]EET_HELMET"
+  },
+  "B01787": {
+    "message": "Can Use on Body Armor",
+    "description": "Table: Prescription | Field: [列名]EET_CORSELET"
+  },
+  "B01788": {
+    "message": "Can Use on Foot Armor",
+    "description": "Table: Prescription | Field: [列名]EET_LEGHARNESS"
+  },
+  "B01789": {
+    "message": "Can Use on Accessory",
+    "description": "Table: Prescription | Field: [列名]EET_ORNAMENT"
+  },
+  "B01790": {
+    "message": "Synthesize Item ID",
+    "description": "Table: Prescription | Field: [列名]PRA_PRODUCT_ID"
+  },
+  "B01791": {
+    "message": "Potential Requirement",
+    "description": "Table: Prescription | Field: [列名]PRA_NEED_POTENTIAL"
+  },
+  "B01792": {
+    "message": "Spirit Capacity requirement",
+    "description": "Table: Prescription | Field: [列名]PRA_NEED_MAGIC"
+  },
+  "B01793": {
+    "message": "Skill ID",
+    "description": "Table: Prescription | Field: [列名]PRA_SKILL_ID"
+  },
+  "B01794": {
+    "message": "Price",
+    "description": "Table: Prescription | Field: [列名]PRA_PRICE"
+  },
+  "B01795": {
+    "message": "Material 1_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_1"
+  },
+  "B01796": {
+    "message": "Material 1 Quantity",
+    "description": "Table: Prescription | Field: [列名]P_MAT_1_NUMBER"
+  },
+  "B01797": {
+    "message": "Material 2_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_2"
+  },
+  "B01798": {
+    "message": "Material 2 Quantity",
+    "description": "Table: Prescription | Field: [列名]P_MAT_2_NUMBER"
+  },
+  "B01799": {
+    "message": "Material 3_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_3"
+  },
+  "B01800": {
+    "message": "Material 3 Quantity",
+    "description": "Table: Prescription | Field: [列名]P_MAT_3_NUMBER"
+  },
+  "B01801": {
+    "message": "Material 4_ID",
+    "description": "Table: Prescription | Field: [列名]P_MAT_4"
+  },
+  "B01802": {
+    "message": "Material 4 Quantity",
+    "description": "Table: Prescription | Field: [列名]P_MAT_4_NUMBER"
+  },
+  "B01803": {
+    "message": "HP Max Value",
+    "description": "Table: Prescription | Field: [列名]PRI_MAX_HP"
+  },
+  "B01804": {
+    "message": "TP increase Amount",
+    "description": "Table: Prescription | Field: [列名]PRI_ADDED_RAGE"
+  },
+  "B01805": {
+    "message": "MP Max Value",
+    "description": "Table: Prescription | Field: [列名]PRI_MAX_MP"
+  },
+  "B01806": {
+    "message": "Phy",
+    "description": "Table: Prescription | Field: [列名]PRI_WU"
+  },
+  "B01807": {
+    "message": "Def",
+    "description": "Table: Prescription | Field: [列名]PRI_DEFENCE"
+  },
+  "B01808": {
+    "message": "Spd",
+    "description": "Table: Prescription | Field: [列名]PRI_SPEED"
+  },
+  "B01809": {
+    "message": "Lck",
+    "description": "Table: Prescription | Field: [列名]PRI_LUCKY"
+  },
+  "B01810": {
+    "message": "Will",
+    "description": "Table: Prescription | Field: [列名]PRI_MAGIC_ATTACK"
+  },
+  "B01811": {
+    "message": "Water",
+    "description": "Table: Prescription | Field: [列名]EFE_WATER"
+  },
+  "B01812": {
+    "message": "Fire",
+    "description": "Table: Prescription | Field: [列名]EFE_FIRE"
+  },
+  "B01813": {
+    "message": "Thunder",
+    "description": "Table: Prescription | Field: [列名]EFE_THUNDER"
+  },
+  "B01814": {
+    "message": "Wind",
+    "description": "Table: Prescription | Field: [列名]EFE_AIR"
+  },
+  "B01815": {
+    "message": "Earth",
+    "description": "Table: Prescription | Field: [列名]EFE_EARTH"
+  },
+  "B01816": {
+    "message": "Physical Damage add",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_ADD"
+  },
+  "B01817": {
+    "message": "Additional Water damage",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_ADD"
+  },
+  "B01818": {
+    "message": "Additional Fire damage",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_ADD"
+  },
+  "B01819": {
+    "message": "Additional Thunder damage",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_ADD"
+  },
+  "B01820": {
+    "message": "Additional Wind damage",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_ADD"
+  },
+  "B01821": {
+    "message": "Additional Earth damage",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_ADD"
+  },
+  "B01822": {
+    "message": "HP Absorption",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_EXTRACT"
+  },
+  "B01823": {
+    "message": "Water attribute Damage Absorb",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_EXTRACT"
+  },
+  "B01824": {
+    "message": "Fire attribute Damage Absorb",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_EXTRACT"
+  },
+  "B01825": {
+    "message": "Thunder attribute Damage Absorb",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_EXTRACT"
+  },
+  "B01826": {
+    "message": "Wind attribute Damage Absorb",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_EXTRACT"
+  },
+  "B01827": {
+    "message": "Earth attribute Damage Absorb",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_EXTRACT"
+  },
+  "B01828": {
+    "message": "Physical Damage reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_PHYSICAL_REACT"
+  },
+  "B01829": {
+    "message": "Water attribute Damage Reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_WATER_REACT"
+  },
+  "B01830": {
+    "message": "Fire attribute Damage Reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_FIRE_REACT"
+  },
+  "B01831": {
+    "message": "Thunder attribute Damage Reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_THUNDER_REACT"
+  },
+  "B01832": {
+    "message": "Wind attribute Damage Reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_AIR_REACT"
+  },
+  "B01833": {
+    "message": "Earth attribute Damage Reflect",
+    "description": "Table: Prescription | Field: [列名]PAA_EARTH_REACT"
+  },
+  "B01834": {
+    "message": "Critical Rate Bonus",
+    "description": "Table: Prescription | Field: [列名]PSA_ADDED_CRITICAL"
+  },
+  "B01835": {
+    "message": "Block Rate",
+    "description": "Table: Prescription | Field: [列名]PSA_FEND_OFF"
+  },
+  "B01836": {
+    "message": "Hit Rate Bonus",
+    "description": "Table: Prescription | Field: [列名]PSA_ADDED_HITTING"
+  },
+  "B01837": {
+    "message": "Money instead of damage",
+    "description": "Table: Prescription | Field: [列名]PSA_PAY_FOR_SPARE"
+  },
+  "B01838": {
+    "message": "Value Change method",
+    "description": "Table: Prescription | Field: [列名]CALC_TYPE"
+  },
+  "B01839": {
+    "message": "Particle Effect Sword",
+    "description": "Table: Prescription | Field: [列名]PRA_EF2"
+  },
+  "B01840": {
+    "message": "Particle Effect Twin Swords",
+    "description": "Table: Prescription | Field: [列名]PRA_EF3"
+  },
+  "B01841": {
+    "message": "Particle Effect Lute",
+    "description": "Table: Prescription | Field: [列名]PRA_EF4"
+  },
+  "B01842": {
+    "message": "Martial Arts I",
+    "description": "Table: Prescription | Field: PRA_NAME@8000"
+  },
+  "B01843": {
+    "message": "Apply to weapons - Sharpen.\n\nCost: Red Iron*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8000 | Newlines: preserve 2 line break(s)"
+  },
+  "B01844": {
+    "message": "Physical Damage+20",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8000"
+  },
+  "B01845": {
+    "message": "Martial Arts II",
+    "description": "Table: Prescription | Field: PRA_NAME@8001"
+  },
+  "B01846": {
+    "message": "Apply to weapons - Sharpen.\n\nCost: Dark Iron Ore*3, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8001 | Newlines: preserve 2 line break(s)"
+  },
+  "B01847": {
+    "message": "Physical Damage+50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8001"
+  },
+  "B01848": {
+    "message": "Martial Arts III",
+    "description": "Table: Prescription | Field: PRA_NAME@8002"
+  },
+  "B01849": {
+    "message": "Apply to weapons - Sharpen.\n\nCost: Strange Ore*3, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8002 | Newlines: preserve 2 line break(s)"
+  },
+  "B01850": {
+    "message": "Physical Damage+80",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8002"
+  },
+  "B01851": {
+    "message": "Martial Arts IV",
+    "description": "Table: Prescription | Field: PRA_NAME@8003"
+  },
+  "B01852": {
+    "message": "Apply to weapons - Sharpen.\n\nCost: Rutile*4, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8003 | Newlines: preserve 2 line break(s)"
+  },
+  "B01853": {
+    "message": "Physical Damage+110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8003"
+  },
+  "B01854": {
+    "message": "Martial Arts V",
+    "description": "Table: Prescription | Field: PRA_NAME@8004"
+  },
+  "B01855": {
+    "message": "Apply to weapons - Sharpen.\n\nCost: Kunwu Sand*5, Softstar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8004 | Newlines: preserve 2 line break(s)"
+  },
+  "B01856": {
+    "message": "Physical Damage+140",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8004"
+  },
+  "B01857": {
+    "message": "Martial Break",
+    "description": "Table: Prescription | Field: PRA_NAME@8005"
+  },
+  "B01858": {
+    "message": "Apply to armor - Sharpen.\n\nCost: Spinel*2, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8005 | Newlines: preserve 2 line break(s)"
+  },
+  "B01859": {
+    "message": "Physical Damage+15",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8005"
+  },
+  "B01860": {
+    "message": "Form Guard I",
+    "description": "Table: Prescription | Field: PRA_NAME@8006"
+  },
+  "B01861": {
+    "message": "Apply to body armor - Polish to increase defense.\nCost: Copper Ore*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8006 | Newlines: preserve 2 line break(s)"
+  },
+  "B01862": {
+    "message": "Physical Absorb +4%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8006"
+  },
+  "B01863": {
+    "message": "Form Guard II",
+    "description": "Table: Prescription | Field: PRA_NAME@8007"
+  },
+  "B01864": {
+    "message": "Apply to body armor - Polish to increase defense.\nCost: Bornite*3, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8007 | Newlines: preserve 2 line break(s)"
+  },
+  "B01865": {
+    "message": "Physical Absorb +10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8007"
+  },
+  "B01866": {
+    "message": "Form Guard III",
+    "description": "Table: Prescription | Field: PRA_NAME@8008"
+  },
+  "B01867": {
+    "message": "Apply to body armor - Polish to increase defense.\nCost: Peacock Ore*3, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8008 | Newlines: preserve 2 line break(s)"
+  },
+  "B01868": {
+    "message": "Physical Absorb +16%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8008"
+  },
+  "B01869": {
+    "message": "Form Guard IV",
+    "description": "Table: Prescription | Field: PRA_NAME@8009"
+  },
+  "B01870": {
+    "message": "Apply to body armor - Polish to increase defense.\nCost: Natural Gold*4, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8009 | Newlines: preserve 2 line break(s)"
+  },
+  "B01871": {
+    "message": "Physical Absorb +22%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8009"
+  },
+  "B01872": {
+    "message": "Form Guard V",
+    "description": "Table: Prescription | Field: PRA_NAME@8010"
+  },
+  "B01873": {
+    "message": "Apply to body armor - Polish to increase defense.\nCost: Purple Gold Dust*5, Softstar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8010 | Newlines: preserve 2 line break(s)"
+  },
+  "B01874": {
+    "message": "Physical Absorb +28%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8010"
+  },
+  "B01875": {
+    "message": "Form Protection",
+    "description": "Table: Prescription | Field: PRA_NAME@8011"
+  },
+  "B01876": {
+    "message": "Apply to armor - Polish to increase defense.\nCost: Kunlun Crow Ore*2, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8011 | Newlines: preserve 2 line break(s)"
+  },
+  "B01877": {
+    "message": "Physical Absorb +7%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8011"
+  },
+  "B01878": {
+    "message": "Mirror Guard I",
+    "description": "Table: Prescription | Field: PRA_NAME@8012"
+  },
+  "B01879": {
+    "message": "Apply to armor - Polish to increase defense.\nCost: Rutile*2, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8012 | Newlines: preserve 2 line break(s)"
+  },
+  "B01880": {
+    "message": "Physical Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8012"
+  },
+  "B01881": {
+    "message": "Swift Shadow I",
+    "description": "Table: Prescription | Field: PRA_NAME@8013"
+  },
+  "B01882": {
+    "message": "Apply to foot armor - Fuse the soul of wind, increases speed.\nCost: Tigereye*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8013 | Newlines: preserve 2 line break(s)"
+  },
+  "B01883": {
+    "message": "Speed +15",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8013"
+  },
+  "B01884": {
+    "message": "Swift Shadow II",
+    "description": "Table: Prescription | Field: PRA_NAME@8014"
+  },
+  "B01885": {
+    "message": "Apply to foot armor - Fuse the soul of wind, increases speed.\nCost: Mica*3, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8014 | Newlines: preserve 2 line break(s)"
+  },
+  "B01886": {
+    "message": "Speed +35",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8014"
+  },
+  "B01887": {
+    "message": "Swift Shadow III",
+    "description": "Table: Prescription | Field: PRA_NAME@8015"
+  },
+  "B01888": {
+    "message": "Apply to Foot Armor - Fuse the soul of wind, increases speed.\nCost: Rainbow Amber*4, Silver Soul*3, Softstar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8015 | Newlines: preserve 2 line break(s)"
+  },
+  "B01889": {
+    "message": "Speed +55",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8015"
+  },
+  "B01890": {
+    "message": "Auspicious I",
+    "description": "Table: Prescription | Field: PRA_NAME@8016"
+  },
+  "B01891": {
+    "message": "Apply to foot armor - Gather fortune and luck.\n\nCost: Celestite*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8016 | Newlines: preserve 2 line break(s)"
+  },
+  "B01892": {
+    "message": "Luck +30",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8016"
+  },
+  "B01893": {
+    "message": "Auspicious II",
+    "description": "Table: Prescription | Field: PRA_NAME@8017"
+  },
+  "B01894": {
+    "message": "Apply to foot armor - Gather fortune and luck.\n\nCost: Haoying Stone*3, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8017 | Newlines: preserve 2 line break(s)"
+  },
+  "B01895": {
+    "message": "Luck +70",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8017"
+  },
+  "B01896": {
+    "message": "Auspicious III",
+    "description": "Table: Prescription | Field: PRA_NAME@8018"
+  },
+  "B01897": {
+    "message": "Apply to Foot Armor - Gather fortune and luck.\n\nCost: Green Langgan*4, Silver Soul*3, Softstar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8018 | Newlines: preserve 2 line break(s)"
+  },
+  "B01898": {
+    "message": "Luck +110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8018"
+  },
+  "B01899": {
+    "message": "Channeling I",
+    "description": "Table: Prescription | Field: PRA_NAME@8019"
+  },
+  "B01900": {
+    "message": "Apply to head armor - Gather the essence of heaven and earth to enhance Will.\n\nCost: Amethyst*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8019 | Newlines: preserve 2 line break(s)"
+  },
+  "B01901": {
+    "message": "Will +30",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8019"
+  },
+  "B01902": {
+    "message": "Channeling II",
+    "description": "Table: Prescription | Field: PRA_NAME@8020"
+  },
+  "B01903": {
+    "message": "Apply to head armor - Gather the essence of heaven and earth to enhance Will.\nCost: Coil Dragon Agate*3, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8020 | Newlines: preserve 2 line break(s)"
+  },
+  "B01904": {
+    "message": "Will +70",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8020"
+  },
+  "B01905": {
+    "message": "Channeling III",
+    "description": "Table: Prescription | Field: PRA_NAME@8021"
+  },
+  "B01906": {
+    "message": "Apply to Head Armor - Gather the essence of heaven and earth to enhance Will.\n\nCost: Obsidian*4, Silver Soul*3, Softstar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8021 | Newlines: preserve 2 line break(s)"
+  },
+  "B01907": {
+    "message": "Will +110",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8021"
+  },
+  "B01908": {
+    "message": "Water Pattern",
+    "description": "Table: Prescription | Field: PRA_NAME@8022"
+  },
+  "B01909": {
+    "message": "Apply to Armor - Patterned Water Artifact, Water Spirit Manifested.\n\nCost: Ice Crystal*1, Frost Soul*1, Frostdew Crystal*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8022 | Newlines: preserve 2 line break(s)"
+  },
+  "B01910": {
+    "message": "Water +5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8022"
+  },
+  "B01911": {
+    "message": "Fire Pattern",
+    "description": "Table: Prescription | Field: PRA_NAME@8023"
+  },
+  "B01912": {
+    "message": "Apply to Armor - Patterned Fire Artifact, Fire Spirit Manifested.\n\nCost: Scarlet Firestone*1, Flame Rock*1, Fire Jade*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8023 | Newlines: preserve 2 line break(s)"
+  },
+  "B01913": {
+    "message": "Fire +5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8023"
+  },
+  "B01914": {
+    "message": "Thunder Pattern",
+    "description": "Table: Prescription | Field: PRA_NAME@8024"
+  },
+  "B01915": {
+    "message": "Apply to armor - Patterned Thunder Superior Equipment, thunder spirit manifests clearly.\n\nCost: Thunder Crystal*1, Mica*1, Haoying Stone*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8024 | Newlines: preserve 2 line break(s)"
+  },
+  "B01916": {
+    "message": "Thunder +5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8024"
+  },
+  "B01917": {
+    "message": "Wind Pattern",
+    "description": "Table: Prescription | Field: PRA_NAME@8025"
+  },
+  "B01918": {
+    "message": "Apply to Armor - Patterned Wind Artifact, Wind Spirit Manifested.\n\nCost: Amazonite*1, Cloud Crystal*1, Serpent Stone*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8025 | Newlines: preserve 2 line break(s)"
+  },
+  "B01919": {
+    "message": "Wind +5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8025"
+  },
+  "B01920": {
+    "message": "Earth Pattern",
+    "description": "Table: Prescription | Field: PRA_NAME@8026"
+  },
+  "B01921": {
+    "message": "Apply to Armor - Patterned Earth Artifact, Earth Spirit Manifested.\n\nCost: Nether Crystal*1, White Jade*1, Dark Jade*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8026 | Newlines: preserve 2 line break(s)"
+  },
+  "B01922": {
+    "message": "Earth +5",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8026"
+  },
+  "B01923": {
+    "message": "Water Lament",
+    "description": "Table: Prescription | Field: PRA_NAME@8027"
+  },
+  "B01924": {
+    "message": "Apply to foot armor - Ice Water Sorrow, reflects water damage.\n\nCost: Ice Crystal*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8027 | Newlines: preserve 2 line break(s)"
+  },
+  "B01925": {
+    "message": "Water Reflect+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8027"
+  },
+  "B01926": {
+    "message": "Water Fusion",
+    "description": "Table: Prescription | Field: PRA_NAME@8028"
+  },
+  "B01927": {
+    "message": "Apply to head armor - Ice Water Fusion, absorbs water.\n\nCost: Frostdew Crystal*3, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8028 | Newlines: preserve 2 line break(s)"
+  },
+  "B01928": {
+    "message": "Water Absorb +10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8028"
+  },
+  "B01929": {
+    "message": "Water Guard",
+    "description": "Table: Prescription | Field: PRA_NAME@8029"
+  },
+  "B01930": {
+    "message": "Apply to Body Armor - Ice-Water Defense, Power in Water.\n\nCost: Ice Crystal*3, Frostdew Crystal*3, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8029 | Newlines: preserve 2 line break(s)"
+  },
+  "B01931": {
+    "message": "Water +5, Water Absorb, Water Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8029"
+  },
+  "B01932": {
+    "message": "Fire Lament",
+    "description": "Table: Prescription | Field: PRA_NAME@8030"
+  },
+  "B01933": {
+    "message": "Apply to foot armor - Blazing Flame Sorrow, reflects fire damage.\n\nCost: Scarlet Firestone*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8030 | Newlines: preserve 2 line break(s)"
+  },
+  "B01934": {
+    "message": "Fire Reflect+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8030"
+  },
+  "B01935": {
+    "message": "Fire Fusion",
+    "description": "Table: Prescription | Field: PRA_NAME@8031"
+  },
+  "B01936": {
+    "message": "Apply to head armor - Blazing Flame Fusion, absorbs fire.\n\nCost: Flame Rock*3, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8031 | Newlines: preserve 2 line break(s)"
+  },
+  "B01937": {
+    "message": "Fire Absorb +10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8031"
+  },
+  "B01938": {
+    "message": "Fire Guard",
+    "description": "Table: Prescription | Field: PRA_NAME@8032"
+  },
+  "B01939": {
+    "message": "Apply to body armor - Blazing Flame Defense, enhances fire power.\n\nCost: Fire Jade*3, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8032 | Newlines: preserve 2 line break(s)"
+  },
+  "B01940": {
+    "message": "Fire +5, Fire Absorb, Fire Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8032"
+  },
+  "B01941": {
+    "message": "Thunder Lament",
+    "description": "Table: Prescription | Field: PRA_NAME@8033"
+  },
+  "B01942": {
+    "message": "Apply to foot armor - Purple Lightning Sorrow, reflects thunder damage.\n\nCost: Thunder Crystal*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8033 | Newlines: preserve 2 line break(s)"
+  },
+  "B01943": {
+    "message": "Thunder Reflect+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8033"
+  },
+  "B01944": {
+    "message": "Thunder Fusion",
+    "description": "Table: Prescription | Field: PRA_NAME@8034"
+  },
+  "B01945": {
+    "message": "Apply to head armor - Purple Lightning Fusion, absorbs thunder.\n\nCost: Serpent Stone*3, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8034 | Newlines: preserve 2 line break(s)"
+  },
+  "B01946": {
+    "message": "Thunder Absorb+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8034"
+  },
+  "B01947": {
+    "message": "Thunder Guard",
+    "description": "Table: Prescription | Field: PRA_NAME@8035"
+  },
+  "B01948": {
+    "message": "Apply to body armor - Purple Lightning Defense, enhances thunder power.\n\nCost: Haoying Stone*3, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8035 | Newlines: preserve 2 line break(s)"
+  },
+  "B01949": {
+    "message": "Thunder +5, Thunder Absorb, Thunder Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8035"
+  },
+  "B01950": {
+    "message": "Wind Lament",
+    "description": "Table: Prescription | Field: PRA_NAME@8036"
+  },
+  "B01951": {
+    "message": "Apply to foot armor - Gentle Wind Sorrow, reflects wind damage.\n\nCost: Amazonite*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8036 | Newlines: preserve 2 line break(s)"
+  },
+  "B01952": {
+    "message": "Wind Reflect+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8036"
+  },
+  "B01953": {
+    "message": "Wind Fusion",
+    "description": "Table: Prescription | Field: PRA_NAME@8037"
+  },
+  "B01954": {
+    "message": "Apply to head armor - Gentle Wind Fusion, absorbs wind.\n\nCost: Cloud Crystal*3, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8037 | Newlines: preserve 2 line break(s)"
+  },
+  "B01955": {
+    "message": "Wind Absorb+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8037"
+  },
+  "B01956": {
+    "message": "Wind Guard",
+    "description": "Table: Prescription | Field: PRA_NAME@8038"
+  },
+  "B01957": {
+    "message": "Apply to body armor - Gentle Wind Defense, enhances wind power.\n\nCost: Mica*3, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8038 | Newlines: preserve 2 line break(s)"
+  },
+  "B01958": {
+    "message": "Wind +5, Wind Absorb, Wind Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8038"
+  },
+  "B01959": {
+    "message": "Earth Lament",
+    "description": "Table: Prescription | Field: PRA_NAME@8039"
+  },
+  "B01960": {
+    "message": "Apply to foot armor - Rock Sorrow, reflects earth damage.\n\nCost: Nether Crystal*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8039 | Newlines: preserve 2 line break(s)"
+  },
+  "B01961": {
+    "message": "Earth Reflect+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8039"
+  },
+  "B01962": {
+    "message": "Earth Fusion",
+    "description": "Table: Prescription | Field: PRA_NAME@8040"
+  },
+  "B01963": {
+    "message": "Apply to head armor - Rock Fusion, absorbs earth.\n\nCost: White Jade*3, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8040 | Newlines: preserve 2 line break(s)"
+  },
+  "B01964": {
+    "message": "Earth Absorb+10%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8040"
+  },
+  "B01965": {
+    "message": "Earth Guard",
+    "description": "Table: Prescription | Field: PRA_NAME@8041"
+  },
+  "B01966": {
+    "message": "Apply to body armor - Rock Defense, enhances earth power.\n\nCost: Dark Jade*3, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8041 | Newlines: preserve 2 line break(s)"
+  },
+  "B01967": {
+    "message": "Earth +5, Earth Absorb, Earth Reflect +5%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8041"
+  },
+  "B01968": {
+    "message": "HP",
+    "description": "Table: Prescription | Field: PRA_NAME@8042"
+  },
+  "B01969": {
+    "message": "Apply to Body Armor - Combines solar lunar energy, boosts vitality.\nCost: Haoying Stone*2, Frost Soul*1, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8042 | Newlines: preserve 2 line break(s)"
+  },
+  "B01970": {
+    "message": "HP Max+500",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8042"
+  },
+  "B01971": {
+    "message": "MP",
+    "description": "Table: Prescription | Field: PRA_NAME@8043"
+  },
+  "B01972": {
+    "message": "Apply to Head Armor - Combines solar lunar energy, refreshes mind and spirit.\nCost: Spinel*2, Frost Soul*1, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8043 | Newlines: preserve 2 line break(s)"
+  },
+  "B01973": {
+    "message": "MP Max +50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8043"
+  },
+  "B01974": {
+    "message": "Water Poison",
+    "description": "Table: Prescription | Field: PRA_NAME@8051"
+  },
+  "B01975": {
+    "message": "Apply to swords, twin swords - Quench blade with poison water.\nCost: Toad Spit*2, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8051 | Newlines: preserve 2 line break(s)"
+  },
+  "B01976": {
+    "message": "After Normal Attack, 30% chance to inflict Water Poison on Target",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8051"
+  },
+  "B01977": {
+    "message": "Fire Poison",
+    "description": "Table: Prescription | Field: PRA_NAME@8052"
+  },
+  "B01978": {
+    "message": "Apply to swords, twin swords - Quench blade with poison fire.\nCost: Red Snake Spit*2, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8052 | Newlines: preserve 2 line break(s)"
+  },
+  "B01979": {
+    "message": "After Normal Attack, 30% chance to inflict Fire Poison on Target",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8052"
+  },
+  "B01980": {
+    "message": "Thunder Poison",
+    "description": "Table: Prescription | Field: PRA_NAME@8053"
+  },
+  "B01981": {
+    "message": "Apply to swords, twin swords - Strike blade with poison thunder.\nCost: Green Snake Spit*2, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8053 | Newlines: preserve 2 line break(s)"
+  },
+  "B01982": {
+    "message": "After Normal Attack, 30% chance to inflict Thunder Poison on Target",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8053"
+  },
+  "B01983": {
+    "message": "Wind Poison",
+    "description": "Table: Prescription | Field: PRA_NAME@8054"
+  },
+  "B01984": {
+    "message": "Apply to swords, twin swords - Coat blade with poison wind.\nCost: Spider Venom*2, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8054 | Newlines: preserve 2 line break(s)"
+  },
+  "B01985": {
+    "message": "After Normal Attack, 30% chance to inflict Wind Poison on Target.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8054"
+  },
+  "B01986": {
+    "message": "Earth Poison",
+    "description": "Table: Prescription | Field: PRA_NAME@8055"
+  },
+  "B01987": {
+    "message": "Apply to swords, twin swords - Nourish blade with poison earth.\nCost: Sickle Barb*2, Earth Soul Ore*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8055 | Newlines: preserve 2 line break(s)"
+  },
+  "B01988": {
+    "message": "After Normal Attack, 30% chance to inflict Earth Poison on Target",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8055"
+  },
+  "B01989": {
+    "message": "Soul Shock",
+    "description": "Table: Prescription | Field: PRA_NAME@8056"
+  },
+  "B01990": {
+    "message": "Apply to Qin - Imposes awe, reduces enemy ATK.\n\nCost: Soul Fang*2, Red Spine*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8056 | Newlines: preserve 2 line break(s)"
+  },
+  "B01991": {
+    "message": "After Normal Attack, 30% chance to lower Target's Phy for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8056"
+  },
+  "B01992": {
+    "message": "Armor Break",
+    "description": "Table: Prescription | Field: PRA_NAME@8057"
+  },
+  "B01993": {
+    "message": "Apply to Qin - Pierces armor, reduces enemy DEF.\n\nCost: Gold Fang*2, Spirit Spur*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8057 | Newlines: preserve 2 line break(s)"
+  },
+  "B01994": {
+    "message": "After Normal Attack, 30% chance to lower Target's Defense for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8057"
+  },
+  "B01995": {
+    "message": "Tendon Cut",
+    "description": "Table: Prescription | Field: PRA_NAME@8058"
+  },
+  "B01996": {
+    "message": "Apply to Qin - Breaks tendons, reduces enemy SPD.\n\nCost: Virid Fluid*2, Ice Soul*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8058 | Newlines: preserve 2 line break(s)"
+  },
+  "B01997": {
+    "message": "After Normal Attack, 30% chance to lower Target's Speed for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8058"
+  },
+  "B01998": {
+    "message": "Misfortune",
+    "description": "Table: Prescription | Field: PRA_NAME@8059"
+  },
+  "B01999": {
+    "message": "Apply to Qin - Curses foe, reduces enemy LUCK.\n\nCost: Sinister Stone*2, Ox Horn*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8059 | Newlines: preserve 2 line break(s)"
+  },
+  "B02000": {
+    "message": "After Normal Attack, 30% chance to lower Target's Luck for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8059"
+  },
+  "B02001": {
+    "message": "Disturb Spirit",
+    "description": "Table: Prescription | Field: PRA_NAME@8060"
+  },
+  "B02002": {
+    "message": "Apply to Qin - Tainted by dead souls, reduces enemy Will.\nCost: Dark Blood*2, Rainbow Plume*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8060 | Newlines: preserve 2 line break(s)"
+  },
+  "B02003": {
+    "message": "After Normal Attack, 30% chance to lower Target's Will for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8060"
+  },
+  "B02004": {
+    "message": "Icicle",
+    "description": "Table: Prescription | Field: PRA_NAME@8061"
+  },
+  "B02005": {
+    "message": "Apply to Weapons - Water Soul Attached.\n\nCost: Ice Soul*3, Frost Stamen*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8061 | Newlines: preserve 2 line break(s)"
+  },
+  "B02006": {
+    "message": "After Normal Attack, 30% chance to cast Icicle",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8061"
+  },
+  "B02007": {
+    "message": "Scorch",
+    "description": "Table: Prescription | Field: PRA_NAME@8062"
+  },
+  "B02008": {
+    "message": "Apply to weapons - Fire Soul Attached.\n\nCost: Fire Scale*5, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8062 | Newlines: preserve 2 line break(s)"
+  },
+  "B02009": {
+    "message": "After Normal Attack, 30% chance to cast Scorch",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8062"
+  },
+  "B02010": {
+    "message": "Shock",
+    "description": "Table: Prescription | Field: PRA_NAME@8063"
+  },
+  "B02011": {
+    "message": "Apply to Weapons - Thunder Soul Attached.\n\nCost: Sharp Horn*3, Ox Horn*3, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8063 | Newlines: preserve 2 line break(s)"
+  },
+  "B02012": {
+    "message": "After Normal Attack, 30% chance to cast Shock",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8063"
+  },
+  "B02013": {
+    "message": "Gust",
+    "description": "Table: Prescription | Field: PRA_NAME@8064"
+  },
+  "B02014": {
+    "message": "Apply to Weapons - Wind Soul Attached.\n\nCost: Five-Color Fur*5, Dharma Conch*1, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8064 | Newlines: preserve 2 line break(s)"
+  },
+  "B02015": {
+    "message": "After Normal Attack, 30% chance to cast Gust",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8064"
+  },
+  "B02016": {
+    "message": "Tremor",
+    "description": "Table: Prescription | Field: PRA_NAME@8065"
+  },
+  "B02017": {
+    "message": "Apply to Weapons - Earth Soul Attached.\n\nCost: Turtle Plate*1, Thorn Shell*5, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8065 | Newlines: preserve 2 line break(s)"
+  },
+  "B02018": {
+    "message": "After Normal Attack, 30% chance to cast Tremor",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8065"
+  },
+  "B02019": {
+    "message": "HP Drain",
+    "description": "Table: Prescription | Field: PRA_NAME@8066"
+  },
+  "B02020": {
+    "message": "Apply to weapons - Soul-Snatching Spirit, absorbs enemy essence.\nCost: Soul Snatch Flower*3, Blood Needle*3, Bloody Wing*1, Sun Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8066 | Newlines: preserve 2 line break(s)"
+  },
+  "B02021": {
+    "message": "After Normal Attack, 30% chance to absorb 10% of Target's HP.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8066"
+  },
+  "B02022": {
+    "message": "MP Drain",
+    "description": "Table: Prescription | Field: PRA_NAME@8067"
+  },
+  "B02023": {
+    "message": "Apply to Weapons - Soul-Seizing Spirit, steals enemy spirit.\nCost: Soul Ribbon*3, Blood Thorn*3, Sun Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8067 | Newlines: preserve 2 line break(s)"
+  },
+  "B02024": {
+    "message": "After Normal Attack, 30% chance to drain 30 MP from Target.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8067"
+  },
+  "B02025": {
+    "message": "TP Gather",
+    "description": "Table: Prescription | Field: PRA_NAME@8068"
+  },
+  "B02026": {
+    "message": "Apply to swords - Strange Tendon Nectar, great for gathering energy.\n\nCost: Strange Sinew*4, Morning Dew*3, Sun Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8068 | Newlines: preserve 2 line break(s)"
+  },
+  "B02027": {
+    "message": "After Normal Attack, 30% chance to increase own TP by 10.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8068"
+  },
+  "B02028": {
+    "message": "Combo",
+    "description": "Table: Prescription | Field: PRA_NAME@8070"
+  },
+  "B02029": {
+    "message": "Apply to swords - Frenzied Aura, occasionally boosts aggressive strikes.\n\nCost: Berserk Claw*2, Sharp Claw*2, Strange Sinew*4, Sun Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8070 | Newlines: preserve 2 line break(s)"
+  },
+  "B02030": {
+    "message": "After Normal Attack, 30% chance to activate Combo",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8070"
+  },
+  "B02031": {
+    "message": "Paralyze",
+    "description": "Table: Prescription | Field: PRA_NAME@8071"
+  },
+  "B02032": {
+    "message": "Apply to Swords - Evil Flame Spirit, with binding effect.\nCost: Blue Flame Sash*1, Sinister Stone*2, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8071 | Newlines: preserve 2 line break(s)"
+  },
+  "B02033": {
+    "message": "After Normal Attack, 30% chance to inflict Paralysis on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8071"
+  },
+  "B02034": {
+    "message": "Sleep",
+    "description": "Table: Prescription | Field: PRA_NAME@8072"
+  },
+  "B02035": {
+    "message": "Apply to Swords - Poison Bone Spirit, with hypnotic effect.\nCost: Green Jade Bone*1, Spider Venom*5, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8072 | Newlines: preserve 2 line break(s)"
+  },
+  "B02036": {
+    "message": "After Normal Attack, 30% chance to inflict Sleep on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8072"
+  },
+  "B02037": {
+    "message": "Mad",
+    "description": "Table: Prescription | Field: PRA_NAME@8073"
+  },
+  "B02038": {
+    "message": "Apply to Twin Swords - Purple Pupil Poison Claw, drives enemies mad.\nCost: Purple Eye*5, Berserk Claw*2, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8073 | Newlines: preserve 2 line break(s)"
+  },
+  "B02039": {
+    "message": "After Normal Attack, 30% chance to inflict Mad on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8073"
+  },
+  "B02040": {
+    "message": "Confuse",
+    "description": "Table: Prescription | Field: PRA_NAME@8074"
+  },
+  "B02041": {
+    "message": "Apply to Twin Swords - Soul-Shattering and Spirit-Dispersing, causes enemy confusion.\nCost: Ghost Bone Fire*5, Soul Fang*2, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8074 | Newlines: preserve 2 line break(s)"
+  },
+  "B02042": {
+    "message": "After Normal Attack, 30% chance to inflict Confusion on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8074"
+  },
+  "B02043": {
+    "message": "Forbidden",
+    "description": "Table: Prescription | Field: PRA_NAME@8075"
+  },
+  "B02044": {
+    "message": "Apply to Guqin - Green Snake Dark Eye, with forbidden effect.\nCost: Dark Eye*2, Green Snake Spit*4, Frost Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8075 | Newlines: preserve 2 line break(s)"
+  },
+  "B02045": {
+    "message": "After Normal Attack, 30% chance to inflict Forbidden on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8075"
+  },
+  "B02046": {
+    "message": "Seal",
+    "description": "Table: Prescription | Field: PRA_NAME@8076"
+  },
+  "B02047": {
+    "message": "Apply to Guqin - Ice Crystal Hundred Flowers, with spell-sealing effect.\nCost: Blossom Dew*4, Frost Stamen*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8076 | Newlines: preserve 2 line break(s)"
+  },
+  "B02048": {
+    "message": "After Normal Attack, 30% chance to inflict Seal on Target for 3 turns.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8076"
+  },
+  "B02049": {
+    "message": "Ghost Hunt",
+    "description": "Table: Prescription | Field: PRA_NAME@8077"
+  },
+  "B02050": {
+    "message": "Apply to Weapons - Buddhist Holy Spirit, Feared by Ghostly Souls.\nCost: Gold Bowl*2, Dharma Conch*2, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8077 | Newlines: preserve 2 line break(s)"
+  },
+  "B02051": {
+    "message": "Damage to ghosts +50%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8077"
+  },
+  "B02052": {
+    "message": "Block",
+    "description": "Table: Prescription | Field: PRA_NAME@8078"
+  },
+  "B02053": {
+    "message": "Apply to body armor - Spirit of Hard Armor, blocks metal & stone weapons.\n\nCost: Scale Armor*3, Soft Scale*1, Berserk Hide*2, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8078 | Newlines: preserve 2 line break(s)"
+  },
+  "B02054": {
+    "message": "Block +20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8078"
+  },
+  "B02055": {
+    "message": "Hit",
+    "description": "Table: Prescription | Field: PRA_NAME@8079"
+  },
+  "B02056": {
+    "message": "Apply to body armor - Spirit of Sharp Sword, improves accuracy.\n\nCost: Frost Tassel*2, Wuling Blade*1, Demon Eye*3, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8079 | Newlines: preserve 2 line break(s)"
+  },
+  "B02057": {
+    "message": "Hit +20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8079"
+  },
+  "B02058": {
+    "message": "Critical Hit",
+    "description": "Table: Prescription | Field: PRA_NAME@8080"
+  },
+  "B02059": {
+    "message": "Apply to body armor - Immortal Sword Aura, raises critical hit rate.\n\nCost: Jade Shuttle*1, Yang Hilt*1, Strange Sinew*4, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8080 | Newlines: preserve 2 line break(s)"
+  },
+  "B02060": {
+    "message": "Critical +20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8080"
+  },
+  "B02061": {
+    "message": "Mirror Guard II",
+    "description": "Table: Prescription | Field: PRA_NAME@8081"
+  },
+  "B02062": {
+    "message": "Apply to body armor - Thousand Needles, wounds enemies on attack.\n\nCost: Thorn Shell*4, Tiger Skin*1, Berserk Hide*1, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8081 | Newlines: preserve 2 line break(s)"
+  },
+  "B02063": {
+    "message": "Reflects 30% of enemy Physical Attack.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8081"
+  },
+  "B02064": {
+    "message": "Paralysis Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8082"
+  },
+  "B02065": {
+    "message": "Apply to head armor - Light Snow Feather, can avoid paralysis.\n\nCost: Snow Fur*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8082 | Newlines: preserve 2 line break(s)"
+  },
+  "B02066": {
+    "message": "\"Paralyze\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8082"
+  },
+  "B02067": {
+    "message": "Seal Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8083"
+  },
+  "B02068": {
+    "message": "Apply to head armor - Moth Maiden Fragrance, can avoid sealing.\n\nCost: E'nu Scent*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8083 | Newlines: preserve 2 line break(s)"
+  },
+  "B02069": {
+    "message": "\"Seal\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8083"
+  },
+  "B02070": {
+    "message": "Forbidden Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8084"
+  },
+  "B02071": {
+    "message": "Apply to head armor - Ruyi Spirit, can avoid forbid.\n\nCost: Shattered Ruyi*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8084 | Newlines: preserve 2 line break(s)"
+  },
+  "B02072": {
+    "message": "\"Forbid\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8084"
+  },
+  "B02073": {
+    "message": "Sleep Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8085"
+  },
+  "B02074": {
+    "message": "Apply to head armor - Drunken Immortal Present, can avoid sleep.\n\nCost: Blossom Dew*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8085 | Newlines: preserve 2 line break(s)"
+  },
+  "B02075": {
+    "message": "\"Sleep\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8085"
+  },
+  "B02076": {
+    "message": "Mad Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8086"
+  },
+  "B02077": {
+    "message": "Apply to head armor - Nectar Clears Mind, can avoid mad.\n\nCost: Fine Nectar*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8086 | Newlines: preserve 2 line break(s)"
+  },
+  "B02078": {
+    "message": "\"Mad\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8086"
+  },
+  "B02079": {
+    "message": "Confused Immunity",
+    "description": "Table: Prescription | Field: PRA_NAME@8087"
+  },
+  "B02080": {
+    "message": "Apply to head armor - Pearl Calms Spirit, can avoid confusion.\nCost: Pearl Shell*2, Silver Soul*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8087 | Newlines: preserve 2 line break(s)"
+  },
+  "B02081": {
+    "message": "\"Confused\" Immune",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8087"
+  },
+  "B02082": {
+    "message": "Water Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8088"
+  },
+  "B02083": {
+    "message": "Apply to Foot Armor - Water Spell Protection.\n\nCost: Frost Stamen*3, Frost Tassel*2, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8088 | Newlines: preserve 2 line break(s)"
+  },
+  "B02084": {
+    "message": "When Hit, 30% chance to cast Icicle on the attacker",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8088"
+  },
+  "B02085": {
+    "message": "Fire Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8089"
+  },
+  "B02086": {
+    "message": "Apply to Foot Armor - Fire Soul Protection.\n\nCost: Fire Scale*4, Blue Flame Sash*1, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8089 | Newlines: preserve 2 line break(s)"
+  },
+  "B02087": {
+    "message": "When Hit, 30% chance to cast Scorch",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8089"
+  },
+  "B02088": {
+    "message": "Thunder Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8090"
+  },
+  "B02089": {
+    "message": "Apply to Foot Armor - Thunder Spell Protection.\n\nCost: Demon Eye*2, Ox Horn*2, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8090 | Newlines: preserve 2 line break(s)"
+  },
+  "B02090": {
+    "message": "When Hit, 30% chance to cast Shock",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8090"
+  },
+  "B02091": {
+    "message": "Wind Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8091"
+  },
+  "B02092": {
+    "message": "Apply to Foot Armor - Wind Spell Protection.\nCost: Snow Fur*4, Dharma Conch*1, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8091 | Newlines: preserve 2 line break(s)"
+  },
+  "B02093": {
+    "message": "When Hit, 30% chance to cast Gust on the attacker",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8091"
+  },
+  "B02094": {
+    "message": "Earth Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8092"
+  },
+  "B02095": {
+    "message": "Apply to Foot Armor - Earth Spell Protection.\n\nCost: Turtle Plate*3, Scale Armor*2, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8092 | Newlines: preserve 2 line break(s)"
+  },
+  "B02096": {
+    "message": "When Hit, 30% chance to cast Tremor on the attacker",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8092"
+  },
+  "B02097": {
+    "message": "Life Guardian",
+    "description": "Table: Prescription | Field: PRA_NAME@8093"
+  },
+  "B02098": {
+    "message": "Apply to Foot Armor - Nourishes life and restores energy.\n\nCost: Longevity Fruit*3, Fine Nectar*3, Sun Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8093 | Newlines: preserve 2 line break(s)"
+  },
+  "B02099": {
+    "message": "When Hit by Normal Attack, recover 10% HP",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8093"
+  },
+  "B02100": {
+    "message": "Anger",
+    "description": "Table: Prescription | Field: PRA_NAME@8095"
+  },
+  "B02101": {
+    "message": "Apply to Foot Armor - Unusual Sinews are excellent for gathering qi.\n\nCost: Strange Sinew*4, Sharp Molar*4, Frost Soul*4.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8095 | Newlines: preserve 2 line break(s)"
+  },
+  "B02102": {
+    "message": "When Hit by Normal Attack, gain additional 3 TP",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8095"
+  },
+  "B02103": {
+    "message": "Spirit Blade",
+    "description": "Table: Prescription | Field: PRA_NAME@8101"
+  },
+  "B02104": {
+    "message": "Sharp cyan sword, cold & elegant. (Male).\n\nCost: Red Iron*3, Charcoal*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8101 | Newlines: preserve 1 line break(s)"
+  },
+  "B02105": {
+    "message": "Sunmoon Sword",
+    "description": "Table: Prescription | Field: PRA_NAME@8102"
+  },
+  "B02106": {
+    "message": "Forged with sun & moon power. (Male).\n\nCost: Dark Iron Ore*4, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8102 | Newlines: preserve 1 line break(s)"
+  },
+  "B02107": {
+    "message": "Jade-Hilt Dragon Sword",
+    "description": "Table: Prescription | Field: PRA_NAME@8103"
+  },
+  "B02108": {
+    "message": "Dragon-roar sword, shakes heaven & earth. (Male).\n\nCost: Strange Ore*3, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8103 | Newlines: preserve 1 line break(s)"
+  },
+  "B02109": {
+    "message": "Jade Thorn",
+    "description": "Table: Prescription | Field: PRA_NAME@8104"
+  },
+  "B02110": {
+    "message": "Sharp blade cuts iron like mud; even hard jade shatters in one swing. (Male).\n\nCost: Kunwu Sand*3, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8104 | Newlines: preserve 1 line break(s)"
+  },
+  "B02111": {
+    "message": "Frost Edge",
+    "description": "Table: Prescription | Field: PRA_NAME@8105"
+  },
+  "B02112": {
+    "message": "Sharp blade gathers true Qi into frost at tip, hence its name. (Male).\n\nCost: Dark Iron Ore*1, Spinel*3, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8105 | Newlines: preserve 1 line break(s)"
+  },
+  "B02113": {
+    "message": "Dark Twilight Sword",
+    "description": "Table: Prescription | Field: PRA_NAME@8106"
+  },
+  "B02114": {
+    "message": "Forged only at night, absorbs star and moon essence, cold glow. (Male).\n\nCost: Spinel*4, Kunwu Sand*1, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8106 | Newlines: preserve 1 line break(s)"
+  },
+  "B02115": {
+    "message": "Ghostblade",
+    "description": "Table: Prescription | Field: PRA_NAME@8107"
+  },
+  "B02116": {
+    "message": "Blade fused with diamond, refined with poisons and horse blood; fatal on hit. (Male).\n\nCost: Strange Ore*3, Red Iron*2, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8107 | Newlines: preserve 1 line break(s)"
+  },
+  "B02117": {
+    "message": "Soultether",
+    "description": "Table: Prescription | Field: PRA_NAME@8108"
+  },
+  "B02118": {
+    "message": "Sword absorbs evil souls to increase its power. (Male).\n\nCost: Kunlun Crow Ore*2, Natural Gold*3, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8108 | Newlines: preserve 1 line break(s)"
+  },
+  "B02119": {
+    "message": "Thunderclap Blade",
+    "description": "Table: Prescription | Field: PRA_NAME@8109"
+  },
+  "B02120": {
+    "message": "Sword roars with thunder; shatters stone at a touch. (Male).\n\nCost: Rutile*2, Spinel*3, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8109 | Newlines: preserve 1 line break(s)"
+  },
+  "B02121": {
+    "message": "Crackmark",
+    "description": "Table: Prescription | Field: PRA_NAME@8110"
+  },
+  "B02122": {
+    "message": "Forged with waterfall power; breaks all, splits water and crushes mountains. (Male).\n\nCost: Dark Iron Ore*3, Kunwu Sand*2, Charcoal*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8110 | Newlines: preserve 1 line break(s)"
+  },
+  "B02123": {
+    "message": "Purple Dawn Moon",
+    "description": "Table: Prescription | Field: PRA_NAME@8111"
+  },
+  "B02124": {
+    "message": "Cuts without trace, wounds without blood; extremely sharp. (Male).\n\nCost: Amethyst*3, Frost Soul*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8111 | Newlines: preserve 1 line break(s)"
+  },
+  "B02125": {
+    "message": "Rainbow Sunblade",
+    "description": "Table: Prescription | Field: PRA_NAME@8112"
+  },
+  "B02126": {
+    "message": "Sword of transcendence; shines like rainbow piercing sun. (Male).\n\nCost: Dark Star*1, Strange Ore*3, Rutile*3, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8112 | Newlines: preserve 1 line break(s)"
+  },
+  "B02127": {
+    "message": "Heaven's Fear",
+    "description": "Table: Prescription | Field: PRA_NAME@8113"
+  },
+  "B02128": {
+    "message": "Ethereal sword summons wind and thunder; backfires fatally if the wielder lacks immortal cultivation. (Male).\nCost: Fire Essence*1, Rutile*4, Spinel*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8113 | Newlines: preserve 1 line break(s)"
+  },
+  "B02129": {
+    "message": "Blackgold Blade",
+    "description": "Table: Prescription | Field: PRA_NAME@8114"
+  },
+  "B02130": {
+    "message": "Short sturdy black gold blade. (Lingsha).\n\nCost: Kunlun Crow Ore*1, Natural Gold*1, Charcoal*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8114 | Newlines: preserve 1 line break(s)"
+  },
+  "B02131": {
+    "message": "Moongaze",
+    "description": "Table: Prescription | Field: PRA_NAME@8115"
+  },
+  "B02132": {
+    "message": "Crescent blade, thin and sharp, balanced offense and defense. (Lingsha).\n\nCost: Purple Gold Dust*2, Charcoal*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8115 | Newlines: preserve 1 line break(s)"
+  },
+  "B02133": {
+    "message": "Taiji Twin",
+    "description": "Table: Prescription | Field: PRA_NAME@8116"
+  },
+  "B02134": {
+    "message": "Holds Taiji power, harmonizes Five Elements; boosted by inner force. (Lingsha).\n\nCost: Gold Ore*3, Bornite*1, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8116 | Newlines: preserve 1 line break(s)"
+  },
+  "B02135": {
+    "message": "Deep Abyss Hook",
+    "description": "Table: Prescription | Field: PRA_NAME@8117"
+  },
+  "B02136": {
+    "message": "Spiritual item with fierce aura, senses killing intent afar. (Lingsha).\n\nCost: Kunlun Crow Ore*4, Rainbow Amber*3, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8117 | Newlines: preserve 1 line break(s)"
+  },
+  "B02137": {
+    "message": "Winter Plum",
+    "description": "Table: Prescription | Field: PRA_NAME@8118"
+  },
+  "B02138": {
+    "message": "Sharp and light, emits cold air; extraordinary treasure. (Lingsha).\n\nCost: Strange Ore*2, Frost Soul*1, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8118 | Newlines: preserve 1 line break(s)"
+  },
+  "B02139": {
+    "message": "Serpent Shadow",
+    "description": "Table: Prescription | Field: PRA_NAME@8119"
+  },
+  "B02140": {
+    "message": "Flowing like green serpent, small and swift, seen only as shadow. (Lingsha).\n\nCost: Spinel*2, Green Langgan*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8119 | Newlines: preserve 1 line break(s)"
+  },
+  "B02141": {
+    "message": "Dragon Claw",
+    "description": "Table: Prescription | Field: PRA_NAME@8120"
+  },
+  "B02142": {
+    "message": "Sharp as dragon claws, forged with fine steel, unbreakable. (Lingsha).\n\nCost: Spinel*2, Rutile*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8120 | Newlines: preserve 1 line break(s)"
+  },
+  "B02143": {
+    "message": "Moonfrost Blade",
+    "description": "Table: Prescription | Field: PRA_NAME@8121"
+  },
+  "B02144": {
+    "message": "Blade made of moonlight; reverses Five Elements for user. (Lingsha).\n\nCost: Peacock Ore*3, Rutile*2, Frostdew Crystal*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8121 | Newlines: preserve 1 line break(s)"
+  },
+  "B02145": {
+    "message": "Sunfire Blade",
+    "description": "Table: Prescription | Field: PRA_NAME@8122"
+  },
+  "B02146": {
+    "message": "Glows with rainbow light, forged with cosmic power; shakes heaven and earth. (Lingsha).\n\nCost: Azure Horn Blade*1, Rutile*2, Haoying Stone*2, Charcoal*5.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8122 | Newlines: preserve 1 line break(s)"
+  },
+  "B02147": {
+    "message": "Maple Harp",
+    "description": "Table: Prescription | Field: PRA_NAME@8123"
+  },
+  "B02148": {
+    "message": "Playing this guqin gives fragrance and refreshes spirit. (Mengli).\n\nCost: Maple Wood*2, Copper Ore*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8123 | Newlines: preserve 1 line break(s)"
+  },
+  "B02149": {
+    "message": "Pinewind",
+    "description": "Table: Prescription | Field: PRA_NAME@8124"
+  },
+  "B02150": {
+    "message": "Sounds like pine wind in empty valley; resonates to shatter boulders. (Mengli).\n\nCost: Frost Soul*2, Cloud Crystal*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8124 | Newlines: preserve 1 line break(s)"
+  },
+  "B02151": {
+    "message": "Jade Lute",
+    "description": "Table: Prescription | Field: PRA_NAME@8125"
+  },
+  "B02152": {
+    "message": "Guqin with celestial silk strings; sound breaks jade with inner force. (Mengli).\n\nCost: Kunlun Crow Ore*2, Tigereye*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8125 | Newlines: preserve 1 line break(s)"
+  },
+  "B02153": {
+    "message": "Crane Cry",
+    "description": "Table: Prescription | Field: PRA_NAME@8126"
+  },
+  "B02154": {
+    "message": "Sounds like crane cry; harms enemies with little inner force. (Mengli).\n\nCost: Rutile*2, Phoenix Wood*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8126 | Newlines: preserve 1 line break(s)"
+  },
+  "B02155": {
+    "message": "Red Feather",
+    "description": "Table: Prescription | Field: PRA_NAME@8127"
+  },
+  "B02156": {
+    "message": "Adorned with divine bird feathers; glows when played. (Mengli).\n\nCost: Maple Wood*8, Bornite*1, Purple Gold Dust*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8127 | Newlines: preserve 1 line break(s)"
+  },
+  "B02157": {
+    "message": "Rough Jade Qin",
+    "description": "Table: Prescription | Field: PRA_NAME@8128"
+  },
+  "B02158": {
+    "message": "Half rare ancient jade, ice silk strings; emits cool air. (Mengli).\n\nCost: Green Jade*6, Frost Soul*1, Kunlun Crow Ore*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8128 | Newlines: preserve 1 line break(s)"
+  },
+  "B02159": {
+    "message": "Blood Jade Zither",
+    "description": "Table: Prescription | Field: PRA_NAME@8129"
+  },
+  "B02160": {
+    "message": "Also called Demon Guqin; draws blood, grows greener with more blood. (Mengli).\n\nCost: Green Jade*6, Rutile*1, Kunlun Crow Ore*1, Frost Soul*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8129 | Newlines: preserve 1 line break(s)"
+  },
+  "B02161": {
+    "message": "Dark Whisper",
+    "description": "Table: Prescription | Field: PRA_NAME@8130"
+  },
+  "B02162": {
+    "message": "Stringless, condensed heaven and earth Qi; nourishes all silently. (Mengli).\n\nCost: Phoenix Wood*14, Peacock Ore*1, Rutile*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8130 | Newlines: preserve 1 line break(s)"
+  },
+  "B02163": {
+    "message": "Silver Horn Comb",
+    "description": "Table: Prescription | Field: PRA_NAME@8131"
+  },
+  "B02164": {
+    "message": "Silver-rimmed half-moon comb, elegant and wards off evil. (Female).\n\nCost: Gold Ore*1, Dark Iron Ore*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8131 | Newlines: preserve 1 line break(s)"
+  },
+  "B02165": {
+    "message": "Whirling Hairband",
+    "description": "Table: Prescription | Field: PRA_NAME@8132"
+  },
+  "B02166": {
+    "message": "Woven like cloud silk, moves without wind; wind god treasure. (Female).\n\nCost: Silk*3, Silk Thread*2, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8132 | Newlines: preserve 1 line break(s)"
+  },
+  "B02167": {
+    "message": "Chestnut Comb",
+    "description": "Table: Prescription | Field: PRA_NAME@8133"
+  },
+  "B02168": {
+    "message": "Wards off water and fire; glows faintly at dawn. (Female).\n\nCost: White Jade*3, Bornite*1, Spinel*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8133 | Newlines: preserve 1 line break(s)"
+  },
+  "B02169": {
+    "message": "Purple Sun Crown",
+    "description": "Table: Prescription | Field: PRA_NAME@8134"
+  },
+  "B02170": {
+    "message": "Common Taoist crown, symbolizes unity of heaven and man. (Male).\n\nCost: Silk Thread*4, Gold Ore*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8134 | Newlines: preserve 1 line break(s)"
+  },
+  "B02171": {
+    "message": "Vermilion Pearl Crown",
+    "description": "Table: Prescription | Field: PRA_NAME@8135"
+  },
+  "B02172": {
+    "message": "Red gold pearl crown, immune to water and fire; dream for Taoists. (Male).\n\nCost: Kunlun Crow Ore*2, Natural Gold*2, Haoying Stone*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8135 | Newlines: preserve 1 line break(s)"
+  },
+  "B02173": {
+    "message": "Heaven-Passing Crown",
+    "description": "Table: Prescription | Field: PRA_NAME@8136"
+  },
+  "B02174": {
+    "message": "Legendary divine helmet; greatly increases magic power and valor. (Male).\n\nCost: Gold Ore*4, Green Jade*1, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8136 | Newlines: preserve 1 line break(s)"
+  },
+  "B02175": {
+    "message": "Jade Cloak",
+    "description": "Table: Prescription | Field: PRA_NAME@8137"
+  },
+  "B02176": {
+    "message": "Ancient jade cloak, fine silk; said to connect spirits. (Female).\nCost: Silk Cloak*1, Silk*2, Silk Thread*18.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8137 | Newlines: preserve 1 line break(s)"
+  },
+  "B02177": {
+    "message": "Phoenix Cloak",
+    "description": "Table: Prescription | Field: PRA_NAME@8138"
+  },
+  "B02178": {
+    "message": "Phoenix embroidered brocade, dazzling bright. (Female).\nCost: Silk Thread*15, Silk*20, Coil Dragon Agate*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8138 | Newlines: preserve 1 line break(s)"
+  },
+  "B02179": {
+    "message": "Snow Silk Robe",
+    "description": "Table: Prescription | Field: PRA_NAME@8139"
+  },
+  "B02180": {
+    "message": "Adorned with snow flowers; calms mind and boosts inner power. (Female).\nCost: Silk Thread*6, Silk*2, Blossom Dress*1, Frost Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8139 | Newlines: preserve 1 line break(s)"
+  },
+  "B02181": {
+    "message": "Rainbow Feather Dress",
+    "description": "Table: Prescription | Field: PRA_NAME@8140"
+  },
+  "B02182": {
+    "message": "Legendary dance dress; glows with rainbow, light as fairy. (Female).\nCost: Silk Thread*2, Silk*30, Coil Dragon Agate*1, Scarlet Firestone*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8140 | Newlines: preserve 1 line break(s)"
+  },
+  "B02183": {
+    "message": "Sea Silk Tunic",
+    "description": "Table: Prescription | Field: PRA_NAME@8141"
+  },
+  "B02184": {
+    "message": "Mermaid-woven tribute to Dragon King; craft lost to world. (Female).\n\nCost: Silk Thread*15, Silk*15, Green Jade*2, Dark Jade*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8141 | Newlines: preserve 1 line break(s)"
+  },
+  "B02185": {
+    "message": "Ethereal Dress",
+    "description": "Table: Prescription | Field: PRA_NAME@8142"
+  },
+  "B02186": {
+    "message": "Ancient imperial treasure, luxuriously gorgeous; now legendary. (Female).\n\nCost: Silk Thread*36, Silk*4, Spinel*1, Dark Jade*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8142 | Newlines: preserve 1 line break(s)"
+  },
+  "B02187": {
+    "message": "Evil-Ward Cloak",
+    "description": "Table: Prescription | Field: PRA_NAME@8143"
+  },
+  "B02188": {
+    "message": "Charmed by master; wards off cold and resists illness. (Male).\n\nCost: Silk Thread*20, Purple Gold Dust*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8143 | Newlines: preserve 1 line break(s)"
+  },
+  "B02189": {
+    "message": "Black Sable Fur",
+    "description": "Table: Prescription | Field: PRA_NAME@8144"
+  },
+  "B02190": {
+    "message": "Precious black sable fur, glossy and bright. (Male).\n\nCost: Silk Thread*25, Purple Gold Dust*2, White Jade*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8144 | Newlines: preserve 1 line break(s)"
+  },
+  "B02191": {
+    "message": "Cloud Scale Armor",
+    "description": "Table: Prescription | Field: PRA_NAME@8145"
+  },
+  "B02192": {
+    "message": "Armor with colorful fine scales, like flowing cloud pattern. (Male).\n\nCost: Natural Gold*12, Beast Hide*5, Charcoal*15.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8145 | Newlines: preserve 1 line break(s)"
+  },
+  "B02193": {
+    "message": "Cloudwing Armor",
+    "description": "Table: Prescription | Field: PRA_NAME@8146"
+  },
+  "B02194": {
+    "message": "Flexible light armor; ordinary weapons cannot harm. (Male).\n\nCost: Kunlun Crow Ore*10, Natural Gold*5, Charcoal*18.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8146 | Newlines: preserve 1 line break(s)"
+  },
+  "B02195": {
+    "message": "Taiji Soft Armor",
+    "description": "Table: Prescription | Field: PRA_NAME@8147"
+  },
+  "B02196": {
+    "message": "Soft woven yet extremely tough, Taiji soft over hard. (Male).\n\nCost: Peacock Ore*10, Kunwu Sand*8, Charcoal*20.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8147 | Newlines: preserve 1 line break(s)"
+  },
+  "B02197": {
+    "message": "Xuanwu Armor",
+    "description": "Table: Prescription | Field: PRA_NAME@8148"
+  },
+  "B02198": {
+    "message": "Named after Black Tortoise; matches divine spiritual power. (Male).\n\nCost: Beast Hide*30, Silk*4, Rutile*2, Spinel*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8148 | Newlines: preserve 1 line break(s)"
+  },
+  "B02199": {
+    "message": "Gold Shoes",
+    "description": "Table: Prescription | Field: PRA_NAME@8149"
+  },
+  "B02200": {
+    "message": "Covered with thin gold carved sheets, delicate and pretty. (Female).\n\nCost: Purple Gold Dust*3, Silk*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8149 | Newlines: preserve 1 line break(s)"
+  },
+  "B02201": {
+    "message": "Scale Boots",
+    "description": "Table: Prescription | Field: PRA_NAME@8150"
+  },
+  "B02202": {
+    "message": "Scale patterns on boots glow dimly, chilling to see. (Female).\n\nCost: Beast Hide*4, Silk*2, Peacock Ore*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8150 | Newlines: preserve 1 line break(s)"
+  },
+  "B02203": {
+    "message": "Lingbo Shoes",
+    "description": "Table: Prescription | Field: PRA_NAME@8151"
+  },
+  "B02204": {
+    "message": "Like jade-carved lotus; wearer light as flying, free to roam. (Female).\n\nCost: Silk Thread*4, Silk*4, Rutile*1, Sun Soul*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8151 | Newlines: preserve 1 line break(s)"
+  },
+  "B02205": {
+    "message": "Eagle Stomp",
+    "description": "Table: Prescription | Field: PRA_NAME@8152"
+  },
+  "B02206": {
+    "message": "Sole like eagle claws; climb cliffs as on flat ground. (Male).\n\nCost: Silk Thread*4, Silk*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8152 | Newlines: preserve 1 line break(s)"
+  },
+  "B02207": {
+    "message": "Windwalkers",
+    "description": "Table: Prescription | Field: PRA_NAME@8153"
+  },
+  "B02208": {
+    "message": "Required for mortals to fly with swords. (Male).\n\nCost: Silk Thread*3, Silk*3, Green Jade*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8153 | Newlines: preserve 1 line break(s)"
+  },
+  "B02209": {
+    "message": "Vital Shoes",
+    "description": "Table: Prescription | Field: PRA_NAME@8154"
+  },
+  "B02210": {
+    "message": "Qin dynasty court shoes; crafted by alchemists, prolongs life. (Male).\n\nCost: Silk*6, Beast Hide*3, Scarlet Firestone*2.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8154 | Newlines: preserve 1 line break(s)"
+  },
+  "B02211": {
+    "message": "Drunken Immortal",
+    "description": "Table: Prescription | Field: PRA_NAME@8155"
+  },
+  "B02212": {
+    "message": "Apply to weapons - Drunken dream stance, may cause sleep or frenzy.\n\nCost: Fine Nectar*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8155 | Newlines: preserve 2 line break(s)"
+  },
+  "B02213": {
+    "message": "After Normal Attack, 30% chance to inflict Sleep or Mad on Target.",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8155"
+  },
+  "B02214": {
+    "message": "Fortune",
+    "description": "Table: Prescription | Field: PRA_NAME@8156"
+  },
+  "B02215": {
+    "message": "Apply to weapons - Spirit of Wealth, gathers gold and treasures.\n\nCost: Fortune Pearl*1, Gold Shard*3.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8156 | Newlines: preserve 2 line break(s)"
+  },
+  "B02216": {
+    "message": "After Normal Attack, 30% chance to Steal",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8156"
+  },
+  "B02217": {
+    "message": "Fox Immortal Manifestation",
+    "description": "Table: Prescription | Field: PRA_NAME@8157"
+  },
+  "B02218": {
+    "message": "Apply to weapons - Fox Fairy skill, harms friend and foe, hard to control.\n\nCost: Nine Tail Fur*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8157 | Newlines: preserve 2 line break(s)"
+  },
+  "B02219": {
+    "message": "After Hit, 30% chance to inflict Confuse on Target, increase PHY",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8157"
+  },
+  "B02220": {
+    "message": "Blazing Flame",
+    "description": "Table: Prescription | Field: PRA_NAME@8158"
+  },
+  "B02221": {
+    "message": "Apply to weapons - Blazing fire spirit, deals extreme fire damage.\n\nCost: Flame Pearl*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8158 | Newlines: preserve 2 line break(s)"
+  },
+  "B02222": {
+    "message": "Fire damage +50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8158"
+  },
+  "B02223": {
+    "message": "Illusory Wind",
+    "description": "Table: Prescription | Field: PRA_NAME@8159"
+  },
+  "B02224": {
+    "message": "Apply to weapons - Fairy feather spirit, deals extreme wind damage.\n\nCost: Rainbow Plume*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8159 | Newlines: preserve 2 line break(s)"
+  },
+  "B02225": {
+    "message": "Wind Damage +50",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8159"
+  },
+  "B02226": {
+    "message": "Candle Dragon's Protection",
+    "description": "Table: Prescription | Field: PRA_NAME@8160"
+  },
+  "B02227": {
+    "message": "Apply to body armor - Candle Dragon spirit, protects against all Five Elements.\n\nCost: Candle Dragon Scale*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8160 | Newlines: preserve 2 line break(s)"
+  },
+  "B02228": {
+    "message": "Water, Fire, Thunder, Wind, Earth Absorb +20%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8160"
+  },
+  "B02229": {
+    "message": "Spirit Feather",
+    "description": "Table: Prescription | Field: PRA_NAME@8161"
+  },
+  "B02230": {
+    "message": "Apply to weapons - Divine Wood feather, restores HP and MP.\n\nCost: Divine Wood Feather*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8161 | Newlines: preserve 2 line break(s)"
+  },
+  "B02231": {
+    "message": "10% HP per turn Recover",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8161"
+  },
+  "B02232": {
+    "message": "Lingmeng",
+    "description": "Table: Prescription | Field: PRA_NAME@8162"
+  },
+  "B02233": {
+    "message": "Apply to weapons - Powerful dream spirit, extremely strong magic.\n\nCost: Dream Prism*1, Nightstone*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8162 | Newlines: preserve 2 line break(s)"
+  },
+  "B02234": {
+    "message": "Magic damage +30%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8162"
+  },
+  "B02235": {
+    "message": "Martial Soul",
+    "description": "Table: Prescription | Field: PRA_NAME@8163"
+  },
+  "B02236": {
+    "message": "Apply to weapons - Guardian power, greatly increases attack.\n\nCost: Fancy Demon Orb*1.",
+    "description": "Table: Prescription | Field: PRA_DESCRIPTION@8163 | Newlines: preserve 2 line break(s)"
+  },
+  "B02237": {
+    "message": "Physical Damage+30%",
+    "description": "Table: Prescription | Field: PRA_PROPERTY@8163"
+  },
+  "B02688": {
+    "message": "Item ID",
+    "description": "Table: Property | Field: [列名]ID"
+  },
+  "B02689": {
+    "message": "Item Name",
+    "description": "Table: Property | Field: [列名]PA_NAME"
+  },
+  "B02690": {
+    "message": "Item Description",
+    "description": "Table: Property | Field: [列名]PA_DESCRIPTION"
+  },
+  "B02691": {
+    "message": "Item attribute description",
+    "description": "Table: Property | Field: [列名]PA_PROPERTY"
+  },
+  "B02692": {
+    "message": "2D Icon",
+    "description": "Table: Property | Field: [列名]PA_ICON"
+  },
+  "B02693": {
+    "message": "3D Model Number",
+    "description": "Table: Property | Field: [列名]PA_MODEL"
+  },
+  "B02694": {
+    "message": "3D Texture Number",
+    "description": "Table: Property | Field: [列名]PA_TEXTURE"
+  },
+  "B02695": {
+    "message": "Attached Special Effect",
+    "description": "Table: Property | Field: [列名]PA_ATTACHED_EFFECT"
+  },
+  "B02696": {
+    "message": "Item Type",
+    "description": "Table: Property | Field: [列名]TYPE"
+  },
+  "B02697": {
+    "message": "Item Level",
+    "description": "Table: Property | Field: [列名]PRIZE_LEVEL"
+  },
+  "B02698": {
+    "message": "Target",
+    "description": "Table: Property | Field: [列名]TARGET"
+  },
+  "B02699": {
+    "message": "Tianhe Usable",
+    "description": "Table: Property | Field: [列名]ePT_TIANHE_CAN_USE"
+  },
+  "B02700": {
+    "message": "Lingsha Usable",
+    "description": "Table: Property | Field: [列名]ePT_LINSHA_CAN_USE"
+  },
+  "B02701": {
+    "message": "Mengli Usable",
+    "description": "Table: Property | Field: [列名]ePT_MENGLI_CAN_USE"
+  },
+  "B02702": {
+    "message": "Ziying Usable",
+    "description": "Table: Property | Field: [列名]ePT_ZIYING_CAN_USE"
+  },
+  "B02703": {
+    "message": "AI Command Type",
+    "description": "Table: Property | Field: [列名]AI_CMD_TYPE"
+  },
+  "B02704": {
+    "message": "Item Gold Price",
+    "description": "Table: Property | Field: [列名]PA_PRICE"
+  },
+  "B02705": {
+    "message": "Attached Skill",
+    "description": "Table: Property | Field: [列名]PA_ATTACHED_SKILL"
+  },
+  "B02706": {
+    "message": "Can be Discarded or Sold",
+    "description": "Table: Property | Field: [列名]CANDROP"
+  },
+  "B02707": {
+    "message": "Can be Used in System",
+    "description": "Table: Property | Field: [列名]CANUSE_IN_SYSUI"
+  },
+  "B02708": {
+    "message": "Throw Type",
+    "description": "Table: Property | Field: [列名]PA_ATK_TYPE"
+  },
+  "B02709": {
+    "message": "Attack damage calculation time",
+    "description": "Table: Property | Field: [列名]PA_ATK_DELAY"
+  },
+  "B02710": {
+    "message": "Mending Herb",
+    "description": "Table: Property | Field: PA_NAME@3000"
+  },
+  "B02711": {
+    "message": "A common herb in the wild, quite effective for treating external injuries.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3000"
+  },
+  "B02712": {
+    "message": "Small HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3000"
+  },
+  "B02713": {
+    "message": "Marching Pill",
+    "description": "Table: Property | Field: PA_NAME@3001"
+  },
+  "B02714": {
+    "message": "Folk remedy; consuming it promotes blood circulation.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3001"
+  },
+  "B02715": {
+    "message": "Moderate HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3001"
+  },
+  "B02716": {
+    "message": "Heart Pill",
+    "description": "Table: Property | Field: PA_NAME@3002"
+  },
+  "B02717": {
+    "message": "Alchemist's secret pill, helps one quickly recover stamina.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3002"
+  },
+  "B02718": {
+    "message": "Large HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3002"
+  },
+  "B02719": {
+    "message": "Renewal Salve",
+    "description": "Table: Property | Field: PA_NAME@3003"
+  },
+  "B02720": {
+    "message": "An ointment refined by immortals, possessing the miraculous effect of regenerating flesh on bone.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3003"
+  },
+  "B02721": {
+    "message": "Full HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3003"
+  },
+  "B02722": {
+    "message": "Gentian Herb",
+    "description": "Table: Property | Field: PA_NAME@3004"
+  },
+  "B02723": {
+    "message": "A miraculous herb with blood-tonifying and essence-nourishing effects. Common folk consider it a god-given herb, and due to its extremely bitter taste, it's called Gentian.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3004"
+  },
+  "B02724": {
+    "message": "[Team] Moderate HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3004"
+  },
+  "B02725": {
+    "message": "Hanling Fruit",
+    "description": "Table: Property | Field: PA_NAME@3005"
+  },
+  "B02726": {
+    "message": "Fruit born in blessed lands of immortal mountains, containing the spiritual energy of mountains and rivers. Eating it can make one radiant and greatly boost energy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3005"
+  },
+  "B02727": {
+    "message": "[Team] Large HP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3005"
+  },
+  "B02728": {
+    "message": "Moonberry",
+    "description": "Table: Property | Field: PA_NAME@3006"
+  },
+  "B02729": {
+    "message": "A common wild fruit that refreshes and invigorates the mind.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3006"
+  },
+  "B02730": {
+    "message": "Small MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3006"
+  },
+  "B02731": {
+    "message": "Soothing Pill",
+    "description": "Table: Property | Field: PA_NAME@3007"
+  },
+  "B02732": {
+    "message": "A pill meticulously refined by a mystic to refresh the spirit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3007"
+  },
+  "B02733": {
+    "message": "Moderate MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3007"
+  },
+  "B02734": {
+    "message": "Cold Focus Incense",
+    "description": "Table: Property | Field: PA_NAME@3008"
+  },
+  "B02735": {
+    "message": "Piercingly cold with a strange fragrance, instantly calms the mind.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3008"
+  },
+  "B02736": {
+    "message": "Large MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3008"
+  },
+  "B02737": {
+    "message": "Celestial Dew",
+    "description": "Table: Property | Field: PA_NAME@3009"
+  },
+  "B02738": {
+    "message": "The bottle contains clear qi transformed from sacred spiritual water; a sniff greatly refreshes the spirit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3009"
+  },
+  "B02739": {
+    "message": "Full MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3009"
+  },
+  "B02740": {
+    "message": "Jade Powder",
+    "description": "Table: Property | Field: PA_NAME@3010"
+  },
+  "B02741": {
+    "message": "Daoist elixir, regulates meridians, restores spirit and vitality.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3010"
+  },
+  "B02742": {
+    "message": "[Team] Small MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3010"
+  },
+  "B02743": {
+    "message": "Coagulate Pill",
+    "description": "Table: Property | Field: PA_NAME@3011"
+  },
+  "B02744": {
+    "message": "A crimson pill; besides regulating Qi and blood, it also preserves youth and beauty.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3011"
+  },
+  "B02745": {
+    "message": "[Team] Large MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3011"
+  },
+  "B02746": {
+    "message": "Osmanthus Cake",
+    "description": "Table: Property | Field: PA_NAME@3012"
+  },
+  "B02747": {
+    "message": "Pastry made from glutinous rice flour and osmanthus, sweet and soft, rich osmanthus aroma.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3012"
+  },
+  "B02748": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3012"
+  },
+  "B02749": {
+    "message": "Bagong Tofu",
+    "description": "Table: Property | Field: PA_NAME@3013"
+  },
+  "B02750": {
+    "message": "Tofu made from the sweet, cool spring water of Bagong Mountain. White as pure jade, fine as congealed fat, with a refreshing taste.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3013"
+  },
+  "B02751": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3013"
+  },
+  "B02752": {
+    "message": "Crisp Twists",
+    "description": "Table: Property | Field: PA_NAME@3014"
+  },
+  "B02753": {
+    "message": "A common fried dough snack in Chenzhou, shaped like coiled pastry, crisp and fragrant.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3014"
+  },
+  "B02754": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3014"
+  },
+  "B02755": {
+    "message": "Pilaf",
+    "description": "Table: Property | Field: PA_NAME@3015"
+  },
+  "B02756": {
+    "message": "Unique Pilaf from the Western Regions, glossy and shiny, delicious and aromatic.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3015"
+  },
+  "B02757": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3015"
+  },
+  "B02758": {
+    "message": "8-Treasure Rice",
+    "description": "Table: Property | Field: PA_NAME@3016"
+  },
+  "B02759": {
+    "message": "Made primarily from glutinous rice, with candied dates, assorted preserved fruit strips, and over a dozen other ingredients-rich in color, sweet, sticky, and glossy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3016"
+  },
+  "B02760": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3016"
+  },
+  "B02761": {
+    "message": "Ghost City Chicken",
+    "description": "Table: Property | Field: PA_NAME@3017"
+  },
+  "B02762": {
+    "message": "Seasonings poured over cooked chicken, spicy and flavorful, a most common dish in Fengdu.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3017"
+  },
+  "B02763": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3017"
+  },
+  "B02764": {
+    "message": "Ginkgo Porridge",
+    "description": "Table: Property | Field: PA_NAME@3018"
+  },
+  "B02765": {
+    "message": "A porridge made with lily bulbs, jujubes, ginkgo nuts, and a small amount of rock sugar, simmered over low heat. Nourishes yin, moistens lungs, and dispels negative conditions.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3018"
+  },
+  "B02766": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3018"
+  },
+  "B02767": {
+    "message": "Huai Fish Soup",
+    "description": "Table: Property | Field: PA_NAME@3019"
+  },
+  "B02768": {
+    "message": "Fish soup carefully stewed with thick-fleshed Huaiwang fish, delicious and tender in texture.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3019"
+  },
+  "B02769": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3019"
+  },
+  "B02770": {
+    "message": "Drunken Jujube",
+    "description": "Table: Property | Field: PA_NAME@3020"
+  },
+  "B02771": {
+    "message": "Made by mixing white wine and fresh dates, then sealed for fermentation; Drunken Jujube has a rich aroma and crisp sweetness, nourishing for the body.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3020"
+  },
+  "B02772": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3020"
+  },
+  "B02773": {
+    "message": "Milk Tea",
+    "description": "Table: Property | Field: PA_NAME@3021"
+  },
+  "B02774": {
+    "message": "Brewed by mixing brick tea with fresh milk, rich in dairy aroma, refreshing and invigorating-an essential daily drink for the Hu people.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3021"
+  },
+  "B02775": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3021"
+  },
+  "B02776": {
+    "message": "Laojiu",
+    "description": "Table: Property | Field: PA_NAME@3022"
+  },
+  "B02777": {
+    "message": "Brewed with unique ingredients and process, distinctive flavor. Regular drinking can make one energetic.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3022"
+  },
+  "B02778": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3022"
+  },
+  "B02779": {
+    "message": "Meng Po's Porridge",
+    "description": "Table: Property | Field: PA_NAME@3023"
+  },
+  "B02780": {
+    "message": "Meng Po's Porridge comes in meat and vegetarian versions. The meat one is savory, the veggie one fragrant. Legend says drinking it makes you forget the past, but the Meng Po's Porridge seen in the world is just a famous snack from Fengdu.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3023"
+  },
+  "B02781": {
+    "message": "Restores a percentage of HP and MP. \n\nCannot be used in battle.",
+    "description": "Table: Property | Field: PA_PROPERTY@3023"
+  },
+  "B02782": {
+    "message": "Royal Jelly",
+    "description": "Table: Property | Field: PA_NAME@3024"
+  },
+  "B02783": {
+    "message": "Refined from superior royal jelly, and quite expensive, nourishing and invigorating.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3024"
+  },
+  "B02784": {
+    "message": "Small HP and MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3024"
+  },
+  "B02785": {
+    "message": "Mender Powder",
+    "description": "Table: Property | Field: PA_NAME@3025"
+  },
+  "B02786": {
+    "message": "An item commonly carried by martial artists; has some curative effect on both internal and external injuries.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3025"
+  },
+  "B02787": {
+    "message": "Moderate HP and MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3025"
+  },
+  "B02788": {
+    "message": "Bodhi Dew",
+    "description": "Table: Property | Field: PA_NAME@3026"
+  },
+  "B02789": {
+    "message": "Legendary secret medicine left by Patriarch Bodhi, regulating qi, blood, and meridians.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3026"
+  },
+  "B02790": {
+    "message": "Large HP and MP Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3026"
+  },
+  "B02791": {
+    "message": "Spirit Grass",
+    "description": "Table: Property | Field: PA_NAME@3027"
+  },
+  "B02792": {
+    "message": "An immortal grass born where the heaven and earth's spiritual energy gathers; consuming it makes the body light, eyes clear, and spiritual power full.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3027"
+  },
+  "B02793": {
+    "message": "Greatly increases WILL 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3027"
+  },
+  "B02794": {
+    "message": "Soaring Fruit",
+    "description": "Table: Property | Field: PA_NAME@3028"
+  },
+  "B02795": {
+    "message": "Fruit grown on thousand-ren cliffs, evergreen for millennia; long-term consumption grants immortality.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3028"
+  },
+  "B02796": {
+    "message": "Single HP and MP Full Recover",
+    "description": "Table: Property | Field: PA_PROPERTY@3028"
+  },
+  "B02797": {
+    "message": "Spirit Incense",
+    "description": "Table: Property | Field: PA_NAME@3029"
+  },
+  "B02798": {
+    "message": "Secretly made rare incense, said to revive the dead.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3029"
+  },
+  "B02799": {
+    "message": "Revive with Small HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3029"
+  },
+  "B02800": {
+    "message": "Revival Drink",
+    "description": "Table: Property | Field: PA_NAME@3030"
+  },
+  "B02801": {
+    "message": "Blended from dew on fairy grass leaves collected by goddesses; consuming it can revive from desperate situations.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3030"
+  },
+  "B02802": {
+    "message": "Revive with Large HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3030"
+  },
+  "B02803": {
+    "message": "Vital Dew",
+    "description": "Table: Property | Field: PA_NAME@3031"
+  },
+  "B02804": {
+    "message": "A supreme holy medicine left by an immortal, capable of bringing the dead back to life.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3031"
+  },
+  "B02805": {
+    "message": "Revive with Full HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3031"
+  },
+  "B02806": {
+    "message": "Clotting Essence",
+    "description": "Table: Property | Field: PA_NAME@3032"
+  },
+  "B02807": {
+    "message": "A common remedy in the martial world; restores HP, regenerates flesh, clears the mind, and brightens the eyes.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3032"
+  },
+  "B02808": {
+    "message": "Small HP Recover and \n\nremoves Sleep, Mad, Confusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3032"
+  },
+  "B02809": {
+    "message": "Sandal Powder",
+    "description": "Table: Property | Field: PA_NAME@3033"
+  },
+  "B02810": {
+    "message": "Contains eight precious herbs and sandalwood; replenishes blood, dispels evil, with no taboos.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3033"
+  },
+  "B02811": {
+    "message": "Large HP Recover and \n\nremoves Paralyze, Seal, Forbid",
+    "description": "Table: Property | Field: PA_PROPERTY@3033"
+  },
+  "B02812": {
+    "message": "Frost Toad Dew",
+    "description": "Table: Property | Field: PA_NAME@3034"
+  },
+  "B02813": {
+    "message": "A medicine that clears the mind and brightens vision; must be stored in crystal bottles to preserve its millennia-old cold energy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3034"
+  },
+  "B02814": {
+    "message": "Slightly increases WILL 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3034"
+  },
+  "B02815": {
+    "message": "Fire Herb",
+    "description": "Table: Property | Field: PA_NAME@3035"
+  },
+  "B02816": {
+    "message": "Entirely fiery-red miraculous herb, inherently counters water.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3035"
+  },
+  "B02817": {
+    "message": "Removes Water Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3035"
+  },
+  "B02818": {
+    "message": "Frost Lotus",
+    "description": "Table: Property | Field: PA_NAME@3036"
+  },
+  "B02819": {
+    "message": "Fruit of the ice lotus, born in frigid lands, supremely yin and cold.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3036"
+  },
+  "B02820": {
+    "message": "Removes Fire Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3036"
+  },
+  "B02821": {
+    "message": "Moonfrost Stone",
+    "description": "Table: Property | Field: PA_NAME@3037"
+  },
+  "B02822": {
+    "message": "A lustrous, jade-like stone that can absorb moonlight as its own spiritual energy, can relieve Thunder Poison.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3037"
+  },
+  "B02823": {
+    "message": "Removes Thunder Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3037"
+  },
+  "B02824": {
+    "message": "Wind Vine",
+    "description": "Table: Property | Field: PA_NAME@3038"
+  },
+  "B02825": {
+    "message": "Vine that can cure Wind Poison, grows on sheer cliffs.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3038"
+  },
+  "B02826": {
+    "message": "Removes Wind Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3038"
+  },
+  "B02827": {
+    "message": "Earthleaf Incense",
+    "description": "Table: Property | Field: PA_NAME@3039"
+  },
+  "B02828": {
+    "message": "A leaf from the Spirit Cedar, yellowish-brown throughout, emits a faint fragrance that can neutralize poisons.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3039"
+  },
+  "B02829": {
+    "message": "Removes Earth Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3039"
+  },
+  "B02830": {
+    "message": "Deadly Gentian",
+    "description": "Table: Property | Field: PA_NAME@3040"
+  },
+  "B02831": {
+    "message": "The most poisonous substance under heaven; contact means instant death, but it can also use poison to counteract poison, curing all rare poisons.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3040"
+  },
+  "B02832": {
+    "message": "Cures Poison (any)\n\ninstant death if self not poisoned",
+    "description": "Table: Property | Field: PA_PROPERTY@3040"
+  },
+  "B02833": {
+    "message": "Might Pill",
+    "description": "Table: Property | Field: PA_NAME@3041"
+  },
+  "B02834": {
+    "message": "Pill made from ginseng and turtle, strengthens the body.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3041"
+  },
+  "B02835": {
+    "message": "Slightly increases Physical 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3041"
+  },
+  "B02836": {
+    "message": "Dragon Marrow",
+    "description": "Table: Property | Field: PA_NAME@3042"
+  },
+  "B02837": {
+    "message": "Stone fragments from a dragon's lair, imbued with the dragon's magic power, can multiply a person's combat strength several times over.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3042"
+  },
+  "B02838": {
+    "message": "Greatly increases Physical 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3042"
+  },
+  "B02839": {
+    "message": "Golden Shed",
+    "description": "Table: Property | Field: PA_NAME@3043"
+  },
+  "B02840": {
+    "message": "A rare spiritual medicine; instantly boosts own Defense upon consumption.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3043"
+  },
+  "B02841": {
+    "message": "Slightly increases Defense 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3043"
+  },
+  "B02842": {
+    "message": "Vajra Mantra",
+    "description": "Table: Property | Field: PA_NAME@3044"
+  },
+  "B02843": {
+    "message": "A talisman drawn by a Taoist master, with the effect of Vajra protection.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3044"
+  },
+  "B02844": {
+    "message": "Greatly increases Defense 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3044"
+  },
+  "B02845": {
+    "message": "Swift Pill",
+    "description": "Table: Property | Field: PA_NAME@3045"
+  },
+  "B02846": {
+    "message": "Miraculous pill that makes one light as a swallow.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3045"
+  },
+  "B02847": {
+    "message": "Slightly increases Speed 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3045"
+  },
+  "B02848": {
+    "message": "Gale Talisman",
+    "description": "Table: Property | Field: PA_NAME@3046"
+  },
+  "B02849": {
+    "message": "A talisman drawn by a Taoist master, possessing the power to make one's feet fleet.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3046"
+  },
+  "B02850": {
+    "message": "Greatly increases Speed 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3046"
+  },
+  "B02851": {
+    "message": "Luck Talisman",
+    "description": "Table: Property | Field: PA_NAME@3047"
+  },
+  "B02852": {
+    "message": "The characters 'Auspicious As You Wish' written in cinnabar on talisman paper can bring blessings and increase luck.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3047"
+  },
+  "B02853": {
+    "message": "Slightly increases Luck 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3047"
+  },
+  "B02854": {
+    "message": "Fate Token",
+    "description": "Table: Property | Field: PA_NAME@3048"
+  },
+  "B02855": {
+    "message": "A token made from a piece of spiritual jade, containing powerful magic that can elevate a person's luck to its limit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3048"
+  },
+  "B02856": {
+    "message": "Greatly increases Luck 5 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3048"
+  },
+  "B02857": {
+    "message": "Purple Radish",
+    "description": "Table: Property | Field: PA_NAME@3049"
+  },
+  "B02858": {
+    "message": "A celestial herb that stayed alive frozen in profound ice for a thousand years, effective for soothing muscles and bones.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3049"
+  },
+  "B02859": {
+    "message": "cure Paralyze",
+    "description": "Table: Property | Field: PA_PROPERTY@3049"
+  },
+  "B02860": {
+    "message": "Gold Vine",
+    "description": "Table: Property | Field: PA_NAME@3050"
+  },
+  "B02861": {
+    "message": "A golden vine resembling dragon whiskers, said to be able to dispel curses.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3050"
+  },
+  "B02862": {
+    "message": "cure Seal",
+    "description": "Table: Property | Field: PA_PROPERTY@3050"
+  },
+  "B02863": {
+    "message": "Moon Hibiscus",
+    "description": "Table: Property | Field: PA_NAME@3051"
+  },
+  "B02864": {
+    "message": "This flower blooms once every ten thousand years; smelling its fragrance makes one invulnerable to all taboos.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3051"
+  },
+  "B02865": {
+    "message": "cure Forbid",
+    "description": "Table: Property | Field: PA_PROPERTY@3051"
+  },
+  "B02866": {
+    "message": "Skyheart Herb",
+    "description": "Table: Property | Field: PA_NAME@3052"
+  },
+  "B02867": {
+    "message": "Immortal grass imbued with mountain and river spiritual energy; its fragrance instantly clears the mind.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3052"
+  },
+  "B02868": {
+    "message": "cure Sleep",
+    "description": "Table: Property | Field: PA_PROPERTY@3052"
+  },
+  "B02869": {
+    "message": "Calming Pill",
+    "description": "Table: Property | Field: PA_NAME@3053"
+  },
+  "B02870": {
+    "message": "A spiritual elixir coveted by cultivators; calms the heart and harmonizes the spirit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3053"
+  },
+  "B02871": {
+    "message": "cure Mad",
+    "description": "Table: Property | Field: PA_PROPERTY@3053"
+  },
+  "B02872": {
+    "message": "Banishing Jade",
+    "description": "Table: Property | Field: PA_NAME@3054"
+  },
+  "B02873": {
+    "message": "Talisman to ward off evil, imbued with immortal power, resists demonic arts.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3054"
+  },
+  "B02874": {
+    "message": "cure Confusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3054"
+  },
+  "B02875": {
+    "message": "Prism Gem",
+    "description": "Table: Property | Field: PA_NAME@3055"
+  },
+  "B02876": {
+    "message": "Legend says it's a gem left in the mortal world when Nüwa mended the heavens, containing infinite divine power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3055"
+  },
+  "B02877": {
+    "message": "cure all negative statuses",
+    "description": "Table: Property | Field: PA_PROPERTY@3055"
+  },
+  "B02878": {
+    "message": "Binding Rope",
+    "description": "Table: Property | Field: PA_NAME@3056"
+  },
+  "B02879": {
+    "message": "A silk rope enchanted with a spell, capable of immobilizing monsters.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3056"
+  },
+  "B02880": {
+    "message": "Enemy Paralyze 3 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3056"
+  },
+  "B02881": {
+    "message": "Seal Talisman",
+    "description": "Table: Property | Field: PA_NAME@3057"
+  },
+  "B02882": {
+    "message": "Mysterious symbols written on paper with cinnabar, capable of sealing enemy spells.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3057"
+  },
+  "B02883": {
+    "message": "Enemy Seal 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3057"
+  },
+  "B02884": {
+    "message": "Spirit Lock",
+    "description": "Table: Property | Field: PA_NAME@3058"
+  },
+  "B02885": {
+    "message": "Originally used by ghosts to claim souls, imbued with divine and demonic power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3058"
+  },
+  "B02886": {
+    "message": "Enemy Forbid 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3058"
+  },
+  "B02887": {
+    "message": "Dream Bell",
+    "description": "Table: Property | Field: PA_NAME@3059"
+  },
+  "B02888": {
+    "message": "The bell's chime captivates souls, causing listeners to fall into a dreamlike state, losing all consciousness.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3059"
+  },
+  "B02889": {
+    "message": "Enemy Sleep 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3059"
+  },
+  "B02890": {
+    "message": "Demon Dust",
+    "description": "Table: Property | Field: PA_NAME@3060"
+  },
+  "B02891": {
+    "message": "Infused with Taoist immortal power, it can bewilder and confuse ghostly and demonic spirits.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3060"
+  },
+  "B02892": {
+    "message": "Enemy Mad 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3060"
+  },
+  "B02893": {
+    "message": "Daze Powder",
+    "description": "Table: Property | Field: PA_NAME@3061"
+  },
+  "B02894": {
+    "message": "Refined from eighty-one celestial herbs, can instantly throw enemies into mental chaos.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3061"
+  },
+  "B02895": {
+    "message": "Enemy Confused 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3061"
+  },
+  "B02896": {
+    "message": "Moonsmoke Mirror",
+    "description": "Table: Property | Field: PA_NAME@3062"
+  },
+  "B02897": {
+    "message": "Using the divine power attached to the mirror, it can reflect the enemy's Attack back.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3062"
+  },
+  "B02898": {
+    "message": "Reflection 3 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3062"
+  },
+  "B02899": {
+    "message": "Spirit Jade",
+    "description": "Table: Property | Field: PA_NAME@3063"
+  },
+  "B02900": {
+    "message": "A precious jade that gathers spiritual energy from heaven and earth; its emitted light can protect the body.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3063"
+  },
+  "B02901": {
+    "message": "Single Wall 3 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3063"
+  },
+  "B02902": {
+    "message": "Phantom Crystal",
+    "description": "Table: Property | Field: PA_NAME@3064"
+  },
+  "B02903": {
+    "message": "A mysterious treasure belonging to none of the six realms. After use, temporarily resists all immortal arts.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3064"
+  },
+  "B02904": {
+    "message": "Single Barrier 3 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3064"
+  },
+  "B02905": {
+    "message": "Shadow Stone",
+    "description": "Table: Property | Field: PA_NAME@3065"
+  },
+  "B02906": {
+    "message": "A gem refined from the essence of moonlight; Use to become invisible.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3065"
+  },
+  "B02907": {
+    "message": "Single Invisible 3 rounds",
+    "description": "Table: Property | Field: PA_PROPERTY@3065"
+  },
+  "B02908": {
+    "message": "Rake Manual",
+    "description": "Table: Property | Field: PA_NAME@3066"
+  },
+  "B02909": {
+    "message": "A somewhat tattered book, detailing how to use a rake.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3066"
+  },
+  "B02910": {
+    "message": "Earth Spirit Pearl",
+    "description": "Table: Property | Field: PA_NAME@3067"
+  },
+  "B02911": {
+    "message": "An earth spirit pearl containing boundless magical power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3067"
+  },
+  "B02912": {
+    "message": "Return to maze entrance",
+    "description": "Table: Property | Field: PA_PROPERTY@3067"
+  },
+  "B02913": {
+    "message": "Silver Sting",
+    "description": "Table: Property | Field: PA_NAME@3068"
+  },
+  "B02914": {
+    "message": "Belongs to spray-type hidden weapons; when used, silver dust flies in the air, containing deadly poison, harming on contact.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3068"
+  },
+  "B02915": {
+    "message": "Enemy Water Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3068"
+  },
+  "B02916": {
+    "message": "Poison Beehive",
+    "description": "Table: Property | Field: PA_NAME@3069"
+  },
+  "B02917": {
+    "message": "Nest inhabited by many poisonous bees. Accidentally touching it will cause painful bee stings.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3069"
+  },
+  "B02918": {
+    "message": "Enemy Fire Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3069"
+  },
+  "B02919": {
+    "message": "Cold Shadow Sand",
+    "description": "Table: Property | Field: PA_NAME@3070"
+  },
+  "B02920": {
+    "message": "Sand taken from deep cold pools, congealed with cold qi, harming enemies unseen.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3070"
+  },
+  "B02921": {
+    "message": "Enemy Thunder Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3070"
+  },
+  "B02922": {
+    "message": "Throat Feather",
+    "description": "Table: Property | Field: PA_NAME@3071"
+  },
+  "B02923": {
+    "message": "The blade is extremely sharp and coated with poison from Zhen bird feathers, lethal upon drawing blood.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3071"
+  },
+  "B02924": {
+    "message": "Enemy Wind Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3071"
+  },
+  "B02925": {
+    "message": "Phosphor Sand",
+    "description": "Table: Property | Field: PA_NAME@3072"
+  },
+  "B02926": {
+    "message": "Made from iron ore sand mixed with snake venom, it glows with phosphorescence in the dark.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3072"
+  },
+  "B02927": {
+    "message": "Enemy Earth Poison",
+    "description": "Table: Property | Field: PA_PROPERTY@3072"
+  },
+  "B02928": {
+    "message": "Gu Bug",
+    "description": "Table: Property | Field: PA_NAME@3073"
+  },
+  "B02929": {
+    "message": "A necessary medium for casting Gu curses, can also be used directly as a hidden weapon.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3073"
+  },
+  "B02930": {
+    "message": "Enemy inflicts Poison (any)",
+    "description": "Table: Property | Field: PA_PROPERTY@3073"
+  },
+  "B02931": {
+    "message": "Slack Powder",
+    "description": "Table: Property | Field: PA_NAME@3074"
+  },
+  "B02932": {
+    "message": "Fine white odorless powder that causes limb weakness and drowsiness.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3074"
+  },
+  "B02933": {
+    "message": "Enemy PHY slightly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3074"
+  },
+  "B02934": {
+    "message": "Cream Musk",
+    "description": "Table: Property | Field: PA_NAME@3075"
+  },
+  "B02935": {
+    "message": "A mysterious incense introduced from the Western Regions can instantly make one's muscles and bones go limp, causing a complete loss of combat strength.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3075"
+  },
+  "B02936": {
+    "message": "Enemy PHY greatly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3075"
+  },
+  "B02937": {
+    "message": "Slack Paste",
+    "description": "Table: Property | Field: PA_NAME@3076"
+  },
+  "B02938": {
+    "message": "A colorless, odorless knockout drug that instantly renders the victim weak and helpless, completely at the mercy of others.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3076"
+  },
+  "B02939": {
+    "message": "Enemy DEF slightly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3076"
+  },
+  "B02940": {
+    "message": "Skull Drum",
+    "description": "Table: Property | Field: PA_NAME@3077"
+  },
+  "B02941": {
+    "message": "Legend says it's a drum used by ghost officers, can shatter souls and terrify spirits.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3077"
+  },
+  "B02942": {
+    "message": "Enemy Will greatly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3077"
+  },
+  "B02943": {
+    "message": "Armorbreak Dust",
+    "description": "Table: Property | Field: PA_NAME@3078"
+  },
+  "B02944": {
+    "message": "An exotic hidden weapon that can corrode armor and protective qi, causing enemies to weaken and be unable to withstand our Attack.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3078"
+  },
+  "B02945": {
+    "message": "Enemy DEF greatly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3078"
+  },
+  "B02946": {
+    "message": "South Aconite",
+    "description": "Table: Property | Field: PA_NAME@3079"
+  },
+  "B02947": {
+    "message": "A poisonous grass from Miaojiang; the toxic gas it emits can cause full-body paralysis and slow movement.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3079"
+  },
+  "B02948": {
+    "message": "Enemy SPD slightly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3079"
+  },
+  "B02949": {
+    "message": "Earthbind Root",
+    "description": "Table: Property | Field: PA_NAME@3080"
+  },
+  "B02950": {
+    "message": "An old root emerging from deep underground, possessing magic power, can entangle people making movement difficult.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3080"
+  },
+  "B02951": {
+    "message": "Enemy SPD greatly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3080"
+  },
+  "B02952": {
+    "message": "Ox Bell",
+    "description": "Table: Property | Field: PA_NAME@3081"
+  },
+  "B02953": {
+    "message": "Buddhist vajra bell, its ring like thunder striking.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3081"
+  },
+  "B02954": {
+    "message": "Enemy Thunder Damage",
+    "description": "Table: Property | Field: PA_PROPERTY@3081"
+  },
+  "B02955": {
+    "message": "Funeral Nail",
+    "description": "Table: Property | Field: PA_NAME@3082"
+  },
+  "B02956": {
+    "message": "An ill-omened hidden weapon, used not only to injure but also to warn the enemy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3082"
+  },
+  "B02957": {
+    "message": "Enemy LUK greatly decreased, 3 turns",
+    "description": "Table: Property | Field: PA_PROPERTY@3082"
+  },
+  "B02958": {
+    "message": "Crow Feather",
+    "description": "Table: Property | Field: PA_NAME@3083"
+  },
+  "B02959": {
+    "message": "Crow feathers tainted with cold qi, water spirit power within harbors killing intent, easily harming others.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3083"
+  },
+  "B02960": {
+    "message": "Enemy Water damage",
+    "description": "Table: Property | Field: PA_PROPERTY@3083"
+  },
+  "B02961": {
+    "message": "Plum Dart",
+    "description": "Table: Property | Field: PA_NAME@3084"
+  },
+  "B02962": {
+    "message": "Plum-blossom shaped throwing dart, sharp edges, fast speed.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3084"
+  },
+  "B02963": {
+    "message": "Enemy reduces HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3084"
+  },
+  "B02964": {
+    "message": "Sleeve Dart",
+    "description": "Table: Property | Field: PA_NAME@3085"
+  },
+  "B02965": {
+    "message": "A miniature crossbow that can be concealed in a sleeve, with a long range.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3085"
+  },
+  "B02966": {
+    "message": "Enemy reduces HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3085"
+  },
+  "B02967": {
+    "message": "Thunder Pearl",
+    "description": "Table: Property | Field: PA_NAME@3086"
+  },
+  "B02968": {
+    "message": "Iron pellet filled with gunpowder, explodes on impact to injure.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3086"
+  },
+  "B02969": {
+    "message": "Enemy Fire damage",
+    "description": "Table: Property | Field: PA_PROPERTY@3086"
+  },
+  "B02970": {
+    "message": "Piercing Spike",
+    "description": "Table: Property | Field: PA_NAME@3087"
+  },
+  "B02971": {
+    "message": "An exotic hidden weapon, sharp enough to penetrate bone, with great lethality.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3087"
+  },
+  "B02972": {
+    "message": "Enemy All, reduces HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3087"
+  },
+  "B02973": {
+    "message": "Sky Thunder",
+    "description": "Table: Property | Field: PA_NAME@3088"
+  },
+  "B02974": {
+    "message": "A firearm modified from old porcelain; no one can predict the consequences of using it.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3088"
+  },
+  "B02975": {
+    "message": "Enemy All, reduces HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3088"
+  },
+  "B02976": {
+    "message": "Metalstorm",
+    "description": "Table: Property | Field: PA_NAME@3089"
+  },
+  "B02977": {
+    "message": "The strongest hidden weapon of the Sichuan Tang Clan, activated by mechanism, unpredictable even by gods and ghosts.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3089"
+  },
+  "B02978": {
+    "message": "Enemy All, reduces HP",
+    "description": "Table: Property | Field: PA_PROPERTY@3089"
+  },
+  "B02979": {
+    "message": "Gale Stone",
+    "description": "Table: Property | Field: PA_NAME@3090"
+  },
+  "B02980": {
+    "message": "A hidden weapon with wind spirit power, accompanied by the sound of a swift wind when thrown, can harm invisibly.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3090"
+  },
+  "B02981": {
+    "message": "Enemy Wind Damage",
+    "description": "Table: Property | Field: PA_PROPERTY@3090"
+  },
+  "B02982": {
+    "message": "Spirit Sand",
+    "description": "Table: Property | Field: PA_NAME@3091"
+  },
+  "B02983": {
+    "message": "Exotic sand from the Western Regions, originally used by sorcerers to absorb souls; as a hidden weapon, it can scatter the enemy's spirit, with no cure.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3091"
+  },
+  "B02984": {
+    "message": "Enemy reduces MP",
+    "description": "Table: Property | Field: PA_PROPERTY@3091"
+  },
+  "B02985": {
+    "message": "Soul Salt",
+    "description": "Table: Property | Field: PA_NAME@3092"
+  },
+  "B02986": {
+    "message": "Refined from a hundred poisonous herbs and saltpeter; its poison can instantly scatter an enemy's spirit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3092"
+  },
+  "B02987": {
+    "message": "Enemy All, reduces MP",
+    "description": "Table: Property | Field: PA_PROPERTY@3092"
+  },
+  "B02988": {
+    "message": "Shadow Shard",
+    "description": "Table: Property | Field: PA_NAME@3093"
+  },
+  "B02989": {
+    "message": "An exotic hidden weapon; the stone carries earth spirit power, invisible when thrown, only its shadow appears.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3093"
+  },
+  "B02990": {
+    "message": "Enemy Earth damage",
+    "description": "Table: Property | Field: PA_PROPERTY@3093"
+  },
+  "B02991": {
+    "message": "Iris",
+    "description": "Table: Property | Field: PA_NAME@3094"
+  },
+  "B02992": {
+    "message": "A rare incense made from fragrant iris flowers, can calm the heart and settle the qi, very precious.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3094"
+  },
+  "B02993": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3094"
+  },
+  "B02994": {
+    "message": "Patchouli",
+    "description": "Table: Property | Field: PA_NAME@3095"
+  },
+  "B02995": {
+    "message": "Clear and fragrant, can treat wind-water toxic swellings, remove evil qi, indispensable good medicine in Chinese medicine.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3095"
+  },
+  "B02996": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3095"
+  },
+  "B02997": {
+    "message": "Clove",
+    "description": "Table: Property | Field: PA_NAME@3096"
+  },
+  "B02998": {
+    "message": "Emits a light, distant, rich yet not cloying fragrance, can calm the spirit and soothe energy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3096"
+  },
+  "B02999": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3096"
+  },
+  "B03000": {
+    "message": "Greenwood",
+    "description": "Table: Property | Field: PA_NAME@3097"
+  },
+  "B03001": {
+    "message": "Has a peculiar sweet fragrance, can refresh and clear the mind.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3097"
+  },
+  "B03002": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3097"
+  },
+  "B03003": {
+    "message": "Myrrh",
+    "description": "Table: Property | Field: PA_NAME@3098"
+  },
+  "B03004": {
+    "message": "Has a woody scent from deep in the forest, with miraculous effects for relaxing muscles and bones.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3098"
+  },
+  "B03005": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3098"
+  },
+  "B03006": {
+    "message": "Frankincense",
+    "description": "Table: Property | Field: PA_NAME@3099"
+  },
+  "B03007": {
+    "message": "Emits a mysterious, alluring fragrance, capable of dispelling evil, relieving pain, and calming the mind.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3099"
+  },
+  "B03008": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3099"
+  },
+  "B03009": {
+    "message": "Borneol",
+    "description": "Table: Property | Field: PA_NAME@3100"
+  },
+  "B03010": {
+    "message": "Fresh and pure; when burned, it produces a rich fragrance with little smoke, considered a rare treasure.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3100"
+  },
+  "B03011": {
+    "message": "Essential item for blending secret incense",
+    "description": "Table: Property | Field: PA_PROPERTY@3100"
+  },
+  "B03012": {
+    "message": "It-is-a Sword",
+    "description": "Table: Property | Field: PA_NAME@3101"
+  },
+  "B03013": {
+    "message": "A family heirloom sword with an extremely peculiar name, yet it feels quite handy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3101"
+  },
+  "B03014": {
+    "message": "Wangshu",
+    "description": "Table: Property | Field: PA_NAME@3102"
+  },
+  "B03015": {
+    "message": "Divine sword forged by Kunlun Qionghua Sect, named after the ancient moon goddess, imbued with extreme cold, a path to immortality.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3102"
+  },
+  "B03016": {
+    "message": "Longbow",
+    "description": "Table: Property | Field: PA_NAME@3103"
+  },
+  "B03017": {
+    "message": "A sturdy, hard longbow requiring considerable arm strength to draw. Conversely, it proves quite powerful for hunting.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3103"
+  },
+  "B03018": {
+    "message": "Ancient Jade",
+    "description": "Table: Property | Field: PA_NAME@3104"
+  },
+  "B03019": {
+    "message": "A crystal-clear Ancient Jade, glossy and rare, seemingly harboring a mysterious power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3104"
+  },
+  "B03020": {
+    "message": "Spirit Light Jade",
+    "description": "Table: Property | Field: PA_NAME@3105"
+  },
+  "B03021": {
+    "message": "This sentient jade stone is the secret key to unlocking the Back Mountain Forbidden Area of the Kunlun Qionghua Sect.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3105"
+  },
+  "B03022": {
+    "message": "Jade-Waist Bow",
+    "description": "Table: Property | Field: PA_NAME@3106"
+  },
+  "B03023": {
+    "message": "Jade pieces inlaid at the bow's waist, not only decorative but also stabilizing the archer's shot.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3106"
+  },
+  "B03024": {
+    "message": "Princess Jadeite",
+    "description": "Table: Property | Field: PA_NAME@3107"
+  },
+  "B03025": {
+    "message": "A strange stone gifted by Yun Tianqing to Liu Mengli long ago, capable of masking demonic aura; even deeply cultivated immortals cannot detect it.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3107"
+  },
+  "B03026": {
+    "message": "Suoluo Fruit",
+    "description": "Table: Property | Field: PA_NAME@3109"
+  },
+  "B03027": {
+    "message": "One of the Three Cold Artifacts, the fruit of the Suoluo Tree. Legend says the Suoluo Tree bears only one fruit in its lifetime, shaped like a precious pearl, an object of utmost yin and cold.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3109"
+  },
+  "B03028": {
+    "message": "Kun Scale",
+    "description": "Table: Property | Field: PA_NAME@3110"
+  },
+  "B03029": {
+    "message": "One of the Three Cold Artifacts, a scale from the legendary giant fish 'Kun'.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3110"
+  },
+  "B03030": {
+    "message": "Guangji Cold Map",
+    "description": "Table: Property | Field: PA_NAME@3111"
+  },
+  "B03031": {
+    "message": "One of the Three Cold Artifacts, held by the Winter God; legend says it can summon rain, snow, wind, and frost, possessing supreme spiritual power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3111"
+  },
+  "B03032": {
+    "message": "Tianhe Sword",
+    "description": "Table: Property | Field: PA_NAME@3112"
+  },
+  "B03033": {
+    "message": "A sword forged by Murong Ziying for Yun Tianhe, its spiritual power drawn out by secret immortal arts and forged from rare ore; it swings with icy sharpness, truly extraordinary.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3112"
+  },
+  "B03034": {
+    "message": "Red Soul Jade",
+    "description": "Table: Property | Field: PA_NAME@3113"
+  },
+  "B03035": {
+    "message": "A rare red jade that can warm the hands and feet of those with cold constitutions.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3113"
+  },
+  "B03036": {
+    "message": "Shadowveil Sprig",
+    "description": "Table: Property | Field: PA_NAME@3114"
+  },
+  "B03037": {
+    "message": "A strange tree that grows only in the Ghost Realm. Carrying a branch of it on one's body allows passage through most barriers in the world, unimpeded.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3114"
+  },
+  "B03038": {
+    "message": "Houyi Sun Bow",
+    "description": "Table: Property | Field: PA_NAME@3115"
+  },
+  "B03039": {
+    "message": "This bow was once held by Houyi, who shot down the suns; its power can be imagined.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3115"
+  },
+  "B03040": {
+    "message": "Water Spirit Pearl",
+    "description": "Table: Property | Field: PA_NAME@3116"
+  },
+  "B03041": {
+    "message": "A water spirit pearl containing boundless magical power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3116"
+  },
+  "B03042": {
+    "message": "Flamestone",
+    "description": "Table: Property | Field: PA_NAME@3117"
+  },
+  "B03043": {
+    "message": "A strange stone nurtured in the Emperor Yan Shennong Cave lava, extremely hot.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3117"
+  },
+  "B03044": {
+    "message": "Flint",
+    "description": "Table: Property | Field: PA_NAME@3121"
+  },
+  "B03045": {
+    "message": "Ore that can generate sparks by striking against each other, one of the common fire-starting tools.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3121"
+  },
+  "B03046": {
+    "message": "Nine-Eyed Stone",
+    "description": "Table: Property | Field: PA_NAME@3126"
+  },
+  "B03047": {
+    "message": "A stone with coin-like patterns, emanating a golden glow.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3126"
+  },
+  "B03048": {
+    "message": "Copper Ore",
+    "description": "Table: Property | Field: PA_NAME@3127"
+  },
+  "B03049": {
+    "message": "Yellow copper ore, can be mined everywhere.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3127"
+  },
+  "B03050": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3127"
+  },
+  "B03051": {
+    "message": "Chalcocite",
+    "description": "Table: Property | Field: PA_NAME@3128"
+  },
+  "B03052": {
+    "message": "Contains a large amount of copper, an important Ore for refining copper.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3128"
+  },
+  "B03053": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3128"
+  },
+  "B03054": {
+    "message": "Peacock Ore",
+    "description": "Table: Property | Field: PA_NAME@3129"
+  },
+  "B03055": {
+    "message": "Brown Ore, surface has blue, purple, and red patterns, thus also called 'peacock stone'.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3129"
+  },
+  "B03056": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3129"
+  },
+  "B03057": {
+    "message": "Green Langgan",
+    "description": "Table: Property | Field: PA_NAME@3130"
+  },
+  "B03058": {
+    "message": "A green patterned stone used to refine copper, symbolizes fortune, virtue, and good fortune.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3130"
+  },
+  "B03059": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3130"
+  },
+  "B03060": {
+    "message": "Red Iron",
+    "description": "Table: Property | Field: PA_NAME@3131"
+  },
+  "B03061": {
+    "message": "A red stone often used to refine pig iron, a primary Ore for forging sharp weapons.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3131"
+  },
+  "B03062": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3131"
+  },
+  "B03063": {
+    "message": "Dark Iron Ore",
+    "description": "Table: Property | Field: PA_NAME@3132"
+  },
+  "B03064": {
+    "message": "Exceptionally hard black Ore, used to refine dark iron, required for forging superior weapons.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3132"
+  },
+  "B03065": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3132"
+  },
+  "B03066": {
+    "message": "Kunlun Crow Ore",
+    "description": "Table: Property | Field: PA_NAME@3133"
+  },
+  "B03067": {
+    "message": "The Ore essence nurtured by the Kunlun mountain veins, can make Equipment sturdy and durable.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3133"
+  },
+  "B03068": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3133"
+  },
+  "B03069": {
+    "message": "Kunwu Sand",
+    "description": "Table: Property | Field: PA_NAME@3134"
+  },
+  "B03070": {
+    "message": "The world's hardest diamond-crushing sand; weapons forged with it can easily pierce any armor.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3134"
+  },
+  "B03071": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3134"
+  },
+  "B03072": {
+    "message": "Gold Ore",
+    "description": "Table: Property | Field: PA_NAME@3135"
+  },
+  "B03073": {
+    "message": "A glittering golden stone, rich in a large amount of gold.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3135"
+  },
+  "B03074": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3135"
+  },
+  "B03075": {
+    "message": "Natural Gold",
+    "description": "Table: Property | Field: PA_NAME@3136"
+  },
+  "B03076": {
+    "message": "Bright-colored, extremely tough, capable of refining gold, and expensive.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3136"
+  },
+  "B03077": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3136"
+  },
+  "B03078": {
+    "message": "Rutile",
+    "description": "Table: Property | Field: PA_NAME@3137"
+  },
+  "B03079": {
+    "message": "Variegated Ore, can extract special substances, excellent choice for weapon forging.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3137"
+  },
+  "B03080": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3137"
+  },
+  "B03081": {
+    "message": "Purple Gold Dust",
+    "description": "Table: Property | Field: PA_NAME@3138"
+  },
+  "B03082": {
+    "message": "Purple-gold sand that glitters, from which rare purple gold can be refined.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3138"
+  },
+  "B03083": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3138"
+  },
+  "B03084": {
+    "message": "Serpent Stone",
+    "description": "Table: Property | Field: PA_NAME@3139"
+  },
+  "B03085": {
+    "message": "A stone with snake-like surface patterns, uneven shape, hinting at hidden power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3139"
+  },
+  "B03086": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3139"
+  },
+  "B03087": {
+    "message": "Amazonite",
+    "description": "Table: Property | Field: PA_NAME@3140"
+  },
+  "B03088": {
+    "message": "A stone green and glossy like jadeite; items crafted from it possess the momentum of swift wind and thunder.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3140"
+  },
+  "B03089": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3140"
+  },
+  "B03090": {
+    "message": "Celestite",
+    "description": "Table: Property | Field: PA_NAME@3141"
+  },
+  "B03091": {
+    "message": "A light blue crystal emitting a faint glow, said to bring good luck.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3141"
+  },
+  "B03092": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3141"
+  },
+  "B03093": {
+    "message": "Amethyst",
+    "description": "Table: Property | Field: PA_NAME@3142"
+  },
+  "B03094": {
+    "message": "A crystal emitting purple light, often used to craft accessories, can soothe the spirit.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3142"
+  },
+  "B03095": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3142"
+  },
+  "B03096": {
+    "message": "Coiled Dragon Agate",
+    "description": "Table: Property | Field: PA_NAME@3143"
+  },
+  "B03097": {
+    "message": "Capable of dispelling evil and generating vitality, it is a treasure among agates.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3143"
+  },
+  "B03098": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3143"
+  },
+  "B03099": {
+    "message": "Rainbow Amber",
+    "description": "Table: Property | Field: PA_NAME@3144"
+  },
+  "B03100": {
+    "message": "Amber emitting rainbow light of seven colors; said to possess seven different spiritual powers, a rare mortal treasure.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3144"
+  },
+  "B03101": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3144"
+  },
+  "B03102": {
+    "message": "Mutton-fat White Jade",
+    "description": "Table: Property | Field: PA_NAME@3145"
+  },
+  "B03103": {
+    "message": "White as congealed fat, extremely pure and moist texture, formed by absorbing the essence of the mysterious plateau's earth.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3145"
+  },
+  "B03104": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3145"
+  },
+  "B03105": {
+    "message": "Green Jade",
+    "description": "Table: Property | Field: PA_NAME@3146"
+  },
+  "B03106": {
+    "message": "Green jade with a mirror-smooth surface, cool to the touch, chilling to the heart.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3146"
+  },
+  "B03107": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3146"
+  },
+  "B03108": {
+    "message": "Scarlet Firestone",
+    "description": "Table: Property | Field: PA_NAME@3147"
+  },
+  "B03109": {
+    "message": "A stone fallen from a celestial alchemy furnace, sealed within is Samadhi True Fire. Its surface feels warm to the touch but never burns.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3147"
+  },
+  "B03110": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3147"
+  },
+  "B03111": {
+    "message": "Mica",
+    "description": "Table: Property | Field: PA_NAME@3148"
+  },
+  "B03112": {
+    "message": "An ore with rich edges and corners, possessing a glass-like luster, with faintly visible rhombic crystal columns inside.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3148"
+  },
+  "B03113": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3148"
+  },
+  "B03114": {
+    "message": "Strange Ore",
+    "description": "Table: Property | Field: PA_NAME@3149"
+  },
+  "B03115": {
+    "message": "Pink Ore, quite rare; weapons forged from it are extremely hard.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3149"
+  },
+  "B03116": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3149"
+  },
+  "B03117": {
+    "message": "Ice Crystal",
+    "description": "Table: Property | Field: PA_NAME@3150"
+  },
+  "B03118": {
+    "message": "A transparent crystal stone, emitting a cold, gleaming light.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3150"
+  },
+  "B03119": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3150"
+  },
+  "B03120": {
+    "message": "Flame Rock",
+    "description": "Table: Property | Field: PA_NAME@3151"
+  },
+  "B03121": {
+    "message": "Its color is deep red, formed through intense burning, making forged weapons scorchingly hot.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3151"
+  },
+  "B03122": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3151"
+  },
+  "B03123": {
+    "message": "Earth Soul Ore",
+    "description": "Table: Property | Field: PA_NAME@3152"
+  },
+  "B03124": {
+    "message": "A deep yellow stone with a rough surface. Though unremarkable in appearance, it is formed by absorbing the essence of the earth.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3152"
+  },
+  "B03125": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3152"
+  },
+  "B03126": {
+    "message": "Thunder Crystal",
+    "description": "Table: Property | Field: PA_NAME@3153"
+  },
+  "B03127": {
+    "message": "A blue-purple crystal containing the power of thunder spirit. Occasionally, a flash of lightning can be seen inside.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3153"
+  },
+  "B03128": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3153"
+  },
+  "B03129": {
+    "message": "Frostdew Crystal",
+    "description": "Table: Property | Field: PA_NAME@3154"
+  },
+  "B03130": {
+    "message": "Crystal formed from frost's breath and dew's spirit, pure and transparent, surrounded by thin swirling air currents.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3154"
+  },
+  "B03131": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3154"
+  },
+  "B03132": {
+    "message": "Moonstone",
+    "description": "Table: Property | Field: PA_NAME@3155"
+  },
+  "B03133": {
+    "message": "Smooth and round, rich in spiritual power from long-term absorption of moonlight, emits icy cold light.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3155"
+  },
+  "B03134": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3155"
+  },
+  "B03135": {
+    "message": "Fire Jade",
+    "description": "Table: Property | Field: PA_NAME@3156"
+  },
+  "B03136": {
+    "message": "Its color is red as fire, with dark red patterns on the surface, feeling burningly hot to the touch.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3156"
+  },
+  "B03137": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3156"
+  },
+  "B03138": {
+    "message": "Frost Soul",
+    "description": "Table: Property | Field: PA_NAME@3157"
+  },
+  "B03139": {
+    "message": "A stone as if condensed from ice crystals, radiating a piercing, bone-chilling aura that makes one dare not touch it.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3157"
+  },
+  "B03140": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3157"
+  },
+  "B03141": {
+    "message": "Obsidian",
+    "description": "Table: Property | Field: PA_NAME@3158"
+  },
+  "B03142": {
+    "message": "Hard and intense, can unblock the spiritual meridians, ward off evil and dispel foul qi, a very rare gem.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3158"
+  },
+  "B03143": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3158"
+  },
+  "B03144": {
+    "message": "Tigereye",
+    "description": "Table: Property | Field: PA_NAME@3159"
+  },
+  "B03145": {
+    "message": "A pale yellow stone with patterns resembling tiger's eyes, emitting an elusive, shimmering light.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3159"
+  },
+  "B03146": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3159"
+  },
+  "B03147": {
+    "message": "Cloud Crystal",
+    "description": "Table: Property | Field: PA_NAME@3160"
+  },
+  "B03148": {
+    "message": "A pure, transparent crystal stone with cloud-like patterns on its surface, gathering a layer of misty vapor.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3160"
+  },
+  "B03149": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3160"
+  },
+  "B03150": {
+    "message": "Haoying Stone",
+    "description": "Table: Property | Field: PA_NAME@3161"
+  },
+  "B03151": {
+    "message": "Formed from bright, sparkling particles, dazzlingly radiant.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3161"
+  },
+  "B03152": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3161"
+  },
+  "B03153": {
+    "message": "Dark Jade",
+    "description": "Table: Property | Field: PA_NAME@3162"
+  },
+  "B03154": {
+    "message": "A lotus-blue stone with a faint greenish glow, inside which ghostly flames seem to flicker, emitting wisps of sinister aura.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3162"
+  },
+  "B03155": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3162"
+  },
+  "B03156": {
+    "message": "Spinel",
+    "description": "Table: Property | Field: PA_NAME@3163"
+  },
+  "B03157": {
+    "message": "A crescent-shaped gem, pitch black and translucent, emitting boundless cold air. An excellent material for forging weapons.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3163"
+  },
+  "B03158": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3163"
+  },
+  "B03159": {
+    "message": "Silver Soul",
+    "description": "Table: Property | Field: PA_NAME@3164"
+  },
+  "B03160": {
+    "message": "A silver crystal, as brilliant as stars in the sky, its light can shine over a hundred feet at night.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3164"
+  },
+  "B03161": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3164"
+  },
+  "B03162": {
+    "message": "Sun Soul",
+    "description": "Table: Property | Field: PA_NAME@3165"
+  },
+  "B03163": {
+    "message": "A white, crystal-bright gem, smooth as jade, emitting a light more dazzling than sunlight.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3165"
+  },
+  "B03164": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3165"
+  },
+  "B03165": {
+    "message": "Nether Crystal",
+    "description": "Table: Property | Field: PA_NAME@3166"
+  },
+  "B03166": {
+    "message": "A green crystal with shifting shadows inside; the ghostly power within can captivate the soul.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3166"
+  },
+  "B03167": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3166"
+  },
+  "B03168": {
+    "message": "Saintlight Stone",
+    "description": "Table: Property | Field: PA_NAME@3167"
+  },
+  "B03169": {
+    "message": "A stone emitting a holy glow, excellent material for sword forging.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3167"
+  },
+  "B03170": {
+    "message": "Softstar",
+    "description": "Table: Property | Field: PA_NAME@3168"
+  },
+  "B03171": {
+    "message": "A golden star that fell from somewhere unknown, possessing mysterious power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3168"
+  },
+  "B03172": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3168"
+  },
+  "B03173": {
+    "message": "Charcoal",
+    "description": "Table: Property | Field: PA_NAME@3169"
+  },
+  "B03174": {
+    "message": "Can enhance a sword's toughness, one of the essential materials for forging.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3169"
+  },
+  "B03175": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3169"
+  },
+  "B03176": {
+    "message": "Phoenix Wood",
+    "description": "Table: Property | Field: PA_NAME@3170"
+  },
+  "B03177": {
+    "message": "One foot tall, said to resemble a phoenix, looks rather withered.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3170"
+  },
+  "B03178": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3170"
+  },
+  "B03179": {
+    "message": "Maple Wood",
+    "description": "Table: Property | Field: PA_NAME@3171"
+  },
+  "B03180": {
+    "message": "Maple wood, reddish-brown, with beautiful grain.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3171"
+  },
+  "B03181": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3171"
+  },
+  "B03182": {
+    "message": "Silk Thread",
+    "description": "Table: Property | Field: PA_NAME@3172"
+  },
+  "B03183": {
+    "message": "Ordinary Silk Thread, commonly used for sewing clothes.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3172"
+  },
+  "B03184": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3172"
+  },
+  "B03185": {
+    "message": "Silk",
+    "description": "Table: Property | Field: PA_NAME@3173"
+  },
+  "B03186": {
+    "message": "Silk Thread extracted from a silkworm cocoon, still unprocessed and relatively coarse.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3173"
+  },
+  "B03187": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3173"
+  },
+  "B03188": {
+    "message": "Beast Hide",
+    "description": "Table: Property | Field: PA_NAME@3174"
+  },
+  "B03189": {
+    "message": "Animal fur, soft, smooth, and elastic to the touch.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3174"
+  },
+  "B03190": {
+    "message": "Material for smelting/forging",
+    "description": "Table: Property | Field: PA_PROPERTY@3174"
+  },
+  "B03191": {
+    "message": "Toad Spit",
+    "description": "Table: Property | Field: PA_NAME@3175"
+  },
+  "B03192": {
+    "message": "A bluish-green, highly toxic liquid. Contact without prompt treatment can be fatal.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3175"
+  },
+  "B03193": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3175"
+  },
+  "B03194": {
+    "message": "Red Spine",
+    "description": "Table: Property | Field: PA_NAME@3177"
+  },
+  "B03195": {
+    "message": "A crimson spine bone, incredibly hard and an extremely rare item.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3177"
+  },
+  "B03196": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3177"
+  },
+  "B03197": {
+    "message": "Spirit Spur",
+    "description": "Table: Property | Field: PA_NAME@3178"
+  },
+  "B03198": {
+    "message": "Protruding spine bone containing immense power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3178"
+  },
+  "B03199": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3178"
+  },
+  "B03200": {
+    "message": "Bloody Wing",
+    "description": "Table: Property | Field: PA_NAME@3179"
+  },
+  "B03201": {
+    "message": "Transparent thin wing with blood droplets, chilling to behold.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3179"
+  },
+  "B03202": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3179"
+  },
+  "B03203": {
+    "message": "Rainbow Plume",
+    "description": "Table: Property | Field: PA_NAME@3180"
+  },
+  "B03204": {
+    "message": "Colorful wings, exquisitely beautiful, possessing magical power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3180"
+  },
+  "B03205": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3180"
+  },
+  "B03206": {
+    "message": "Morning Dew",
+    "description": "Table: Property | Field: PA_NAME@3181"
+  },
+  "B03207": {
+    "message": "Morning dew, having absorbed spiritual energy by clinging to plants with spiritual power, can prolong life.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3181"
+  },
+  "B03208": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3181"
+  },
+  "B03209": {
+    "message": "Prime Starry Sky",
+    "description": "Table: Property | Field: PA_NAME@3182"
+  },
+  "B03210": {
+    "message": "A mysterious snow cake, crystal-cute, soft and fragrant; eating it produces incredible effects.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3182"
+  },
+  "B03211": {
+    "message": "Save anywhere in a maze",
+    "description": "Table: Property | Field: PA_PROPERTY@3182"
+  },
+  "B03212": {
+    "message": "Purple Eye",
+    "description": "Table: Property | Field: PA_NAME@3183"
+  },
+  "B03213": {
+    "message": "A deep purple eyeball that seems to draw people in, enchanting and mesmerizing, making one lose self-control.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3183"
+  },
+  "B03214": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3183"
+  },
+  "B03215": {
+    "message": "Demon Eye",
+    "description": "Table: Property | Field: PA_NAME@3184"
+  },
+  "B03216": {
+    "message": "A sinister green evil eye that unleashes immense fury from deep within.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3184"
+  },
+  "B03217": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3184"
+  },
+  "B03218": {
+    "message": "Thorn Shell",
+    "description": "Table: Property | Field: PA_NAME@3185"
+  },
+  "B03219": {
+    "message": "An insect shell densely covered with sharp needles, each piercing and extremely sharp.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3185"
+  },
+  "B03220": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3185"
+  },
+  "B03221": {
+    "message": "Gold Fang",
+    "description": "Table: Property | Field: PA_NAME@3186"
+  },
+  "B03222": {
+    "message": "Hard sharp teeth that can easily bite through gold bars.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3186"
+  },
+  "B03223": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3186"
+  },
+  "B03224": {
+    "message": "Sharp Molar",
+    "description": "Table: Property | Field: PA_NAME@3187"
+  },
+  "B03225": {
+    "message": "The sharp teeth of wolves and tigers, capable of shattering any armor.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3187"
+  },
+  "B03226": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3187"
+  },
+  "B03227": {
+    "message": "Soul Fang",
+    "description": "Table: Property | Field: PA_NAME@3188"
+  },
+  "B03228": {
+    "message": "Fangs that can scatter souls, shimmering with a sinister glow.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3188"
+  },
+  "B03229": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3188"
+  },
+  "B03230": {
+    "message": "Dark Eye",
+    "description": "Table: Property | Field: PA_NAME@3189"
+  },
+  "B03231": {
+    "message": "Dark, gloomy eyes that stir uncontrollable frenzy in those who gaze upon them.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3189"
+  },
+  "B03232": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3189"
+  },
+  "B03233": {
+    "message": "Pearl Shell",
+    "description": "Table: Property | Field: PA_NAME@3190"
+  },
+  "B03234": {
+    "message": "A brightly colored clam shell containing large pearls that emit a faint, glowing light.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3190"
+  },
+  "B03235": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3190"
+  },
+  "B03236": {
+    "message": "Sharp Claw",
+    "description": "Table: Property | Field: PA_NAME@3191"
+  },
+  "B03237": {
+    "message": "Extremely sharp claw, can easily slice through hard iron armor.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3191"
+  },
+  "B03238": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3191"
+  },
+  "B03239": {
+    "message": "Berserk Claw",
+    "description": "Table: Property | Field: PA_NAME@3192"
+  },
+  "B03240": {
+    "message": "Beast claws hard and sharp as diamond, attached with great power, can split mountain rocks in one strike.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3192"
+  },
+  "B03241": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3192"
+  },
+  "B03242": {
+    "message": "Soft Scale",
+    "description": "Table: Property | Field: PA_NAME@3193"
+  },
+  "B03243": {
+    "message": "A molt that is both hard-scaled yet soft, combining strength and flexibility.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3193"
+  },
+  "B03244": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3193"
+  },
+  "B03245": {
+    "message": "Scale Armor",
+    "description": "Table: Property | Field: PA_NAME@3195"
+  },
+  "B03246": {
+    "message": "Skin from a giant serpent, thick and tough with shimmering golden scales.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3195"
+  },
+  "B03247": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3195"
+  },
+  "B03248": {
+    "message": "E'nu Scent",
+    "description": "Table: Property | Field: PA_NAME@3196"
+  },
+  "B03249": {
+    "message": "A crystal formed from condensed teardrops, emitting a faint feminine fragrance. It is said those who obtain it can retain eternal youth.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3196"
+  },
+  "B03250": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3196"
+  },
+  "B03251": {
+    "message": "Blossom Dew",
+    "description": "Table: Property | Field: PA_NAME@3197"
+  },
+  "B03252": {
+    "message": "Nectar brewed from heavenly flowers, smelling intoxicating, causing one to sink into endless dreams.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3197"
+  },
+  "B03253": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3197"
+  },
+  "B03254": {
+    "message": "Frost Stamen",
+    "description": "Table: Property | Field: PA_NAME@3198"
+  },
+  "B03255": {
+    "message": "A crystal flower stamen exuding a rich aroma, making one feel ethereal, entering an illusion.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3198"
+  },
+  "B03256": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3198"
+  },
+  "B03257": {
+    "message": "Ice Soul",
+    "description": "Table: Property | Field: PA_NAME@3199"
+  },
+  "B03258": {
+    "message": "Transparent small ice crystals emitting chilling cold, making one shiver.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3199"
+  },
+  "B03259": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3199"
+  },
+  "B03260": {
+    "message": "Strange Sinew",
+    "description": "Table: Property | Field: PA_NAME@3200"
+  },
+  "B03261": {
+    "message": "An exceptionally soft and tough sinew, a supreme material for crafting fine bows, a rare find that cannot be sought but only encountered.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3200"
+  },
+  "B03262": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3200"
+  },
+  "B03263": {
+    "message": "Snow Fur",
+    "description": "Table: Property | Field: PA_NAME@3202"
+  },
+  "B03264": {
+    "message": "Pure white fox fur, snow-like. Legend says those who obtain it gain beast-like powerful strength.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3202"
+  },
+  "B03265": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3202"
+  },
+  "B03266": {
+    "message": "Five-Color Fur",
+    "description": "Table: Property | Field: PA_NAME@3203"
+  },
+  "B03267": {
+    "message": "A horn segment densely covered with fine hair, emitting a five-colored glow.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3203"
+  },
+  "B03268": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3203"
+  },
+  "B03269": {
+    "message": "Soul Ribbon",
+    "description": "Table: Property | Field: PA_NAME@3204"
+  },
+  "B03270": {
+    "message": "A silk ribbon used by ghosts to claim human lives, heavy with ghostly aura.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3204"
+  },
+  "B03271": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3204"
+  },
+  "B03272": {
+    "message": "Soul Snatch Flower",
+    "description": "Table: Property | Field: PA_NAME@3205"
+  },
+  "B03273": {
+    "message": "A strange flower from the Ghost Realm that can captivate hearts and drive people to Qi Deviation.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3205"
+  },
+  "B03274": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3205"
+  },
+  "B03275": {
+    "message": "Ghost Bone",
+    "description": "Table: Property | Field: PA_NAME@3206"
+  },
+  "B03276": {
+    "message": "Bone dropped from a zombie, heavy with yin energy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3206"
+  },
+  "B03277": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3206"
+  },
+  "B03278": {
+    "message": "Green Jade Bone",
+    "description": "Table: Property | Field: PA_NAME@3207"
+  },
+  "B03279": {
+    "message": "Bone as smooth and delicate as jade, very heavy. Though inanimate, it still possesses great power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3207"
+  },
+  "B03280": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3207"
+  },
+  "B03281": {
+    "message": "Dharma Conch",
+    "description": "Table: Property | Field: PA_NAME@3208"
+  },
+  "B03282": {
+    "message": "A Buddhist treasure imbued with magical power, capable of making ghosts vanish into smoke.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3208"
+  },
+  "B03283": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3208"
+  },
+  "B03284": {
+    "message": "Purple-Gold Alms Bowl",
+    "description": "Table: Property | Field: PA_NAME@3209"
+  },
+  "B03285": {
+    "message": "Emits purple-gold light throughout, causing demons to reveal true forms and lose resistance.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3209"
+  },
+  "B03286": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3209"
+  },
+  "B03287": {
+    "message": "Shattered Ruyi",
+    "description": "Table: Property | Field: PA_NAME@3210"
+  },
+  "B03288": {
+    "message": "Fragment of a jade ruyi, emits a faint mysterious glow.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3210"
+  },
+  "B03289": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3210"
+  },
+  "B03290": {
+    "message": "Longevity Fruit",
+    "description": "Table: Property | Field: PA_NAME@3211"
+  },
+  "B03291": {
+    "message": "A fruit used by the immortal realm as tribute, beneficial for immortal cultivation. Ordinary people who eat it can gain good luck for a year.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3211"
+  },
+  "B03292": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3211"
+  },
+  "B03293": {
+    "message": "Fine Nectar",
+    "description": "Table: Property | Field: PA_NAME@3212"
+  },
+  "B03294": {
+    "message": "Superior celestial wine, fragrant and rich, making even immortals reluctant to put down the cup.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3212"
+  },
+  "B03295": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3212"
+  },
+  "B03296": {
+    "message": "Frost Tassel",
+    "description": "Table: Property | Field: PA_NAME@3213"
+  },
+  "B03297": {
+    "message": "Sword tassel glowing cyan-purple, enhances spiritual power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3213"
+  },
+  "B03298": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3213"
+  },
+  "B03299": {
+    "message": "Gold Shard",
+    "description": "Table: Property | Field: PA_NAME@3214"
+  },
+  "B03300": {
+    "message": "A stone emitting golden light, feels heavy in the hand.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3214"
+  },
+  "B03301": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3214"
+  },
+  "B03302": {
+    "message": "Dark Blood",
+    "description": "Table: Property | Field: PA_NAME@3215"
+  },
+  "B03303": {
+    "message": "Demonic blood condensed with great resentment, brings continuous misfortune to people.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3215"
+  },
+  "B03304": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3215"
+  },
+  "B03305": {
+    "message": "Tiger Skin",
+    "description": "Table: Property | Field: PA_NAME@3216"
+  },
+  "B03306": {
+    "message": "An extremely precious patterned tiger skin, symbolizing supreme authority.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3216"
+  },
+  "B03307": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3216"
+  },
+  "B03308": {
+    "message": "Berserk Hide",
+    "description": "Table: Property | Field: PA_NAME@3217"
+  },
+  "B03309": {
+    "message": "Tough beast hide, ordinary sharp blades cannot cut it.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3217"
+  },
+  "B03310": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3217"
+  },
+  "B03311": {
+    "message": "Xuanwu Carapace",
+    "description": "Table: Property | Field: PA_NAME@3218"
+  },
+  "B03312": {
+    "message": "An extremely heavy and hard turtle shell with strange patterns, capable of resisting sharp piercing attacks.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3218"
+  },
+  "B03313": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3218"
+  },
+  "B03314": {
+    "message": "Flame Pearl",
+    "description": "Table: Property | Field: PA_NAME@3219"
+  },
+  "B03315": {
+    "message": "Formed from extremely hot magma, it allows cultivators to fear not scorching flames.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3219"
+  },
+  "B03316": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3219"
+  },
+  "B03317": {
+    "message": "Fire Scale",
+    "description": "Table: Property | Field: PA_NAME@3220"
+  },
+  "B03318": {
+    "message": "A fiery scale that causes unbearable heat, imbued with powerful spiritual energy, a rare treasure in the mortal realm.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3220"
+  },
+  "B03319": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3220"
+  },
+  "B03320": {
+    "message": "Blue Flame Sash",
+    "description": "Table: Property | Field: PA_NAME@3221"
+  },
+  "B03321": {
+    "message": "A sash from celestial attire, imbued with powerful divine energy, greatly enhancing magical power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3221"
+  },
+  "B03322": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3221"
+  },
+  "B03323": {
+    "message": "Sinister Stone",
+    "description": "Table: Property | Field: PA_NAME@3222"
+  },
+  "B03324": {
+    "message": "A stone attached with ghostly aura, possessing sinister power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3222"
+  },
+  "B03325": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3222"
+  },
+  "B03326": {
+    "message": "Ox Horn",
+    "description": "Table: Property | Field: PA_NAME@3223"
+  },
+  "B03327": {
+    "message": "Unusually heavy ox horn fragment, exudes a hint of immortal aura.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3223"
+  },
+  "B03328": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3223"
+  },
+  "B03329": {
+    "message": "Sharp Horn",
+    "description": "Table: Property | Field: PA_NAME@3224"
+  },
+  "B03330": {
+    "message": "A sharp, resilient horn imbued with powerful magic.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3224"
+  },
+  "B03331": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3224"
+  },
+  "B03332": {
+    "message": "Wuling Blade",
+    "description": "Table: Property | Field: PA_NAME@3225"
+  },
+  "B03333": {
+    "message": "A broken blade made from spirit stone, black and translucent, extremely sharp; cuts demons and monsters with ease.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3225"
+  },
+  "B03334": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3225"
+  },
+  "B03335": {
+    "message": "Yang Hilt",
+    "description": "Table: Property | Field: PA_NAME@3226"
+  },
+  "B03336": {
+    "message": "A hilt infused with yang energy, emitting a red glow that leaves demons and monsters with nowhere to hide.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3226"
+  },
+  "B03337": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3226"
+  },
+  "B03338": {
+    "message": "Jade Shuttle",
+    "description": "Table: Property | Field: PA_NAME@3227"
+  },
+  "B03339": {
+    "message": "A jade shuttle with a coiled Azure Dragon, containing boundless spiritual energy.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3227"
+  },
+  "B03340": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3227"
+  },
+  "B03341": {
+    "message": "Red Snake Spit",
+    "description": "Table: Property | Field: PA_NAME@3228"
+  },
+  "B03342": {
+    "message": "A liquid as red as blood, said to be more toxic than crane's crown poison.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3228"
+  },
+  "B03343": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3228"
+  },
+  "B03344": {
+    "message": "Green Snake Spit",
+    "description": "Table: Property | Field: PA_NAME@3229"
+  },
+  "B03345": {
+    "message": "Green snake venom, odorless but extremely poisonous.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3229"
+  },
+  "B03346": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3229"
+  },
+  "B03347": {
+    "message": "Spider Venom",
+    "description": "Table: Property | Field: PA_NAME@3230"
+  },
+  "B03348": {
+    "message": "Spider's venomous saliva, corrodes flesh and bone.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3230"
+  },
+  "B03349": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3230"
+  },
+  "B03350": {
+    "message": "Sickle Barb",
+    "description": "Table: Property | Field: PA_NAME@3231"
+  },
+  "B03351": {
+    "message": "A poisonous scorpion sting, lethal upon drawing blood.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3231"
+  },
+  "B03352": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3231"
+  },
+  "B03353": {
+    "message": "Virid Fluid",
+    "description": "Table: Property | Field: PA_NAME@3232"
+  },
+  "B03354": {
+    "message": "A black, highly toxic liquid. Contact without prompt treatment can be fatal.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3232"
+  },
+  "B03355": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3232"
+  },
+  "B03356": {
+    "message": "Blood Needle",
+    "description": "Table: Property | Field: PA_NAME@3233"
+  },
+  "B03357": {
+    "message": "An extremely slender needle, stained crimson red from long-term blood immersion.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3233"
+  },
+  "B03358": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3233"
+  },
+  "B03359": {
+    "message": "Fortune Pearl",
+    "description": "Table: Property | Field: PA_NAME@3234"
+  },
+  "B03360": {
+    "message": "A treasure orb carried by the God of Wealth, it attracts wealth and treasure.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3234"
+  },
+  "B03361": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3234"
+  },
+  "B03362": {
+    "message": "Nine Tail Fur",
+    "description": "Table: Property | Field: PA_NAME@3235"
+  },
+  "B03363": {
+    "message": "Fur from a fox immortal's tail, possesses powerful spiritual energy, very precious.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3235"
+  },
+  "B03364": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3235"
+  },
+  "B03365": {
+    "message": "Candle Dragon Scale",
+    "description": "Table: Property | Field: PA_NAME@3236"
+  },
+  "B03366": {
+    "message": "Scale of an ancient giant dragon, contains extremely strong spiritual power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3236"
+  },
+  "B03367": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3236"
+  },
+  "B03368": {
+    "message": "Divine Wood Feather",
+    "description": "Table: Property | Field: PA_NAME@3237"
+  },
+  "B03369": {
+    "message": "Feather dropped by Goumang, contains the spring god's spiritual power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3237"
+  },
+  "B03370": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3237"
+  },
+  "B03371": {
+    "message": "Dream Prism",
+    "description": "Table: Property | Field: PA_NAME@3238"
+  },
+  "B03372": {
+    "message": "A strange crystal stone with a dreamlike color.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3238"
+  },
+  "B03373": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3238"
+  },
+  "B03374": {
+    "message": "Nightstone",
+    "description": "Table: Property | Field: PA_NAME@3239"
+  },
+  "B03375": {
+    "message": "Emits a soft glow in darkness; the spiritual power hidden within the stone is quite unique.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3239"
+  },
+  "B03376": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3239"
+  },
+  "B03377": {
+    "message": "Fancy Demon Orb",
+    "description": "Table: Property | Field: PA_NAME@3240"
+  },
+  "B03378": {
+    "message": "A magic stone that condenses the phantom guardian's spiritual power, radiant and dreamlike.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3240"
+  },
+  "B03379": {
+    "message": "Material for Infusion",
+    "description": "Table: Property | Field: PA_PROPERTY@3240"
+  },
+  "B03380": {
+    "message": "Unknown Sword",
+    "description": "Table: Property | Field: PA_NAME@3241"
+  },
+  "B03381": {
+    "message": "An unknown long sword with a quite distinctive appearance, slender and sharp, gleaming with a cold, intimidating light.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3241"
+  },
+  "B03382": {
+    "message": "Phoenix Branch",
+    "description": "Table: Property | Field: PA_NAME@3243"
+  },
+  "B03383": {
+    "message": "Beautiful phoenix flowers, taken from the Drunken Bower behind the Kunlun Qionghua Sect.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3243"
+  },
+  "B03384": {
+    "message": "Mechanism Box",
+    "description": "Table: Property | Field: PA_NAME@3244"
+  },
+  "B03385": {
+    "message": "A box entrusted by Sushen to be delivered to the Qionghua Sect leader; its contents are unknown.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3244"
+  },
+  "B03386": {
+    "message": "Tablet",
+    "description": "Table: Property | Field: PA_NAME@3245"
+  },
+  "B03387": {
+    "message": "The memorial tablet of Yun Tianhe's father, Yun Tianqing.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3245"
+  },
+  "B03388": {
+    "message": "Incense Burner",
+    "description": "Table: Property | Field: PA_NAME@3246"
+  },
+  "B03389": {
+    "message": "The incense burner Yun Tianhe uses to offer incense to his father.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3246"
+  },
+  "B03390": {
+    "message": "Sachet",
+    "description": "Table: Property | Field: PA_NAME@3247"
+  },
+  "B03391": {
+    "message": "A sachet made from Parting Herb; said to grow more fragrant the farther a traveler is from home.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3247"
+  },
+  "B03392": {
+    "message": "Kaiyuan Moon Bow",
+    "description": "Table: Property | Field: PA_NAME@3249"
+  },
+  "B03393": {
+    "message": "A precious bow made from an unknown material. The bow body faintly swirls with fire spirits. Its arrows are extremely fierce, said to be able to chase the moon in the night sky.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3249"
+  },
+  "B03394": {
+    "message": "Ruby",
+    "description": "Table: Property | Field: PA_NAME@3250"
+  },
+  "B03395": {
+    "message": "This red pearl contains mysterious and powerful spiritual power, seems to be part of an ancient divine tomb.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3250"
+  },
+  "B03396": {
+    "message": "Item required for mechanism",
+    "description": "Table: Property | Field: PA_PROPERTY@3250"
+  },
+  "B03397": {
+    "message": "Topaz",
+    "description": "Table: Property | Field: PA_NAME@3251"
+  },
+  "B03398": {
+    "message": "This yellow pearl contains mysterious and powerful spiritual power, seems to be part of an ancient divine tomb.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3251"
+  },
+  "B03399": {
+    "message": "Item required for mechanism",
+    "description": "Table: Property | Field: PA_PROPERTY@3251"
+  },
+  "B03400": {
+    "message": "Sapphire",
+    "description": "Table: Property | Field: PA_NAME@3252"
+  },
+  "B03401": {
+    "message": "This blue pearl contains mysterious and powerful spiritual power, seems to be part of an ancient divine tomb.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3252"
+  },
+  "B03402": {
+    "message": "Item required for mechanism",
+    "description": "Table: Property | Field: PA_PROPERTY@3252"
+  },
+  "B03403": {
+    "message": "Millennium Dream Wine",
+    "description": "Table: Property | Field: PA_NAME@3253"
+  },
+  "B03404": {
+    "message": "Celestial realm fine wine. Legend says its potency is so great that a mortal taking one sip can sleep for a thousand years, but this is just a legend; none have dared to try.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3253"
+  },
+  "B03405": {
+    "message": "Purple Ginseng",
+    "description": "Table: Property | Field: PA_NAME@3254"
+  },
+  "B03406": {
+    "message": "Revered as an immortal elixir, legend says consuming it grants longevity, calming the mind and nourishing qi.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3254"
+  },
+  "B03407": {
+    "message": "Pastry",
+    "description": "Table: Property | Field: PA_NAME@3255"
+  },
+  "B03408": {
+    "message": "A plate of pastry, looks very delicious.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3255"
+  },
+  "B03409": {
+    "message": "Divine Water",
+    "description": "Table: Property | Field: PA_NAME@3256"
+  },
+  "B03410": {
+    "message": "Sacred water drawn from a place abundant with water spirits atop the Kunlun holy mountains, containing infinite spiritual power.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3256"
+  },
+  "B03411": {
+    "message": "Worldwide Breeze",
+    "description": "Table: Property | Field: PA_NAME@3257"
+  },
+  "B03412": {
+    "message": "The bottle contains clear qi transformed from sacred spiritual water; a sniff restores vigor.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3257"
+  },
+  "B03413": {
+    "message": "Moist Leaf",
+    "description": "Table: Property | Field: PA_NAME@3258"
+  },
+  "B03414": {
+    "message": "Leaf imbued with strange spiritual energy, nourishes all things silently.",
+    "description": "Table: Property | Field: PA_DESCRIPTION@3258"
+  },
+  "B04599": {
+    "message": "Goods",
+    "description": "Table: GoodsType | Field: [表说明]"
+  },
+  "B04600": {
+    "message": "Equip",
+    "description": "Table: GoodsType | Field: [条目#0]"
+  },
+  "B04601": {
+    "message": "Items",
+    "description": "Table: GoodsType | Field: [条目#1]"
+  },
+  "B04602": {
+    "message": "Recipe",
+    "description": "Table: GoodsType | Field: [条目#2]"
+  },
+  "B04603": {
+    "message": "Shop Type",
+    "description": "Table: ShopType | Field: [表说明]"
+  },
+  "B04604": {
+    "message": "Blacksmith",
+    "description": "Table: ShopType | Field: [条目#0]"
+  },
+  "B04605": {
+    "message": "General Shop",
+    "description": "Table: ShopType | Field: [条目#1]"
+  },
+  "B04606": {
+    "message": "Pharmacy",
+    "description": "Table: ShopType | Field: [条目#2]"
+  },
+  "B04607": {
+    "message": "Food Shop",
+    "description": "Table: ShopType | Field: [条目#3]"
+  },
+  "B04608": {
+    "message": "Shop ID",
+    "description": "Table: ShopProperty | Field: [列名]ID"
+  },
+  "B04609": {
+    "message": "Shop Name",
+    "description": "Table: ShopProperty | Field: [列名]NAME"
+  },
+  "B04610": {
+    "message": "Shop Location",
+    "description": "Table: ShopProperty | Field: [列名]POSITION"
+  },
+  "B04611": {
+    "message": "Shop Type",
+    "description": "Table: ShopProperty | Field: [列名]TYPE"
+  },
+  "B04612": {
+    "message": "Hancao Hall",
+    "description": "Table: ShopProperty | Field: NAME@shop001"
+  },
+  "B04613": {
+    "message": "Ciji Hall",
+    "description": "Table: ShopProperty | Field: NAME@shop005"
+  },
+  "B04614": {
+    "message": "Dream Fruit",
+    "description": "Table: ShopProperty | Field: NAME@shop009"
+  },
+  "B04615": {
+    "message": "Illusory Realm",
+    "description": "Table: ShopProperty | Field: NAME@shop019"
+  },
+  "B04616": {
+    "message": "Ruyi Shop",
+    "description": "Table: ShopProperty | Field: NAME@shop011"
+  },
+  "B04617": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop015"
+  },
+  "B04618": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop031"
+  },
+  "B04619": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop035"
+  },
+  "B04620": {
+    "message": "Tieze Shop",
+    "description": "Table: ShopProperty | Field: NAME@shop021"
+  },
+  "B04621": {
+    "message": "Changhe Iron Shop",
+    "description": "Table: ShopProperty | Field: NAME@shop025"
+  },
+  "B04622": {
+    "message": "Warding Iron Shop",
+    "description": "Table: ShopProperty | Field: NAME@shop029"
+  },
+  "B04623": {
+    "message": "Chengtian Sword Stage",
+    "description": "Table: ShopProperty | Field: NAME@shop024"
+  },
+  "B04624": {
+    "message": "Dali Iron Shop",
+    "description": "Table: ShopProperty | Field: NAME@shop020"
+  },
+  "B04625": {
+    "message": "Scorch Star Forge",
+    "description": "Table: ShopProperty | Field: NAME@shop028"
+  },
+  "B04626": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop034"
+  },
+  "B04627": {
+    "message": "Cold Flame Lodge",
+    "description": "Table: ShopProperty | Field: NAME@shop030"
+  },
+  "B04628": {
+    "message": "Xiangfu Sundries",
+    "description": "Table: ShopProperty | Field: NAME@shop018"
+  },
+  "B04629": {
+    "message": "Pearl Heart Mirror",
+    "description": "Table: ShopProperty | Field: NAME@shop014"
+  },
+  "B04630": {
+    "message": "Yunji Sundries",
+    "description": "Table: ShopProperty | Field: NAME@shop010"
+  },
+  "B04631": {
+    "message": "Dragon Sprout Pills",
+    "description": "Table: ShopProperty | Field: NAME@shop004"
+  },
+  "B04632": {
+    "message": "Huichun Pharmacy",
+    "description": "Table: ShopProperty | Field: NAME@shop008"
+  },
+  "B04633": {
+    "message": "Yingluo Studio",
+    "description": "Table: ShopProperty | Field: NAME@shop012"
+  },
+  "B04634": {
+    "message": "Treasure Basin",
+    "description": "Table: ShopProperty | Field: NAME@shop016"
+  },
+  "B04635": {
+    "message": "Herbal Clinic",
+    "description": "Table: ShopProperty | Field: NAME@shop002"
+  },
+  "B04636": {
+    "message": "Evergreen",
+    "description": "Table: ShopProperty | Field: NAME@shop006"
+  },
+  "B04637": {
+    "message": "Hundred Ref Steel",
+    "description": "Table: ShopProperty | Field: NAME@shop022"
+  },
+  "B04638": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop026"
+  },
+  "B04639": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop032"
+  },
+  "B04640": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop036"
+  },
+  "B04641": {
+    "message": "Water Drop",
+    "description": "Table: ShopProperty | Field: NAME@shop037"
+  },
+  "B04642": {
+    "message": "Stall",
+    "description": "Table: ShopProperty | Field: NAME@shop033"
+  },
+  "B04643": {
+    "message": "Iron Axe Bronze Cup",
+    "description": "Table: ShopProperty | Field: NAME@shop027"
+  },
+  "B04644": {
+    "message": "Iron Casting",
+    "description": "Table: ShopProperty | Field: NAME@shop023"
+  },
+  "B04645": {
+    "message": "Herbal Remedies",
+    "description": "Table: ShopProperty | Field: NAME@shop003"
+  },
+  "B04646": {
+    "message": "Rare Curios",
+    "description": "Table: ShopProperty | Field: NAME@shop013"
+  },
+  "B04647": {
+    "message": "Shop ID",
+    "description": "Table: Good | Field: [列名]SHOP_ID"
+  },
+  "B04648": {
+    "message": "Item ID",
+    "description": "Table: Good | Field: [列名]GOODS_ID"
+  },
+  "B04649": {
+    "message": "Item Category",
+    "description": "Table: Good | Field: [列名]GOODS_TYPE"
+  }
+}

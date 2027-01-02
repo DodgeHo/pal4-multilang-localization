@@ -12,7 +12,7 @@
     "description": "Script: Q07.csb (#3/194) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去月牙河谷</col"
   },
   "D07572": {
-    "message": "Proceed to?",
+    "message": "Proceed to <colour red=255 green=102 blue=0 alpha=255>Crescent Valley</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q07.csb (#4/194) | Prev: 3.什么都不做 | Next: 云天河：房门锁住了…… | Tags: preserve all <...> markup tags exactly"
   },
   "D07573": {
@@ -60,7 +60,7 @@
     "description": "Script: Q07.csb (#15/194) | Prev: 韩菱纱：你在做什么？ | Next: 韩菱纱：那么小的孩子和你有深仇大恨吗？！你居然想把他活活掐死！"
   },
   "D07584": {
-    "message": "Han Lingsha: Do you have a deep-seated hatred for such a small child?! You actually wanted to strangle it to death!",
+    "message": "Han Lingsha: Do you have a deep-seated hatred for such a small child?! You actually wanted to strangle him to death!",
     "description": "Script: Q07.csb (#16/194) | Prev: 乌兰：我、没…… | Next: 乌兰：不是的！！我没有……"
   },
   "D07585": {
@@ -84,7 +84,7 @@
     "description": "Script: Q07.csb (#21/194) | Prev: 乌兰：村长！…… | Next: 乌兰：…………村长，我……我也不想的……"
   },
   "D07590": {
-    "message": "Ulan: ...... Village Chief, I... I didn't mean it either...",
+    "message": "Ulan: ...... Village Chief, I... I didn't want to either...",
     "description": "Script: Q07.csb (#22/194) | Prev: 巴图：我是听见声音才进来的，没想到你…… | Next: 乌兰：只要还有一点办法，我又怎能狠下心来……这孩子毕竟是我的骨血啊！"
   },
   "D07591": {
@@ -96,7 +96,7 @@
     "description": "Script: Q07.csb (#24/194) | Prev: 乌兰：只要还有一点办法，我又怎能狠下心来……这孩子毕竟是我的骨血啊！ | Next: 柳梦璃：他、他是你的小孩？到底发生了什么事？让你连自己的孩子都要杀？！"
   },
   "D07593": {
-    "message": "Liu Mengli: It...it's your child? What on earth happened? How could you even try to kill your own child?!",
+    "message": "Liu Mengli: He... he's your child? What on earth happened? How could you even try to kill your own child?!",
     "description": "Script: Q07.csb (#25/194) | Prev: 韩菱纱：啊？！ | Next: 柳梦璃：……若不是、若不是幼儿灵力极强，令我听见他的求救……"
   },
   "D07594": {
@@ -136,7 +136,7 @@
     "description": "Script: Q07.csb (#34/194) | Prev: 韩菱纱：还有我和梦璃的！ | Next: 巴图：你们？这身装扮……天呐！你们是仙山上神的仆人！"
   },
   "D07603": {
-    "message": "Batu: You? These attires... Heavens! You are servants of the celestials from the immortal mountain!",
+    "message": "Batu: You? This attire... Heavens! You are servants of the celestials from the immortal mountain!",
     "description": "Script: Q07.csb (#35/194) | Prev: 乌兰：…… | Next: 韩菱纱：神的仆人？不是啊——"
   },
   "D07604": {
@@ -176,7 +176,7 @@
     "description": "Script: Q07.csb (#44/194) | Prev: 云天河：呃…… | Next: 慕容紫英：……虽是其心可悯，但这与擅自下山却是两回事，回去之后再罚你们。"
   },
   "D07613": {
-    "message": "Murong Ziying: ... Though your intentions may be pitiable, this is separate from leaving the mountain without permission. You will be punished upon return.",
+    "message": "Murong Ziying: ... Though your intentions deserve sympathy, this is separate from leaving the mountain without permission. You will be punished upon return.",
     "description": "Script: Q07.csb (#45/194) | Prev: 韩菱纱：紫英你先别生气嘛～你不是说过琼华派弟子应该扶危济困？这回我们误打误撞，才发现昆仑山脚下竟有这样缺水的村 | Next: 韩菱纱：……小气……"
   },
   "D07614": {
@@ -216,7 +216,7 @@
     "description": "Script: Q07.csb (#54/194) | Prev: 巴图：是啊，可惜那个时候村里的祭司虽然极力反对，但是其他人都想变得和中原商人一样富有，最后还是同意了砍树……那 | Next: 巴图：所有人都后悔了，想过很多办法让水源恢复，甚至还修了新的祭坛向上天祷告，但是没有用……天神已经被激怒了……"
   },
   "D07623": {
-    "message": "Batu: Everyone regrets it now. We've tried many ways to restore the water source, even built a new altar to pray to Heaven, but nothing works... The heaven have been angered...",
+    "message": "Batu: Everyone regrets it now. We've tried many ways to restore the water source, even built a new altar to pray to Heaven, but nothing works... The celestials have been angered...",
     "description": "Script: Q07.csb (#55/194) | Prev: 柳梦璃：………… | Next: 巴图：最近几年，月牙河完全干了，不少人因为缺水，都患上重病过世了……也有年轻力壮的，离开这儿想去别处生活，却再"
   },
   "D07624": {
@@ -300,7 +300,7 @@
     "description": "Script: Q07.csb (#75/194) | Prev: 乌兰：谢谢…… | Next: 慕容紫英：事不宜迟，你们跟我回山上，<colour red=255 green=187 blue=0 alph"
   },
   "D07644": {
-    "message": "Murong Ziying: There's no time to lose. Follow me back up the mountain,<colour red=255 green=187 blue=0 alpha=255> Together, we'll go to Qionghua Palace to report this matter to the Sect Leader</colour><dc0>.</dc0>",
+    "message": "Murong Ziying: There's no time to lose. Follow me back up the mountain.<colour red=255 green=187 blue=0 alpha=255> Together, we'll go to Qionghua Palace to report this matter to the Sect Leader</colour><dc0>.</dc0>",
     "description": "Script: Q07.csb (#76/194) | Prev: 乌兰：如果不是你们，我真要后悔一辈子了…… | Next: 乌兰：谢谢，如果不是你们，我真要后悔一辈子了…… | Tags: preserve all <...> markup tags exactly"
   },
   "D07645": {
@@ -336,7 +336,7 @@
     "description": "Script: Q07.csb (#84/194) | Prev: 韩菱纱：天河…… | Next: 慕容紫英：人生已如枕梁一梦，我们所以为的“幻境”，说不定仅是梦中之梦，生死则是一场更大的梦。"
   },
   "D07653": {
-    "message": "Murong Ziying: Life is already like a dream on a pillow. What we call an 'illusion' might be merely a dream within a dream, while living is but a even greater dream.",
+    "message": "Murong Ziying: Life is already like a dream on a pillow. What we call an 'illusion' might be merely a dream within a dream, while life and death are but an even greater dream.",
     "description": "Script: Q07.csb (#85/194) | Prev: 韩菱纱：……至少，还有另一个“梦璃”陪着我们，就算……她也只是一场梦…………如果……如果在琼华派和幻瞑界之间发 | Next: 韩菱纱：紫英……？"
   },
   "D07654": {
@@ -472,7 +472,7 @@
     "description": "Script: Q07.csb (#118/194) | Prev: 韩菱纱：不可以，你别去，你根本不是他的对手！ | Next: 云天河：我说话算话，不过得先抢回望舒剑，玄霄他们再用那把剑，你会没命的……"
   },
   "D07687": {
-    "message": "Yun Tianhe: I keep my word. But first, we need to get Wangshu Sword back. If Xuanxiao keeps using it, you'll die...",
+    "message": "Yun Tianhe: I keep my word. But first, we need to get Wangshu Sword back. If Xuanxiao and the others keep using it, you'll die...",
     "description": "Script: Q07.csb (#119/194) | Prev: 韩菱纱：你不是答应过我？要一起回青鸾峰吗？是骗人的？！ | Next: 韩菱纱：我早说了，不稀罕什么命长命短，你别去！"
   },
   "D07688": {
@@ -524,7 +524,7 @@
     "description": "Script: Q07.csb (#131/194) | Prev: 云天河：我不去！他们根本就是帮着玄霄的！明明知道不可以用望舒剑，对菱纱不好，却一直瞒我们！到现在还会管菱纱的死 | Next: 慕容紫英：假若长老真是心如铁石、是非不分，为何要传授菱纱心法，又将“红魄”交给菱纱，还在我们欲往幻瞑界时多番指"
   },
   "D07700": {
-    "message": "Murong Ziying: If the elders truly had a heart of stone and couldn't distinguish right from wrong, why would he teach Lingsha the cultivation method, give her Red Soul Jade and offer guidance when we wanted to go to the Twilight Realm?",
+    "message": "Murong Ziying: If the elders truly had hearts of stone and couldn't distinguish right from wrong, why would they teach Lingsha the cultivation method, give her Red Soul Jade and offer guidance when we wanted to go to the Twilight Realm?",
     "description": "Script: Q07.csb (#132/194) | Prev: 慕容紫英：……两位长老行事，或许亦有苦衷，他们十九年来愧疚难安，一心要助师叔破冰，所以才…… | Next: 云天河：……那又怎样？对不起一个人，就可以为他做任何事，为他不顾别人的命吗？玄霄重要，菱纱就什么都不是？"
   },
   "D07701": {
@@ -628,7 +628,7 @@
     "description": "Script: Q07.csb (#157/194) | Prev: 昆珠：如果不是仙山上的人帮忙送水，我们大概早就撑不下去了，谢谢…… | Next: 卓西姆：天神已经遗弃月牙村了……这都是天神降给我们的惩罚啊……"
   },
   "D07726": {
-    "message": "Zoxim: Heaven has abandoned Moon Tooth Village... this is the punishment the celestials have given us...",
+    "message": "Zoxim: The celestials have abandoned Crescent Village... this is the punishment the celestials have given us...",
     "description": "Script: Q07.csb (#158/194) | Prev: 昆珠：不知道为什么，已经很少有仙山上的人来了，日子越来越难过，很多人下定决心要离开了…… | Next: 卓西姆：每天都有人会送水来，可是……天神什么时候才能原谅我们，让月牙河恢复原样呢……"
   },
   "D07727": {
@@ -744,7 +744,7 @@
     "description": "Script: Q07.csb (#186/194) | Prev: 应元勇：我早说过……靠剑仙也没用，这个村子已经没有希望了……我也打算离开了…… | Next: 依玛：……让我离开村子……我舍不得，反正年纪这么大了，又能活多久……我不会走的……"
   },
   "D07755": {
-    "message": "Ima: ...Let me leave the village... I can't bear to. Anyway, I'm so old now, how much longer can I live... I won't go...",
+    "message": "Ima: ...Asking me to leave the village... I can't bear to. Anyway, I'm so old now, how much longer can I live... I won't go...",
     "description": "Script: Q07.csb (#187/194) | Prev: 依玛：多少年啦……这地方从还有牛羊变成现在的样子，谁的心不痛…… | Next: 李元勇：啊！是我的月长石！太好了！小兄弟你真是了不起！这回我终于没什么牵挂了，再过几天就离开这个荒村，不过铺子"
   },
   "D07756": {
@@ -772,7 +772,7 @@
     "description": "Script: Q07.csb (#193/194) | Prev: 金·水滴好人：年轻人，想知道最后的敌人是谁吗？不告诉你就不告诉你！我很坏，对吧！哇哈哈～～～ | Next: 很多年前，我外出采矿，不小心将一颗<colour red=255 green=187 blue=0 alpha"
   },
   "D07762": {
-    "message": "Many years ago, I went out mining and accidentally dropped a<colour red=255 green=187 blue=0 alpha=255> moonstone</colour><dc0> into Crescent River. Now theriver has dried up, and I wanted to find that gem before leaving the village, but monsters have been appearing in Crescent Valley... Could I get that gem back? Will you help me go look for it?</dc0>",
+    "message": "Many years ago, I went out mining and accidentally dropped a<colour red=255 green=187 blue=0 alpha=255> moonstone</colour><dc0> into Crescent River. Now the river has dried up, and I wanted to find that gem before leaving the village, but monsters have been appearing in Crescent Valley... Could I get that gem back?</dc0><br/><dc0>Will you help me go look for it?</dc0>",
     "description": "Script: Q07.csb (#194/194) | Prev: 金·水滴好人：年轻人，想知道为啥我的东西都卖一万元吗？唉～ 我也是被逼的…… | Tags: preserve all <...> markup tags exactly"
   }
 }

@@ -1,0 +1,2318 @@
+{
+  "B00088": {
+    "message": "Skill Target",
+    "description": "Table: SkillTarget | Field: [表说明]"
+  },
+  "B00089": {
+    "message": "Targets Self",
+    "description": "Table: SkillTarget | Field: [条目#0]"
+  },
+  "B00090": {
+    "message": "Single Ally",
+    "description": "Table: SkillTarget | Field: [条目#1]"
+  },
+  "B00091": {
+    "message": "Enemy Single",
+    "description": "Table: SkillTarget | Field: [条目#2]"
+  },
+  "B00092": {
+    "message": "All Allies",
+    "description": "Table: SkillTarget | Field: [条目#3]"
+  },
+  "B00093": {
+    "message": "Enemy All",
+    "description": "Table: SkillTarget | Field: [条目#4]"
+  },
+  "B00094": {
+    "message": "Specify when Called",
+    "description": "Table: SkillTarget | Field: [条目#5]"
+  },
+  "B00095": {
+    "message": "Skill trigger condition",
+    "description": "Table: SkillTrigerType | Field: [表说明]"
+  },
+  "B00096": {
+    "message": "Hit by Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#0]"
+  },
+  "B00097": {
+    "message": "Permanent Effect",
+    "description": "Table: SkillTrigerType | Field: [条目#1]"
+  },
+  "B00098": {
+    "message": "Call",
+    "description": "Table: SkillTrigerType | Field: [条目#2]"
+  },
+  "B00099": {
+    "message": "Hit by Normal Attack",
+    "description": "Table: SkillTrigerType | Field: [条目#3]"
+  },
+  "B00100": {
+    "message": "Hit Target",
+    "description": "Table: SkillTrigerType | Field: [条目#4]"
+  },
+  "B00101": {
+    "message": "Companion Quantity Reduction",
+    "description": "Table: SkillTrigerType | Field: [条目#5]"
+  },
+  "B00102": {
+    "message": "Triggers each turn",
+    "description": "Table: SkillTrigerType | Field: [条目#6]"
+  },
+  "B00103": {
+    "message": "Hit by Water Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#7]"
+  },
+  "B00104": {
+    "message": "Hit by Fire Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#8]"
+  },
+  "B00105": {
+    "message": "Hit by Thunder Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#9]"
+  },
+  "B00106": {
+    "message": "Hit by Wind Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#10]"
+  },
+  "B00107": {
+    "message": "Hit by Earth Immortal Art",
+    "description": "Table: SkillTrigerType | Field: [条目#11]"
+  },
+  "B00108": {
+    "message": "When hit, triggers on attacker",
+    "description": "Table: SkillTrigerType | Field: [条目#12]"
+  },
+  "B00109": {
+    "message": "Hit Target, on self",
+    "description": "Table: SkillTrigerType | Field: [条目#13]"
+  },
+  "B00110": {
+    "message": "When normal attack action ends, on self",
+    "description": "Table: SkillTrigerType | Field: [条目#14]"
+  },
+  "B00111": {
+    "message": "Skill Category",
+    "description": "Table: SkillType | Field: [表说明]"
+  },
+  "B00112": {
+    "message": "Call Skill",
+    "description": "Table: SkillType | Field: [条目#0]"
+  },
+  "B00113": {
+    "message": "Battle Skill",
+    "description": "Table: SkillType | Field: [条目#1]"
+  },
+  "B00114": {
+    "message": "Map Skill",
+    "description": "Table: SkillType | Field: [条目#2]"
+  },
+  "B00115": {
+    "message": "Battle/Non-Battle mixed skill",
+    "description": "Table: SkillType | Field: [条目#3]"
+  },
+  "B00189": {
+    "message": "Five Elements",
+    "description": "Table: WuLing | Field: [表说明]"
+  },
+  "B00190": {
+    "message": "Water",
+    "description": "Table: WuLing | Field: [条目#0]"
+  },
+  "B00191": {
+    "message": "Fire",
+    "description": "Table: WuLing | Field: [条目#1]"
+  },
+  "B00192": {
+    "message": "Thunder",
+    "description": "Table: WuLing | Field: [条目#2]"
+  },
+  "B00193": {
+    "message": "Wind",
+    "description": "Table: WuLing | Field: [条目#3]"
+  },
+  "B00194": {
+    "message": "Earth",
+    "description": "Table: WuLing | Field: [条目#4]"
+  },
+  "B03415": {
+    "message": "Spell ID",
+    "description": "Table: Magic | Field: [列名]ID"
+  },
+  "B03416": {
+    "message": "Spell Name",
+    "description": "Table: Magic | Field: [列名]NAME"
+  },
+  "B03417": {
+    "message": "Spell Description",
+    "description": "Table: Magic | Field: [列名]DESCRIPTION"
+  },
+  "B03418": {
+    "message": "Effect Description",
+    "description": "Table: Magic | Field: [列名]PROP"
+  },
+  "B03419": {
+    "message": "AI Command Type",
+    "description": "Table: Magic | Field: [列名]AI_CMD_TYPE"
+  },
+  "B03420": {
+    "message": "Target",
+    "description": "Table: Magic | Field: [列名]TARGET"
+  },
+  "B03421": {
+    "message": "Five Elements Attribute",
+    "description": "Table: Magic | Field: [列名]FELEMENTS"
+  },
+  "B03422": {
+    "message": "To unlock this magic, need skill points in that element.",
+    "description": "Table: Magic | Field: [列名]NEED_TOTAL_USED_POINT"
+  },
+  "B03423": {
+    "message": "Skill points required to unlock this spell",
+    "description": "Table: Magic | Field: [列名]NEED_POINT"
+  },
+  "B03424": {
+    "message": "Must first learn the prerequisite Skill ID",
+    "description": "Table: Magic | Field: [列名]PARENT_MAGIC"
+  },
+  "B03425": {
+    "message": "Additional Skill",
+    "description": "Table: Magic | Field: [列名]ATTACHED_SKILL"
+  },
+  "B03426": {
+    "message": "Consumes current MP - Value",
+    "description": "Table: Magic | Field: [列名]CONSUMED_MP"
+  },
+  "B03427": {
+    "message": "Attack Action Type",
+    "description": "Table: Magic | Field: [列名]ACTTYPE"
+  },
+  "B03428": {
+    "message": "Hit Rate Bonus",
+    "description": "Table: Magic | Field: [列名]HIT_EXTRA"
+  },
+  "B03429": {
+    "message": "Caster Action ID",
+    "description": "Table: Magic | Field: [列名]ANIMATION"
+  },
+  "B03430": {
+    "message": "Caster action effect ID",
+    "description": "Table: Magic | Field: [列名]EFFECT"
+  },
+  "B03431": {
+    "message": "Target side special effect ID",
+    "description": "Table: Magic | Field: [列名]TARGET_EF"
+  },
+  "B03432": {
+    "message": "Target side special effect attach point",
+    "description": "Table: Magic | Field: [列名]TARGET_BIND"
+  },
+  "B03433": {
+    "message": "Icicle",
+    "description": "Table: Magic | Field: NAME@5000"
+  },
+  "B03434": {
+    "message": "Freezes and injures the enemy with profound ice cold; the most basic method of controlling water and ice. Cost MP 15",
+    "description": "Table: Magic | Field: DESCRIPTION@5000"
+  },
+  "B03435": {
+    "message": "Attack Enemy",
+    "description": "Table: Magic | Field: PROP@5000"
+  },
+  "B03436": {
+    "message": "Refresh",
+    "description": "Table: Magic | Field: NAME@5001"
+  },
+  "B03437": {
+    "message": "Revitalizes with the nourishment of sweet dew.\nCost: 25 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5001 | Newlines: preserve 1 line break(s)"
+  },
+  "B03438": {
+    "message": "HP recovery",
+    "description": "Table: Magic | Field: PROP@5001"
+  },
+  "B03439": {
+    "message": "Soulwake",
+    "description": "Table: Magic | Field: NAME@5002"
+  },
+  "B03440": {
+    "message": "Uses clear water and dew as a guide to lead the soul of a fallen companion back into the body, healing its grievous wounds at the same time.\nCost: 40 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5002 | Newlines: preserve 1 line break(s)"
+  },
+  "B03441": {
+    "message": "Revive and HP recovery",
+    "description": "Table: Magic | Field: PROP@5002"
+  },
+  "B03442": {
+    "message": "Formless Art",
+    "description": "Table: Magic | Field: NAME@5003"
+  },
+  "B03443": {
+    "message": "Uses water spirit power to protect the body, turning the killing qi of all Five Elements into restored HP.\nCost: 60 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5003 | Newlines: preserve 1 line break(s)"
+  },
+  "B03444": {
+    "message": "Absorb magic attack\n\nin 5 Turns",
+    "description": "Table: Magic | Field: PROP@5003"
+  },
+  "B03445": {
+    "message": "Blizzard",
+    "description": "Table: Magic | Field: NAME@5004"
+  },
+  "B03446": {
+    "message": "Summons a storm of wind and snow that deals massive damage to all enemies.\nCost: 90 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5004 | Newlines: preserve 1 line break(s)"
+  },
+  "B03447": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5004"
+  },
+  "B03448": {
+    "message": "Chi Wave",
+    "description": "Table: Magic | Field: NAME@5005"
+  },
+  "B03449": {
+    "message": "Gathers the qi of the five directions and turns it into sweet dew that nourishes the heart and spirit, restoring vigor.\nCost: 100 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5005 | Newlines: preserve 1 line break(s)"
+  },
+  "B03450": {
+    "message": "[Team] HP recover",
+    "description": "Table: Magic | Field: PROP@5005"
+  },
+  "B03451": {
+    "message": "Scorch",
+    "description": "Table: Magic | Field: NAME@5006"
+  },
+  "B03452": {
+    "message": "The most basic fire-raising technique, dealing fire damage to the enemy. Cost MP 15",
+    "description": "Table: Magic | Field: DESCRIPTION@5006 | Newlines: preserve 1 line break(s)"
+  },
+  "B03453": {
+    "message": "Attack Enemy",
+    "description": "Table: Magic | Field: PROP@5006"
+  },
+  "B03454": {
+    "message": "Fire Warmth",
+    "description": "Table: Magic | Field: NAME@5007"
+  },
+  "B03455": {
+    "message": "The soul of a spark warms the spirit, thus imbuing attacks with fire affinity. Cost MP 20",
+    "description": "Table: Magic | Field: DESCRIPTION@5007 | Newlines: preserve 1 line break(s)"
+  },
+  "B03456": {
+    "message": "Add fire to physical attack,\n\nfor 9 turns",
+    "description": "Table: Magic | Field: PROP@5007"
+  },
+  "B03457": {
+    "message": "Samadhi True Fire",
+    "description": "Table: Magic | Field: NAME@5008"
+  },
+  "B03458": {
+    "message": "Summons the Samadhi True Fire to burn the enemy. Cost MP 55",
+    "description": "Table: Magic | Field: DESCRIPTION@5008 | Newlines: preserve 1 line break(s)"
+  },
+  "B03459": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5008"
+  },
+  "B03460": {
+    "message": "Demon Flame",
+    "description": "Table: Magic | Field: NAME@5009"
+  },
+  "B03461": {
+    "message": "Summons a demonic flame that melts enemy armor, weakening their defense. Cost MP 50",
+    "description": "Table: Magic | Field: DESCRIPTION@5009 | Newlines: preserve 1 line break(s)"
+  },
+  "B03462": {
+    "message": "Attack Enemy,\n\nLower defense for 3 turns",
+    "description": "Table: Magic | Field: PROP@5009"
+  },
+  "B03463": {
+    "message": "Flare Comet",
+    "description": "Table: Magic | Field: NAME@5010"
+  },
+  "B03464": {
+    "message": "Summon heavenly fire, a spell that continuously burns enemies, powerful and affects surrounding area. Cost MP 70",
+    "description": "Table: Magic | Field: DESCRIPTION@5010 | Newlines: preserve 1 line break(s)"
+  },
+  "B03465": {
+    "message": "Attacks one enemy and \n\nthose adjacent to it.",
+    "description": "Table: Magic | Field: PROP@5010"
+  },
+  "B03466": {
+    "message": "Inferno",
+    "description": "Table: Magic | Field: NAME@5011"
+  },
+  "B03467": {
+    "message": "Conjures a sea of fire to burn enemies, dealing massive area damage. Cost MP 120",
+    "description": "Table: Magic | Field: DESCRIPTION@5011 | Newlines: preserve 1 line break(s)"
+  },
+  "B03468": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5011"
+  },
+  "B03469": {
+    "message": "Shock",
+    "description": "Table: Magic | Field: NAME@5012"
+  },
+  "B03470": {
+    "message": "Summons clouds and calls thunder to damage the enemy. Cost MP 25",
+    "description": "Table: Magic | Field: DESCRIPTION@5012 | Newlines: preserve 1 line break(s)"
+  },
+  "B03471": {
+    "message": "Attack Enemy",
+    "description": "Table: Magic | Field: PROP@5012"
+  },
+  "B03472": {
+    "message": "War Spirit",
+    "description": "Table: Magic | Field: NAME@5013"
+  },
+  "B03473": {
+    "message": "Tiangang is the source of Thunder; those under Tiangang protection gain instant physical power. Cost MP 20",
+    "description": "Table: Magic | Field: DESCRIPTION@5013"
+  },
+  "B03474": {
+    "message": "Increase physical for 9 turns",
+    "description": "Table: Magic | Field: PROP@5013"
+  },
+  "B03475": {
+    "message": "Bolt Rain",
+    "description": "Table: Magic | Field: NAME@5014"
+  },
+  "B03476": {
+    "message": "Summons countless thunderbolts, striking all enemies; a very powerful spell. Cost MP 60",
+    "description": "Table: Magic | Field: DESCRIPTION@5014 | Newlines: preserve 1 line break(s)"
+  },
+  "B03477": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5014"
+  },
+  "B03478": {
+    "message": "Skysmite",
+    "description": "Table: Magic | Field: NAME@5015"
+  },
+  "B03479": {
+    "message": "Strikes the enemy with the power of heavenly thunder, lowering their resistance to magic spells. Cost MP 60",
+    "description": "Table: Magic | Field: DESCRIPTION@5015 | Newlines: preserve 1 line break(s)"
+  },
+  "B03480": {
+    "message": "Attack Enemy, \n\nLower magic defense for 3 turns",
+    "description": "Table: Magic | Field: PROP@5015"
+  },
+  "B03481": {
+    "message": "Lightning Field",
+    "description": "Table: Magic | Field: NAME@5016"
+  },
+  "B03482": {
+    "message": "Under the guard of the Lightning Field, one can resist all immortal spells and curses.\nCost: 40 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5016 | Newlines: preserve 1 line break(s)"
+  },
+  "B03483": {
+    "message": "Add Barrier status,\n\nfor 5 rounds",
+    "description": "Table: Magic | Field: PROP@5016"
+  },
+  "B03484": {
+    "message": "Heavenwrath",
+    "description": "Table: Magic | Field: NAME@5017"
+  },
+  "B03485": {
+    "message": "The power of heavenly thunder shakes the nine heavens, dealing immense damage and potentially paralyzing targets. Cost MP 60.",
+    "description": "Table: Magic | Field: DESCRIPTION@5017 | Newlines: preserve 1 line break(s)"
+  },
+  "B03486": {
+    "message": "Attack Enemy, \n\nparalyze 1 turn",
+    "description": "Table: Magic | Field: PROP@5017"
+  },
+  "B03487": {
+    "message": "Gust",
+    "description": "Table: Magic | Field: NAME@5018"
+  },
+  "B03488": {
+    "message": "The most basic technique to gather energy into wind, dealing a certain amount of damage to the enemy. Cost MP 15",
+    "description": "Table: Magic | Field: DESCRIPTION@5018 | Newlines: preserve 1 line break(s)"
+  },
+  "B03489": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5018"
+  },
+  "B03490": {
+    "message": "Cloud Steps",
+    "description": "Table: Magic | Field: NAME@5019"
+  },
+  "B03491": {
+    "message": "Casts a spell making the body speed up like a breeze. Cost MP 30",
+    "description": "Table: Magic | Field: DESCRIPTION@5019"
+  },
+  "B03492": {
+    "message": "[Team] Increase Speed for 5 turns",
+    "description": "Table: Magic | Field: PROP@5019"
+  },
+  "B03493": {
+    "message": "Wind Barrier",
+    "description": "Table: Magic | Field: NAME@5020"
+  },
+  "B03494": {
+    "message": "Wind barrier forms numerous sharp wind blades, causing damage to enemies. Cost MP 60",
+    "description": "Table: Magic | Field: DESCRIPTION@5020 | Newlines: preserve 1 line break(s)"
+  },
+  "B03495": {
+    "message": "[Team] Reflect attack,\n\nfor 3 turns",
+    "description": "Table: Magic | Field: PROP@5020"
+  },
+  "B03496": {
+    "message": "Tornado",
+    "description": "Table: Magic | Field: NAME@5021"
+  },
+  "B03497": {
+    "message": "A fierce wind carrying dust, with the momentum to destroy everything, can inflict continuous damage on enemies. Cost MP 80",
+    "description": "Table: Magic | Field: DESCRIPTION@5021 | Newlines: preserve 1 line break(s)"
+  },
+  "B03498": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5021"
+  },
+  "B03499": {
+    "message": "Spring Breeze",
+    "description": "Table: Magic | Field: NAME@5022"
+  },
+  "B03500": {
+    "message": "A warm, gentle spring breeze of revival that restores vitality. Cost MP 60",
+    "description": "Table: Magic | Field: DESCRIPTION@5022 | Newlines: preserve 1 line break(s)"
+  },
+  "B03501": {
+    "message": "[Team] HP recover",
+    "description": "Table: Magic | Field: PROP@5022"
+  },
+  "B03502": {
+    "message": "Vanish Wind",
+    "description": "Table: Magic | Field: NAME@5023"
+  },
+  "B03503": {
+    "message": "Using wind and cloud's power, hide among mountains and waters, making it extremely hard for others to detect. Cost MP 80",
+    "description": "Table: Magic | Field: DESCRIPTION@5023 | Newlines: preserve 1 line break(s)"
+  },
+  "B03504": {
+    "message": "Add Invisible status,\n\nfor 3 turns",
+    "description": "Table: Magic | Field: PROP@5023"
+  },
+  "B03505": {
+    "message": "Upheaval",
+    "description": "Table: Magic | Field: NAME@5024"
+  },
+  "B03506": {
+    "message": "Manipulates rocks, dealing rock damage to the enemy. Cost MP 15",
+    "description": "Table: Magic | Field: DESCRIPTION@5024 | Newlines: preserve 1 line break(s)"
+  },
+  "B03507": {
+    "message": "Attack Enemy",
+    "description": "Table: Magic | Field: PROP@5024"
+  },
+  "B03508": {
+    "message": "Spirit Shell",
+    "description": "Table: Magic | Field: NAME@5025"
+  },
+  "B03509": {
+    "message": "A true essence barrier formed from condensed earth spirits, increases defense ability. Cost MP 20",
+    "description": "Table: Magic | Field: DESCRIPTION@5025"
+  },
+  "B03510": {
+    "message": "Increase defense for 9 rounds",
+    "description": "Table: Magic | Field: PROP@5025"
+  },
+  "B03511": {
+    "message": "Tranquility",
+    "description": "Table: Magic | Field: NAME@5026"
+  },
+  "B03512": {
+    "message": "Earth bears all things; its spirit can restore one's vitality. Cost: 40 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5026 | Newlines: preserve 1 line break(s)"
+  },
+  "B03513": {
+    "message": "HP recover",
+    "description": "Table: Magic | Field: PROP@5026"
+  },
+  "B03514": {
+    "message": "Quicksand",
+    "description": "Table: Magic | Field: NAME@5027"
+  },
+  "B03515": {
+    "message": "Turns earth to sand; flowing sand gradually drains the enemy's life. Cost MP 45",
+    "description": "Table: Magic | Field: DESCRIPTION@5027 | Newlines: preserve 1 line break(s)"
+  },
+  "B03516": {
+    "message": "Attack Enemy",
+    "description": "Table: Magic | Field: PROP@5027"
+  },
+  "B03517": {
+    "message": "Mountain Barrier",
+    "description": "Table: Magic | Field: NAME@5028"
+  },
+  "B03518": {
+    "message": "Forms a barrier with the spirit of Gen Mountain; those protected by this barrier become impervious to blades. Cost MP 40",
+    "description": "Table: Magic | Field: DESCRIPTION@5028 | Newlines: preserve 1 line break(s)"
+  },
+  "B03519": {
+    "message": "Add Wall status,\n\nfor 5 rounds",
+    "description": "Table: Magic | Field: PROP@5028"
+  },
+  "B03520": {
+    "message": "Astra Blast",
+    "description": "Table: Magic | Field: NAME@5029"
+  },
+  "B03521": {
+    "message": "Strikes the enemy with the force of a falling star shaking the earth.\nCost: 105 MP",
+    "description": "Table: Magic | Field: DESCRIPTION@5029 | Newlines: preserve 1 line break(s)"
+  },
+  "B03522": {
+    "message": "Attack Enemy [All]",
+    "description": "Table: Magic | Field: PROP@5029"
+  },
+  "B03523": {
+    "message": "Ice Spike",
+    "description": "Table: Magic | Field: NAME@5030"
+  },
+  "B03524": {
+    "message": "Cloud Mirage  ",
+    "description": "Table: Magic | Field: NAME@5031"
+  },
+  "B03525": {
+    "message": "Hellfire  ",
+    "description": "Table: Magic | Field: NAME@5032"
+  },
+  "B03526": {
+    "message": "Ragefire  ",
+    "description": "Table: Magic | Field: NAME@5033"
+  },
+  "B03527": {
+    "message": "Burst Strike  ",
+    "description": "Table: Magic | Field: NAME@5034"
+  },
+  "B03528": {
+    "message": "Li Fire  ",
+    "description": "Table: Magic | Field: NAME@5035"
+  },
+  "B03529": {
+    "message": "Thunderclap  ",
+    "description": "Table: Magic | Field: NAME@5036"
+  },
+  "B03530": {
+    "message": "Stun Bolt  ",
+    "description": "Table: Magic | Field: NAME@5037"
+  },
+  "B03531": {
+    "message": "Wild Thunder  ",
+    "description": "Table: Magic | Field: NAME@5038"
+  },
+  "B03532": {
+    "message": "Clear Haze Strike  ",
+    "description": "Table: Magic | Field: NAME@5039"
+  },
+  "B03533": {
+    "message": "Crane Cry  ",
+    "description": "Table: Magic | Field: NAME@5040"
+  },
+  "B03534": {
+    "message": "Rock Toss  ",
+    "description": "Table: Magic | Field: NAME@5041"
+  },
+  "B03535": {
+    "message": "Quicksand  ",
+    "description": "Table: Magic | Field: NAME@5042"
+  },
+  "B03536": {
+    "message": "Void Trap  ",
+    "description": "Table: Magic | Field: NAME@5043"
+  },
+  "B03537": {
+    "message": "Primordial Wind  ",
+    "description": "Table: Magic | Field: NAME@5701"
+  },
+  "B03538": {
+    "message": "Whirlwind  ",
+    "description": "Table: Magic | Field: NAME@5702"
+  },
+  "B03539": {
+    "message": "Evil Wind  ",
+    "description": "Table: Magic | Field: NAME@5703"
+  },
+  "B03540": {
+    "message": "Demon Flash  ",
+    "description": "Table: Magic | Field: NAME@5704"
+  },
+  "B03541": {
+    "message": "Soul Depart  ",
+    "description": "Table: Magic | Field: NAME@5705"
+  },
+  "B03542": {
+    "message": "Drunken Dream  ",
+    "description": "Table: Magic | Field: NAME@5706"
+  },
+  "B03543": {
+    "message": "Wind Dew  ",
+    "description": "Table: Magic | Field: NAME@5707"
+  },
+  "B03544": {
+    "message": "Rock Split  ",
+    "description": "Table: Magic | Field: NAME@5708"
+  },
+  "B03545": {
+    "message": "Mountain Press  ",
+    "description": "Table: Magic | Field: NAME@5709"
+  },
+  "B03546": {
+    "message": "Scorch Roar  ",
+    "description": "Table: Magic | Field: NAME@5710"
+  },
+  "B03547": {
+    "message": "Demon Burn  ",
+    "description": "Table: Magic | Field: NAME@5711"
+  },
+  "B03548": {
+    "message": "Heaven Burn  ",
+    "description": "Table: Magic | Field: NAME@5712"
+  },
+  "B03549": {
+    "message": "Wind Feather  ",
+    "description": "Table: Magic | Field: NAME@5713"
+  },
+  "B03550": {
+    "message": "Feather Wind  ",
+    "description": "Table: Magic | Field: NAME@5714"
+  },
+  "B03551": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5715"
+  },
+  "B03552": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5716"
+  },
+  "B03553": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5717"
+  },
+  "B03554": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5718"
+  },
+  "B03555": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5719"
+  },
+  "B03556": {
+    "message": "Quint-Elements Shift  ",
+    "description": "Table: Magic | Field: NAME@5720"
+  },
+  "B03557": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5721"
+  },
+  "B03558": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5722"
+  },
+  "B03559": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5723"
+  },
+  "B03560": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5724"
+  },
+  "B03561": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5725"
+  },
+  "B03562": {
+    "message": "Quint-Elements Sanction",
+    "description": "Table: Magic | Field: NAME@5726"
+  },
+  "B03563": {
+    "message": "Pentagram Break  ",
+    "description": "Table: Magic | Field: NAME@5727"
+  },
+  "B03564": {
+    "message": "Pentagram Break  ",
+    "description": "Table: Magic | Field: NAME@5728"
+  },
+  "B03565": {
+    "message": "Pentagram Break  ",
+    "description": "Table: Magic | Field: NAME@5729"
+  },
+  "B03566": {
+    "message": "Pentagram Break  ",
+    "description": "Table: Magic | Field: NAME@5730"
+  },
+  "B03567": {
+    "message": "Pentagram Break  ",
+    "description": "Table: Magic | Field: NAME@5731"
+  },
+  "B03568": {
+    "message": "Pentagram Break",
+    "description": "Table: Magic | Field: NAME@5732"
+  },
+  "B03569": {
+    "message": "Condense Dew  ",
+    "description": "Table: Magic | Field: NAME@5733"
+  },
+  "B03570": {
+    "message": "Falling Miasma  ",
+    "description": "Table: Magic | Field: NAME@5734"
+  },
+  "B03571": {
+    "message": "Goumang  ",
+    "description": "Table: Magic | Field: NAME@5735"
+  },
+  "B03572": {
+    "message": "Thunder Charge  ",
+    "description": "Table: Magic | Field: NAME@5736"
+  },
+  "B03573": {
+    "message": "Dark Glare  ",
+    "description": "Table: Magic | Field: NAME@5737"
+  },
+  "B03574": {
+    "message": "Burn Thunder  ",
+    "description": "Table: Magic | Field: NAME@5738"
+  },
+  "B03575": {
+    "message": "Dark Glare  ",
+    "description": "Table: Magic | Field: NAME@5739"
+  },
+  "B03576": {
+    "message": "Thunder Roar  ",
+    "description": "Table: Magic | Field: NAME@5740"
+  },
+  "B03577": {
+    "message": "Windride  ",
+    "description": "Table: Magic | Field: NAME@5741"
+  },
+  "B03578": {
+    "message": "Rain Sorrow  ",
+    "description": "Table: Magic | Field: NAME@5742"
+  },
+  "B03579": {
+    "message": "Suyao",
+    "description": "Table: Magic | Field: DESCRIPTION@5742"
+  },
+  "B03580": {
+    "message": "Xuanxiao  ",
+    "description": "Table: Magic | Field: NAME@5743"
+  },
+  "B03581": {
+    "message": "Icefire Burn  ",
+    "description": "Table: Magic | Field: NAME@5744"
+  },
+  "B03582": {
+    "message": "Xuanxiao - Transformation",
+    "description": "Table: Magic | Field: DESCRIPTION@5744"
+  },
+  "B03583": {
+    "message": "Snow Dance  ",
+    "description": "Table: Magic | Field: NAME@5745"
+  },
+  "B03584": {
+    "message": "Xuanxiao",
+    "description": "Table: Magic | Field: DESCRIPTION@5745"
+  },
+  "B03585": {
+    "message": "Icefire Blaze  ",
+    "description": "Table: Magic | Field: NAME@5746"
+  },
+  "B03586": {
+    "message": "Remove Spell 5747  ",
+    "description": "Table: Magic | Field: NAME@5747"
+  },
+  "B03587": {
+    "message": "Remove Spell 5748  ",
+    "description": "Table: Magic | Field: NAME@5748"
+  },
+  "B03588": {
+    "message": "Remove Spell 5749  ",
+    "description": "Table: Magic | Field: NAME@5749"
+  },
+  "B03589": {
+    "message": "Remove Spell 5750  ",
+    "description": "Table: Magic | Field: NAME@5750"
+  },
+  "B03590": {
+    "message": "Remove Spell 5751  ",
+    "description": "Table: Magic | Field: NAME@5751"
+  },
+  "B03591": {
+    "message": "Remove Spell 5752  ",
+    "description": "Table: Magic | Field: NAME@5752"
+  },
+  "B03592": {
+    "message": "Remove Spell 5753  ",
+    "description": "Table: Magic | Field: NAME@5753"
+  },
+  "B03593": {
+    "message": "Clear Haze Strike  ",
+    "description": "Table: Magic | Field: NAME@13001"
+  },
+  "B03594": {
+    "message": "Rock Toss  ",
+    "description": "Table: Magic | Field: NAME@13002"
+  },
+  "B03595": {
+    "message": "Rock Toss  ",
+    "description": "Table: Magic | Field: NAME@13003"
+  },
+  "B03596": {
+    "message": "Hellfire  ",
+    "description": "Table: Magic | Field: NAME@13004"
+  },
+  "B03597": {
+    "message": "Wild Thunder  ",
+    "description": "Table: Magic | Field: NAME@13005"
+  },
+  "B03598": {
+    "message": "Ice Spike  ",
+    "description": "Table: Magic | Field: NAME@13006"
+  },
+  "B03599": {
+    "message": "Cloud Mirage  ",
+    "description": "Table: Magic | Field: NAME@13007"
+  },
+  "B03600": {
+    "message": "Chi Wave  ",
+    "description": "Table: Magic | Field: NAME@13008"
+  },
+  "B03601": {
+    "message": "Ice Spike  ",
+    "description": "Table: Magic | Field: NAME@13009"
+  },
+  "B03602": {
+    "message": "Cloud Mirage  ",
+    "description": "Table: Magic | Field: NAME@13010"
+  },
+  "B03603": {
+    "message": "Ice Spike  ",
+    "description": "Table: Magic | Field: NAME@13011"
+  },
+  "B03604": {
+    "message": "Stun Bolt  ",
+    "description": "Table: Magic | Field: NAME@13012"
+  },
+  "B03605": {
+    "message": "Wild Thunder  ",
+    "description": "Table: Magic | Field: NAME@13013"
+  },
+  "B03606": {
+    "message": "Whirlwind  ",
+    "description": "Table: Magic | Field: NAME@13014"
+  },
+  "B03607": {
+    "message": "Whirlwind  ",
+    "description": "Table: Magic | Field: NAME@13015"
+  },
+  "B03608": {
+    "message": "Whirlwind  ",
+    "description": "Table: Magic | Field: NAME@13016"
+  },
+  "B03609": {
+    "message": "Whirlwind  ",
+    "description": "Table: Magic | Field: NAME@13017"
+  },
+  "B03610": {
+    "message": "Crane Cry  ",
+    "description": "Table: Magic | Field: NAME@13018"
+  },
+  "B03611": {
+    "message": "Ice Spike  ",
+    "description": "Table: Magic | Field: NAME@13019"
+  },
+  "B03612": {
+    "message": "Ice Spike  ",
+    "description": "Table: Magic | Field: NAME@13020"
+  },
+  "B03613": {
+    "message": "Cloud Mirage  ",
+    "description": "Table: Magic | Field: NAME@13021"
+  },
+  "B03614": {
+    "message": "Evil Wind  ",
+    "description": "Table: Magic | Field: NAME@13022"
+  },
+  "B03615": {
+    "message": "Hellfire  ",
+    "description": "Table: Magic | Field: NAME@13023"
+  },
+  "B03616": {
+    "message": "Ragefire  ",
+    "description": "Table: Magic | Field: NAME@13024"
+  },
+  "B03617": {
+    "message": "Hellfire  ",
+    "description": "Table: Magic | Field: NAME@13025"
+  },
+  "B03618": {
+    "message": "Burst Strike  ",
+    "description": "Table: Magic | Field: NAME@13026"
+  },
+  "B03619": {
+    "message": "Burst Strike  ",
+    "description": "Table: Magic | Field: NAME@13027"
+  },
+  "B03620": {
+    "message": "Ragefire  ",
+    "description": "Table: Magic | Field: NAME@13028"
+  },
+  "B03621": {
+    "message": "Wild Thunder  ",
+    "description": "Table: Magic | Field: NAME@13029"
+  },
+  "B03622": {
+    "message": "Burst Strike  ",
+    "description": "Table: Magic | Field: NAME@13030"
+  },
+  "B03623": {
+    "message": "Wild Thunder  ",
+    "description": "Table: Magic | Field: NAME@13031"
+  },
+  "B03624": {
+    "message": "Li Fire  ",
+    "description": "Table: Magic | Field: NAME@13032"
+  },
+  "B03625": {
+    "message": "Li Fire  ",
+    "description": "Table: Magic | Field: NAME@13033"
+  },
+  "B03626": {
+    "message": "Vanish Wind  ",
+    "description": "Table: Magic | Field: NAME@13034"
+  },
+  "B03627": {
+    "message": "Crane Cry  ",
+    "description": "Table: Magic | Field: NAME@13035"
+  },
+  "B03628": {
+    "message": "Mountain Barrier  ",
+    "description": "Table: Magic | Field: NAME@13036"
+  },
+  "B03629": {
+    "message": "Scorch  ",
+    "description": "Table: Magic | Field: NAME@13037"
+  },
+  "B03630": {
+    "message": "Samadhi True Fire",
+    "description": "Table: Magic | Field: NAME@13038"
+  },
+  "B03631": {
+    "message": "Tranquility  ",
+    "description": "Table: Magic | Field: NAME@13039"
+  },
+  "B03632": {
+    "message": "Upheaval  ",
+    "description": "Table: Magic | Field: NAME@13040"
+  },
+  "B03633": {
+    "message": "Shock  ",
+    "description": "Table: Magic | Field: NAME@13041"
+  },
+  "B03634": {
+    "message": "Bolt Rain  ",
+    "description": "Table: Magic | Field: NAME@13042"
+  },
+  "B03635": {
+    "message": "Spring Breeze  ",
+    "description": "Table: Magic | Field: NAME@13043"
+  },
+  "B03636": {
+    "message": "Icicle  ",
+    "description": "Table: Magic | Field: NAME@13044"
+  },
+  "B03637": {
+    "message": "Gust  ",
+    "description": "Table: Magic | Field: NAME@13045"
+  },
+  "B03638": {
+    "message": "Gust",
+    "description": "Table: Magic | Field: NAME@13046"
+  },
+  "B03639": {
+    "message": "Skill ID",
+    "description": "Table: Skill | Field: [列名]ID"
+  },
+  "B03640": {
+    "message": "Skill Category",
+    "description": "Table: Skill | Field: [列名]TYPE"
+  },
+  "B03641": {
+    "message": "Skill trigger condition category",
+    "description": "Table: Skill | Field: [列名]TRIGER"
+  },
+  "B03642": {
+    "message": "Skill duration",
+    "description": "Table: Skill | Field: [列名]EXIST_TIME"
+  },
+  "B03643": {
+    "message": "Skill function category ID",
+    "description": "Table: Skill | Field: [列名]FUNCTION"
+  },
+  "B03644": {
+    "message": "Parameter 1",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_1"
+  },
+  "B03645": {
+    "message": "Parameter 2",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_2"
+  },
+  "B03646": {
+    "message": "Parameter 3",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_3"
+  },
+  "B03647": {
+    "message": "Parameter 4",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_4"
+  },
+  "B03648": {
+    "message": "Parameter 5",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_5"
+  },
+  "B03649": {
+    "message": "Parameter 6",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_6"
+  },
+  "B03650": {
+    "message": "Parameter 7",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_7"
+  },
+  "B03651": {
+    "message": "Parameter 8",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_8"
+  },
+  "B03652": {
+    "message": "Parameter 9",
+    "description": "Table: Skill | Field: [列名]SKILL_PARAM_9"
+  },
+  "B03653": {
+    "message": "Additional Skill",
+    "description": "Table: Skill | Field: [列名]ATTACHED_SKILL"
+  },
+  "B03654": {
+    "message": "Skill Mutually Exclusive",
+    "description": "Table: Skill | Field: [列名]MUTEX_ID"
+  },
+  "B03655": {
+    "message": "Status Icon",
+    "description": "Table: Skill | Field: [列名]STATUS_ID"
+  },
+  "B03656": {
+    "message": "Skill persistent effect ID",
+    "description": "Table: Skill | Field: [列名]EF"
+  },
+  "B03657": {
+    "message": "Skill persistent attach point",
+    "description": "Table: Skill | Field: [列名]BIND"
+  },
+  "B03658": {
+    "message": "Skill Target effect ID",
+    "description": "Table: Skill | Field: [列名]EF1"
+  },
+  "B03659": {
+    "message": "Skill Target attach point",
+    "description": "Table: Skill | Field: [列名]BIND1"
+  },
+  "B04299": {
+    "message": "Special Skill ID",
+    "description": "Table: Stunt | Field: [列名]ID"
+  },
+  "B04300": {
+    "message": "Special Skill Name",
+    "description": "Table: Stunt | Field: [列名]NAME"
+  },
+  "B04301": {
+    "message": "Special Skill Description",
+    "description": "Table: Stunt | Field: [列名]DESCRIPTION"
+  },
+  "B04302": {
+    "message": "Effect Description",
+    "description": "Table: Stunt | Field: [列名]PROP"
+  },
+  "B04303": {
+    "message": "AI Command Type",
+    "description": "Table: Stunt | Field: [列名]AI_CMD_TYPE"
+  },
+  "B04304": {
+    "message": "Target",
+    "description": "Table: Stunt | Field: [列名]TARGET"
+  },
+  "B04305": {
+    "message": "Tianhe Level Lower Limit",
+    "description": "Table: Stunt | Field: [列名]ePT_TIANHE_LV_LMT"
+  },
+  "B04306": {
+    "message": "Lingsha Level Lower Limit",
+    "description": "Table: Stunt | Field: [列名]ePT_LINSHA_LV_LMT"
+  },
+  "B04307": {
+    "message": "Mengli Level Lower Limit",
+    "description": "Table: Stunt | Field: [列名]ePT_MENGLI_LV_LMT"
+  },
+  "B04308": {
+    "message": "Ziying Level Lower Limit",
+    "description": "Table: Stunt | Field: [列名]ePT_ZIYING_LV_LMT"
+  },
+  "B04309": {
+    "message": "Additional Skill",
+    "description": "Table: Stunt | Field: [列名]ATTACHED_SKILL"
+  },
+  "B04310": {
+    "message": "Consumes TP Current Value - Value",
+    "description": "Table: Stunt | Field: [列名]CONSUMED_RAGE"
+  },
+  "B04311": {
+    "message": "Consumable Item 1 ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_1"
+  },
+  "B04312": {
+    "message": "Consumed Item 1 Quantity",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_1_NUMBER"
+  },
+  "B04313": {
+    "message": "Consumable Item 2 ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_2"
+  },
+  "B04314": {
+    "message": "Consumed Item 2 Quantity",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_2_NUMBER"
+  },
+  "B04315": {
+    "message": "Consumable Item 3 ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_3"
+  },
+  "B04316": {
+    "message": "Consumed Item 3 Quantity",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_3_NUMBER"
+  },
+  "B04317": {
+    "message": "Consumable Item 4 ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_4"
+  },
+  "B04318": {
+    "message": "Consumed Item 4 Quantity",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_4_NUMBER"
+  },
+  "B04319": {
+    "message": "Consumable Item 5 ID",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_5"
+  },
+  "B04320": {
+    "message": "Consumed Item 5 Quantity",
+    "description": "Table: Stunt | Field: [列名]SCP_ID_5_NUMBER"
+  },
+  "B04321": {
+    "message": "Consumed Money",
+    "description": "Table: Stunt | Field: [列名]CONSUMED_MONEY"
+  },
+  "B04322": {
+    "message": "Required Item ID to possess",
+    "description": "Table: Stunt | Field: [列名]NEED_PROP_ID"
+  },
+  "B04323": {
+    "message": "Required Skill ID to carry",
+    "description": "Table: Stunt | Field: [列名]SKILL_DEPENDED"
+  },
+  "B04324": {
+    "message": "Attack Action Type",
+    "description": "Table: Stunt | Field: [列名]ACTTYPE"
+  },
+  "B04325": {
+    "message": "Hit Rate Bonus",
+    "description": "Table: Stunt | Field: [列名]HIT_EXTRA"
+  },
+  "B04326": {
+    "message": "Caster Action ID",
+    "description": "Table: Stunt | Field: [列名]ANIMATION"
+  },
+  "B04327": {
+    "message": "Caster Action Effect ID",
+    "description": "Table: Stunt | Field: [列名]EFFECT"
+  },
+  "B04328": {
+    "message": "Target side Special Effect ID",
+    "description": "Table: Stunt | Field: [列名]TARGET_EF"
+  },
+  "B04329": {
+    "message": "Target side Special Effect Attach Point",
+    "description": "Table: Stunt | Field: [列名]TARGET_BIND"
+  },
+  "B04330": {
+    "message": "Special Skill Use Weapon",
+    "description": "Table: Stunt | Field: [列名]MODEL"
+  },
+  "B04331": {
+    "message": "Beast Hunt",
+    "description": "Table: Stunt | Field: NAME@5500"
+  },
+  "B04332": {
+    "message": "Common hunting method, especially effective against beasts.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5500"
+  },
+  "B04333": {
+    "message": "Increase damage against beasts (Passive skill)",
+    "description": "Table: Stunt | Field: PROP@5500"
+  },
+  "B04334": {
+    "message": "Feather Arrow",
+    "description": "Table: Stunt | Field: NAME@5501"
+  },
+  "B04335": {
+    "message": "Swift arrows fly like a rainbow, with the force to pierce clouds. Cost: 10 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5501"
+  },
+  "B04336": {
+    "message": "Attack Enemy,\n\nrequires Longbow",
+    "description": "Table: Stunt | Field: PROP@5501"
+  },
+  "B04337": {
+    "message": "Falling Star Style",
+    "description": "Table: Stunt | Field: NAME@5502"
+  },
+  "B04338": {
+    "message": "Arrows fly like meteors, falling like rain, hard to defend against or parry. Cost TP 30.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5502"
+  },
+  "B04339": {
+    "message": "Attack Enemy[All], \n\nrequires Jade-Waist Bow",
+    "description": "Table: Stunt | Field: PROP@5502"
+  },
+  "B04340": {
+    "message": "Knee Split",
+    "description": "Table: Stunt | Field: NAME@5503"
+  },
+  "B04341": {
+    "message": "This move specifically targets the knees, injuring the legs and making movement difficult. Cost TP 30.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5503"
+  },
+  "B04342": {
+    "message": "Attack Enemy, and slow it for 5 Turns,\n\nrequires Jade-Waist Bow",
+    "description": "Table: Stunt | Field: PROP@5503"
+  },
+  "B04343": {
+    "message": "Moon-Chase Style",
+    "description": "Table: Stunt | Field: NAME@5504"
+  },
+  "B04344": {
+    "message": "Shoots swift arrows, fierce and powerful, traveling far, almost chasing the moon. Consumes 40 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5504"
+  },
+  "B04345": {
+    "message": "Attack Enemy,\n\nrequires Kaiyuan Moon Bow",
+    "description": "Table: Stunt | Field: PROP@5504"
+  },
+  "B04346": {
+    "message": "Frenzy",
+    "description": "Table: Stunt | Field: NAME@5505"
+  },
+  "B04347": {
+    "message": "Uses full body's true qi to stimulate latent potential, increasing Attack's power, but simultaneously reduces defensive strength. Consumes 20 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5505"
+  },
+  "B04348": {
+    "message": "Self, decrease defense, \n\nincrease physical attack, 5 Turns",
+    "description": "Table: Stunt | Field: PROP@5505"
+  },
+  "B04349": {
+    "message": "Mourn-Sky Style",
+    "description": "Table: Stunt | Field: NAME@5506"
+  },
+  "B04350": {
+    "message": "Channeling the energy of the Ice Condensation Art into the blade, aided by the divine artifact Houyi Shooting Sun Bow, the strike pierces like the sun! Cost TP 80.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5506"
+  },
+  "B04351": {
+    "message": "Attack Enemy[All],\n\nrequires Houyi Shooting Sun Bow",
+    "description": "Table: Stunt | Field: PROP@5506"
+  },
+  "B04352": {
+    "message": "Pocket Search",
+    "description": "Table: Stunt | Field: NAME@5507"
+  },
+  "B04353": {
+    "message": "Divine pickpocketing skill, lightly takes treasures from others' pouches. Cost: 5 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5507"
+  },
+  "B04354": {
+    "message": "Steal",
+    "description": "Table: Stunt | Field: PROP@5507"
+  },
+  "B04355": {
+    "message": "Pluck Stars",
+    "description": "Table: Stunt | Field: NAME@5508"
+  },
+  "B04356": {
+    "message": "Secret star-plucking technique, cleverly strikes enemies and can pick their pockets. Cost TP 15.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5508"
+  },
+  "B04357": {
+    "message": "Attack Enemy,\n\nand Steal",
+    "description": "Table: Stunt | Field: PROP@5508"
+  },
+  "B04358": {
+    "message": "Misty Rain",
+    "description": "Table: Stunt | Field: NAME@5509"
+  },
+  "B04359": {
+    "message": "A bluffing move that uses smoke to confuse the enemy, allowing for a quick escape. Cost TP 20.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5509"
+  },
+  "B04360": {
+    "message": "Flee from the battle,\n\nguaranteed success",
+    "description": "Table: Stunt | Field: PROP@5509"
+  },
+  "B04361": {
+    "message": "All In",
+    "description": "Table: Stunt | Field: NAME@5510"
+  },
+  "B04362": {
+    "message": "Throws money as a hidden weapon, the ultimate spell to inflict massive damage on enemies. Cost: 15 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5510"
+  },
+  "B04363": {
+    "message": "Attack Enemy [All], \n\nrequires 1000 coins",
+    "description": "Table: Stunt | Field: PROP@5510"
+  },
+  "B04364": {
+    "message": "Five Poison Sand",
+    "description": "Table: Stunt | Field: NAME@5511"
+  },
+  "B04365": {
+    "message": "A legendary poison of the Han family, ever-changing and terrifying. Consumes 30 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5511"
+  },
+  "B04366": {
+    "message": "Attack Enemy [All], \n\ninflicts random Poison",
+    "description": "Table: Stunt | Field: PROP@5511"
+  },
+  "B04367": {
+    "message": "Shadow Combo",
+    "description": "Table: Stunt | Field: NAME@5512"
+  },
+  "B04368": {
+    "message": "Instantly boosts own agility, moving unseen and striking with extreme speed, leaving foes no chance to retaliate. Cost: 40 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5512"
+  },
+  "B04369": {
+    "message": "Attack Enemy",
+    "description": "Table: Stunt | Field: PROP@5512"
+  },
+  "B04370": {
+    "message": "Calming Dew",
+    "description": "Table: Stunt | Field: NAME@5513"
+  },
+  "B04371": {
+    "message": "Blended from rare fragrances, its serene aroma soothes the mind and spirit, curing all ailments. Cost TP 10.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5513"
+  },
+  "B04372": {
+    "message": "[Team] HP recovery, \n\ncost Myrrh and Clove",
+    "description": "Table: Stunt | Field: PROP@5513"
+  },
+  "B04373": {
+    "message": "Celestial Notes",
+    "description": "Table: Stunt | Field: NAME@5514"
+  },
+  "B04374": {
+    "message": "Uses elegant, flowing melody to inspire hearts, temporarily enhancing all aspects of one's abilities. Consumes 10 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5514"
+  },
+  "B04375": {
+    "message": "[Team] increases Physical, Defense, Speed, Luck and Will for 3 Turns.",
+    "description": "Table: Stunt | Field: PROP@5514"
+  },
+  "B04376": {
+    "message": "Purify Incense",
+    "description": "Table: Stunt | Field: NAME@5515"
+  },
+  "B04377": {
+    "message": "Aroma blended from various exotic scents; smelling it dispels all worries and pains. Cost TP 30.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5515"
+  },
+  "B04378": {
+    "message": "[Team]remove debuff or\n\npoison, cost Patchouli, Greenwood",
+    "description": "Table: Stunt | Field: PROP@5515"
+  },
+  "B04379": {
+    "message": "Vitality Aroma",
+    "description": "Table: Stunt | Field: NAME@5516"
+  },
+  "B04380": {
+    "message": "Blended from iris and sappanwood; clears orifices, wards off impurities, and revives the dead. Cost TP 40.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5516"
+  },
+  "B04381": {
+    "message": "Protect, Auto-revive in next 5 Turns\n\ncost Patchouli, Borneol, Myrrh",
+    "description": "Table: Stunt | Field: PROP@5516"
+  },
+  "B04382": {
+    "message": "Drunken Dream",
+    "description": "Table: Stunt | Field: NAME@5517"
+  },
+  "B04383": {
+    "message": "The rich fragrance intoxicates the mind, causing drowsiness and low spirits. Cost TP 30.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5517"
+  },
+  "B04384": {
+    "message": "Make Enemy[All] Sleep for 3 Turns, cost Iris, Borneol, Frankincense",
+    "description": "Table: Stunt | Field: PROP@5517"
+  },
+  "B04385": {
+    "message": "Enchanting Melody",
+    "description": "Table: Stunt | Field: NAME@5518"
+  },
+  "B04386": {
+    "message": "Demonic qin melodies can influence the enemy's mind, causing instant death; only those with strong willpower can resist. Cost: 30 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5518"
+  },
+  "B04387": {
+    "message": "Attack Enemy, \n\nchance of instant death",
+    "description": "Table: Stunt | Field: PROP@5518"
+  },
+  "B04388": {
+    "message": "Tri-Powers Unite",
+    "description": "Table: Stunt | Field: NAME@5519"
+  },
+  "B04389": {
+    "message": "Unites heaven-earth energy with the person. Person is sword, sword is person. Sword protects body, person wields sword. A move true to Qionghua sword art. Cost: 30 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5519"
+  },
+  "B04390": {
+    "message": "Attack Enemy[All]",
+    "description": "Table: Stunt | Field: PROP@5519"
+  },
+  "B04391": {
+    "message": "Quad-Quiescence",
+    "description": "Table: Stunt | Field: NAME@5520"
+  },
+  "B04392": {
+    "message": "Transforms the Three Talents' true essence into the Four Directions' energy, condensing swords for protection. A rather advanced technique in Qionghua swordsmanship. Cost: 20 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5520"
+  },
+  "B04393": {
+    "message": "Self, add Block",
+    "description": "Table: Stunt | Field: PROP@5520"
+  },
+  "B04394": {
+    "message": "Illusory Sword",
+    "description": "Table: Stunt | Field: NAME@5521"
+  },
+  "B04395": {
+    "message": "Wielding the spirit sword through unity of man and blade, this embodies the true essence of Qionghua swordsmanship-Attack sword art. Cost TP 30.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5521"
+  },
+  "B04396": {
+    "message": "Attack Enemy",
+    "description": "Table: Stunt | Field: PROP@5521"
+  },
+  "B04397": {
+    "message": "Five Elements Convergence",
+    "description": "Table: Stunt | Field: NAME@5522"
+  },
+  "B04398": {
+    "message": "Gathers the power of Five Elements from all directions, transforming it into a protective sword aura-the pinnacle of Qionghua swordsmanship defense. Cost TP 10.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5522"
+  },
+  "B04399": {
+    "message": "Self, reduces HP of whoever \n\nattacks him",
+    "description": "Table: Stunt | Field: PROP@5522"
+  },
+  "B04400": {
+    "message": "Flash Swords",
+    "description": "Table: Stunt | Field: NAME@5523"
+  },
+  "B04401": {
+    "message": "Transforms ambient spiritual energy into countless sword shadows, attacking enemy vital points at extreme speed-a powerful Qionghua swordsmanship technique. Cost: 60 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5523"
+  },
+  "B04402": {
+    "message": "Attack Enemy[All], \n\nrequires Quint-Return",
+    "description": "Table: Stunt | Field: PROP@5523"
+  },
+  "B04403": {
+    "message": "Sky Shatter",
+    "description": "Table: Stunt | Field: NAME@5524"
+  },
+  "B04404": {
+    "message": "A sword condensed from the spirit of all things in heaven and earth. Upon release, it has the force to part clouds and split the sky. This move embodies the pinnacle of Qionghua swordsmanship, with boundless power. Cost: 40 TP.",
+    "description": "Table: Stunt | Field: DESCRIPTION@5524"
+  },
+  "B04405": {
+    "message": "Attack Enemy, \n\nrequires Quint-Return",
+    "description": "Table: Stunt | Field: PROP@5524"
+  },
+  "B04406": {
+    "message": "Abolish Skill 5527",
+    "description": "Table: Stunt | Field: NAME@5527"
+  },
+  "B04407": {
+    "message": "Abolish Skill 5528",
+    "description": "Table: Stunt | Field: NAME@5528"
+  },
+  "B04408": {
+    "message": "Abolish Skill 5529",
+    "description": "Table: Stunt | Field: NAME@5529"
+  },
+  "B04409": {
+    "message": "Abolish Skill 5530",
+    "description": "Table: Stunt | Field: NAME@5530"
+  },
+  "B04410": {
+    "message": "Abolish Skill 5531",
+    "description": "Table: Stunt | Field: NAME@5531"
+  },
+  "B04411": {
+    "message": "Abolish Skill 5532",
+    "description": "Table: Stunt | Field: NAME@5532"
+  },
+  "B04412": {
+    "message": "Abolish Skill 5533",
+    "description": "Table: Stunt | Field: NAME@5533"
+  },
+  "B04413": {
+    "message": "Abolish Skill 5534",
+    "description": "Table: Stunt | Field: NAME@5534"
+  },
+  "B04414": {
+    "message": "Abolish Skill 5535",
+    "description": "Table: Stunt | Field: NAME@5535"
+  },
+  "B04415": {
+    "message": "Abolish Skill 5536",
+    "description": "Table: Stunt | Field: NAME@5536"
+  },
+  "B04416": {
+    "message": "Abolish Skill 5537",
+    "description": "Table: Stunt | Field: NAME@5537"
+  },
+  "B04417": {
+    "message": "Abolish Skill 5538",
+    "description": "Table: Stunt | Field: NAME@5538"
+  },
+  "B04418": {
+    "message": "Ghost-Forged Demon",
+    "description": "Table: Stunt | Field: NAME@5539"
+  },
+  "B04419": {
+    "message": "Abolish Skill 5540",
+    "description": "Table: Stunt | Field: NAME@5540"
+  },
+  "B04420": {
+    "message": "Abolish Skill 5541",
+    "description": "Table: Stunt | Field: NAME@5541"
+  },
+  "B04421": {
+    "message": "Abolish Skill 5542",
+    "description": "Table: Stunt | Field: NAME@5542"
+  },
+  "B04422": {
+    "message": "Diamond Mantra",
+    "description": "Table: Stunt | Field: NAME@5543"
+  },
+  "B04423": {
+    "message": "Abolish Skill 5544",
+    "description": "Table: Stunt | Field: NAME@5544"
+  },
+  "B04424": {
+    "message": "Abolish Skill 5545",
+    "description": "Table: Stunt | Field: NAME@5545"
+  },
+  "B04425": {
+    "message": "Abolish Skill 5546",
+    "description": "Table: Stunt | Field: NAME@5546"
+  },
+  "B04426": {
+    "message": "Abolish Skill 5547",
+    "description": "Table: Stunt | Field: NAME@5547"
+  },
+  "B04427": {
+    "message": "Abolish Skill 5548",
+    "description": "Table: Stunt | Field: NAME@5548"
+  },
+  "B04428": {
+    "message": "Abolish Skill 5549",
+    "description": "Table: Stunt | Field: NAME@5549"
+  },
+  "B04429": {
+    "message": "Abolish Skill 5550",
+    "description": "Table: Stunt | Field: NAME@5550"
+  },
+  "B04430": {
+    "message": "Abolish Skill 5551",
+    "description": "Table: Stunt | Field: NAME@5551"
+  },
+  "B04431": {
+    "message": "Abolish Skill 5552",
+    "description": "Table: Stunt | Field: NAME@5552"
+  },
+  "B04432": {
+    "message": "Abolish Skill 5553",
+    "description": "Table: Stunt | Field: NAME@5553"
+  },
+  "B04433": {
+    "message": "Abolish Skill 5554",
+    "description": "Table: Stunt | Field: NAME@5554"
+  },
+  "B04434": {
+    "message": "Abolish Skill 5555",
+    "description": "Table: Stunt | Field: NAME@5555"
+  },
+  "B04435": {
+    "message": "Abolish Skill 5556",
+    "description": "Table: Stunt | Field: NAME@5556"
+  },
+  "B04436": {
+    "message": "Abolish Skill 5557",
+    "description": "Table: Stunt | Field: NAME@5557"
+  },
+  "B04437": {
+    "message": "Abolish Skill 5558",
+    "description": "Table: Stunt | Field: NAME@5558"
+  },
+  "B04438": {
+    "message": "Abolish Skill 5559",
+    "description": "Table: Stunt | Field: NAME@5559"
+  },
+  "B04439": {
+    "message": "Abolish Skill 5560",
+    "description": "Table: Stunt | Field: NAME@5560"
+  },
+  "B04440": {
+    "message": "Abolish Skill 5561",
+    "description": "Table: Stunt | Field: NAME@5561"
+  },
+  "B04441": {
+    "message": "Abolish Skill 5562",
+    "description": "Table: Stunt | Field: NAME@5562"
+  },
+  "B04442": {
+    "message": "Abolish Skill 5563",
+    "description": "Table: Stunt | Field: NAME@5563"
+  },
+  "B04443": {
+    "message": "Sealing Spell",
+    "description": "Table: Stunt | Field: NAME@5564"
+  },
+  "B04444": {
+    "message": "Sealing Spell",
+    "description": "Table: Stunt | Field: NAME@5565"
+  },
+  "B04445": {
+    "message": "Sealing Spell",
+    "description": "Table: Stunt | Field: NAME@5566"
+  },
+  "B04446": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@5567"
+  },
+  "B04447": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@5568"
+  },
+  "B04448": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@5569"
+  },
+  "B04449": {
+    "message": "Meditation",
+    "description": "Table: Stunt | Field: NAME@5801"
+  },
+  "B04450": {
+    "message": "Zhongkui Drunk",
+    "description": "Table: Stunt | Field: NAME@5802"
+  },
+  "B04451": {
+    "message": "Stomp Quake",
+    "description": "Table: Stunt | Field: NAME@5803"
+  },
+  "B04452": {
+    "message": "Wind Evil Fall",
+    "description": "Table: Stunt | Field: NAME@5804"
+  },
+  "B04453": {
+    "message": "Nether Ghost Claw",
+    "description": "Table: Stunt | Field: NAME@5805"
+  },
+  "B04454": {
+    "message": "Soul Claw",
+    "description": "Table: Stunt | Field: NAME@5806"
+  },
+  "B04455": {
+    "message": "Soul Snatch",
+    "description": "Table: Stunt | Field: NAME@5807"
+  },
+  "B04456": {
+    "message": "Fine Wine",
+    "description": "Table: Stunt | Field: NAME@5808"
+  },
+  "B04457": {
+    "message": "Wine Spring Rain",
+    "description": "Table: Stunt | Field: NAME@5809"
+  },
+  "B04458": {
+    "message": "Scatter Gold",
+    "description": "Table: Stunt | Field: NAME@5810"
+  },
+  "B04459": {
+    "message": "Fortune Treasure",
+    "description": "Table: Stunt | Field: NAME@5811"
+  },
+  "B04460": {
+    "message": "Gold-Flecked Letter",
+    "description": "Table: Stunt | Field: NAME@5812"
+  },
+  "B04461": {
+    "message": "Demon Binding Rope",
+    "description": "Table: Stunt | Field: NAME@5813"
+  },
+  "B04462": {
+    "message": "Abolish Skill 5814",
+    "description": "Table: Stunt | Field: NAME@5814"
+  },
+  "B04463": {
+    "message": "Gale Sharp Blade",
+    "description": "Table: Stunt | Field: NAME@5815"
+  },
+  "B04464": {
+    "message": "Stone-Splitting Claw",
+    "description": "Table: Stunt | Field: NAME@5816"
+  },
+  "B04465": {
+    "message": "Shadowless Blade",
+    "description": "Table: Stunt | Field: NAME@5817"
+  },
+  "B04466": {
+    "message": "Abolish Skill 5818",
+    "description": "Table: Stunt | Field: NAME@5818"
+  },
+  "B04467": {
+    "message": "Warm Mist",
+    "description": "Table: Stunt | Field: NAME@5819"
+  },
+  "B04468": {
+    "message": "Earth Split",
+    "description": "Table: Stunt | Field: NAME@5820"
+  },
+  "B04469": {
+    "message": "Spirit to Void",
+    "description": "Table: Stunt | Field: NAME@5821"
+  },
+  "B04470": {
+    "message": "Abolish Skill 5822",
+    "description": "Table: Stunt | Field: NAME@5822"
+  },
+  "B04471": {
+    "message": "Abolish Skill 5823",
+    "description": "Table: Stunt | Field: NAME@5823"
+  },
+  "B04472": {
+    "message": "Void Sever",
+    "description": "Table: Stunt | Field: NAME@5824"
+  },
+  "B04473": {
+    "message": "Asura Kill",
+    "description": "Table: Stunt | Field: NAME@5825"
+  },
+  "B04474": {
+    "message": "Abolish Skill 5826",
+    "description": "Table: Stunt | Field: NAME@5826"
+  },
+  "B04475": {
+    "message": "Demon Night Dance",
+    "description": "Table: Stunt | Field: NAME@5827"
+  },
+  "B04476": {
+    "message": "Abolish Skill 5828",
+    "description": "Table: Stunt | Field: NAME@5828"
+  },
+  "B04477": {
+    "message": "Ice Soar Sword",
+    "description": "Table: Stunt | Field: NAME@5829"
+  },
+  "B04478": {
+    "message": "Nether Ice Sword",
+    "description": "Table: Stunt | Field: NAME@5830"
+  },
+  "B04479": {
+    "message": "Wangshu Ice Dance",
+    "description": "Table: Stunt | Field: NAME@5831"
+  },
+  "B04480": {
+    "message": "Water Spirit Pull",
+    "description": "Table: Stunt | Field: NAME@5832"
+  },
+  "B04481": {
+    "message": "Sword Roar Heavens",
+    "description": "Table: Stunt | Field: NAME@5833"
+  },
+  "B04482": {
+    "message": "Xihe Flame",
+    "description": "Table: Stunt | Field: NAME@5834"
+  },
+  "B04483": {
+    "message": "Abolish Skill 5826",
+    "description": "Table: Stunt | Field: NAME@5836"
+  },
+  "B04484": {
+    "message": "Ice Blade",
+    "description": "Table: Stunt | Field: NAME@5837"
+  },
+  "B04485": {
+    "message": "Rejuvenation",
+    "description": "Table: Stunt | Field: NAME@5838"
+  },
+  "B04486": {
+    "message": "Rejuvenation",
+    "description": "Table: Stunt | Field: NAME@5839"
+  },
+  "B04487": {
+    "message": "Summon Ice Toad",
+    "description": "Table: Stunt | Field: NAME@5840"
+  },
+  "B04488": {
+    "message": "Abolish Skill 5841",
+    "description": "Table: Stunt | Field: NAME@5841"
+  },
+  "B04489": {
+    "message": "Summon Toad King",
+    "description": "Table: Stunt | Field: NAME@5842"
+  },
+  "B04490": {
+    "message": "Abolish Skill 5901",
+    "description": "Table: Stunt | Field: NAME@5901"
+  },
+  "B04491": {
+    "message": "Abolish Skill 5902",
+    "description": "Table: Stunt | Field: NAME@5902"
+  },
+  "B04492": {
+    "message": "Abolish Skill 5903",
+    "description": "Table: Stunt | Field: NAME@5903"
+  },
+  "B04493": {
+    "message": "Abolish Skill 5904",
+    "description": "Table: Stunt | Field: NAME@5904"
+  },
+  "B04494": {
+    "message": "Abolish Skill 5905",
+    "description": "Table: Stunt | Field: NAME@5905"
+  },
+  "B04495": {
+    "message": "Abolish Skill 5906",
+    "description": "Table: Stunt | Field: NAME@5906"
+  },
+  "B04496": {
+    "message": "Abolish Skill 5907",
+    "description": "Table: Stunt | Field: NAME@5907"
+  },
+  "B04497": {
+    "message": "Poison Rain",
+    "description": "Table: Stunt | Field: NAME@15001"
+  },
+  "B04498": {
+    "message": "Warm Mist",
+    "description": "Table: Stunt | Field: NAME@15002"
+  },
+  "B04499": {
+    "message": "Siphon Strike",
+    "description": "Table: Stunt | Field: NAME@15003"
+  },
+  "B04500": {
+    "message": "Monkey Treasure Hunt",
+    "description": "Table: Stunt | Field: NAME@15004"
+  },
+  "B04501": {
+    "message": "Wild Charge",
+    "description": "Table: Stunt | Field: NAME@15005"
+  },
+  "B04502": {
+    "message": "Abolish Skill 15006",
+    "description": "Table: Stunt | Field: NAME@15006"
+  },
+  "B04503": {
+    "message": "Poison Rain",
+    "description": "Table: Stunt | Field: NAME@15007"
+  },
+  "B04504": {
+    "message": "Tail Strike",
+    "description": "Table: Stunt | Field: NAME@15008"
+  },
+  "B04505": {
+    "message": "Earth Split Strangle",
+    "description": "Table: Stunt | Field: NAME@15009"
+  },
+  "B04506": {
+    "message": "Abolish Skill 15010",
+    "description": "Table: Stunt | Field: NAME@15010"
+  },
+  "B04507": {
+    "message": "Siphon Strike",
+    "description": "Table: Stunt | Field: NAME@15011"
+  },
+  "B04508": {
+    "message": "Strangling Vine",
+    "description": "Table: Stunt | Field: NAME@15012"
+  },
+  "B04509": {
+    "message": "Tiger Roars",
+    "description": "Table: Stunt | Field: NAME@15013"
+  },
+  "B04510": {
+    "message": "Abolish Skill 15014",
+    "description": "Table: Stunt | Field: NAME@15014"
+  },
+  "B04511": {
+    "message": "Poison Flame",
+    "description": "Table: Stunt | Field: NAME@15015"
+  },
+  "B04512": {
+    "message": "Golden Snake Frenzy",
+    "description": "Table: Stunt | Field: NAME@15016"
+  },
+  "B04513": {
+    "message": "Poisonous Miasma",
+    "description": "Table: Stunt | Field: NAME@15017"
+  },
+  "B04514": {
+    "message": "Poison Flame",
+    "description": "Table: Stunt | Field: NAME@15018"
+  },
+  "B04515": {
+    "message": "Poison Swamp",
+    "description": "Table: Stunt | Field: NAME@15019"
+  },
+  "B04516": {
+    "message": "Spirit Blood Curse",
+    "description": "Table: Stunt | Field: NAME@15020"
+  },
+  "B04517": {
+    "message": "Spirit Blood Curse",
+    "description": "Table: Stunt | Field: NAME@15021"
+  },
+  "B04518": {
+    "message": "Absorb HP Bug",
+    "description": "Table: Stunt | Field: NAME@15022"
+  },
+  "B04519": {
+    "message": "Summon Ghost",
+    "description": "Table: Stunt | Field: NAME@15023"
+  },
+  "B04520": {
+    "message": "Soul Snatch",
+    "description": "Table: Stunt | Field: NAME@15024"
+  },
+  "B04521": {
+    "message": "Poison Thunder",
+    "description": "Table: Stunt | Field: NAME@15025"
+  },
+  "B04522": {
+    "message": "Thunder Mace",
+    "description": "Table: Stunt | Field: NAME@15026"
+  },
+  "B04523": {
+    "message": "Quake Pestle",
+    "description": "Table: Stunt | Field: NAME@15027"
+  },
+  "B04524": {
+    "message": "Bodhi Heart Tech",
+    "description": "Table: Stunt | Field: NAME@15028"
+  },
+  "B04525": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@15029"
+  },
+  "B04526": {
+    "message": "Restraint",
+    "description": "Table: Stunt | Field: NAME@15030"
+  },
+  "B04527": {
+    "message": "Buddha Light",
+    "description": "Table: Stunt | Field: NAME@15031"
+  },
+  "B04528": {
+    "message": "Shield Strike",
+    "description": "Table: Stunt | Field: NAME@15032"
+  },
+  "B04529": {
+    "message": "Shield Strike",
+    "description": "Table: Stunt | Field: NAME@15033"
+  },
+  "B04530": {
+    "message": "Triple Heart Roar",
+    "description": "Table: Stunt | Field: NAME@15034"
+  },
+  "B04531": {
+    "message": "Poison Rain",
+    "description": "Table: Stunt | Field: NAME@15035"
+  },
+  "B04532": {
+    "message": "Wild Charge",
+    "description": "Table: Stunt | Field: NAME@15036"
+  },
+  "B04533": {
+    "message": "Bull Horn Lock",
+    "description": "Table: Stunt | Field: NAME@15037"
+  },
+  "B04534": {
+    "message": "Fox Howl",
+    "description": "Table: Stunt | Field: NAME@15038"
+  },
+  "B04535": {
+    "message": "Fox Howl",
+    "description": "Table: Stunt | Field: NAME@15039"
+  },
+  "B04536": {
+    "message": "Restraint",
+    "description": "Table: Stunt | Field: NAME@15040"
+  },
+  "B04537": {
+    "message": "Poison Rain",
+    "description": "Table: Stunt | Field: NAME@15041"
+  },
+  "B04538": {
+    "message": "Millennium Drunk",
+    "description": "Table: Stunt | Field: NAME@15042"
+  },
+  "B04539": {
+    "message": "Auspicious Wish",
+    "description": "Table: Stunt | Field: NAME@15043"
+  },
+  "B04540": {
+    "message": "Vine Armor",
+    "description": "Table: Stunt | Field: NAME@15044"
+  },
+  "B04541": {
+    "message": "Earth Split Strangle",
+    "description": "Table: Stunt | Field: NAME@15045"
+  },
+  "B04542": {
+    "message": "Tail Sweep",
+    "description": "Table: Stunt | Field: NAME@15046"
+  },
+  "B04543": {
+    "message": "Poison Swamp",
+    "description": "Table: Stunt | Field: NAME@15047"
+  },
+  "B04544": {
+    "message": "Poison Rain",
+    "description": "Table: Stunt | Field: NAME@15048"
+  },
+  "B04545": {
+    "message": "Vine Armor",
+    "description": "Table: Stunt | Field: NAME@15049"
+  },
+  "B04546": {
+    "message": "Strangling Vine",
+    "description": "Table: Stunt | Field: NAME@15050"
+  },
+  "B04547": {
+    "message": "Poison Flame",
+    "description": "Table: Stunt | Field: NAME@15051"
+  },
+  "B04548": {
+    "message": "Demon Summoning",
+    "description": "Table: Stunt | Field: NAME@15052"
+  },
+  "B04549": {
+    "message": "Ghost-Forged Demon",
+    "description": "Table: Stunt | Field: NAME@15053"
+  },
+  "B04550": {
+    "message": "Furious Palm Strike",
+    "description": "Table: Stunt | Field: NAME@15054"
+  },
+  "B04551": {
+    "message": "Earth Surge",
+    "description": "Table: Stunt | Field: NAME@15055"
+  },
+  "B04552": {
+    "message": "Earth Split",
+    "description": "Table: Stunt | Field: NAME@15056"
+  },
+  "B04553": {
+    "message": "Blazing Chaos Pearl",
+    "description": "Table: Stunt | Field: NAME@15057"
+  },
+  "B04554": {
+    "message": "Feather Whirlwind",
+    "description": "Table: Stunt | Field: NAME@15058"
+  },
+  "B04555": {
+    "message": "Abolish Skill 15059",
+    "description": "Table: Stunt | Field: NAME@15059"
+  },
+  "B04556": {
+    "message": "Poison Thunder",
+    "description": "Table: Stunt | Field: NAME@15060"
+  },
+  "B04557": {
+    "message": "Nether Embrace",
+    "description": "Table: Stunt | Field: NAME@15061"
+  },
+  "B04558": {
+    "message": "Ominous Nether Kill",
+    "description": "Table: Stunt | Field: NAME@15062"
+  },
+  "B04559": {
+    "message": "Soul Drain",
+    "description": "Table: Stunt | Field: NAME@15063"
+  },
+  "B04560": {
+    "message": "Amnesia Curse",
+    "description": "Table: Stunt | Field: NAME@15064"
+  },
+  "B04561": {
+    "message": "Soul Drain",
+    "description": "Table: Stunt | Field: NAME@15065"
+  },
+  "B04562": {
+    "message": "Ghost Forbidden",
+    "description": "Table: Stunt | Field: NAME@15066"
+  },
+  "B04563": {
+    "message": "Thunder Spell",
+    "description": "Table: Stunt | Field: NAME@15067"
+  },
+  "B04564": {
+    "message": "Summoning Spell",
+    "description": "Table: Stunt | Field: NAME@15068"
+  },
+  "B04565": {
+    "message": "Obsession Demon",
+    "description": "Table: Stunt | Field: NAME@15069"
+  },
+  "B04566": {
+    "message": "Ghost Kill Break",
+    "description": "Table: Stunt | Field: NAME@15070"
+  },
+  "B04567": {
+    "message": "Death Strike",
+    "description": "Table: Stunt | Field: NAME@15071"
+  },
+  "B04568": {
+    "message": "Soul Drain",
+    "description": "Table: Stunt | Field: NAME@15072"
+  },
+  "B04569": {
+    "message": "Poisonous Miasma",
+    "description": "Table: Stunt | Field: NAME@15073"
+  },
+  "B04570": {
+    "message": "Sweep Armies",
+    "description": "Table: Stunt | Field: NAME@15074"
+  },
+  "B04571": {
+    "message": "Warm Mist",
+    "description": "Table: Stunt | Field: NAME@15075"
+  },
+  "B04572": {
+    "message": "Diamond Mantra",
+    "description": "Table: Stunt | Field: NAME@15076"
+  },
+  "B04573": {
+    "message": "Gale Arrow",
+    "description": "Table: Stunt | Field: NAME@15077"
+  },
+  "B04574": {
+    "message": "Stars Shine",
+    "description": "Table: Stunt | Field: NAME@15078"
+  },
+  "B04575": {
+    "message": "Mountain Axe",
+    "description": "Table: Stunt | Field: NAME@15079"
+  },
+  "B04576": {
+    "message": "War Spirit",
+    "description": "Table: Stunt | Field: NAME@15080"
+  },
+  "B04577": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@15081"
+  },
+  "B04578": {
+    "message": "Abolish Skill 15082",
+    "description": "Table: Stunt | Field: NAME@15082"
+  },
+  "B04579": {
+    "message": "Restraint",
+    "description": "Table: Stunt | Field: NAME@15083"
+  },
+  "B04580": {
+    "message": "Warm Mist",
+    "description": "Table: Stunt | Field: NAME@15084"
+  },
+  "B04581": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@15085"
+  },
+  "B04582": {
+    "message": "Piercing Sword",
+    "description": "Table: Stunt | Field: NAME@15086"
+  },
+  "B04583": {
+    "message": "Taiyi Sword Form",
+    "description": "Table: Stunt | Field: NAME@15087"
+  },
+  "B04584": {
+    "message": "Warm Mist",
+    "description": "Table: Stunt | Field: NAME@15088"
+  },
+  "B04585": {
+    "message": "Forbidden Spell",
+    "description": "Table: Stunt | Field: NAME@15089"
+  },
+  "B04586": {
+    "message": "Tiangang Formation",
+    "description": "Table: Stunt | Field: NAME@15090"
+  },
+  "B04587": {
+    "message": "Evil Break",
+    "description": "Table: Stunt | Field: NAME@15091"
+  },
+  "B04588": {
+    "message": "Soul Drain",
+    "description": "Table: Stunt | Field: NAME@15092"
+  },
+  "B04589": {
+    "message": "Water Mirror",
+    "description": "Table: Stunt | Field: NAME@15093"
+  },
+  "B04590": {
+    "message": "Thunder Wall",
+    "description": "Table: Stunt | Field: NAME@15094"
+  },
+  "B04591": {
+    "message": "Thunder Aegis",
+    "description": "Table: Stunt | Field: NAME@15095"
+  },
+  "B04592": {
+    "message": "Wind Concealment",
+    "description": "Table: Stunt | Field: NAME@15096"
+  },
+  "B04593": {
+    "message": "Focus",
+    "description": "Table: Stunt | Field: NAME@15097"
+  },
+  "B04594": {
+    "message": "Special Effect Attach",
+    "description": "Table: Stunt | Field: NAME@15098"
+  },
+  "B04595": {
+    "message": "Special Effect Attach",
+    "description": "Table: Stunt | Field: NAME@15099"
+  },
+  "B04596": {
+    "message": "Xihe Slash",
+    "description": "Table: Stunt | Field: NAME@15100"
+  },
+  "B04597": {
+    "message": "Focus",
+    "description": "Table: Stunt | Field: NAME@15101"
+  },
+  "B04598": {
+    "message": "Dispel",
+    "description": "Table: Stunt | Field: NAME@15102"
+  }
+}

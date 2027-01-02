@@ -1,6 +1,6 @@
 {
   "D01446": {
-    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> We need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
+    "message": "Yun Tianhe: Lingsha said<colour red=255 green=187 blue=0 alpha=255> we need to find a very important thing in Fengshen Mausoleum</colour><dc0>, so we won't return to Qionghua Sect for now.</dc0>",
     "description": "Script: M09.csb (#1/152) | Next: 1.去琼华派 | Tags: preserve all <...> markup tags exactly"
   },
   "D01447": {
@@ -16,7 +16,7 @@
     "description": "Script: M09.csb (#4/152) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去琼华派</colo"
   },
   "D01450": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Qionghua Sect</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M09.csb (#5/152) | Prev: 3.什么都不做 | Next: 1.去播仙镇 | Tags: preserve all <...> markup tags exactly"
   },
   "D01451": {
@@ -24,7 +24,7 @@
     "description": "Script: M09.csb (#6/152) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去琼华派</colo | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去播仙镇</colo"
   },
   "D01452": {
-    "message": "Proceed to?",
+    "message": "Ready to <colour red=255 green=102 blue=0 alpha=255>go to Boxian Town</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>use Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: M09.csb (#7/152) | Prev: 1.去播仙镇 | Next: 云天河：这味道……要下雨了？！ | Tags: preserve all <...> markup tags exactly"
   },
   "D01453": {
@@ -292,7 +292,7 @@
     "description": "Script: M09.csb (#73/152) | Prev: 巴靖安：莫非老大一眼就看出他是使双剑的好手？ | Next: 巴靖安：高！还是老大眼光高啊，那我们…………打不？"
   },
   "D01519": {
-    "message": "Ba Jing'an: High! Boss's judgment is as sharp as ever, so then we... do we fight or not?",
+    "message": "Ba Jing'an: Brilliant! Boss's judgment is as sharp as ever, so then... do we fight or not?",
     "description": "Script: M09.csb (#74/152) | Prev: 耿峰：啊？！对、对、对，是使双剑的好手，一流的剑客呀！ | Next: 耿峰：咳咳……这位少侠，既然都是使剑高手，我们英雄惜英雄，单剑惜双剑。这样吧，你继续吃你的干粮，我继续吃我的干"
   },
   "D01520": {
@@ -304,7 +304,7 @@
     "description": "Script: M09.csb (#76/152) | Prev: 耿峰：咳咳……这位少侠，既然都是使剑高手，我们英雄惜英雄，单剑惜双剑。这样吧，你继续吃你的干粮，我继续吃我的干 | Next: 耿峰：青山不改，绿水长流，就此别过！我们走！"
   },
   "D01522": {
-    "message": "Geng Feng: Green hills and blue waters remain; We shall part here! Let's go!",
+    "message": "Geng Feng: Green hills and blue waters remain; we shall part here! Let's go!",
     "description": "Script: M09.csb (#77/152) | Prev: 云天河：（听不懂……到底干粮要给谁？） | Next: 巴靖安：是，老大！"
   },
   "D01523": {
@@ -432,7 +432,7 @@
     "description": "Script: M09.csb (#108/152) | Prev: 韩菱纱：天河！ | Next: 韩菱纱：青山不改、绿水长流！我们走！嘻嘻～"
   },
   "D01554": {
-    "message": "Han Lingsha: Green hills and blue waters remain like ever! Let's go! Hehe~",
+    "message": "Han Lingsha: Green hills and blue waters remain as ever! Let's go! Hehe~",
     "description": "Script: M09.csb (#109/152) | Prev: 云天河：啊？ | Next: 云天河：是……"
   },
   "D01555": {
@@ -584,7 +584,7 @@
     "description": "Script: M09.csb (#146/152) | Prev: 邓一浩：我是千里迢迢从京城来昆仑求仙的，希望仙人一定要收我入门，不然我在家中立下重誓，回去岂不是脸都丢光了？… | Next: 谢见星：除了昆仑之外，蜀山也是赫赫有名的修仙之地，不过我仰慕琼华派炼剑之法，所以宁可跑这么远来西域！"
   },
   "D01592": {
-    "message": "Xie Jianxing: Besides Kunlun, Mount Shu is also a famous cultivation site. But I admire Qionghua Sect's sword-forging methods, so I'd rather travel this far to the Western Regions!",
+    "message": "Xie Jianxing: Besides Kunlun, Shu Mountain is also a famous cultivation site. But I admire Qionghua Sect's sword-forging methods, so I'd rather travel this far to the Western Regions!",
     "description": "Script: M09.csb (#147/152) | Prev: 邓一浩：之前有琼华派的剑仙来过，我还以为他们要改变主意收我入门，没想到是来让我们速速下山的…… | Next: 谢见星：邓兄算不上习武之人，能来到半山腰已经很不容易，我看还是不要强求了……"
   },
   "D01593": {

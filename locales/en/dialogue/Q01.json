@@ -12,7 +12,7 @@
     "description": "Script: Q01.csb (#3/386) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去紫云架</colo"
   },
   "D03206": {
-    "message": "Proceed to?",
+    "message": "Proceed to <colour red=255 green=102 blue=0 alpha=255>Violet Ledge</colour><dc0> or use </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q01.csb (#4/386) | Prev: 3.什么都不做 | Next: 小山猪：哦咿～哦咿～ | Tags: preserve all <...> markup tags exactly"
   },
   "D03207": {
@@ -32,7 +32,7 @@
     "description": "Script: Q01.csb (#8/386) | Prev: 云天河：……孩儿不该贪睡，不该误了上香的时辰…… | Next: 云天河：唉～春天早过了，也不晓得它们在乱叫个啥？"
   },
   "D03211": {
-    "message": "Yun Tianhe: Sigh~ Spring is long over, no idea what they're grunting about?",
+    "message": "Yun Tianhe: Sigh~ Spring is long over, no idea what they're grunting about.",
     "description": "Script: Q01.csb (#9/386) | Prev: 云天河：不过……说来说去，都怪昨晚山猪叫太凶，害得人直到半夜还睡不着，睡着了又醒不了…… | Next: 小山猪：哼唧～哼唧～"
   },
   "D03212": {
@@ -96,7 +96,7 @@
     "description": "Script: Q01.csb (#24/386) | Prev: 云天河：好家伙，它跑进<colour red=255 green=187 blue=0 alpha=255>石 | Next: 云天河：好！<colour red=255 green=187 blue=0 alpha=255>回房拿弓，顺"
   },
   "D03227": {
-    "message": "Yun Tianhe: Okay!<colour red=255 green=187 blue=0 alpha=255>Go back to the room to get the bow, and hunt wild boar while at it!</colour>",
+    "message": "Yun Tianhe: Okay! <colour red=255 green=187 blue=0 alpha=255>Go back to the room to get the bow, and hunt wild boar while at it!</colour>",
     "description": "Script: Q01.csb (#25/386) | Prev: 云天河：（爹交代过，那山洞不让进的……我得马上跟去看看！） | Next: 云天河：（呵呵，八成是小山猪的叫声把它引来了，早上梦见吃烤全猪果然是好兆头～） | Tags: preserve all <...> markup tags exactly"
   },
   "D03228": {
@@ -156,7 +156,7 @@
     "description": "Script: Q01.csb (#39/386) | Prev: 云天河：练、练完了。 | Next: 云天河：不是啊，爹！孩儿、孩儿肚子饿，想叫你一起吃饭。"
   },
   "D03242": {
-    "message": "Yun Tianhe: No, Father! Your son... your son is hungry, wanted to call you to eat together.",
+    "message": "Yun Tianhe: No, Father! Your child... your child is hungry, wanted to call you to eat together.",
     "description": "Script: Q01.csb (#40/386) | Prev: 云天青：好小子，什么不学，学起偷看偷听来了！你当爹和你猎的那些兔子一样，耳朵不灵便呐？ | Next: 云天青：吃吃吃！你这野小子除了又吃又睡又玩，还会想什么？"
   },
   "D03243": {
@@ -224,7 +224,7 @@
     "description": "Script: Q01.csb (#56/386) | Prev: 云天青：……好孩子…… | Next: 云天青：夙玉，你告诉过我，死生在手，变化由心，地不能埋，天不能煞，此之为我命在我也，不在于天，莫非早就料到今日"
   },
   "D03259": {
-    "message": "Yun Tianqing: Suyu, you told me: life and death are in my hands, change comes from the heart, earth cannot bury me, heaven cannot harm me. This is my fate being in my own hands, not in heaven. Did you foresee today's situation long ago?",
+    "message": "Yun Tianqing: Suyu, you told me: life and death are in my hands, change comes from the heart, earth cannot bury me, heaven cannot harm me. This is what it means for my fate to be in my own hands, not Heaven's. Did you foresee today's situation long ago?",
     "description": "Script: Q01.csb (#57/386) | Prev: 云天青：夙玉啊夙玉，我若离开，唯一放心不下的就是天河。这些年来，我从未让他下过山，也不知是做对还是做错了…… | Next: 云天青：……唉，也罢，天河的命自是交由他自己，我再多操心过问也是无用……"
   },
   "D03260": {
@@ -240,7 +240,7 @@
     "description": "Script: Q01.csb (#60/386) | Prev: 云天河：屋子里变这么乱！！是、是我爹！！他来过了！ | Next: 韩菱纱：（……又开始发疯了……）"
   },
   "D03263": {
-    "message": "Han Lingsha: (...Sign, he's still acting crazy...)",
+    "message": "Han Lingsha: (...He's started acting crazy again...)",
     "description": "Script: Q01.csb (#61/386) | Prev: 云天河：怎么办怎么办怎么办啊！他生气了、他生气了…… | Next: 韩菱纱：……"
   },
   "D03264": {
@@ -412,7 +412,7 @@
     "description": "Script: Q01.csb (#103/386) | Prev: 韩菱纱：以为谁都像你啊，就知道吃。 | Next: 云天河：嗯，除了夏天，炉子都得点着，火要是熄了，爹会冷得受不了。"
   },
   "D03306": {
-    "message": "Yun Tianhe: Yeah, except in summer, the stove has to be lit. If the fire goes out, my father can't stand the cold",
+    "message": "Yun Tianhe: Yeah, except in summer, the stove has to be lit. If the fire goes out, my father can't stand the cold.",
     "description": "Script: Q01.csb (#104/386) | Prev: 韩菱纱：我在想，这火炉这么大，看样子你爹真的很怕冷？ | Next: 韩菱纱：这到底是什么怪病？"
   },
   "D03307": {
@@ -596,7 +596,7 @@
     "description": "Script: Q01.csb (#149/386) | Prev: 韩菱纱：是啊，横行霸道，像个山大王似的。 | Next: 慕容紫英：……一人当大王，那兵是谁？"
   },
   "D03352": {
-    "message": "Murong Ziying: ... He is the only one person being the king, then who are the soldiers?",
+    "message": "Murong Ziying: ... If he's the king all by himself, then who are the soldiers?",
     "description": "Script: Q01.csb (#150/386) | Prev: 云天河：哟嚯～哈哈哈哈～ | Next: 韩菱纱：……可能是那些猪吧……"
   },
   "D03353": {
@@ -636,7 +636,7 @@
     "description": "Script: Q01.csb (#159/386) | Prev: 云天河：算了……改天再跟你玩捉迷藏，我赢就吃你，我输就下次再吃你，哈哈～ | Next: 韩菱纱：紫英小时候呢？是什么样子的？从来没有听你提过。"
   },
   "D03362": {
-    "message": "Han Lingsha: What about Ziying as a child? What was you like? Never heard you mention it.",
+    "message": "Han Lingsha: What about Ziying as a child? What were you like? Never heard you mention it.",
     "description": "Script: Q01.csb (#160/386) | Prev: 云天河：你们快来，进屋来！看看有没有那本书…… | Next: 慕容紫英：……我六岁即被送往琼华派修行，在家中的那些日子，只依稀记得是锦衣玉食，并不为吃穿所累。"
   },
   "D03363": {
@@ -660,7 +660,7 @@
     "description": "Script: Q01.csb (#165/386) | Prev: 慕容紫英：初时我只觉天河单纯异常、不懂世事，如今才知他过得辛苦，却难得保持一颗赤子之心，我又有什么资格去对他品 | Next: 韩菱纱：对自己别那么苛刻嘛，照你这么说，没吃过苦的人就一定比不上吃过苦的人啰？嘻，我可觉得你比天河那只野猴子强"
   },
   "D03368": {
-    "message": "Han Lingsha: Don't be so hard on yourself. By your logic, those who've never suffered can't compare to those who have? Heh, I actually think you're much better than that wild monkey Tianhe. Besides, I think Tianhe was quite happy living in mountains, content with his own little world.",
+    "message": "Han Lingsha: Don't be so hard on yourself. By your logic, those who've never suffered can't compare to those who have? Heh, I actually think you're much better than that wild monkey Tianhe. Besides, I think Tianhe was quite happy living in the mountains, content with his own little world.",
     "description": "Script: Q01.csb (#166/386) | Prev: 韩菱纱：哎，小紫英～你又来了…… | Next: 山猪：哼唧、哼唧～～～"
   },
   "D03369": {
@@ -764,7 +764,7 @@
     "description": "Script: Q01.csb (#191/386) | Prev: 慕容紫英：这确是师公的笔迹！ | Next: 慕容紫英：这并非符号，而是一种数百年传承的秘形文字，只有真正懂得琼华派铸剑秘术的人方能读懂！寻常人看来自是一头"
   },
   "D03394": {
-    "message": "Murong Ziying: This isn't a symbol, but a secret script passed down for centuries, only readable by those truly versed in the Qionghua Sect's sword-forging secrets! Ordinary people would naturally be baffled by it.",
+    "message": "Murong Ziying: These aren't symbols, but a secret script passed down for centuries, only readable by those truly versed in the Qionghua Sect's sword-forging secrets! Ordinary people would naturally be baffled by it.",
     "description": "Script: Q01.csb (#192/386) | Prev: 韩菱纱：真的？！紫英，你看得懂这些符号？ | Next: 慕容紫英：菱纱，师公的手记，你从何处得来？"
   },
   "D03395": {
@@ -832,11 +832,11 @@
     "description": "Script: Q01.csb (#208/386) | Prev: 韩菱纱：哼…… | Next: 云天河：哈，这真是太好了！就像人家说的，穿着鞋子找不到，不穿就找到了！"
   },
   "D03411": {
-    "message": "Yun Tianhe: Ha, this is great! Just like they say: you can travel all over the world looking for treasure, and after all that hard work, it turns out to be right at your feet!",
+    "message": "Yun Tianhe: Ha, this is great! Just like they say: you can't find it with your shoes on, take them off and there it is!",
     "description": "Script: Q01.csb (#209/386) | Prev: 慕容紫英：无论什么原由，阴差阳错之下，却也令我们寻得了宗炼师公的手记，或许都是天意安排…… | Next: 韩菱纱：天啊，什么穿着鞋子找不到，是踏破铁鞋无觅处，得来全不费功夫……"
   },
   "D03412": {
-    "message": "Han Lingsha: Oh heavens, what 'right at your feet'... The real saying is: 'A man travels the world over in search of what he needs and returns home to find it'...",
+    "message": "Han Lingsha: Oh heavens, what 'with your shoes on'... The real saying is: 'Wear out iron shoes searching to no avail, then find it effortlessly'...",
     "description": "Script: Q01.csb (#210/386) | Prev: 云天河：哈，这真是太好了！就像人家说的，穿着鞋子找不到，不穿就找到了！ | Next: 云天河：对对对，就是这么讲！"
   },
   "D03413": {
@@ -852,7 +852,7 @@
     "description": "Script: Q01.csb (#213/386) | Prev: 慕容紫英：我且翻看一遍，其中是否有阻止宿主使用双剑之法。 | Next: 韩菱纱：……！唔…………"
   },
   "D03416": {
-    "message": "Han Lingsha: ...! Hmm...",
+    "message": "Han Lingsha: ...! Ngh...",
     "description": "Script: Q01.csb (#214/386) | Prev: 云天河：好，你快点看，越快越好—— | Next: 慕容紫英：菱纱？！"
   },
   "D03417": {
@@ -880,11 +880,11 @@
     "description": "Script: Q01.csb (#220/386) | Prev: 韩菱纱：……天河……好冷啊………… | Next: 韩菱纱：……唔…………"
   },
   "D03423": {
-    "message": "Han Lingsha: ..., hmm...",
+    "message": "Han Lingsha: ...Hmm...",
     "description": "Script: Q01.csb (#221/386) | Prev: 云天河：你别怕！我马上运功帮你驱寒！ | Next: 慕容紫英：……菱纱如何？"
   },
   "D03424": {
-    "message": "Murong Ziying: ... How about Lingsha?",
+    "message": "Murong Ziying: ... How is Lingsha?",
     "description": "Script: Q01.csb (#222/386) | Prev: 韩菱纱：……唔………… | Next: 云天河：已经睡了。"
   },
   "D03425": {
@@ -968,7 +968,7 @@
     "description": "Script: Q01.csb (#242/386) | Prev: 慕容紫英：天河，你问的这些……实在太难回答，就算是阅遍人生的老者也不一定说得清楚…… | Next: 慕容紫英：但是有些事情，我知道……我们只能祈求所谓的天意……"
   },
   "D03445": {
-    "message": "Murong Ziying: But some things, I know... we can only pray for so-called fate...",
+    "message": "Murong Ziying: But some things, I know... we can only pray to so-called fate...",
     "description": "Script: Q01.csb (#243/386) | Prev: 慕容紫英：我自问并不畏惧世间强权，自己的生死也可相轻，若是用我一命，能换菱纱一命，我定会毫不犹豫。 | Next: 慕容紫英：你也累了，先歇息一下，我尽快读通师公的手记，说不定一切还有转机。"
   },
   "D03446": {
@@ -980,7 +980,7 @@
     "description": "Script: Q01.csb (#245/386) | Prev: 慕容紫英：你也累了，先歇息一下，我尽快读通师公的手记，说不定一切还有转机。 | Next: 慕容紫英：……师公，但愿您已经找到阻止双剑宿主的办法……这一切即使是天意，难道就不能给予凡人一点眷顾吗……"
   },
   "D03448": {
-    "message": "Murong Ziying: ...Grandmaster, I pray you've found a way to stop the dual swords' hosts... Even if all this is fate, can't mortals be granted a little favor...",
+    "message": "Murong Ziying: ...Grandmaster, I pray you've found a way to stop the dual swords' hosts... Even if all this is fate, can't mortals be granted a little favor...?",
     "description": "Script: Q01.csb (#246/386) | Prev: 云天河：我不睡，我陪着菱纱。 | Next: 云天河：紫英，怎么样？手记看完了吗？"
   },
   "D03449": {
@@ -1032,7 +1032,7 @@
     "description": "Script: Q01.csb (#258/386) | Prev: 云天河：好！ | Next: 慕容紫英：尽管由昆仑山上白日飞升，乃是凡人梦寐以求的美好夙愿，但所谓物极必反，若是琼华双剑的力量失去控制，则羲"
   },
   "D03461": {
-    "message": "Murong Ziying: Although ascending to immortality from Kunlun Mountain is a cherished dream for mortals, things turn at their extremes. If the power of the Qionghua dual swords goes out of control, Xihe host may fall into a path of bloodthirsty madness, while Wangshu host becomes cold and cruel...",
+    "message": "Murong Ziying: Although ascending to immortality from Kunlun Mountain is a cherished dream for mortals, things turn at their extremes. If the power of the Qionghua dual swords goes out of control, the Xihe host may fall into a path of bloodthirsty madness, while the Wangshu host becomes cold and cruel...",
     "description": "Script: Q01.csb (#259/386) | Prev: 慕容紫英：羲和、望舒剑成之后，与幻瞑界的大战开始之前，宗炼师公已隐约觉得双剑力量过于霸道，随着玄霄师叔和夙玉前 | Next: 云天河：……！嗜血乱狂……现在的玄霄不就是……"
   },
   "D03462": {
@@ -1136,11 +1136,11 @@
     "description": "Script: Q01.csb (#284/386) | Prev: 慕容紫英：天河，你是否无论如何都要救菱纱？ | Next: 慕容紫英：菱纱是未经修炼完成的宿主，当双剑做成剑柱、琼华飞升之际，强烈催动双剑必定令菱纱元神耗尽而亡……"
   },
   "D03487": {
-    "message": "Murong Ziying: Lingsha is an incomplete host. When the dual swords form the sword pillars and Qionghua ascends, forcefully activating the dual swords will surely drain Lingsha's spirit essence and kill her...",
+    "message": "Murong Ziying: Lingsha is an incomplete host. When the dual swords form the sword pillars and Qionghua ascends, forcefully activating the dual swords will surely drain Lingsha's soul and kill her...",
     "description": "Script: Q01.csb (#285/386) | Prev: 云天河：还用说吗？这是一定要救的！ | Next: 云天河：嗯！为了菱纱，一定要阻止琼华飞升！而且玄霄飞升，反而会害了他自己，害了所有人……"
   },
   "D03488": {
-    "message": "Yun Tianhe: Yes! For Lingsha, must stop Qionghua's ascension! And if Xuanxiao ascends, it'll harm himself, and harm everyone...",
+    "message": "Yun Tianhe: Yes! For Lingsha, we must stop Qionghua's ascension! And if Xuanxiao ascends, it'll harm him, and harm everyone...",
     "description": "Script: Q01.csb (#286/386) | Prev: 慕容紫英：菱纱是未经修炼完成的宿主，当双剑做成剑柱、琼华飞升之际，强烈催动双剑必定令菱纱元神耗尽而亡…… | Next: 慕容紫英：要阻止琼华飞升有三种方法……"
   },
   "D03489": {
@@ -1192,11 +1192,11 @@
     "description": "Script: Q01.csb (#298/386) | Prev: 慕容紫英：……你劝师叔放弃飞升、放弃执念……但是……天河，第三种方法最简单却也最难，你认为师叔会听你的吗？ | Next: 云天河：……玄霄…………"
   },
   "D03501": {
-    "message": "Yun Tianhe: ..., Xuanxiao...",
+    "message": "Yun Tianhe: ...Xuanxiao...",
     "description": "Script: Q01.csb (#299/386) | Prev: 慕容紫英：你先静一静吧…… | Next: 云天河：……大哥……我到底该怎么办？…………"
   },
   "D03502": {
-    "message": "Yun Tianhe: ...Big brother... What should I do? ........",
+    "message": "Yun Tianhe: ...Big brother... What should I do? ...",
     "description": "Script: Q01.csb (#300/386) | Prev: 云天河：……玄霄………… | Next: 云天河：……！菱纱！"
   },
   "D03503": {
@@ -1400,7 +1400,7 @@
     "description": "Script: Q01.csb (#350/386) | Prev: 慕容紫英：抱歉，我无意旁听……只是在山下没找见你，回到山上找，听见树屋有人声…… | Next: 慕容紫英：菱纱，你可知你求得一死，也只不过令琼华派暂时无法飞升，但望舒剑还在师叔手中，他只需寻到合适的宿体，今"
   },
   "D03553": {
-    "message": "Murong Ziying: Lingsha, do you realize that even if you seek death, it will only temporarily prevent Qionghua Sect from ascending? But Wangshu Sword is still in the Sect Elder's hands. He just needs to find a suitable host, and today's situation will repeat...",
+    "message": "Murong Ziying: Lingsha, do you realize that even if you seek death, it will only temporarily prevent Qionghua Sect from ascending? But Wangshu Sword is still in Martial Uncle's hands. He just needs to find a suitable host, and today's situation will repeat...",
     "description": "Script: Q01.csb (#351/386) | Prev: 韩菱纱：对不起，害你担心…… | Next: 韩菱纱：但是……想找到宿体，一定很难吧？"
   },
   "D03554": {

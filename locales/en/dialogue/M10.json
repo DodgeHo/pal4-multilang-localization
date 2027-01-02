@@ -80,7 +80,7 @@
     "description": "Script: M10.csb (#20/179) | Prev: 云天河：有什么不一样吗？ | Next: 酒仙翁：老夫只知凡人追求痴情爱欲，何谓情爱，并无定论，有人平平淡淡便是真情，有人却非要弄到天崩地裂才罢休，一切"
   },
   "D01618": {
-    "message": "Wine Immortal Elder: I only know that mortals pursue passionate love and desire. What love truly is-there's no fixed rule. Some find it in plain simplicity, others need heaven and earth to shake. It all depends on your own heart. Anyway, the person you feel most comfortable and at ease with?-Nine times out of ten, that's the one you truly like!",
+    "message": "Wine Immortal Elder: I only know that mortals pursue passionate love and desire. What love truly is-there's no fixed rule. Some find it in plain simplicity, others need heaven and earth to shake. It all depends on your own heart. Anyway, the person you feel most comfortable and at ease with-nine times out of ten, that's the one you truly like!",
     "description": "Script: M10.csb (#21/179) | Prev: 酒仙翁：哈哈，老夫是仙，你却问老夫这个问题，让老夫如何回答你呢？ | Next: 云天河：……我还是不懂，喜欢还有假的吗？而且要分那么多种？好难……"
   },
   "D01619": {
@@ -92,7 +92,7 @@
     "description": "Script: M10.csb (#23/179) | Prev: 云天河：……我还是不懂，喜欢还有假的吗？而且要分那么多种？好难…… | Next: 云天河：不懂……"
   },
   "D01621": {
-    "message": "Yun Tianhe: No?...",
+    "message": "Yun Tianhe: No...",
     "description": "Script: M10.csb (#24/179) | Prev: 酒仙翁：有人一见倾心，有人朋友之谊会变为爱怜之情，呵呵～小娃儿懂是不懂啊？ | Next: 酒仙翁：那教你一个不用伤脑筋的办法好不好？"
   },
   "D01622": {
@@ -132,7 +132,7 @@
     "description": "Script: M10.csb (#33/179) | Prev: 酒仙翁：不错不错，哈哈，女娃儿说的对，跳脱不出尘世多情，你们还求什么仙道啊？ | Next: 云天河：这是哪里？掌门不是说要带我们去一个地方？"
   },
   "D01631": {
-    "message": "Yun Tianhe: Where is this? Didn't the Sect Leader say he'd take us somewhere?",
+    "message": "Yun Tianhe: Where is this? Didn't the Sect Leader say she'd take us somewhere?",
     "description": "Script: M10.csb (#34/179) | Prev: 酒仙翁：快走吧，老夫要开始畅饮美酒了，然后睡上个天昏地暗，你们也加把劲，快快通过考验～ | Next: 韩菱纱：嘻，不懂了吧～还跑路爬山的，掌门可不是要带你去踏青，她使的是仙～法～"
   },
   "D01632": {
@@ -224,7 +224,7 @@
     "description": "Script: M10.csb (#56/179) | Prev: 老人：……唉，被你们这一闹，肚子里的酒虫全醒了，咕咕直叫！ | Next: 老人：干粮管什么用？老夫乃是酒仙翁，自然要喝酒。"
   },
   "D01654": {
-    "message": "Elder: What use are rations? I am the Wine Immortal, naturally I need wine.",
+    "message": "Elder: What use are rations? I am the Wine Immortal Elder, naturally I need wine.",
     "description": "Script: M10.csb (#57/179) | Prev: 云天河：你肚子饿的话，我们带了干粮～ | Next: 韩菱纱：老人家～喝酒伤身，而且会喝醉呢。"
   },
   "D01655": {
@@ -268,7 +268,7 @@
     "description": "Script: M10.csb (#67/179) | Prev: 酒仙翁：女娃儿说的轻松，老夫才没那么好打发，除非…… | Next: 酒仙翁：哈，你们害老夫没喝到酒，自然要给老夫找酒来，这样吧，<colour red=255 green=187"
   },
   "D01665": {
-    "message": "Wine Immortal Elder: Ha! You made me miss my drink, so you owe me wine. Here's the deal: find ninety-nine jars of fine wine to fill this urn behind me. If I drink my fill, I'll help you out.",
+    "message": "Wine Immortal Elder: Ha! You made me miss my drink, so you owe me wine. Here's the deal: <colour red=255 green=187 blue=0 alpha=255>find ninety-nine jars of fine wine to fill this urn behind me,</colour><dc0> if I drink my fill, I'll help you out.</dc0>",
     "description": "Script: M10.csb (#68/179) | Prev: 韩菱纱：除非什么？！ | Next: 韩菱纱：嘻，太好了，谢谢仙翁指点！ | Tags: preserve all <...> markup tags exactly"
   },
   "D01666": {
@@ -280,7 +280,7 @@
     "description": "Script: M10.csb (#70/179) | Prev: 韩菱纱：嘻，太好了，谢谢仙翁指点！ | Next: 韩菱纱：哎呀，少呆了，这就是仙翁给我们的考验呐！"
   },
   "D01668": {
-    "message": "Han Lingsha: Hey, don't just stand there! This is the test the Immortal Elder gave us!",
+    "message": "Han Lingsha: Hey, stop being so dense! This is the test the Immortal Elder gave us!",
     "description": "Script: M10.csb (#71/179) | Prev: 云天河：你这么想喝酒，为什么自己不去找呢？ | Next: 酒仙翁：哈哈，无妨，就当老夫年纪大了，只好麻烦年轻人跑跑腿。"
   },
   "D01669": {
@@ -448,7 +448,7 @@
     "description": "Script: M10.csb (#112/179) | Prev: 韩菱纱：慢——！ | Next: 韩菱纱：财神爷，你看清楚了，是这些吗？"
   },
   "D01710": {
-    "message": "Han Lingsha: God of Wealth, take a good look. Are these the stones what you want?",
+    "message": "Han Lingsha: God of Wealth, take a good look. Are these the stones you want?",
     "description": "Script: M10.csb (#113/179) | Prev: 柳梦璃：菱纱？有什么不对吗？ | Next: 财神爷：是啊，还不快给我。"
   },
   "D01711": {
@@ -548,7 +548,7 @@
     "description": "Script: M10.csb (#137/179) | Prev: 财神爷：从来没人会想多带宝石！每个试炼的人都是战战兢兢、规规矩矩！你、你、你们这几个闯关的家伙，尤、尤、尤其是 | Next: 财神爷：……我败了……"
   },
   "D01735": {
-    "message": "God of Wealth: ..., I've lost...",
+    "message": "God of Wealth: ... I've lost...",
     "description": "Script: M10.csb (#138/179) | Prev: 财神爷：看我今天好好收拾你们，我、我、我一定要给你们好看！ | Next: 韩菱纱：怎样？服不服气？"
   },
   "D01736": {
@@ -604,7 +604,7 @@
     "description": "Script: M10.csb (#151/179) | Prev: 韩菱纱：哼，想要全部的宝石也行，直接让我们把“气”那一关也过了！ | Next: 韩菱纱：是～～吗～～那就没得谈了，你要的宝石给你，多余的我带着继续闯关啰。"
   },
   "D01749": {
-    "message": "Han Lingsha: Re~ally~? Then there's nothing to discuss. Here's the gem you want, I'll keep the extras and continue clearing the trials~",
+    "message": "Han Lingsha: Re~ally~? Then there's nothing to discuss. Here are the gems you want; I'll keep the extras and continue clearing the trials~",
     "description": "Script: M10.csb (#152/179) | Prev: 财神爷：啊？！你们不一关一关地闯，这不合规矩呀！ | Next: 财神爷：别～别～别～有话好商量。大家都是熟人、都是熟人呀！不用这么计较吧？"
   },
   "D01750": {
@@ -616,7 +616,7 @@
     "description": "Script: M10.csb (#154/179) | Prev: 财神爷：别～别～别～有话好商量。大家都是熟人、都是熟人呀！不用这么计较吧？ | Next: 财神爷：……我想想……"
   },
   "D01752": {
-    "message": "God of Wealth: ..., let me think...",
+    "message": "God of Wealth: ... let me think...",
     "description": "Script: M10.csb (#155/179) | Prev: 韩菱纱：（谁跟是你熟人……） | Next: 柳梦璃：菱纱你实在是……呵呵……"
   },
   "D01753": {
@@ -668,7 +668,7 @@
     "description": "Script: M10.csb (#167/179) | Prev: 财神爷：（哼！可恶的三个小娃儿，别再给我看到！不然我、我、我……罢了，和气生财、和气生财。） | Next: 云天河：<colour red=255 green=187 blue=0 alpha=255>先要找人问路。< | Tags: preserve all <...> markup tags exactly"
   },
   "D01765": {
-    "message": "Yun Tianhe: First, we need to ask for directions.",
+    "message": "Yun Tianhe: <colour red=255 green=187 blue=0 alpha=255>First, we need to ask for directions.</colour>",
     "description": "Script: M10.csb (#168/179) | Prev: 财神爷：没找到<colour red=255 green=187 blue=0 alpha=255>十三颗九眼 | Next: 酒仙翁：还少 | Tags: preserve all <...> markup tags exactly"
   },
   "D01766": {
@@ -700,7 +700,7 @@
     "description": "Script: M10.csb (#175/179) | Prev: 柳梦璃：十三颗宝石收集齐了，<colour red=255 green=187 blue=0 alpha=25 | Next: 迷宫中有三个区域会依次掉落九眼石。 | Tags: preserve all <...> markup tags exactly"
   },
   "D01773": {
-    "message": "In the maze, 3 areas will sequentially drop Nine-Eye Stones.",
+    "message": "In the maze, 3 areas will sequentially drop Nine-Eyed Stones.",
     "description": "Script: M10.csb (#176/179) | Prev: 慕容紫英：十三颗宝石收集齐了，<colour red=255 green=187 blue=0 alpha=2 | Next: 每个区域的大门每三十秒开启一次，三十秒后关闭。"
   },
   "D01774": {
@@ -712,7 +712,7 @@
     "description": "Script: M10.csb (#178/179) | Prev: 每个区域的大门每三十秒开启一次，三十秒后关闭。 | Next: 九眼石落地过程中，接住它能够获得该物品，落地消失后要等待下次空中宝箱出现。"
   },
   "D01776": {
-    "message": "During the Nine-Eye Stone's fall, catch it to obtain the item. If it disappears after landing, wait for the next aerial treasure chest to appear.",
+    "message": "During the Nine-Eyed Stone's fall, catch it to obtain the item. If it disappears after landing, wait for the next aerial treasure chest to appear.",
     "description": "Script: M10.csb (#179/179) | Prev: 大门打开一段时间后……"
   }
 }

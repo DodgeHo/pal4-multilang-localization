@@ -168,7 +168,7 @@
     "description": "Script: M06.csb (#42/126) | Prev: 韩菱纱：骨头一点都不痛了，头也不晕了？真厉害！ | Next: 韩菱纱：……嗯，谢啦！"
   },
   "D01032": {
-    "message": "Han Lingsha: ..., mm, thanks!",
+    "message": "Han Lingsha: ...Mm, thanks!",
     "description": "Script: M06.csb (#43/126) | Prev: 柳梦璃：这香只能暂缓疼痛，你还是得把伤药敷上。 | Next: 韩菱纱：……弄得这么狼狈……真讨厌……"
   },
   "D01033": {
@@ -284,7 +284,7 @@
     "description": "Script: M06.csb (#71/126) | Prev: 韩菱纱：谁？！在哪里？！ | Next: 韩菱纱：好哇！！我都还没发威，你们这些小猫竟敢害到我头上来了！"
   },
   "D01061": {
-    "message": "Han Lingsha: Wow!! I haven't even shown my power yet, and you little cats dare to mess with me!",
+    "message": "Han Lingsha: Oh, great!! I haven't even shown my power yet, and you little cats dare to mess with me!",
     "description": "Script: M06.csb (#72/126) | Prev: 韩菱纱：……梦璃，你的意思……是它们？！ | Next: 柳梦璃：菱纱你别生气，它们很可怜……我能感觉到它们的痛苦……"
   },
   "D01062": {
@@ -312,7 +312,7 @@
     "description": "Script: M06.csb (#78/126) | Prev: 柳梦璃：你好。请你别害怕，我们没有恶意的。你说爹娘被杀了，是怎么一回事？ | Next: ？？：喵喵！人都是坏蛋！我们要报仇！"
   },
   "D01068": {
-    "message": "???: Meow meow! Humans are bad! We want revenge!",
+    "message": "??: Meow meow! Humans are bad! We want revenge!",
     "description": "Script: M06.csb (#79/126) | Prev: 柳梦璃：能跟我们说吗？我们真的没有恶意，你放心。 | Next: 柳梦璃：所以你们才挖了陷阱？"
   },
   "D01069": {
@@ -324,7 +324,7 @@
     "description": "Script: M06.csb (#81/126) | Prev: 柳梦璃：所以你们才挖了陷阱？ | Next: ？？：呜呜呜～～爹～～娘～～"
   },
   "D01071": {
-    "message": "???: Wuwuwu~~ Father~~ Mother~~",
+    "message": "??: Wuwuwu~~ Father~~ Mother~~",
     "description": "Script: M06.csb (#82/126) | Prev: 柳梦璃：……那些倒在地上的妖怪，其中就有你们的爹娘吗…… | Next: ？？：喵！不许哭！不要让人看笑话！"
   },
   "D01072": {
@@ -344,15 +344,15 @@
     "description": "Script: M06.csb (#86/126) | Prev: ？？：喵喵！你们人实在太坏了！突然闯进来把大家都杀死！ | Next: ？？：喵！当然！他拿了一把长长的剑，我知道！就是你们人所说的剑仙！"
   },
   "D01076": {
-    "message": "???: Meow! Of course! He carried a long sword, I know! What you humans call a Sword Immortal!",
+    "message": "??: Meow! Of course! He carried a long sword, I know! What you humans call a Sword Immortal!",
     "description": "Script: M06.csb (#87/126) | Prev: 柳梦璃：你看到那个人长什么样了吗？ | Next: ？？：喵！我和其他几个兄弟年纪还小，妖气也弱，那个人没有察觉才离开的。"
   },
   "D01077": {
-    "message": "???: Meow! My brothers and I are still young, our yao auras are weak, that person didn't notice and left.",
+    "message": "??: Meow! My brothers and I are still young, our yao auras are weak, that person didn't notice and left.",
     "description": "Script: M06.csb (#88/126) | Prev: ？？：喵！当然！他拿了一把长长的剑，我知道！就是你们人所说的剑仙！ | Next: 柳梦璃：……妖侵犯人，人自然也要除妖。"
   },
   "D01078": {
-    "message": "Liu Mengli: ... If yaoguais invade humans, humans naturally must eliminate yaoguais.",
+    "message": "Liu Mengli: ... If yaoguais harm humans, humans naturally must eliminate yaoguais.",
     "description": "Script: M06.csb (#89/126) | Prev: ？？：喵！我和其他几个兄弟年纪还小，妖气也弱，那个人没有察觉才离开的。 | Next: 柳梦璃：近日妖伤人之事，恐怕已经惊动了那些入世剑仙。"
   },
   "D01079": {
@@ -360,7 +360,7 @@
     "description": "Script: M06.csb (#90/126) | Prev: 柳梦璃：……妖侵犯人，人自然也要除妖。 | Next: ？？：喵喵！是人不对！人把离香草都采光了，槐妖没东西吃，爹和娘才说要吓吓他们，就咬死了几个人……"
   },
   "D01080": {
-    "message": "???: Meow meow! It's the humans' fault! Humans picked all the Parting Herb, leaving sophoramons with nothing to eat. That's why Mom and Dad said to scare them, and ended up biting a few people to death...",
+    "message": "??: Meow meow! It's the humans' fault! Humans picked all the Parting Herb, leaving sophoramons with nothing to eat. That's why Mom and Dad said to scare them, and ended up biting a few people to death...",
     "description": "Script: M06.csb (#91/126) | Prev: 柳梦璃：近日妖伤人之事，恐怕已经惊动了那些入世剑仙。 | Next: 韩菱纱：啊？！原来是这么回事！"
   },
   "D01081": {

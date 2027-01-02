@@ -1,0 +1,758 @@
+{
+  "android.app_name": {
+    "message": "OpenPAL4",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.back": {
+    "message": "Back",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.cancel": {
+    "message": "Cancel",
+    "description": "OpenPAL4 Android 启动器 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "android.close": {
+    "message": "Close",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.confirm": {
+    "message": "OK",
+    "description": "OpenPAL4 Android 启动器 | Same source text as ui_labels.json: UI_0102, UI_0105, UI_0165, UI_0749 (+1)"
+  },
+  "android.first_use": {
+    "message": "First-time setup",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.mod.apply": {
+    "message": "Verify & Apply",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.disable": {
+    "message": "Disable",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.disabled": {
+    "message": "Disabled",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.empty": {
+    "message": "No MOD packages installed.",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.enable": {
+    "message": "Enable",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.enabled": {
+    "message": "Enabled",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.install": {
+    "message": "Install Package",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.rollback": {
+    "message": "Rollback",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.skip_mods": {
+    "message": "Launch without MODs",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.title": {
+    "message": "MOD Manager",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.uninstall": {
+    "message": "Uninstall",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.overwrite": {
+    "message": "Overwrite",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.retry": {
+    "message": "Retry",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.skip": {
+    "message": "Skip",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.steam.account": {
+    "message": "Steam Account",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.auth_pending": {
+    "message": "Authenticating…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.clear_login_failed": {
+    "message": "Unable to clear saved login. Please try again.",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.clearing_login": {
+    "message": "Clearing saved login…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.complete": {
+    "message": "Steam import complete",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.downloading": {
+    "message": "Downloading from Steam…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.forget": {
+    "message": "Forget Login",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.guard_prompt": {
+    "message": "Enter Steam Guard code",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.login": {
+    "message": "Sign In & Download",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.network_error": {
+    "message": "Network error. Check your connection and retry.",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.password": {
+    "message": "Password",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.qr_login": {
+    "message": "QR Code Login",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.remember": {
+    "message": "Remember login",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.space_free": {
+    "message": "Free: {0}",
+    "description": "OpenPAL4 Android Steam 导入 | Placeholders: {0} (must keep verbatim)"
+  },
+  "android.steam.space_unavailable": {
+    "message": "Unavailable",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.title": {
+    "message": "Import from Steam",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.update_check": {
+    "message": "Check Updates",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.update_download": {
+    "message": "Download Update",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.update_install": {
+    "message": "Install Update",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "apple.cancel": {
+    "message": "Cancel",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "apple.check_update": {
+    "message": "Check Update",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.close": {
+    "message": "Close",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.crash_pending": {
+    "message": "Previous session ended abnormally.",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.data_ready": {
+    "message": "Game data is ready",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.done": {
+    "message": "Done",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.retry": {
+    "message": "Retry",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.select_package": {
+    "message": "Select Package",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "home.about": {
+    "message": "About",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_community_thanks": {
+    "message": "Thanks to the open-source community and every tester.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_contributors": {
+    "message": "Key Contributors",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_line_free": {
+    "message": "Free software. No original game assets included. Do not buy resold copies.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_line_project": {
+    "message": "Unofficial open-source project · GPL-3.0-or-later",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_notices": {
+    "message": "Full list in docs/THIRD_PARTY_NOTICES.md.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_qq": {
+    "message": "Support QQ group: {0}",
+    "description": "OpenPAL4 跨平台启动器首页/关于 | Placeholders: {0} (must keep verbatim)"
+  },
+  "home.about_special_thanks": {
+    "message": "Special Thanks",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_testers": {
+    "message": "Testing & feedback: ",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.choose_data": {
+    "message": "Locate your legal gamedata folder",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.import_data": {
+    "message": "Choose a .pal4data package",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.import_saves": {
+    "message": "Choose a .pal4save package",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.play": {
+    "message": "Enter main menu",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.settings": {
+    "message": "Graphics, controls & extras",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.choose_data": {
+    "message": "Select Game Folder",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.apple_port": {
+    "message": "iOS / macOS Port",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.main_author": {
+    "message": "Lead Author",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.main_tester": {
+    "message": "Lead Tester",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.desktop_help_text": {
+    "message": "First-time setup\n1. Prepare legally owned game data (Steam, Cube, etc.).\n2. Select the gamedata folder containing PALActor.cpk and script.cpk.\n3. Verify data and runtime UI, then launch the game.\nImporting .pal4save only touches saves. Verify original files if checks fail.\nSee \"About\" for release links and support.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.disclaimer": {
+    "message": "Open-source, free, community-built. Please use legally owned game data.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.exit": {
+    "message": "Exit",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.help": {
+    "message": "Help",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.help_text": {
+    "message": "First-time setup\n1. Use legally owned game data (Steam, Cube, etc.).\n2. Build a .pal4data package with the OpenPAL4 Data Maker on PC (including UI).\n3. Copy the file to your device and choose \"Import Game Data\".\n4. To load existing saves, pack and import a separate .pal4save.\nIf verification fails, check missing files, verify game integrity, and repack.\nApp updates do not require re-importing. See \"About\" for links and support.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.import_data": {
+    "message": "Import Game Data",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.import_saves": {
+    "message": "Import Saves Only",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.lang_label": {
+    "message": "Language",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.license_note": {
+    "message": "Third-party licenses: RmlUi, librw (MIT), miniLZO (GPL-2.0-or-later), etc.",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.mod_manager": {
+    "message": "MOD Manager",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.play": {
+    "message": "Play",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.port_invite": {
+    "message": "Looking for porters (HarmonyOS and more). Want OpenPAL4 on more devices? Join our QQ group!",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.settings": {
+    "message": "Settings",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.auto": {
+    "message": "Auto",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.dark": {
+    "message": "Dark",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.light": {
+    "message": "Light",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.system": {
+    "message": "System",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.title": {
+    "message": "OpenPAL4",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.upload": {
+    "message": "Upload Crash Report",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "import.backup_changed": {
+    "message": "Save file changed during backup.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_exists": {
+    "message": "Save backup destination already exists.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_mkdir_failed": {
+    "message": "Unable to create save backup directory.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_read_failed": {
+    "message": "Failed to read save backup.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_verify_failed": {
+    "message": "Save backup verification failed.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_write_failed": {
+    "message": "Failed to write save backup.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.base_save_header_missing": {
+    "message": "Base save header missing.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.base_save_header_truncated": {
+    "message": "Base save header truncated.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.busy_another": {
+    "message": "Another package import is already in progress.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.cancelled": {
+    "message": "Import cancelled",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.case_duplicate": {
+    "message": "Existing resource path has case-insensitive duplicates.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.checksum_failed": {
+    "message": "Package checksum failed. Please rebuild a complete package.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.create_file_failed": {
+    "message": "Cannot create imported file. Check free space and permissions.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.data_dir_inaccessible": {
+    "message": "Cannot access data folder. Check permissions, filenames, and free space.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.data_location_empty": {
+    "message": "Import location is empty.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.dir_occupied": {
+    "message": "Import folder is blocked by a file with the same name.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.entry_conflict": {
+    "message": "Duplicate, case-colliding, or folder-conflicting package entries.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.finalize_failed": {
+    "message": "Unable to finalize data import.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.incomplete_previous": {
+    "message": "Previous import did not finish. Please clean up or retry.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.incomplete_saves_kept": {
+    "message": "Import incomplete; old saves were preserved in save/.openpal4-save-backups.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.install_failed": {
+    "message": "Failed to install resource; existing files were not overwritten.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.interrupted_retry": {
+    "message": "Previous import interrupted. Please re-import the same .pal4data.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.invalid_manifest": {
+    "message": "Invalid package manifest.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_count_invalid": {
+    "message": "Invalid manifest format or entry count.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_hash_invalid": {
+    "message": "Invalid manifest hash or path.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_mismatch": {
+    "message": "Package contents do not match manifest.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.marker_invalid": {
+    "message": "Invalid import marker.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_manifest": {
+    "message": "Package is missing manifest.tsv.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_palsound": {
+    "message": "Missing PALSound.cpk or PALSound folder. Please re-import full data.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_palsound_short": {
+    "message": "Package is missing PALSound or PALSound.cpk.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_prefix": {
+    "message": "Missing ",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_ui_file": {
+    "message": "UI file missing or empty: {0}. Please re-import a package with UI.",
+    "description": "OpenPAL4 数据包导入与校验提示 | Placeholders: {0} (must keep verbatim)"
+  },
+  "import.missing_ui_layout": {
+    "message": "Missing UI layouts/MainWindow.rml. Please import a data package that includes UI.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.mkdir_failed": {
+    "message": "Unable to create data directory.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.no_overwrite": {
+    "message": "A file with the same name already exists; refusing to overwrite.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.not_imported_yet": {
+    "message": "No game data yet. Choose \"Import Game Data\" and select a .pal4data file.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_encoding_invalid": {
+    "message": "Invalid package path encoding.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_invalid": {
+    "message": "Invalid package path.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_invalid_utf8": {
+    "message": "Package path is not valid UTF-8.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_not_normalized": {
+    "message": "Package path is not normalized.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_not_normalized_supported": {
+    "message": "Package path is not a supported normalized filename.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.raw_cpk_not_supported": {
+    "message": "Raw .cpk files cannot be imported directly. Please build a .pal4data package with Data Maker.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.read_existing_save_failed": {
+    "message": "Unable to read existing save.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.ready": {
+    "message": "Game data is ready",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.reserved_name": {
+    "message": "Package uses a reserved filename.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.resource_path_invalid": {
+    "message": "Invalid game resource path.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_backup_failed": {
+    "message": "Unable to back up existing saves; overwrite aborted.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_changed": {
+    "message": "Existing save file changed.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_changed_retry": {
+    "message": "Save changed during import. Please retry.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_dir_inaccessible": {
+    "message": "Cannot access save folder. Check permissions, filenames, and free space.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_location_empty": {
+    "message": "Save location is empty.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_not_regular": {
+    "message": "Existing save is not a regular file; cannot overwrite.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_only_entries": {
+    "message": "Save package may only contain non-empty saves and matching thumbnails.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_path_invalid": {
+    "message": "Invalid save path, size, or slot number.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_pkg_empty": {
+    "message": "No saves found in save package.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_pkg_unpaired_thumb": {
+    "message": "Save package contains an unpaired thumbnail.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_too_large": {
+    "message": "Existing save file is too large.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.size_limit_exceeded": {
+    "message": "Package exceeds size limit.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_create_failed": {
+    "message": "Cannot create staging directory.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_dir_failed": {
+    "message": "Unable to stage game directory.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_must_be_empty": {
+    "message": "Import staging directory must be empty.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_unexpected": {
+    "message": "Staging folder contains unexpected files and was not cleaned.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.symlink_forbidden": {
+    "message": "Import path must not be a symlink.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.ui_path_invalid": {
+    "message": "Invalid UI file path or size.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.unknown_dir": {
+    "message": "Package contains an unknown directory.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.unsupported_package": {
+    "message": "Not a supported PAL4 data package.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.version_or_manifest_invalid": {
+    "message": "Invalid package version or manifest format.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.write_failed": {
+    "message": "Data write failed.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.write_failed_space": {
+    "message": "Write failed. Please check free space.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_bad_structure": {
+    "message": "Invalid ZIP structure, size, or checksum.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_corrupt": {
+    "message": "Archive is corrupted or unsupported.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_read_incomplete": {
+    "message": "Failed to read package or file is incomplete.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_truncated": {
+    "message": "Archive data is truncated.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_unsupported_method": {
+    "message": "Unsupported archive compression method.",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "linux.choose_dir": {
+    "message": "Select gamedata folder",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "linux.import_save": {
+    "message": "Import .pal4save",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "linux.launch_failed": {
+    "message": "Launch failed: {0}",
+    "description": "OpenPAL4 Linux 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "linux.title": {
+    "message": "OpenPAL4 Launcher",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "switch.about_meta": {
+    "message": "Core  {0}   ·   Switch  {1}   ·   Build  {2}   ·   Git  {3}",
+    "description": "OpenPAL4 Switch 启动器 | Placeholders: {0}, {1}, {2}, {3} (must keep verbatim)"
+  },
+  "switch.back_btn": {
+    "message": "B Back",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.cancel_hint": {
+    "message": "B Cancel",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.controls_hint": {
+    "message": "A Confirm     B Back     X Check Update",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.download_btn": {
+    "message": "A Download",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.downloading": {
+    "message": "Downloading update",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.first_use_help": {
+    "message": "First time? Open Help",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.gitee_home": {
+    "message": "Gitee Project",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.importing": {
+    "message": "Importing",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.sd_help": {
+    "message": "Switch: Copy the package to the SD card root, then reopen the import page.",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.update_title": {
+    "message": "New version {0}   ·   {1} KiB",
+    "description": "OpenPAL4 Switch 启动器 | Placeholders: {0}, {1} (must keep verbatim)"
+  },
+  "win.about.heading": {
+    "message": "{0} · Core {1} · {2} · Build {3} · Git {4}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0}, {1}, {2}, {3}, {4} (must keep verbatim)"
+  },
+  "win.btn.back": {
+    "message": "Back",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.btn.download": {
+    "message": "Download Update",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.crash.banner": {
+    "message": "One pending crash report (uploaded only after confirmation)",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.no_notes": {
+    "message": "No release notes provided.",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.checking_update": {
+    "message": "Checking for updates…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.downloading": {
+    "message": "Downloading update…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.import_done": {
+    "message": "Import complete",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.import_failed": {
+    "message": "Import failed: {0}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.importing": {
+    "message": "Importing saves…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.missing_hint": {
+    "message": "Missing {0} · Choose your original gamedata folder or verify game files.",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.up_to_date": {
+    "message": "You are up to date.",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.update_found": {
+    "message": "Update available: {0}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.upload_failed": {
+    "message": "Upload failed. Please try again later.",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.uploaded": {
+    "message": "Submitted. Report ID: {0}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.uploading": {
+    "message": "Uploading crash report…",
+    "description": "OpenPAL4 Windows 启动器"
+  }
+}

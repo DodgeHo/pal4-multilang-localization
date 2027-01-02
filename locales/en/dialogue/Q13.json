@@ -20,7 +20,7 @@
     "description": "Script: Q13.csb (#5/182) | Prev: 马彪：前方为酆都大帝殿，平日不能上山拜访，请回。 | Next: 韩菱纱：……伯父……呜……"
   },
   "D08874": {
-    "message": "Han Lingsha: ... Uncle... woo...",
+    "message": "Han Lingsha: ... Uncle... sob...",
     "description": "Script: Q13.csb (#6/182) | Prev: 慕容紫英：……看来……我们已经回到人间了，这里似乎是蜀中的鬼城酆都。 | Next: 云天河：菱纱，你、你别哭了……"
   },
   "D08875": {
@@ -92,7 +92,7 @@
     "description": "Script: Q13.csb (#23/182) | Prev: 韩菱纱：不，紫英你还是别来了…… | Next: 韩菱纱：其实……刚才在城里的时候，我想了很久，想伯父说的那些话，我决定了却自己的一个心愿，以后就再也不盗墓了。"
   },
   "D08892": {
-    "message": "Han Lingsha: Actually... I thought a lot back in the city, about what Uncle said. I've decided to fulfill one last wish of mine, and after that, I'll never tomb-raiding again.",
+    "message": "Han Lingsha: Actually... I thought a lot back in the city, about what Uncle said. I've decided to fulfill one last wish of mine, and after that, I'll never go tomb-raiding again.",
     "description": "Script: Q13.csb (#24/182) | Prev: 慕容紫英：到底何事？ | Next: 云天河：意思就是……还要去盗一次？"
   },
   "D08893": {
@@ -120,7 +120,7 @@
     "description": "Script: Q13.csb (#30/182) | Prev: 云天河：我虽然不是很懂，但也知道，盗墓不是好事，对你不好，会减你的寿命，所以不能去。 | Next: 云天河：不行！你的命就算是减了一个月、一天也不行！"
   },
   "D08899": {
-    "message": "Yun Tianhe: ... Your life, even if reduced by a month or a day, is unacceptable!",
+    "message": "Yun Tianhe: No! Even reducing your life by a month or a single day is unacceptable!",
     "description": "Script: Q13.csb (#31/182) | Prev: 韩菱纱：哪有这么严重……就去一次！以前那么多年都这样过了，还在乎这一次吗？ | Next: 云天河：为啥突然要去？！再说梦璃的事也还没——"
   },
   "D08900": {
@@ -292,7 +292,7 @@
     "description": "Script: Q13.csb (#73/182) | Prev: 云天河：（真想回山上……） | Next: 韩菱纱：走吧！那个地方叫<colour red=255 green=187 blue=0 alpha=255>"
   },
   "D08942": {
-    "message": "Han Lingsha: Let's go! That place is called<colour red=255 green=187 blue=0 alpha=255>Fengshen Mausoleum</colour><dc0>,</dc0><colour red=255 green=187 blue=0 alpha=255> north of Chenzhou</colour><dc0>. Since it floats in mid-air, ordinary people can't get close at all, but luckily we have no problem-we can just fly over on swords!</dc0>",
+    "message": "Han Lingsha: Let's go! That place is called <colour red=255 green=187 blue=0 alpha=255>Fengshen Mausoleum</colour><dc0>, </dc0><colour red=255 green=187 blue=0 alpha=255>north of Chenzhou</colour><dc0>. Since it floats in mid-air, ordinary people can't get close at all, but luckily we have no problem-we can just fly over on swords!</dc0>",
     "description": "Script: Q13.csb (#74/182) | Prev: 韩菱纱：好啦，别臭着一张脸，想吓谁啊，反正我当你答应了。 | Next: 云天河：我……我实在是……都不知道该说什么了…… | Tags: preserve all <...> markup tags exactly"
   },
   "D08943": {
@@ -420,7 +420,7 @@
     "description": "Script: Q13.csb (#105/182) | Prev: 刘保柱：石叔叔虽然见多识广，但他总说从鬼界回来是坐什么船，一听就知道是乱说！阳间要是有河通阴间，不是随便谁都能 | Next: 阿娇：告诉你哦～沿着大路走过鬼门关，酒馆旁边卦摊上的蒋大师，是个很厉害的道士！我经常求他做法唤我死去的爹回来相"
   },
   "D08974": {
-    "message": "A Jiao: Let me tell you~ Go along the main road past the Ghost Gate, and next to the winery at the fortune-telling stall, Master Jiang is a very powerful Taoist! I often ask him to perform rituals to summon my deceased father to meet me, and it works every time!",
+    "message": "A Jiao: Let me tell you~ Go along the main road past the Ghost Gate, and next to the tavern at the fortune-telling stall, Master Jiang is a very powerful Taoist! I often ask him to perform rituals to summon my deceased father to meet me, and it works every time!",
     "description": "Script: Q13.csb (#106/182) | Prev: 刘保柱：我奶奶天天祭拜鬼神，现在都九十岁了身体还好得很，每顿能吃下三大碗白米饭，你说这不是鬼神保佑是什么？ | Next: 阿娇：来酆都的外乡人可不能错过孟婆婆的粥～孟婆婆的小摊就在奈何桥旁边，沿着路往山上走就能瞧见。"
   },
   "D08975": {
@@ -468,7 +468,7 @@
     "description": "Script: Q13.csb (#117/182) | Prev: 莫晔：城里的人天天就只知道求啊拜的，香烛摊的大婶生意最好！我倒觉得与其求神拜佛，不如练武强身，你说是吧？ | Next: 潘大爷：我那孙儿也不知发的什么疯，竟然说要去蜀山当剑仙，就这么丢下我一个老头子，病得快死了也没人管！"
   },
   "D08986": {
-    "message": "Uncle Pan: My grandson has gone mad, saying he wants to go to Mount Shu to become a sword immortal. He just left me, an old man, behind. Even when I'm sick and near death, no one cares!",
+    "message": "Uncle Pan: My grandson has gone mad, saying he wants to go to Shu Mountain to become a sword immortal. He just left me, an old man, behind. Even when I'm sick and near death, no one cares!",
     "description": "Script: Q13.csb (#118/182) | Prev: 莫晔：你知道我这店里哪件东西卖得最好？竟然是桃木剑……唉，真是半点也显不出我的手艺来…… | Next: 潘大爷：沿大路一直往上走，就可以看到酆都大帝殿，不过官府怕惊扰了鬼神，如今那里有卫兵把守，平常时候不能上去啰…"
   },
   "D08987": {
@@ -476,7 +476,7 @@
     "description": "Script: Q13.csb (#119/182) | Prev: 潘大爷：我那孙儿也不知发的什么疯，竟然说要去蜀山当剑仙，就这么丢下我一个老头子，病得快死了也没人管！ | Next: 潘大爷：我孙儿前几日从蜀山回来了，原来他是看我病得厉害，去替我求仙丹啊！这么孝顺的孩子真是世间少有，以前真是我"
   },
   "D08988": {
-    "message": "Uncle Pan: My grandson returned from Mount Shu the other day. Turns out he went to seek immortal pills for me because I was gravely ill! Such a filial child is rare in this world. I really misunderstood him before~",
+    "message": "Uncle Pan: My grandson returned from Shu Mountain the other day. Turns out he went to seek immortal pills for me because I was gravely ill! Such a filial child is rare in this world. I really misunderstood him before~",
     "description": "Script: Q13.csb (#120/182) | Prev: 潘大爷：沿大路一直往上走，就可以看到酆都大帝殿，不过官府怕惊扰了鬼神，如今那里有卫兵把守，平常时候不能上去啰… | Next: 蒋子牙：你们几个～尤其是那红衣服的小姑娘！年纪轻轻，身上阴气怎那么重？是不是去了什么不该去的地方？"
   },
   "D08989": {
@@ -500,7 +500,7 @@
     "description": "Script: Q13.csb (#125/182) | Prev: 霍琳：每逢九月九，山上酆都大帝殿前就会有庙会，大家都赶着上山参拜进香，那场面可热闹着呢！ | Next: 霍琳：酆都附近从来也没有闹过妖怪，一来有鬼神守着，二来在蜀山剑仙的眼皮底下，妖怪还不早吓跑了？"
   },
   "D08994": {
-    "message": "Huo Lin: There have never been any demon disturbances near Fengdu. First, there are ghosts and gods guarding it; second, under the watchful eyes of Shu Mountain sword immortals, demons would have been scared off long ago!",
+    "message": "Huo Lin: There have never been any yaoguai disturbances near Fengdu. First, there are ghosts and gods guarding it; second, under the watchful eyes of Shu Mountain sword immortals, yaoguai would have been scared off long ago!",
     "description": "Script: Q13.csb (#126/182) | Prev: 霍琳：听说地府中的刑罚多到数不清，什么拔舌剥皮、上刀山下火海、炸油锅……听听就寒毛直竖，所以人呐，活着的时候可 | Next: 孟巧菱：奈何桥就在前面了，喝了孟婆粥，好过奈何桥～这瘦肉榨菜茶汁煮的，是男粥，这泉水豆汁煮的，是女粥～你们可要"
   },
   "D08995": {
@@ -528,7 +528,7 @@
     "description": "Script: Q13.csb (#132/182) | Prev: 孟祝：这可不行，喝孟婆粥，男荤女素是定好的，你还是喝荤粥好了。 | Next: 仇仲：别看这酆都好像阳间的阴曹地府一样，其实这什么鬼门关、奈何桥，还不都是活人造的，有什么好怕？！"
   },
   "D09001": {
-    "message": "Qiu Zhong: Don't think this Fengdu is like the Netherworld of the living world. In fact, things like the Ghost Gate and Naihe Bridge are all made by the living, what's there to be afraid of?!",
+    "message": "Qiu Zhong: Even though this Fengdu looks like the Netherworld of the living world, things like the Ghost Gate and Naihe Bridge are all made by the living, so what's there to be afraid of?!",
     "description": "Script: Q13.csb (#133/182) | Prev: 仇仲：真麻烦！我一个大男人，喝了这素粥还会变女人不成！我就是不信邪，今天一定要喝一碗素粥！ | Next: 仇仲：蜀山派斩妖除魔，在西蜀一带颇有威名，我定要找时间上山拜访一下！"
   },
   "D09002": {
@@ -568,11 +568,11 @@
     "description": "Script: Q13.csb (#142/182) | Prev: 洛淑娴：每年中元节，城里都有庙会，到时候，从山脚一直到山顶酆都大帝庙门前，满城都是冥纸、冥衣、线香、烛火……该 | Next: 洛淑娴：俗话说“七月十五鬼乱窜”，中元节那天，我坐在家里就能看见窗外山上鬼火簇簇，还听到哭声呢！"
   },
   "D09011": {
-    "message": "Luo Shuxian: As the saying goes, 'On the fifteenth of July, ghosts run amok'. On the Ghost Festival, sitting at home I can see clusters of will-o'-the-wisps on the mountain outside the window and hear crying!",
+    "message": "Luo Shuxian: As the saying goes, 'On the fifteenth day of the seventh lunar month, ghosts run amok'. On the Ghost Festival, sitting at home I can see clusters of will-o'-the-wisps on the mountain outside the window and hear crying!",
     "description": "Script: Q13.csb (#143/182) | Prev: 洛淑娴：夜里子时，从山下的城门口，可以去鬼界，不过听人说，那也只是鬼界最外头，进不到更里面，想要见到死去的亲人 | Next: 卢定屏：酆都城外的平都山，是道家七十二福地之一，汉时还有王方平、阴长生两人在此得道成仙，如此说来，这酆都应是仙"
   },
   "D09012": {
-    "message": "Lu Dingping: Pingdu Mountain outside Fengdu City is one of the seventy-two blessed lands of Taoism. In the Han Dynasty, Wang Fangping and Yin Changsheng even attained immortality there. So, Fengdu should be a city of immortals, not the ghost city it is today, right?",
+    "message": "Lu Dingping: Mount Pingdu outside Fengdu City is one of the seventy-two blessed lands of Taoism. In the Han Dynasty, Wang Fangping and Yin Changsheng even attained immortality there. So, Fengdu should be a city of immortals, not the ghost city it is today, right?",
     "description": "Script: Q13.csb (#144/182) | Prev: 洛淑娴：俗话说“七月十五鬼乱窜”，中元节那天，我坐在家里就能看见窗外山上鬼火簇簇，还听到哭声呢！ | Next: 卢定屏：蜀山仙剑派的仙人个个法力高深，行走江湖时不仅斩妖除魔，更是惩奸除恶，实乃真英雄、真仙人也！"
   },
   "D09013": {
@@ -580,11 +580,11 @@
     "description": "Script: Q13.csb (#145/182) | Prev: 卢定屏：酆都城外的平都山，是道家七十二福地之一，汉时还有王方平、阴长生两人在此得道成仙，如此说来，这酆都应是仙 | Next: 小峰：潘家哥哥人真好，天天服侍他爷爷，这回他爷爷病了，他还特地上蜀山去求仙丹呢！"
   },
   "D09014": {
-    "message": "Xiao Feng: Brother Pan is so kind, serving his grandfather every day. Now that his grandfather is sick, he even went to Mount Shu to seek immortal pills!",
+    "message": "Xiao Feng: Brother Pan is so kind, serving his grandfather every day. Now that his grandfather is sick, he even went to Shu Mountain to seek immortal pills!",
     "description": "Script: Q13.csb (#146/182) | Prev: 卢定屏：蜀山仙剑派的仙人个个法力高深，行走江湖时不仅斩妖除魔，更是惩奸除恶，实乃真英雄、真仙人也！ | Next: 小峰：你看！这是潘家哥哥给我做的竹剑，不错吧？看起来是不是像蜀山仙人一样神气？嘻嘻～"
   },
   "D09015": {
-    "message": "Xiao Feng: Look! This bamboo sword was made for me by Brother Pan. Nice, right? Doesn't it look as impressive as an immortal from Mount Shu? Hehe~",
+    "message": "Xiao Feng: Look! This bamboo sword was made for me by Brother Pan. Nice, right? Doesn't it look as impressive as an immortal from Shu Mountain? Hehe~",
     "description": "Script: Q13.csb (#147/182) | Prev: 小峰：潘家哥哥人真好，天天服侍他爷爷，这回他爷爷病了，他还特地上蜀山去求仙丹呢！ | Next: 小峰：潘家哥哥去蜀山求仙丹回来了！他说蜀山的仙人都很好，一听他说是帮爷爷求药，马上就把仙丹给了他～"
   },
   "D09016": {
@@ -604,7 +604,7 @@
     "description": "Script: Q13.csb (#151/182) | Prev: 商老太：阴间的奈何桥可是和这座不太一样，听说窄得很呐，只有生前为善的人才能通过，生前为恶的人，只能掉下去，被河 | Next: 傅继德：告诉你别不信，我这画符的法子是蜀山仙人教的，不仅能驱邪护身，还能斩妖除魔呢～"
   },
   "D09020": {
-    "message": "Fu Jide: Don't you not believe me! This talisman-drawing method was taught by an immortal from Mount Shu. It can not only ward off evil and protect the body but also slay demons and monsters~",
+    "message": "Fu Jide: Don't doubt me! This talisman-drawing method was taught by an immortal from Shu Mountain. It can not only ward off evil and protect the body but also slay demons and monsters~",
     "description": "Script: Q13.csb (#152/182) | Prev: 傅继德：少侠，要不要在我这儿买几张符纸辟邪？随身带着总是好的～ | Next: 傅继德：最近来了个外乡人，也是卖符纸的！他那不知从哪里学来的邪门歪道，怎么比得上我这蜀山仙人亲传的符法？想跟我"
   },
   "D09021": {
@@ -620,15 +620,15 @@
     "description": "Script: Q13.csb (#155/182) | Prev: 董桂花：那次我在山中被毒蛇咬伤，幸好被一个路过的剑仙所救，他长得好英俊呀～可人家不是说仙人都很长寿的吗？他不会 | Next: 董桂花：我才刚知道，原来蜀山上也有女仙人的，你看我怎么样～要是努力修行，也能得道吗？"
   },
   "D09024": {
-    "message": "Dong Guihua: I just learned that there are female immortals on Mount Shu too. What do you think of me~ If I cultivate diligently, can I also attain the Way?",
+    "message": "Dong Guihua: I just learned that there are female immortals on Shu Mountain too. What do you think of me~ If I cultivate diligently, can I also attain the Way?",
     "description": "Script: Q13.csb (#156/182) | Prev: 董桂花：听说蜀山派的仙人大都清心寡欲，一心只为修仙，难道他们都不结婚生子吗？ | Next: 常梦如：我们药栈的紫菁玉蓉膏，是我姐姐上蜀山求了仙人三天三夜，仙人才给她的秘方！不管你有什么病，只要一瓶药，保"
   },
   "D09025": {
-    "message": "Chang Mengru: Our pharmacy's Renewal Salve is a secret recipe my sister begged the immortals on Mount Shu for three days and three nights before they gave it to her! No matter what illness you have, just one bottle will guarantee you recover instantly!",
+    "message": "Chang Mengru: Our pharmacy's Renewal Salve is a secret recipe my sister begged the immortals on Shu Mountain for three days and three nights before they gave it to her! No matter what illness you have, just one bottle will guarantee you recover instantly!",
     "description": "Script: Q13.csb (#157/182) | Prev: 董桂花：我才刚知道，原来蜀山上也有女仙人的，你看我怎么样～要是努力修行，也能得道吗？ | Next: 常梦如：我的天啊！姐姐炼的仙丹被家里的小花偷吃了，它吃过就断气了，也不知是不是尸解成仙了？"
   },
   "D09026": {
-    "message": "Chang Mengru: Oh my goodness! The immortal elixir Sister refined was stolen and eaten by our Xiao Hua. It died right after eating it. Could it have ascended to immortality?",
+    "message": "Chang Mengru: Oh my goodness! The immortal elixir Sister refined was stolen and eaten by our Xiao Hua. It died right after eating it. Could it have achieved Corpse-Shedding Ascension?",
     "description": "Script: Q13.csb (#158/182) | Prev: 常梦如：我们药栈的紫菁玉蓉膏，是我姐姐上蜀山求了仙人三天三夜，仙人才给她的秘方！不管你有什么病，只要一瓶药，保 | Next: 常梦如：唉，小花托梦给我，说它吃了姐姐炼的丹药，已经变成了一只仙猪，以后都不会再回来了……"
   },
   "D09027": {
@@ -636,7 +636,7 @@
     "description": "Script: Q13.csb (#159/182) | Prev: 常梦如：我的天啊！姐姐炼的仙丹被家里的小花偷吃了，它吃过就断气了，也不知是不是尸解成仙了？ | Next: 孙安：我师父真是个神医，连仙丹都能炼出来！上回我亲眼看见后院的猪吃了仙丹，立刻就升天了，只留下一副臭皮囊！"
   },
   "D09028": {
-    "message": "Sun An: My master is truly a divine physician-he can even refine immortal elixirs! Last time, I saw with my own eyes a pig in the backyard eat an elixir and immediately ascend to heaven, leaving behind only a stinky carcass!",
+    "message": "Sun An: My master is truly a divine physician-she can even refine immortal elixirs! Last time, I saw with my own eyes a pig in the backyard eat an elixir and immediately ascend to heaven, leaving behind only a stinky carcass!",
     "description": "Script: Q13.csb (#160/182) | Prev: 常梦如：唉，小花托梦给我，说它吃了姐姐炼的丹药，已经变成了一只仙猪，以后都不会再回来了…… | Next: 孙安：师父上次炼成的仙丹不小心被后院的猪吃了，后来就再也没炼成第二颗，她为了这事烦恼得要命……"
   },
   "D09029": {
@@ -652,7 +652,7 @@
     "description": "Script: Q13.csb (#163/182) | Prev: 黄凤苹：前阵子我在城外山上被仇家打伤，逃进城来买伤药，常大夫给了我一瓶紫菁玉容膏，才用了一回，我的伤就好了大半 | Next: 黄凤苹：江湖上打打杀杀的事我已经厌了，这几天想着干脆就上蜀山拜师修仙，从此远离纷争，但又不知蜀山派收不收我这满"
   },
   "D09032": {
-    "message": "Huang Fengping: I'm tired of the fighting and killing in the martial world. These days, I'm thinking of simply going to Mount Shu to seek apprenticeship and cultivate immortality, staying away from conflicts. But I don't know if the Shu Mountain Sect would accept a martial artist with bloodstained hands.",
+    "message": "Huang Fengping: I'm tired of the fighting and killing in the martial world. These days, I'm thinking of simply going to Shu Mountain to seek apprenticeship and cultivate immortality, staying away from conflicts. But I don't know if the Shu Mountain Sect would accept a martial artist with bloodstained hands.",
     "description": "Script: Q13.csb (#164/182) | Prev: 黄凤苹：那天我被仇家追杀，夜半进城，在城门处看到一道青光，几个人就凭空消失了！第二天听城里人说起，才知道子时能 | Next: 贾大嘴：酆都大帝殿就在山顶上，只有十殿阎王、玉皇大帝、王母娘娘生辰的日子才能进殿拜祭，其余时候一律不得上山！"
   },
   "D09033": {
@@ -704,7 +704,7 @@
     "description": "Script: Q13.csb (#176/182) | Prev: 顾思：傅师父画符的本事高着呢！我每天都在铺子里看他画，明明只要用毛笔沾了朱砂就行，可我就怎么都学不来…… | Next: 芳蕊：城里会画符的人很多，不过傅师父画符的本事，听说是跟蜀山上的仙人学来的，符上的咒术可厉害呢！"
   },
   "D09045": {
-    "message": "Fang Rui: Many in the city can draw talismans, but Master Fu's talisman skills are said to be learned from immortals on Mount Shu. The spells on his talismans are incredibly powerful!",
+    "message": "Fang Rui: Many in the city can draw talismans, but Master Fu's talisman skills are said to be learned from immortals on Shu Mountain. The spells on his talismans are incredibly powerful!",
     "description": "Script: Q13.csb (#177/182) | Prev: 顾思：听傅师父说，各路神仙道士画的符，还全都是不一样的！这……反正符纸上画什么我也看不明白，只要能驱鬼辟邪，还 | Next: 芳蕊：酆都阴气重，在城里是不太要紧，但要是上山采茶采药的，总得带些符纸在身上，即使遇到什么不干净的东西，有符在"
   },
   "D09046": {
@@ -712,7 +712,7 @@
     "description": "Script: Q13.csb (#178/182) | Prev: 芳蕊：城里会画符的人很多，不过傅师父画符的本事，听说是跟蜀山上的仙人学来的，符上的咒术可厉害呢！ | Next: 甘将：这把木剑的做工看起来很精细，不错、不错～我就用这把函灵剑换你的木剑吧，就算加上替我跑腿的盘缠，小兄弟你也"
   },
   "D09047": {
-    "message": "Gan Jiang: This wooden sword's craftsmanship looks quite refined, good, good~ I'll trade you this Spiritcall Sword for your wooden sword. Even counting the travel expenses for running my errand, Young man, you're not losing out.",
+    "message": "Gan Jiang: This wooden sword's craftsmanship looks quite refined, good, good~ I'll trade you this Spiritcall Sword for your wooden sword. Even counting the travel expenses for running my errand, young man, you're not losing out.",
     "description": "Script: Q13.csb (#179/182) | Prev: 芳蕊：酆都阴气重，在城里是不太要紧，但要是上山采茶采药的，总得带些符纸在身上，即使遇到什么不干净的东西，有符在 | Next: 花费150文钱住宿吗？"
   },
   "D09048": {

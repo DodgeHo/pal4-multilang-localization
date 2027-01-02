@@ -160,7 +160,7 @@
     "description": "Script: M15.csb (#40/185) | Prev: 慕容紫英：她也是担心你啊……唉。 | Next: 衔烛之龙：凡人，你可知道？对神龙呼来喊去，是何等的大不敬？！"
   },
   "D02333": {
-    "message": "Candle-Holding Dragon: Mortal, do you realize? To shouting at a divine dragon is a grave disrespect?!",
+    "message": "Candle-Holding Dragon: Mortal, do you realize? Shouting at a divine dragon is grave disrespect?!",
     "description": "Script: M15.csb (#41/185) | Prev: 云天河：喂～～我们已经上来了，你在哪里？ | Next: 云天河：啊——！！"
   },
   "D02334": {
@@ -180,7 +180,7 @@
     "description": "Script: M15.csb (#45/185) | Prev: 云天河：好痛，为什么……我下山以后总要被雷劈…… | Next: 云天河：我不晓得什么才算有礼！你让我们上来，说是有去鬼界的办法，我们当然是急急忙忙跑上来找你！有什么不对吗？"
   },
   "D02338": {
-    "message": "Yun Tianhe: I don't know what counts as disrespect! You told us to come up, saying you had a way to the Ghost Realm, so of course we rushed up to find you! What's wrong with that?",
+    "message": "Yun Tianhe: I don't know what counts as being polite! You told us to come up, saying you had a way to the Ghost Realm, so of course we rushed up to find you! What's wrong with that?",
     "description": "Script: M15.csb (#46/185) | Prev: 衔烛之龙：凡人，这便是无礼的下场！ | Next: 衔烛之龙：……看来你的胆子很大，也不怕死，但若是本尊告诉你，想去鬼界，你的两个朋友之中，必须死一个人，你会如何"
   },
   "D02339": {
@@ -224,7 +224,7 @@
     "description": "Script: M15.csb (#56/185) | Prev: 慕容紫英：………… | Next: 衔烛之龙：不错！本尊等你的答案！"
   },
   "D02349": {
-    "message": "Candle-Holding Dragon: Good! I await your answer!",
+    "message": "Candle-Holding Dragon: Indeed! I await your answer!",
     "description": "Script: M15.csb (#57/185) | Prev: 云天河：……一定要这样吗？ | Next: 云天河：那我一个都不选。"
   },
   "D02350": {
@@ -280,7 +280,7 @@
     "description": "Script: M15.csb (#70/185) | Prev: 衔烛之龙：凡人，或许你值得本尊欣赏你，或许你只是一个什么都不懂的愚人！ | Next: 衔烛之龙：本尊给你一个机会，本尊将会释放相隔千万年、未飞升得道之前的幻影，你们若能战胜它，本尊就打开往鬼界无常"
   },
   "D02363": {
-    "message": "Candle-Holding Dragon: I'll give you a chance. I will summon a phantom from millions of years ago, from before I ascended and attained the Dao. If you can defeat it, I will open the path to the Impermanence Hall of the ghost realm.",
+    "message": "Candle-Holding Dragon: I'll give you a chance. I will summon a phantom from millions of years ago, from before I ascended and attained the Dao. If you can defeat it, I will open the path to the Hall of Impermanence in the ghost realm.",
     "description": "Script: M15.csb (#71/185) | Prev: 云天河：什么意思……？ | Next: 云天河：真的？！你愿意帮我们了？"
   },
   "D02364": {
@@ -288,7 +288,7 @@
     "description": "Script: M15.csb (#72/185) | Prev: 衔烛之龙：本尊给你一个机会，本尊将会释放相隔千万年、未飞升得道之前的幻影，你们若能战胜它，本尊就打开往鬼界无常 | Next: 衔烛之龙：哈哈！本尊镇守此地已经九千九百年，即将功德圆满之际，还能遇上你这种可笑的凡人，我是帮助你们进入鬼界呢"
   },
   "D02365": {
-    "message": "Candle-Holding Dragon: Haha! I have guarded this place for ninty-nine hundred years. Just as my merit is about to be fulfilled, I encounter a laughable mortal like you. Should I help you enter the ghost realm, or-",
+    "message": "Candle-Holding Dragon: Haha! I have guarded this place for ninety-nine hundred years. Just as my merit is about to be fulfilled, I encounter a laughable mortal like you. Should I help you enter the ghost realm, or-",
     "description": "Script: M15.csb (#73/185) | Prev: 云天河：真的？！你愿意帮我们了？ | Next: 衔烛之龙：将你们的魂魄送入鬼界！！"
   },
   "D02366": {
@@ -324,7 +324,7 @@
     "description": "Script: M15.csb (#81/185) | Prev: 韩菱纱：代价？你对天河做了什么？！ | Next: 云天河：……你可以打开鬼界的门了吧？"
   },
   "D02374": {
-    "message": "Yun Tianhe: ... Now you can open the gate to the Ghost Realm now, right?",
+    "message": "Yun Tianhe: ... You can open the gate to the Ghost Realm now, right?",
     "description": "Script: M15.csb (#82/185) | Prev: 衔烛之龙：既然放你们通过，本尊干脆跟阎王多开个小玩笑。 | Next: 衔烛之龙：此法阵有去无回，如何从鬼界重返人间，你们须得自己想办法。"
   },
   "D02375": {
@@ -340,7 +340,7 @@
     "description": "Script: M15.csb (#85/185) | Prev: 云天河：啊？原来还要自己想法子回人间啊…… | Next: 衔烛之龙：凡人进入无常殿，岂非与送死无异？此法术可令汝等生人之气不被鬼察觉，十二个时辰后自行消散。"
   },
   "D02378": {
-    "message": "Candle-Holding Dragon: For mortals to enter the Hall of Impermanence-is that not akin to courting death? This spell shall conceal thy living aura from ghosts, and it shall dissipate after twenty-four hours.",
+    "message": "Candle-Holding Dragon: For mortals to enter the Hall of Impermanence-is that not akin to courting death? This spell shall conceal your living aura from ghosts, and it shall dissipate after twenty-four hours.",
     "description": "Script: M15.csb (#86/185) | Prev: 韩菱纱：这是……？ | Next: 云天河：……谢谢。"
   },
   "D02379": {
@@ -372,7 +372,7 @@
     "description": "Script: M15.csb (#93/185) | Prev: 韩菱纱：天河，你的伤，真的不要紧吗？…… | Next: 云天河：……我刚才觉得全身都像被火烧着了一样，现在已经好多了，大概是大哥教我的凝冰诀起了作用……只是一下冷、一"
   },
   "D02386": {
-    "message": "Yun Tianhe: ...Just now, I felt my whole body burning as if on fire. It's much better now, probably thanks to Cryomancy Big Brother taught me... It's just alternating between cold and hot, a bit uncomfortable...",
+    "message": "Yun Tianhe: ...Just now, I felt my whole body burning as if on fire. It's much better now, probably thanks to the Cryomancy Big Brother taught me... It's just alternating between cold and hot, a bit uncomfortable...",
     "description": "Script: M15.csb (#94/185) | Prev: 云天河：没关系的。 | Next: 云天河：啊！————"
   },
   "D02387": {
@@ -480,7 +480,7 @@
     "description": "Script: M15.csb (#120/185) | Prev: 云天河：你放心！要是真有那么一天，我一定也会去找你，直到找到你为止…… | Next: 云天河：所以不管发生什么事，我都会去找你，你比梦璃还——"
   },
   "D02413": {
-    "message": "Yun Tianhe: So no matter what happens, I'll come find you. Comparing to Mengli, you are even more...",
+    "message": "Yun Tianhe: So no matter what happens, I'll come find you. Compared to Mengli, you are even more...",
     "description": "Script: M15.csb (#121/185) | Prev: 云天河：虽然有时候你会说我笨，不过你是除了爹以外，第一个对我好的人，我知道你对我其实是很好很好的…… | Next: 韩菱纱：等、等一下！你别说了，我只问一句，你有的没的说一堆干嘛！"
   },
   "D02414": {
@@ -552,7 +552,7 @@
     "description": "Script: M15.csb (#138/185) | Prev: 韩菱纱：啊，这个人……他的尸骨上插着一把巨剑…… | Next: 慕容紫英：菱纱，莫要动手！"
   },
   "D02431": {
-    "message": "Murong Ziying: Lingsha, do not attack!",
+    "message": "Murong Ziying: Lingsha, do not touch it!",
     "description": "Script: M15.csb (#139/185) | Prev: 韩菱纱：剑身上的刻纹，像是很久以前的古物了—— | Next: 韩菱纱：呀——！"
   },
   "D02432": {
@@ -584,7 +584,7 @@
     "description": "Script: M15.csb (#146/185) | Prev: 慕容紫英：……实在罕见，这竟是一把“未成之剑”！ | Next: 慕容紫英：便是只铸到一半，功亏一篑……但此剑不知为何，却又有“天成”之象，凶煞之气极重。"
   },
   "D02439": {
-    "message": "Murong Ziying: Even if only half-forged, it fell short of completion... But for some reason, this sword has a 'heaven-made' appearance, with an extremely heavy aura of ferocity.",
+    "message": "Murong Ziying: It means it was only half-forged, falling short of completion... But for some reason, this sword has a 'heaven-made' appearance, with an extremely heavy aura of ferocity.",
     "description": "Script: M15.csb (#147/185) | Prev: 云天河：未成之剑？啥意思？ | Next: 韩菱纱：咦？那是……"
   },
   "D02440": {
@@ -660,7 +660,7 @@
     "description": "Script: M15.csb (#165/185) | Prev: 韩菱纱：呀！你、你是以身殉剑？！ | Next: 小葵：……是的……后来，小葵好像在魔剑里待了很久很久，那里面有许多怨灵，很可怕……"
   },
   "D02458": {
-    "message": "Xiao Kui: ...Yes... Later, Xiao Kui seemed to stay inside Fellblade for a very, very long time. There were many vengeful spirits inside, very frightening...",
+    "message": "Xiao Kui: ...Yes... Later, Xiao Kui seemed to stay inside the Fellblade for a very, very long time. There were many vengeful spirits inside, very frightening...",
     "description": "Script: M15.csb (#166/185) | Prev: 慕容紫英：原来如此……铸剑之道中，以活人祭剑最为凶戾，此剑因你血气而天成，反而获得了非同寻常的力量。若我所料不 | Next: 韩菱纱：实在太可怜了……"
   },
   "D02459": {
@@ -720,7 +720,7 @@
     "description": "Script: M15.csb (#180/185) | Prev: 云天河：紫英说没事，就一定没事啦！他最擅长铸剑，不会说错的。 | Next: 慕容紫英：……你且进入剑中，我将魔剑收入剑匣，便启程吧。"
   },
   "D02473": {
-    "message": "Murong Ziying: ... You enter the sword first. I'll store the Fellblade in the scabbard, then we depart.",
+    "message": "Murong Ziying: ... You enter the sword first. I'll store the Fellblade in the sword case, then we depart.",
     "description": "Script: M15.csb (#181/185) | Prev: 小葵：……谢谢，他、他叫紫英吗？他和哥哥有一点像，小葵能感觉到，都很正气，又很温柔…… | Next: 小葵：好……可是，如果有一天真的找到哥哥，他知道魔剑害了这么多人，会不会以为小葵不乖？不要小葵了？"
   },
   "D02474": {

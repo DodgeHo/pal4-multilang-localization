@@ -1,0 +1,758 @@
+{
+  "android.app_name": {
+    "message": "OpenPAL4",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.back": {
+    "message": "戻る",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.cancel": {
+    "message": "キャンセル",
+    "description": "OpenPAL4 Android 启动器 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "android.close": {
+    "message": "閉じる",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.confirm": {
+    "message": "OK",
+    "description": "OpenPAL4 Android 启动器 | Same source text as ui_labels.json: UI_0102, UI_0105, UI_0165, UI_0749 (+1)"
+  },
+  "android.first_use": {
+    "message": "初回セットアップ",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.mod.apply": {
+    "message": "検証して適用",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.disable": {
+    "message": "無効化",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.disabled": {
+    "message": "無効",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.empty": {
+    "message": "MOD パッケージは未インストールです。",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.enable": {
+    "message": "有効化",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.enabled": {
+    "message": "有効",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.install": {
+    "message": "パッケージ取込",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.rollback": {
+    "message": "ロールバック",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.skip_mods": {
+    "message": "MOD なしで起動",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.title": {
+    "message": "MOD 管理",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.mod.uninstall": {
+    "message": "削除",
+    "description": "OpenPAL4 Android 内置 MOD 管理"
+  },
+  "android.overwrite": {
+    "message": "上書き",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.retry": {
+    "message": "再試行",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.skip": {
+    "message": "スキップ",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.steam.account": {
+    "message": "Steam アカウント",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.auth_pending": {
+    "message": "認証中…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.clear_login_failed": {
+    "message": "ログイン情報を消去できませんでした。再試行してください。",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.clearing_login": {
+    "message": "ログイン情報を消去中…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.complete": {
+    "message": "Steam データ取込完了",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.downloading": {
+    "message": "Steam からダウンロード中…",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.forget": {
+    "message": "ログイン消去",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.guard_prompt": {
+    "message": "Steam ガードコードを入力",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.login": {
+    "message": "ログインして取得",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.network_error": {
+    "message": "ネットワークエラー。接続を確認して再試行してください。",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.password": {
+    "message": "パスワード",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.qr_login": {
+    "message": "QR コードログイン",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.remember": {
+    "message": "ログインを保持",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.space_free": {
+    "message": "空き容量：{0}",
+    "description": "OpenPAL4 Android Steam 导入 | Placeholders: {0} (must keep verbatim)"
+  },
+  "android.steam.space_unavailable": {
+    "message": "利用不可",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.steam.title": {
+    "message": "Steam から取込",
+    "description": "OpenPAL4 Android Steam 导入"
+  },
+  "android.update_check": {
+    "message": "更新を確認",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.update_download": {
+    "message": "更新をダウンロード",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "android.update_install": {
+    "message": "更新をインストール",
+    "description": "OpenPAL4 Android 启动器"
+  },
+  "apple.cancel": {
+    "message": "キャンセル",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器 | Same source text as ui_labels.json: UI_0147, UI_0752, UI_0757"
+  },
+  "apple.check_update": {
+    "message": "更新を確認",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.close": {
+    "message": "閉じる",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.crash_pending": {
+    "message": "前回の起動が異常終了しました。",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.data_ready": {
+    "message": "ゲームデータの準備完了",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.done": {
+    "message": "完了",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.retry": {
+    "message": "再試行",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "apple.select_package": {
+    "message": "パッケージを選択",
+    "description": "OpenPAL4 Apple (iOS/macOS) 启动器"
+  },
+  "home.about": {
+    "message": "このアプリについて",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_community_thanks": {
+    "message": "オープンソースコミュニティと全テスターの皆様に感謝します。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_contributors": {
+    "message": "主な貢献者",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_line_free": {
+    "message": "無料配布。原版ゲーム資産は含まれません。転売品の購入にご注意ください。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_line_project": {
+    "message": "非公式オープンソースプロジェクト · GPL-3.0-or-later",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_notices": {
+    "message": "詳細はリポジトリの docs/THIRD_PARTY_NOTICES.md を参照してください。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_qq": {
+    "message": "サポート QQ グループ：{0}",
+    "description": "OpenPAL4 跨平台启动器首页/关于 | Placeholders: {0} (must keep verbatim)"
+  },
+  "home.about_special_thanks": {
+    "message": "スペシャルサンクス",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.about_testers": {
+    "message": "テスト・フィードバック：",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.choose_data": {
+    "message": "正規版の gamedata を指定",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.import_data": {
+    "message": ".pal4data パッケージを選択",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.import_saves": {
+    "message": ".pal4save パッケージを選択",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.play": {
+    "message": "メインメニューへ",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.card_hint.settings": {
+    "message": "画質・操作・補助機能",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.choose_data": {
+    "message": "ゲームフォルダを選択",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.apple_port": {
+    "message": "iOS / macOS 移植",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.main_author": {
+    "message": "主開発者",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.contributor_role.main_tester": {
+    "message": "メインテスター",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.desktop_help_text": {
+    "message": "初回セットアップ\n1. Steam や方塊などの正規ゲームデータを用意してください。\n2. PALActor.cpk と script.cpk を含む gamedata フォルダを選択します。\n3. データと実行 UI を確認してからゲームを起動します。\n.pal4save の取込はセーブのみ対象です。検証失敗時は元ファイルを確認してください。\n配布先・サポートは「このアプリについて」へ。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.disclaimer": {
+    "message": "オープンソース・無料・コミュニティ制作。正規のゲームデータをご利用ください。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.exit": {
+    "message": "終了",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.help": {
+    "message": "ヘルプ",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.help_text": {
+    "message": "初回セットアップ\n1. Steam や方塊などの正規ゲームデータを用意してください。\n2. PC の OpenPAL4 データ作成ツールで UI を含む .pal4data を作成します。\n3. 端末へコピーし、ランチャーの「ゲームデータ取込」を選択します。\n4. セーブを引き継ぐ場合は別途 .pal4save を作成して取り込みます。\n検証失敗時は不足ファイルを確認し、整合性を検証してから再作成してください。\n本体更新のみなら再取込は不要です。配布先・サポートは「このアプリについて」へ。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.import_data": {
+    "message": "ゲームデータ取込",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.import_saves": {
+    "message": "セーブデータのみ取込",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.lang_label": {
+    "message": "言語",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.license_note": {
+    "message": "サードパーティライセンス：RmlUi、librw（MIT）、miniLZO（GPL-2.0-or-later）ほか。",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.mod_manager": {
+    "message": "MOD マネージャー",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.play": {
+    "message": "ゲームを起動",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.port_invite": {
+    "message": "HarmonyOS など他プラットフォームの移植開発者を募集中です。QQ グループへどうぞ！",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.settings": {
+    "message": "設定",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.auto": {
+    "message": "Auto",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.dark": {
+    "message": "ダーク",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.light": {
+    "message": "ライト",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.theme.system": {
+    "message": "システム連動",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.title": {
+    "message": "OpenPAL4",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "home.upload": {
+    "message": "クラッシュ報告を送信",
+    "description": "OpenPAL4 跨平台启动器首页/关于"
+  },
+  "import.backup_changed": {
+    "message": "バックアップ中にセーブが変更されました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_exists": {
+    "message": "バックアップ先ファイルが既に存在します。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_mkdir_failed": {
+    "message": "セーブバックアップ先を作成できません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_read_failed": {
+    "message": "セーブバックアップの読み込みに失敗しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_verify_failed": {
+    "message": "セーブバックアップの検証に失敗しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.backup_write_failed": {
+    "message": "セーブバックアップの書き込みに失敗しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.base_save_header_missing": {
+    "message": "ベースセーブヘッダーが不足しています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.base_save_header_truncated": {
+    "message": "ベースセーブヘッダーが途中で切れています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.busy_another": {
+    "message": "別のパッケージを取込中です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.cancelled": {
+    "message": "取込をキャンセルしました",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.case_duplicate": {
+    "message": "既存リソースパスに大文字小文字の重複があります。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.checksum_failed": {
+    "message": "チェックサム検証に失敗しました。パッケージを再作成してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.create_file_failed": {
+    "message": "取込ファイルを作成できません。空き容量と権限を確認してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.data_dir_inaccessible": {
+    "message": "データフォルダにアクセスできません。権限・ファイル名・容量を確認してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.data_location_empty": {
+    "message": "取込先が指定されていません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.dir_occupied": {
+    "message": "取込先ディレクトリと同名のファイルが存在します。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.entry_conflict": {
+    "message": "パッケージ項目に重複・大小文字・フォルダ競合があります。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.finalize_failed": {
+    "message": "データ取込を完了できませんでした。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.incomplete_previous": {
+    "message": "前回の取込が完了していません。再試行してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.incomplete_saves_kept": {
+    "message": "取込未完了。旧セーブは save/.openpal4-save-backups に保持されています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.install_failed": {
+    "message": "リソースのインストールに失敗しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.interrupted_retry": {
+    "message": "前回の取込が中断されました。同じ .pal4data を再取込してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.invalid_manifest": {
+    "message": "パッケージマニフェストが無効です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_count_invalid": {
+    "message": "マニフェスト形式または項目数が不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_hash_invalid": {
+    "message": "マニフェストのハッシュまたはパスが不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.manifest_mismatch": {
+    "message": "パッケージ内容がマニフェストと一致しません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.marker_invalid": {
+    "message": "取込マーカーが無効です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_manifest": {
+    "message": "パッケージに manifest.tsv がありません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_palsound": {
+    "message": "PALSound.cpk または PALSound フォルダが不足しています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_palsound_short": {
+    "message": "パッケージに PALSound または PALSound.cpk がありません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_prefix": {
+    "message": "不足：",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.missing_ui_file": {
+    "message": "UI ファイルが不足または空です：{0}。UI 同梱パッケージを再取込してください。",
+    "description": "OpenPAL4 数据包导入与校验提示 | Placeholders: {0} (must keep verbatim)"
+  },
+  "import.missing_ui_layout": {
+    "message": "UI の layouts/MainWindow.rml が不足しています。UI 同梱のデータ包を取り込んでください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.mkdir_failed": {
+    "message": "データディレクトリを作成できません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.no_overwrite": {
+    "message": "同名ファイルが存在するため上書きしません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.not_imported_yet": {
+    "message": "ゲームデータ未取込です。「ゲームデータ取込」から .pal4data を選択してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_encoding_invalid": {
+    "message": "パッケージ内パスのエンコードが無効です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_invalid": {
+    "message": "無効なパッケージ内パスです。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_invalid_utf8": {
+    "message": "パッケージ内パスが有効な UTF-8 ではありません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_not_normalized": {
+    "message": "正規化されていないファイル名です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.path_not_normalized_supported": {
+    "message": "未対応のファイル名形式です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.raw_cpk_not_supported": {
+    "message": "原版 .cpk 単体は取り込めません。データ作成ツールで .pal4data を作成してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.read_existing_save_failed": {
+    "message": "既存セーブを読み込めません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.ready": {
+    "message": "ゲームデータの準備完了",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.reserved_name": {
+    "message": "予約済みファイル名が使用されています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.resource_path_invalid": {
+    "message": "ゲームリソースパスが不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_backup_failed": {
+    "message": "既存セーブのバックアップに失敗したため中止しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_changed": {
+    "message": "既存セーブが変更されました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_changed_retry": {
+    "message": "取込中にセーブが変化しました。再試行してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_dir_inaccessible": {
+    "message": "セーブフォルダにアクセスできません。権限・ファイル名・容量を確認してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_location_empty": {
+    "message": "セーブ先が指定されていません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_not_regular": {
+    "message": "既存セーブが通常ファイルではないため上書きできません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_only_entries": {
+    "message": "セーブ包には空でないセーブと対応サムネイルのみ含められます。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_path_invalid": {
+    "message": "セーブパス・サイズ・スロット番号が不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_pkg_empty": {
+    "message": "セーブ包にセーブデータがありません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_pkg_unpaired_thumb": {
+    "message": "対応セーブのないサムネイルが含まれています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.save_too_large": {
+    "message": "既存セーブのサイズが大きすぎます。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.size_limit_exceeded": {
+    "message": "パッケージがサイズ上限を超えています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_create_failed": {
+    "message": "一時ディレクトリを作成できません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_dir_failed": {
+    "message": "ゲームディレクトリを一時配置できません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_must_be_empty": {
+    "message": "一時取込ディレクトリは空である必要があります。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.stage_unexpected": {
+    "message": "一時フォルダに予期しないファイルがあるため削除しませんでした。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.symlink_forbidden": {
+    "message": "取込パスにシンボリックリンクは使用できません。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.ui_path_invalid": {
+    "message": "UI ファイルのパスまたはサイズが不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.unknown_dir": {
+    "message": "パッケージに未知のディレクトリが含まれています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.unsupported_package": {
+    "message": "未対応の PAL4 パッケージです。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.version_or_manifest_invalid": {
+    "message": "パッケージバージョンまたはマニフェスト形式が不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.write_failed": {
+    "message": "データ書き込みに失敗しました。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.write_failed_space": {
+    "message": "書き込み失敗。空き容量を確認してください。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_bad_structure": {
+    "message": "ZIP 構造・サイズ・チェックサムが不正です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_corrupt": {
+    "message": "アーカイブが破損しているか未対応形式です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_read_incomplete": {
+    "message": "パッケージの読み込みに失敗したか不完全です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_truncated": {
+    "message": "アーカイブデータが途中で切れています。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "import.zip_unsupported_method": {
+    "message": "未対応の圧縮方式です。",
+    "description": "OpenPAL4 数据包导入与校验提示"
+  },
+  "linux.choose_dir": {
+    "message": "gamedata フォルダを選択",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "linux.import_save": {
+    "message": ".pal4save を取込",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "linux.launch_failed": {
+    "message": "起動失敗：{0}",
+    "description": "OpenPAL4 Linux 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "linux.title": {
+    "message": "OpenPAL4 ランチャー",
+    "description": "OpenPAL4 Linux 启动器"
+  },
+  "switch.about_meta": {
+    "message": "Core  {0}   ·   Switch  {1}   ·   ビルド日  {2}   ·   Git  {3}",
+    "description": "OpenPAL4 Switch 启动器 | Placeholders: {0}, {1}, {2}, {3} (must keep verbatim)"
+  },
+  "switch.back_btn": {
+    "message": "B 戻る",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.cancel_hint": {
+    "message": "B キャンセル",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.controls_hint": {
+    "message": "A 決定     B 戻る     X 更新確認",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.download_btn": {
+    "message": "A ダウンロード",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.downloading": {
+    "message": "更新をダウンロード中",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.first_use_help": {
+    "message": "初回利用？ヘルプを表示",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.gitee_home": {
+    "message": "Gitee ページ",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.importing": {
+    "message": "取込中",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.sd_help": {
+    "message": "Switch：SD カード直下にコピーし、取込画面を開き直して選択してください。",
+    "description": "OpenPAL4 Switch 启动器"
+  },
+  "switch.update_title": {
+    "message": "新バージョン {0}   ·   {1} KiB",
+    "description": "OpenPAL4 Switch 启动器 | Placeholders: {0}, {1} (must keep verbatim)"
+  },
+  "win.about.heading": {
+    "message": "{0} · Core {1} · {2} · ビルド日 {3} · Git {4}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0}, {1}, {2}, {3}, {4} (must keep verbatim)"
+  },
+  "win.btn.back": {
+    "message": "戻る",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.btn.download": {
+    "message": "更新をダウンロード",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.crash.banner": {
+    "message": "未送信のクラッシュ報告が1件あります（確認後に送信）",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.no_notes": {
+    "message": "更新内容はありません。",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.checking_update": {
+    "message": "更新を確認中…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.downloading": {
+    "message": "更新をダウンロード中…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.import_done": {
+    "message": "取込完了",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.import_failed": {
+    "message": "取込失敗：{0}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.importing": {
+    "message": "セーブを取込中…",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.missing_hint": {
+    "message": "{0} が不足しています · 正規の gamedata フォルダを選択するか整合性を確認してください。",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.up_to_date": {
+    "message": "最新バージョンです。",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.update_found": {
+    "message": "新バージョン {0} が利用可能",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.upload_failed": {
+    "message": "送信失敗。後でもう一度お試しください。",
+    "description": "OpenPAL4 Windows 启动器"
+  },
+  "win.status.uploaded": {
+    "message": "送信完了。報告 ID：{0}",
+    "description": "OpenPAL4 Windows 启动器 | Placeholders: {0} (must keep verbatim)"
+  },
+  "win.status.uploading": {
+    "message": "クラッシュ報告を送信中…",
+    "description": "OpenPAL4 Windows 启动器"
+  }
+}

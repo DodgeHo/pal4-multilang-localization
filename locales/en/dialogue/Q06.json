@@ -4,7 +4,7 @@
     "description": "Script: Q06.csb (#1/1797) | Next: 云天河：师叔让我们<colour red=255 green=187 blue=0 alpha=255>去前山 | Tags: preserve all <...> markup tags exactly"
   },
   "D05773": {
-    "message": "Yun Tianhe: Martial Uncle told us<colour red=255 green=187 blue=0 alpha=255> to rest in the disciple quarters at the front mountain,</colour><dc0>it doesn't seem to be this way...</dc0>",
+    "message": "Yun Tianhe: Martial Uncle told us<colour red=255 green=187 blue=0 alpha=255> to rest in the disciple quarters at the front mountain,</colour><dc0> it doesn't seem to be this way...</dc0>",
     "description": "Script: Q06.csb (#2/1797) | Prev: 云天河：<colour red=255 green=187 blue=0 alpha=255>得先去找掌门，通 | Next: 云天河：现在……不是去卷云台的时候…… | Tags: preserve all <...> markup tags exactly"
   },
   "D05774": {
@@ -28,7 +28,7 @@
     "description": "Script: Q06.csb (#7/1797) | Prev: 2.御剑飞行 | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去太一仙径</col"
   },
   "D05779": {
-    "message": "Proceed to?",
+    "message": "Proceed to <colour red=255 green=102 blue=0 alpha=255>Taiyi Immortal Path</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#8/1797) | Prev: 3.什么都不做 | Next: 1.去醉花荫 | Tags: preserve all <...> markup tags exactly"
   },
   "D05780": {
@@ -36,7 +36,7 @@
     "description": "Script: Q06.csb (#9/1797) | Prev: 准备<colour red=255 green=102 blue=0 alpha=255>去太一仙径</col | Next: 准备<colour red=255 green=102 blue=0 alpha=255>去醉花荫</colo"
   },
   "D05781": {
-    "message": "Proceed to?",
+    "message": "Proceed to <colour red=255 green=102 blue=0 alpha=255>Drunken Bower</colour><dc0> or </dc0><colour red=255 green=102 blue=0 alpha=255>Sword Flight</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#10/1797) | Prev: 1.去醉花荫 | Next: 云天河：没什么事要去那边啊…… | Tags: preserve all <...> markup tags exactly"
   },
   "D05782": {
@@ -76,7 +76,7 @@
     "description": "Script: Q06.csb (#19/1797) | Prev: 5.什么都不做 | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>剑舞坪</colo"
   },
   "D05791": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>SD-Terrace</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Sword Dance Terrace</colour><dc0>]. Where would you like to </dc0><colour red=255 green=102 blue=0 alpha=255>go</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#20/1797) | Prev: 1.山门 | Next: 2.剑舞坪 | Tags: preserve all <...> markup tags exactly"
   },
   "D05792": {
@@ -84,7 +84,7 @@
     "description": "Script: Q06.csb (#21/1797) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>剑舞坪</colo | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>五灵剑阁</col"
   },
   "D05793": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>FES-Pavilion</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Five Elements Sword Pavilion</colour><dc0>]. Where would you like to </dc0><colour red=255 green=102 blue=0 alpha=255>go</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#22/1797) | Prev: 2.剑舞坪 | Next: 3.五灵剑阁 | Tags: preserve all <...> markup tags exactly"
   },
   "D05794": {
@@ -92,7 +92,7 @@
     "description": "Script: Q06.csb (#23/1797) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>五灵剑阁</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>承天剑台</col"
   },
   "D05795": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>CS-Platform</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Chengtian Sword Platform</colour><dc0>]. Where would you like to </dc0><colour red=255 green=102 blue=0 alpha=255>go</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#24/1797) | Prev: 3.五灵剑阁 | Next: 4.承天剑台 | Tags: preserve all <...> markup tags exactly"
   },
   "D05796": {
@@ -100,7 +100,7 @@
     "description": "Script: Q06.csb (#25/1797) | Prev: 这里是<colour red=255 green=102 blue=0 alpha=255>承天剑台</col | Next: 这里是<colour red=255 green=102 blue=0 alpha=255>太一宫</colo"
   },
   "D05797": {
-    "message": "[<colour red=255 green=102 blue=0 alpha=255>T-Palace</colour><dc0>]. Proceed to?</dc0>",
+    "message": "[<colour red=255 green=102 blue=0 alpha=255>Taiyi Palace</colour><dc0>]. Where would you like to </dc0><colour red=255 green=102 blue=0 alpha=255>go</colour><dc0>?</dc0>",
     "description": "Script: Q06.csb (#26/1797) | Prev: 4.承天剑台 | Next: 韩菱纱：不愧是仙山，连大门也特别气派～ | Tags: preserve all <...> markup tags exactly"
   },
   "D05798": {
@@ -364,7 +364,7 @@
     "description": "Script: Q06.csb (#91/1797) | Prev: 韩菱纱：（这傻瓜……再继续耍白痴，我们可能会被直接赶出去……） | Next: 夙瑶：玄女有命，普告万灵，自在往来，腾身紫微！"
   },
   "D05863": {
-    "message": "Suyao: The Xuannv commands, informs all spirits, come and go freely, ascend to the Purple Star!",
+    "message": "Suyao: By Xuannv's command, proclaim to all spirits: come and go freely, ascend to the Purple Star!",
     "description": "Script: Q06.csb (#92/1797) | Prev: 夙瑶：凝神！ | Next: 云天河：啊，真的回来了！"
   },
   "D05864": {
@@ -468,7 +468,7 @@
     "description": "Script: Q06.csb (#117/1797) | Prev: 柳梦璃：难道……这把剑以前是琼华派的东西？ | Next: 夙瑶：我派素来以剑为尊，炼剑修仙，至天人合一之境，你初入门，便有神兵在手，自然事半功倍。"
   },
   "D05889": {
-    "message": "Suyao: Our sect honors the sword, refining swords to cultivate immortality, reaching unity of sword and human. You start with a divine weapon, surely achieve more with less effort.",
+    "message": "Suyao: Our sect honors the sword, refining swords to cultivate immortality, reaching unity of heaven and humanity. Starting with a divine weapon, you will surely achieve more with less effort.",
     "description": "Script: Q06.csb (#118/1797) | Prev: 夙瑶：此剑不凡，你须小心收好，切勿怠慢。 | Next: 韩菱纱：掌门，我们是不是很快就能开始修习仙术呢？"
   },
   "D05890": {
@@ -644,7 +644,7 @@
     "description": "Script: Q06.csb (#161/1797) | Prev: 慕容紫英：不必吃了，五谷都是浊气，一早就要沾染，你修为永远也无法精进！ | Next: 云天河：（换衣服？是说这个吧？……哈哈，看起来还挺不错的～）"
   },
   "D05933": {
-    "message": "Yun Tianhe: (Change? He mean this? ...Haha, looks pretty good~)",
+    "message": "Yun Tianhe: (Change? He means this? ...Haha, looks pretty good~)",
     "description": "Script: Q06.csb (#162/1797) | Prev: 云天河：饭是浊气？那只能吃肉了？ | Next: 云天河：（终于学了御剑……却又开心不起来……）"
   },
   "D05934": {
@@ -664,7 +664,7 @@
     "description": "Script: Q06.csb (#166/1797) | Prev: 云天河：啊？！发生什么事？ | Next: 云天河：刚才……到底是什么东西？"
   },
   "D05938": {
-    "message": "Yun Tianhe: What happened?... What is it?",
+    "message": "Yun Tianhe: Just now... what on earth was that?",
     "description": "Script: Q06.csb (#167/1797) | Prev: 韩菱纱：嘻嘻～这“鸣钟符”果然厉害，现在你是不是半点也不想睡了？ | Next: 韩菱纱：这是琼华派的符咒之一，专门用来对付静思时打瞌睡的弟子，除了你本人，其他人是听不见的，我见有趣，就摸了几"
   },
   "D05939": {
@@ -868,7 +868,7 @@
     "description": "Script: Q06.csb (#217/1797) | Prev: 韩菱纱：妖界？！ | Next: 慕容紫英：妖与人不同，彼此之间并不亲厚，多半单独隐匿于山林之中，只存有兽性冷血。他们一旦聚集群居，必是由十分强"
   },
   "D05989": {
-    "message": "Murong Ziying: Yaoguais are different from humans; they are not close to each other, mostly hiding alone in mountains and forests, retaining only beastly cold-bloodedness. Once they gather and live in groups, it must be led by a very powerful and cruel leader, with unfathomable strength.",
+    "message": "Murong Ziying: Yaoguais are different from humans; they are not close to each other, mostly hiding alone in mountains and forests, retaining only beastly cold-bloodedness. Once they gather and live in groups, they must be led by a very powerful and cruel yaoguai, with unfathomable strength.",
     "description": "Script: Q06.csb (#218/1797) | Prev: 云天河：什么意思？是说所有的妖怪都住一起吗？ | Next: 慕容紫英：分散多处的妖界极难察觉，只有在各处布下八卦灵阵，用以探查妖界所在。"
   },
   "D05990": {
@@ -1060,7 +1060,7 @@
     "description": "Script: Q06.csb (#265/1797) | Prev: 韩菱纱：咦？ | Next: 韩菱纱：奇怪……你一会儿说听不懂？一会儿又学得飞快？"
   },
   "D06037": {
-    "message": "Han Lingsha: Strange... You said you didn't understand a moment ago, then learn incredibly fast now?",
+    "message": "Han Lingsha: Strange... You said you didn't understand a moment ago, and now you're learning incredibly fast?",
     "description": "Script: Q06.csb (#266/1797) | Prev: 云天河：哈哈～真好玩，我在上面绕了几圈，看你和梦璃都变好小！ | Next: 云天河：我、我也不知怎么回事，在脑子里想着想着就突然飞起来了。"
   },
   "D06038": {
@@ -1112,7 +1112,7 @@
     "description": "Script: Q06.csb (#278/1797) | Prev: 柳梦璃：…… | Next: 柳梦璃：我……我还想着妖界的事，不过云公子说得对，没发生的，多想也没用，是我自己太放不开了……"
   },
   "D06050": {
-    "message": "Liu Mengli: I... I'm still thinking about the yao realm, but Yun is right-what hasn't happened, overthinking is useless. I'm just too caught up in it myself...",
+    "message": "Liu Mengli: I... I'm still thinking about the yao realm, but Yun is right-there's no use overthinking what hasn't happened. I'm just too caught up in it myself...",
     "description": "Script: Q06.csb (#279/1797) | Prev: 韩菱纱：梦璃，你怎么了？脸色怪怪的。 | Next: 韩菱纱：别想啦，难得学会御剑，今天就把烦恼都抛开，开开心心地玩一场！"
   },
   "D06051": {
@@ -1336,11 +1336,11 @@
     "description": "Script: Q06.csb (#334/1797) | Prev: 柳梦璃：云公子…… | Next: 夙瑶：紫英，你觉得他们三人资质如何？"
   },
   "D06106": {
-    "message": "Suyao: Ziying, what do you think of their three aptitudes?",
+    "message": "Suyao: Ziying, what do you think of the aptitudes of those three?",
     "description": "Script: Q06.csb (#335/1797) | Prev: 云天河：好……知道了。 | Next: 慕容紫英：他们三人入门之前都曾略涉仙术，触类旁通，对御剑之术与基本心法领悟极快，以此看来，资质都在中上。"
   },
   "D06107": {
-    "message": "Murong Ziying: Before joining the sect, all three of them had some exposure to immortal arts. Building on that, they grasped sword control and basic mental cultivation techniques very quickly. Judging by this, their aptitudes are above average.",
+    "message": "Murong Ziying: Before joining the sect, all three of them had some exposure to immortal arts. Building on that, they grasped Sword Flight and basic mental cultivation techniques very quickly. Judging by this, their aptitudes are above average.",
     "description": "Script: Q06.csb (#336/1797) | Prev: 夙瑶：紫英，你觉得他们三人资质如何？ | Next: 慕容紫英：只是那个云天河……看似驽钝，却是深浅不明。"
   },
   "D06108": {
@@ -1464,11 +1464,11 @@
     "description": "Script: Q06.csb (#366/1797) | Prev: 夙瑶：你师父被妖孽所害，早早亡故，宗炼长老虽名义上是你师公，实则待你如徒儿一般，连自己的铸剑秘术都倾囊相授，便 | Next: 夙瑶：你口说惭愧，心中却不知为何惭愧！"
   },
   "D06138": {
-    "message": "Suyao: You speak of ashamed, yet in your heart you know not why you should feel shame!",
+    "message": "Suyao: You speak of shame, yet in your heart you know not why you should feel ashamed!",
     "description": "Script: Q06.csb (#367/1797) | Prev: 慕容紫英：弟子惭愧！ | Next: 夙瑶：这世上苦痛之人千千万万，你一日救得一个，数十年下来虽有小成，又怎比得上修成仙身、法力无边之时，倾刻便能解"
   },
   "D06139": {
-    "message": "Suyao: There are countless suffering people in this world. If you save one a day, after decades you may achieve little. How can that compare to cultivating an immortal body with boundless power, saving thousands in an instant?",
+    "message": "Suyao: There are countless suffering people in this world. If you save one a day, even if you achieve modest results after decades, how can that compare to cultivating an immortal body with boundless power, saving thousands in an instant?",
     "description": "Script: Q06.csb (#368/1797) | Prev: 夙瑶：你口说惭愧，心中却不知为何惭愧！ | Next: 慕容紫英：……掌门说得是，只是……弟子想到那些村民的痛苦，却是半刻也平静不下来，这种心绪纷乱，弟子不知如何是好"
   },
   "D06140": {
@@ -1516,7 +1516,7 @@
     "description": "Script: Q06.csb (#379/1797) | Prev: 柳梦璃：我看她心意坚决，怕是很难改变主意了。 | Next: 云天河：又不是借了就不还她，也不知那只“水林猪”多贵重，大不了拿我们的“土林猪”跟她换，听起来都差不多。"
   },
   "D06151": {
-    "message": "Yun Tianhe: It's not like we're borrowing it and not returning it. Who knows how valuable that 'Water Spirit Pig' is? At worst, we can trade it with our 'Earth Spirit Pig'; they sound about the same.",
+    "message": "Yun Tianhe: It's not like we're borrowing it and not returning it. Who knows how valuable that 'Water Spirit Pig' is? At worst, we can trade our 'Earth Spirit Pig' for it; they sound about the same.",
     "description": "Script: Q06.csb (#380/1797) | Prev: 云天河：爹说过，做人不能太小气…… | Next: 韩菱纱：差很多好不好……"
   },
   "D06152": {
@@ -1524,7 +1524,7 @@
     "description": "Script: Q06.csb (#381/1797) | Prev: 云天河：又不是借了就不还她，也不知那只“水林猪”多贵重，大不了拿我们的“土林猪”跟她换，听起来都差不多。 | Next: 韩菱纱：唉，怎么又觉得好累……算了，<colour red=255 green=187 blue=0 alph"
   },
   "D06153": {
-    "message": "Han Lingsha: Ugh, feeling tired again... Anyway, let's each return to our rooms first and think of other options. If nothing works, we can sneak out tonight to deliver water and food to Crescent Village.",
+    "message": "Han Lingsha: Ugh, feeling tired again... Anyway,<colour red=255 green=187 blue=0 alpha=255> let's each return to our rooms first,</colour><dc0> and think of other options. If nothing works, we can sneak out tonight to deliver water and food to Crescent Village~</dc0>",
     "description": "Script: Q06.csb (#382/1797) | Prev: 韩菱纱：差很多好不好…… | Next: 柳梦璃：嗯，也只能先这样了。 | Tags: preserve all <...> markup tags exactly"
   },
   "D06154": {
@@ -1576,7 +1576,7 @@
     "description": "Script: Q06.csb (#394/1797) | Prev: 韩菱纱：呀！尸体、尸体还会说话！ | Next: ？？：……少年人，你，能否靠近一些？"
   },
   "D06166": {
-    "message": "???: ...Young man, can you come closer?",
+    "message": "??: ...Young man, can you come closer?",
     "description": "Script: Q06.csb (#395/1797) | Prev: 柳梦璃：这个人还活着，和我们说话的正是他的生灵，只不过气息很弱…… | Next: 云天河：我吗？"
   },
   "D06167": {
@@ -1588,7 +1588,7 @@
     "description": "Script: Q06.csb (#397/1797) | Prev: 云天河：我吗？ | Next: 云天河：……他是我爹啊。"
   },
   "D06169": {
-    "message": "Yun Tianhe: ..., he's my father.",
+    "message": "Yun Tianhe: ...He's my father.",
     "description": "Script: Q06.csb (#398/1797) | Prev: ？？：……你的长相，果真……你，可认识一个叫云天青的人？ | Next: ？？：你……你叫什么名字？"
   },
   "D06170": {
@@ -1600,11 +1600,11 @@
     "description": "Script: Q06.csb (#400/1797) | Prev: ？？：你……你叫什么名字？ | Next: ？？：……天……河……天悬星河……"
   },
   "D06172": {
-    "message": "??: ...Tian...he...the Milky Way... your name is born of the Milky Way...",
+    "message": "??: ...Tian...he...the River of Stars hanging in the sky...",
     "description": "Script: Q06.csb (#401/1797) | Prev: 云天河：名字？我叫云天河。 | Next: ？？：你娘是不是叫夙玉？"
   },
   "D06173": {
-    "message": "???: Is your mother named Suyu?",
+    "message": "??: Is your mother named Suyu?",
     "description": "Script: Q06.csb (#402/1797) | Prev: ？？：……天……河……天悬星河…… | Next: 云天河：对啊。"
   },
   "D06174": {
@@ -1620,7 +1620,7 @@
     "description": "Script: Q06.csb (#405/1797) | Prev: 云天河：到处都有人认识我爹，这次头一回有人问起我娘呢，娘也是琼华派的人吗？ | Next: ？？：……吾名玄霄，乃是你爹和你娘的师兄。"
   },
   "D06177": {
-    "message": "???: ...I am Xuanxiao, your Father and Mother's Martial Brother.",
+    "message": "??: ...I am Xuanxiao, your Father and Mother's Martial Brother.",
     "description": "Script: Q06.csb (#406/1797) | Prev: 云天河：你又是谁啊？怎会认识我爹娘？ | Next: 玄霄：而你身上所携之剑名为“望舒”，与冰中的“羲和”正是一阴一阳的配剑，以日月之神为名，原本都归本派所有。"
   },
   "D06178": {
@@ -1680,7 +1680,7 @@
     "description": "Script: Q06.csb (#420/1797) | Prev: 玄霄：你可是不信？ | Next: 云天河：不是，我没有不信，只是觉得奇怪，再说……上回菱纱问掌门，她也没告诉我们……"
   },
   "D06192": {
-    "message": "Yun Tianhe: No, it's not that I don't believe, I just find it strange. Besides... last time when Lingsha asked the Sect Leader, she didn't tell us either...",
+    "message": "Yun Tianhe: No, it's not that I don't believe you, I just find it strange. Besides... last time when Lingsha asked the Sect Leader, she didn't tell us either...",
     "description": "Script: Q06.csb (#421/1797) | Prev: 玄霄：望舒、羲和经久重逢，才会发出共鸣。想必你们也并非无缘无故闯入禁地，那便是最好的证明。 | Next: 玄霄：……是你爹和你娘让你上山来的？"
   },
   "D06193": {
@@ -1692,7 +1692,7 @@
     "description": "Script: Q06.csb (#423/1797) | Prev: 玄霄：……是你爹和你娘让你上山来的？ | Next: 玄霄：……死了吗？……他们都已经……都已经……唉……"
   },
   "D06195": {
-    "message": "Xuanxiao: ... Died?... They are all... all... Alas...",
+    "message": "Xuanxiao: ... Died?... They are both... both... Alas...",
     "description": "Script: Q06.csb (#424/1797) | Prev: 云天河：不是，爹早就死了，娘也死了，他们什么也没告诉我。 | Next: 玄霄：……我原以为自己常年于冰中，早已心如止水……不想听到故人噩耗，仍是百感交集……"
   },
   "D06196": {
@@ -1716,7 +1716,7 @@
     "description": "Script: Q06.csb (#429/1797) | Prev: 云天河：……其实，要是菱纱不说，我也不觉得有多奇怪……那个房间里全都是冰，把我娘的棺木都埋了起来，还有一块会发 | Next: 云天河：对啊，就是这个～"
   },
   "D06201": {
-    "message": "Yun Tianhe: Right, this's the one~",
+    "message": "Yun Tianhe: Right, this is the one~",
     "description": "Script: Q06.csb (#430/1797) | Prev: 玄霄：……那块玉，你们是否用它打开了禁地石门？ | Next: 玄霄：……灵光藻玉，想不到我有生之年还能再见……"
   },
   "D06202": {
@@ -1744,7 +1744,7 @@
     "description": "Script: Q06.csb (#436/1797) | Prev: 云天河：不会啊，我身体一直好好的，也没觉得这儿很冷～倒是爹和娘，他们都特别怕冷…… | Next: 玄霄：这……怎么可能……不可能……"
   },
   "D06208": {
-    "message": "Xuanxiao: This... how is it possible... how...",
+    "message": "Xuanxiao: This... how is it possible... impossible...",
     "description": "Script: Q06.csb (#437/1797) | Prev: 玄霄：……！！ | Next: 云天河：什么？"
   },
   "D06209": {
@@ -1796,11 +1796,11 @@
     "description": "Script: Q06.csb (#449/1797) | Prev: 韩菱纱：啊？！师叔的师叔…… | Next: 玄霄：哦？你是何人门下？竟负有寒月冰魄所铸的剑匣？"
   },
   "D06221": {
-    "message": "Xuanxiao: Oh? Who is your master? How do you carry a sword case forged from the Frost Soul?",
+    "message": "Xuanxiao: Oh? Who is your master? How do you carry a sword case forged from the Cold Moon Ice Soul?",
     "description": "Script: Q06.csb (#450/1797) | Prev: 慕容紫英：师叔在上，请受弟子一拜！ | Next: 慕容紫英：弟子慕容紫英。曾蒙宗炼长老传授武功心法、以及铸剑之术。"
   },
   "D06222": {
-    "message": "Murong Ziying: I am your disciple, Murong Ziying. I was fortunate to receive instruction in martial arts, inner cultivation methods, and sword-forging techniques from Elder Zonglian.",
+    "message": "Murong Ziying: This disciple is Murong Ziying. I was fortunate to receive instruction in martial arts, inner cultivation methods, and sword-forging techniques from Elder Zonglian.",
     "description": "Script: Q06.csb (#451/1797) | Prev: 玄霄：哦？你是何人门下？竟负有寒月冰魄所铸的剑匣？ | Next: 玄霄：…… 宗炼？他如今……过得如何？"
   },
   "D06223": {
@@ -1868,7 +1868,7 @@
     "description": "Script: Q06.csb (#467/1797) | Prev: 玄霄：……你们闯入禁地已经很久，<colour red=255 green=187 blue=0 alpha= | Next: 慕容紫英：云天河！你将本门禁地当成什么地方！"
   },
   "D06239": {
-    "message": "Murong Ziying: Yun Tianhe! What do you think the sect's Forbidden Area for!",
+    "message": "Murong Ziying: Yun Tianhe! What do you take the sect's Forbidden Area for?",
     "description": "Script: Q06.csb (#468/1797) | Prev: 云天河：那……还能再来吗？ | Next: 玄霄：…………"
   },
   "D06240": {
@@ -1936,7 +1936,7 @@
     "description": "Script: Q06.csb (#484/1797) | Prev: 云天河：（菱纱，你乱说，他算什么好人……） | Next: 云天河：能用就好，反正一剑射出去没射偏就成了……"
   },
   "D06256": {
-    "message": "Yun Tianhe: As long as it works, just shoot the arrow and don't miss...",
+    "message": "Yun Tianhe: As long as it works, just shoot the sword out and don't miss...",
     "description": "Script: Q06.csb (#485/1797) | Prev: 慕容紫英：……你的佩剑为何沾有杂尘？为何不擦拭干净？ | Next: 慕容紫英：什么意思？平时如何使用这把剑？"
   },
   "D06257": {
@@ -1948,7 +1948,7 @@
     "description": "Script: Q06.csb (#487/1797) | Prev: 慕容紫英：什么意思？平时如何使用这把剑？ | Next: 云天河：从小打猎都是把这剑搭在弓上射出去，哈哈～很好用的，这把剑很利，那些猪啊熊啊一下子就……"
   },
   "D06259": {
-    "message": "Yun Tianhe: Since I was little hunting, I've always shot this sword out by placing it on the bow, haha~ Works great. This sword is very sharp; those boars and bears go down instantly...",
+    "message": "Yun Tianhe: Ever since I was little, when hunting, I've always shot this sword out by placing it on the bow, haha~ Works great. This sword is very sharp; those boars and bears go down instantly...",
     "description": "Script: Q06.csb (#488/1797) | Prev: 云天河：我想想啊…… | Next: 慕容紫英：停！还有呢？"
   },
   "D06260": {
@@ -1976,7 +1976,7 @@
     "description": "Script: Q06.csb (#494/1797) | Prev: 慕容紫英：…………还有……吗？ | Next: 慕容紫英：…………还……有……没……有？"
   },
   "D06266": {
-    "message": "Murong Ziying: Is... there... still... any?",
+    "message": "Murong Ziying: Is... there... any... more?",
     "description": "Script: Q06.csb (#495/1797) | Prev: 云天河：剪发、剃胡子、切肉、削萝卜也靠它，还有用它把肉串起来烤～可惜剑太利了，有时候烤着烤着，肉突然就变两半掉 | Next: 云天河：唔……总之好处多多啦，最近御剑时也用它，但这剑太细，踩着不舒服。"
   },
   "D06267": {
@@ -2100,7 +2100,7 @@
     "description": "Script: Q06.csb (#525/1797) | Prev: 云天河：呵呵，我没什么的～ | Next: 云天河：……梦、梦璃……"
   },
   "D06297": {
-    "message": "Yun Tianhe: ..., Meng, Mengli...",
+    "message": "Yun Tianhe: ...Meng, Mengli...",
     "description": "Script: Q06.csb (#526/1797) | Prev: 柳梦璃：嗯，没事就好。 | Next: 柳梦璃：什么？"
   },
   "D06298": {
@@ -2136,7 +2136,7 @@
     "description": "Script: Q06.csb (#534/1797) | Prev: 柳梦璃：我不怕死，我怕的是、是…… | Next: 柳梦璃：我也不喜欢看见流血、受伤……不管是人还是妖……"
   },
   "D06306": {
-    "message": "Liu Mengli: I also don't like seeing bloodshed or injuries... whether it's humans or yaos...",
+    "message": "Liu Mengli: I also don't like seeing bloodshed or injuries... whether it's humans or yaoguai...",
     "description": "Script: Q06.csb (#535/1797) | Prev: 柳梦璃：那种感觉连我自己都不明白，就像脑中有团影子，但却没办法看清是什么…… | Next: 柳梦璃：……云公子，记得你说过，人和妖都是一样，不是一定谁要杀谁，你到现在还这么想吗？"
   },
   "D06307": {
@@ -2172,7 +2172,7 @@
     "description": "Script: Q06.csb (#543/1797) | Prev: 柳梦璃：我从小到大最开心的就是这段日子了，能看到许多风景，跟许多人说话……云公子和菱纱都是很好的人，是最好的伙 | Next: 柳梦璃：很谢谢云公子要保护我与菱纱一生一世……我听了真的很高兴……只要云公子不嫌弃我，我们可以一起…………去很"
   },
   "D06315": {
-    "message": "Liu Mengli: Thank you, Yun, for wanting to protect me and Lingsha for a lifetime... I was truly overjoyed to hear that... As long as Yun you don't dislike me, we can go... to many places together and have fun...",
+    "message": "Liu Mengli: Thank you, Yun, for wanting to protect me and Lingsha for a lifetime... I was truly overjoyed to hear that... As long as Yun doesn't dislike me, we can go... to many places together and have fun...",
     "description": "Script: Q06.csb (#544/1797) | Prev: 云天河：我觉得……自己这段时间也变了不少，有时候想着，要是又回山上一个人过日子，会不会不习惯了…… | Next: 云天河：嫌弃？怎么会啊！梦璃你、你话不要这么说……"
   },
   "D06316": {
@@ -2220,11 +2220,11 @@
     "description": "Script: Q06.csb (#555/1797) | Prev: 韩菱纱：喂，明明一副若有所思的样子，干嘛不把话讲出来？ | Next: 韩菱纱：……什么意思？"
   },
   "D06327": {
-    "message": "Han Lingsha: ..., what do you mean?",
+    "message": "Han Lingsha: ...What do you mean?",
     "description": "Script: Q06.csb (#556/1797) | Prev: 慕容紫英：……不坦率的人是你吧？ | Next: 韩菱纱：哎，讲话又只讲一半，小紫英你不但是个冰块脸，还是个闷葫芦，总这么严肃干嘛？"
   },
   "D06328": {
-    "message": "Han Lingsha: Ah, speaking only half again. Little Ziying, you're not just an ice face, but also a mute gourd, always so serious, why?",
+    "message": "Han Lingsha: Ah, speaking only half again. Little Ziying, you're not just an ice-face, but also a mute gourd. Why are you always so serious?",
     "description": "Script: Q06.csb (#557/1797) | Prev: 韩菱纱：……什么意思？ | Next: 慕容紫英：……谨言慎行又何错之有？难道人人都要与你性情相投才好？"
   },
   "D06329": {
@@ -2244,7 +2244,7 @@
     "description": "Script: Q06.csb (#561/1797) | Prev: 韩菱纱：可我见你每天守着规矩，眉头却又常常皱起来，你问问自己嘛，到底过得快不快活。 | Next: 韩菱纱：就因为人生苦短～不过得开心点，难道死之前才后悔？"
   },
   "D06333": {
-    "message": "Han Lingsha: Life is short, so you should enjoy it. Why wait until you're dying to regret?",
+    "message": "Han Lingsha: Life is short, so you should enjoy it. Why wait until you're dying to regret it?",
     "description": "Script: Q06.csb (#562/1797) | Prev: 慕容紫英：你这话很奇怪，人生数十载，岂能事事都随人所愿？ | Next: 韩菱纱：像是天河，有时候我都觉得他很胡闹，可又不知不觉羡慕他，说不定就该那样，才不算白过了一辈子……"
   },
   "D06334": {
@@ -2400,7 +2400,7 @@
     "description": "Script: Q06.csb (#600/1797) | Prev: 韩菱纱：是不是离开门派的弟子，在名录上就找不到了？ | Next: 云天河：那你呢？又怎么会在这里？"
   },
   "D06372": {
-    "message": "Yun Tianhe: What about you? Why are you here too?",
+    "message": "Yun Tianhe: What about you? How did you end up here?",
     "description": "Script: Q06.csb (#601/1797) | Prev: 玄霄：……正是。 | Next: 玄霄：我吗？"
   },
   "D06373": {
@@ -2600,7 +2600,7 @@
     "description": "Script: Q06.csb (#650/1797) | Prev: 韩菱纱：掌门原本想让其他人做我们的师父，可那人又正好下山，这才换了紫英…… | Next: 云天河：我就说嘛，掌门一向小气……"
   },
   "D06422": {
-    "message": "Yun Tianhe: See? I told you-the Sect Leader is always stingy...\"",
+    "message": "Yun Tianhe: See? I told you-the Sect Leader is always stingy...",
     "description": "Script: Q06.csb (#651/1797) | Prev: 玄霄：下山去了？夙瑶这推托之辞未免太不高明。 | Next: 玄霄：哦？夙瑶如何小气了？"
   },
   "D06423": {
@@ -2608,7 +2608,7 @@
     "description": "Script: Q06.csb (#652/1797) | Prev: 云天河：我就说嘛，掌门一向小气…… | Next: 云天河：……山下有个村子没水了，我们想找她借水林猪用一下，她都不肯——"
   },
   "D06424": {
-    "message": "Yun Tianhe: ... There's a village down the mountain runs out of water. We wanted to borrow her Water Spirit Pig, but she refused-",
+    "message": "Yun Tianhe: ... There's a village down the mountain that ran out of water. We wanted to borrow her Water Spirit Pig, but she refused-",
     "description": "Script: Q06.csb (#653/1797) | Prev: 玄霄：哦？夙瑶如何小气了？ | Next: 玄霄：你们几个～当真是初生牛犊，要知水灵珠乃是琼华至宝，依夙瑶的性子，她如何会轻易拿出？"
   },
   "D06425": {
@@ -2672,7 +2672,7 @@
     "description": "Script: Q06.csb (#668/1797) | Prev: 韩菱纱：真的慕容紫英，不是应该立刻板起脸来，训斥一番吗？ | Next: 云天河：这样的话，你也跟我们一起去找三寒器吧！"
   },
   "D06440": {
-    "message": "Yun Tianhe: In that case, you should come with us to find Three Cold Artifacts!",
+    "message": "Yun Tianhe: In that case, you should come with us to find the Three Cold Artifacts!",
     "description": "Script: Q06.csb (#669/1797) | Prev: 慕容紫英：……师叔已经吩咐过，不要把禁地之事告诉其他人，而你们过去他并不阻拦，我便不该多说什么。 | Next: 慕容紫英：三寒器？"
   },
   "D06441": {
@@ -2688,7 +2688,7 @@
     "description": "Script: Q06.csb (#672/1797) | Prev: 韩菱纱：听玄霄说，就是天底下至阴至寒的三样东西，能压制他身体里的阳炎，令他破冰而出～ | Next: 韩菱纱：哼，骗你不成～他还让我们<colour red=255 green=187 blue=0 alpha="
   },
   "D06444": {
-    "message": "Han Lingsha: Hmph, what would we lie? He also told us<colour red=255 green=187 blue=0 alpha=255> to go to Breezy Brook and find the two reclusive elders</colour><dc0>, to inquire about Three Cold Artifacts!</dc0>",
+    "message": "Han Lingsha: Hmph, why would we lie? He also told us<colour red=255 green=187 blue=0 alpha=255> to go to Breezy Brook and find the two reclusive elders</colour><dc0>, to inquire about Three Cold Artifacts!</dc0>",
     "description": "Script: Q06.csb (#673/1797) | Prev: 慕容紫英：此话当真？！ | Next: 慕容紫英：……此事、此事掌门却又不知，这…… | Tags: preserve all <...> markup tags exactly"
   },
   "D06445": {
@@ -2700,7 +2700,7 @@
     "description": "Script: Q06.csb (#675/1797) | Prev: 慕容紫英：……此事、此事掌门却又不知，这…… | Next: 云天河：师叔，你不是很担心妖界要来了吗？玄霄如果从冰里出来，一定能帮上忙吧！"
   },
   "D06447": {
-    "message": "Yun Tianhe: Martial Uncle, aren't you worried about the yao realm coming? If Xuanxiao gets out of ice, he can definitely help!",
+    "message": "Yun Tianhe: Martial Uncle, aren't you worried about the yao realm coming? If Xuanxiao gets out of the ice, he can definitely help!",
     "description": "Script: Q06.csb (#676/1797) | Prev: 韩菱纱：玄霄好像也不想让掌门知道呢。 | Next: 慕容紫英：好，我跟你们一起去！"
   },
   "D06448": {
@@ -2708,7 +2708,7 @@
     "description": "Script: Q06.csb (#677/1797) | Prev: 云天河：师叔，你不是很担心妖界要来了吗？玄霄如果从冰里出来，一定能帮上忙吧！ | Next: 慕容紫英：……宗炼师公命我无论如何也要达成师叔所愿，说不定……正是为了今日。"
   },
   "D06449": {
-    "message": "Murong Ziying: ... Grandmaster Zonglian ordered me to fulfill Uncle's wishes no matter what. Perhaps... he was precisely for today.",
+    "message": "Murong Ziying: ... Grandmaster Zonglian ordered me to fulfill Martial Uncle's wishes no matter what. Perhaps... it was precisely for today.",
     "description": "Script: Q06.csb (#678/1797) | Prev: 慕容紫英：好，我跟你们一起去！ | Next: 韩菱纱：那你们先等一下，我去叫上梦璃，去去就来～"
   },
   "D06450": {
@@ -2716,7 +2716,7 @@
     "description": "Script: Q06.csb (#679/1797) | Prev: 慕容紫英：……宗炼师公命我无论如何也要达成师叔所愿，说不定……正是为了今日。 | Next: 云天河：……师叔，学了基本心法和御剑之后，你怎么都不再教其他东西了？"
   },
   "D06451": {
-    "message": "Yun Tianhe: ... Martial Uncle , after learning the basic spirit method and sword flight, why haven't you taught anything else?",
+    "message": "Yun Tianhe: ... Martial Uncle, after learning the basic spirit method and sword flight, why haven't you taught anything else?",
     "description": "Script: Q06.csb (#680/1797) | Prev: 韩菱纱：那你们先等一下，我去叫上梦璃，去去就来～ | Next: 慕容紫英：琼华道法博大精深，短短几日又能传授多少，你稍安毋躁，先将根基打好。"
   },
   "D06452": {
@@ -2764,7 +2764,7 @@
     "description": "Script: Q06.csb (#691/1797) | Prev: 柳梦璃：我…… | Next: 柳梦璃：有什么、有什么东西……我的头……好晕……"
   },
   "D06463": {
-    "message": "Liu Mengli: Something... something happening... my head... so dizzy...",
+    "message": "Liu Mengli: Something... there's something... my head... so dizzy...",
     "description": "Script: Q06.csb (#692/1797) | Prev: 云天河：梦璃？ | Next: 韩菱纱：很不舒服吗？是不是海风吹久了？我扶你回房！"
   },
   "D06464": {
@@ -2772,7 +2772,7 @@
     "description": "Script: Q06.csb (#693/1797) | Prev: 柳梦璃：有什么、有什么东西……我的头……好晕…… | Next: 慕容紫英：……你们两个先回去吧，<colour red=255 green=187 blue=0 alpha="
   },
   "D06465": {
-    "message": "Murong Ziying: ...You two head back first,<colour red=255 green=187 blue=0 alpha=255> Tianhe and I will go see our Martial Uncle .</colour>",
+    "message": "Murong Ziying: ...You two head back first,<colour red=255 green=187 blue=0 alpha=255> Tianhe and I will go see our Martial Uncle.</colour>",
     "description": "Script: Q06.csb (#694/1797) | Prev: 韩菱纱：很不舒服吗？是不是海风吹久了？我扶你回房！ | Next: 韩菱纱：好，那我和梦璃先走了，她看起来脸色很苍白，得好好休息才行…… | Tags: preserve all <...> markup tags exactly"
   },
   "D06466": {
@@ -2784,7 +2784,7 @@
     "description": "Script: Q06.csb (#696/1797) | Prev: 韩菱纱：好，那我和梦璃先走了，她看起来脸色很苍白，得好好休息才行…… | Next: 慕容紫英：弟子参见师叔。"
   },
   "D06468": {
-    "message": "Murong Ziying: This disciple pays respects to Martial Uncle .",
+    "message": "Murong Ziying: This disciple pays respects to Martial Uncle.",
     "description": "Script: Q06.csb (#697/1797) | Prev: 云天河：玄霄～ | Next: 玄霄：何事如此高兴？"
   },
   "D06469": {
@@ -2792,7 +2792,7 @@
     "description": "Script: Q06.csb (#698/1797) | Prev: 慕容紫英：弟子参见师叔。 | Next: 云天河：你看！我们已经找到了三寒器其中一个，光纪寒图！"
   },
   "D06470": {
-    "message": "Yun Tianhe: Look! We've found one of Three Cold Artifacts, Guangji Cold Map!",
+    "message": "Yun Tianhe: Look! We've found one of the Three Cold Artifacts, Guangji Cold Map!",
     "description": "Script: Q06.csb (#699/1797) | Prev: 玄霄：何事如此高兴？ | Next: 云天河：不算太难，只要再得到另外两个，你就能从冰里出来了！"
   },
   "D06471": {
@@ -2840,7 +2840,7 @@
     "description": "Script: Q06.csb (#710/1797) | Prev: 慕容紫英：师叔，弟子斗胆……你与天河父亲同辈，这……这只怕于礼法不合。 | Next: 慕容紫英：师叔……"
   },
   "D06482": {
-    "message": "Murong Ziying: Martial Uncle ...",
+    "message": "Murong Ziying: Martial Uncle...",
     "description": "Script: Q06.csb (#711/1797) | Prev: 玄霄：礼法？什么东西？ | Next: 玄霄：琼华派便是事事都合礼数，才会教出些迂腐不堪的弟子。何况我如何行止，却要后辈来管吗？"
   },
   "D06483": {
@@ -2856,11 +2856,11 @@
     "description": "Script: Q06.csb (#714/1797) | Prev: 慕容紫英：弟子不敢！ | Next: 云天河：她们啊，身体不太舒服，就先回去休息了。"
   },
   "D06486": {
-    "message": "Yun Tianhe: Them? They are not feeling well, went back to rest first.",
+    "message": "Yun Tianhe: Them? They are not feeling well, so they went back to rest first.",
     "description": "Script: Q06.csb (#715/1797) | Prev: 玄霄：天河，这回怎未见其他两位姑娘？ | Next: 玄霄：不太舒服…………大哥问你，那其中可有你的心上人吗？"
   },
   "D06487": {
-    "message": "Xuanxiao: Not feeling too well... Your big brother asks you, is there someone your sweetheart among them?",
+    "message": "Xuanxiao: Not feeling too well... Your big brother asks you, is your sweetheart among them?",
     "description": "Script: Q06.csb (#716/1797) | Prev: 云天河：她们啊，身体不太舒服，就先回去休息了。 | Next: 云天河：大哥，怎么你也这样问？我、我不太懂……"
   },
   "D06488": {
@@ -2876,7 +2876,7 @@
     "description": "Script: Q06.csb (#719/1797) | Prev: 玄霄：不懂便罢了，只是……那带着琴的女孩子相当特别。 | Next: 玄霄：你误会了，我是说她……"
   },
   "D06491": {
-    "message": "Xuanxiao: You misunderstand, I was thinking about...",
+    "message": "Xuanxiao: You misunderstand, I meant she...",
     "description": "Script: Q06.csb (#720/1797) | Prev: 云天河：梦璃她……她人很好的…… | Next: 玄霄：罢了，此事日后再说。我教过你的心法练得如何？"
   },
   "D06492": {
@@ -2932,7 +2932,7 @@
     "description": "Script: Q06.csb (#733/1797) | Prev: 云天河：你们都起来了啊？ | Next: 韩菱纱：<colour red=255 green=187 blue=0 alpha=255>今天就去炎帝神农"
   },
   "D06505": {
-    "message": "Han Lingsha:<colour red=255 green=187 blue=0 alpha=255> We're going to the Yan Emperor-Shennong Cave today!</colour><dc0>I know where that place is too~</dc0>",
+    "message": "Han Lingsha:<colour red=255 green=187 blue=0 alpha=255> We're going to the Yan Emperor-Shennong Cave today!</colour><dc0> I know where that place is too~</dc0>",
     "description": "Script: Q06.csb (#734/1797) | Prev: 韩菱纱：嘻～大懒虫都爬起来了，我们还不快走？ | Next: 柳梦璃：不行……你昨天只顾关照我，自己反而累坏了…… | Tags: preserve all <...> markup tags exactly"
   },
   "D06506": {
@@ -2968,7 +2968,7 @@
     "description": "Script: Q06.csb (#742/1797) | Prev: 明靖：紫英师叔！你终于回来了！ | Next: 明桓：师叔，你还不知道吗？！这韩菱纱在入门前是个偷东西的贼！有人已经认出她来了！"
   },
   "D06514": {
-    "message": "Ming Huan: Martial Uncle, don't you know?! This Han Lingsha used to be a thief! Someone has recognized her!",
+    "message": "Minghuan: Martial Uncle, don't you know?! This Han Lingsha used to be a thief! Someone has recognized her!",
     "description": "Script: Q06.csb (#743/1797) | Prev: 慕容紫英：你们怎么了？ | Next: 怀溪：师叔，我们琼华派收徒甚严，怎能允许这种身份的人混在其中！"
   },
   "D06515": {
@@ -2996,7 +2996,7 @@
     "description": "Script: Q06.csb (#749/1797) | Prev: 明靖：你、你疯啦！竟对同门兵刃相向！ | Next: 明桓：岂有此理——"
   },
   "D06521": {
-    "message": "Ming Huan: How outrageous-",
+    "message": "Minghuan: How outrageous-",
     "description": "Script: Q06.csb (#750/1797) | Prev: 云天河：我管你是不是同门！不许有人这样说菱纱，谁再说一句，我就要他好看！ | Next: 慕容紫英：都给我退开！"
   },
   "D06522": {
@@ -3016,7 +3016,7 @@
     "description": "Script: Q06.csb (#754/1797) | Prev: 慕容紫英：闭嘴！通通给我回去！ | Next: 怀溪：师叔——"
   },
   "D06526": {
-    "message": "Huaixi: Martial Uncle -",
+    "message": "Huaixi: Martial Uncle-",
     "description": "Script: Q06.csb (#755/1797) | Prev: 慕容紫英：既然你们将此事禀报了掌门，便该由掌门定夺！ | Next: 慕容紫英：回去！！"
   },
   "D06527": {
@@ -3028,11 +3028,11 @@
     "description": "Script: Q06.csb (#757/1797) | Prev: 慕容紫英：回去！！ | Next: 璇玑：紫英师叔，师兄他们太过份了……"
   },
   "D06529": {
-    "message": "Xuanji: Martial Uncle, they are being too much...",
+    "message": "Xuanji: Martial Uncle Ziying, the Martial Brothers are going too far...",
     "description": "Script: Q06.csb (#758/1797) | Prev: 怀溪：可恶！ | Next: 璇玑：我和怀朔师兄一直阻止，他们还是要去找掌门……"
   },
   "D06530": {
-    "message": "Xuanji: Huaishuo and I kept trying to stop them, but they still insisted on going to see the Sect Leader...",
+    "message": "Xuanji: Martial Brother Huaishuo and I kept trying to stop them, but they still insisted on going to see the Sect Leader...",
     "description": "Script: Q06.csb (#759/1797) | Prev: 璇玑：紫英师叔，师兄他们太过份了…… | Next: 慕容紫英：……璇玑，你与怀朔也先回去吧，此事我自会去求见掌门……"
   },
   "D06531": {
@@ -3092,7 +3092,7 @@
     "description": "Script: Q06.csb (#773/1797) | Prev: 韩菱纱：哈，有你这句话，也不枉我们相识一场～ | Next: 慕容紫英：……走！<colour red=255 green=187 blue=0 alpha=255>我们去"
   },
   "D06545": {
-    "message": "Murong Ziying: ...Let's go!<colour red=255 green=187 blue=0 alpha=255> We'll head to Qionghua Palace to find the Sect Leader,</colour><dc0>and plead for leniency in this matter!</dc0>",
+    "message": "Murong Ziying: ...Let's go!<colour red=255 green=187 blue=0 alpha=255> We'll head to Qionghua Palace to find the Sect Leader,</colour><dc0> and plead for leniency in this matter!</dc0>",
     "description": "Script: Q06.csb (#774/1797) | Prev: 韩菱纱：你放心，我啊，只是拿死人的钱财去接济一下活着的人，伤天害理的事情是绝对不做的，更看不上琼华派的什么书本 | Next: 韩菱纱：不用了吧？我不想去…… | Tags: preserve all <...> markup tags exactly"
   },
   "D06546": {
@@ -3120,7 +3120,7 @@
     "description": "Script: Q06.csb (#780/1797) | Prev: 虚邑：紫英师兄，掌门有命，任何人都不得靠近琼华宫。 | Next: 虚邑：掌门只说有要事待办，不能打扰，或许半日，或许一日。"
   },
   "D06552": {
-    "message": "Xuyi: The Sect Leader only said there were important matters to attend to and must not be disturbed-perhaps half a day, perhaps a full day.",
+    "message": "Xuyi: The Sect Leader only said there were important matters to attend to and that she must not be disturbed-perhaps half a day, perhaps a full day.",
     "description": "Script: Q06.csb (#781/1797) | Prev: 慕容紫英：……何事如此慎重？ | Next: 慕容紫英：知道了，多谢。"
   },
   "D06553": {
@@ -3160,7 +3160,7 @@
     "description": "Script: Q06.csb (#790/1797) | Prev: 慕容紫英：菱纱也问过我一样的话，我的回答还是不变。 | Next: 云天河：可是，修仙好像就是些心法口诀，无聊透了，要想行侠仗义，更是不修仙也能做，干嘛不能过以前那种日子呢？"
   },
   "D06562": {
-    "message": "Yun Tianhe: But cultivating immortality seems to be all about mental techniques and incantation-utterly boring. As for upholding justice, you don't need immortality to do that. Why can't we just live like we used to?",
+    "message": "Yun Tianhe: But cultivating immortality seems to be all about mental techniques and incantations-utterly boring. As for upholding justice, you don't need immortality to do that. Why can't we just live like we used to?",
     "description": "Script: Q06.csb (#791/1797) | Prev: 慕容紫英：求仙问道、斩妖除魔，乃是我一生所向，能做自己想做的事，又怎会不快乐？ | Next: 慕容紫英：并非如此……"
   },
   "D06563": {
@@ -3188,7 +3188,7 @@
     "description": "Script: Q06.csb (#797/1797) | Prev: 慕容紫英：不对！你怎能以偏概全？ | Next: 韩菱纱：什么？！那你的意思是我和你一样笨？"
   },
   "D06569": {
-    "message": "Han Lingsha: What?! In that case, I am just dumb as you!",
+    "message": "Han Lingsha: What?! In that case, I am just as dumb as you?",
     "description": "Script: Q06.csb (#798/1797) | Prev: 云天河：……可能我比较笨吧，只能想成这样。 | Next: 韩菱纱：我也觉得仙山上和自己想的差好多啊，长生之法一点着落都没，我是不是该去其他的修仙门派看看？这里不但没有一"
   },
   "D06570": {
@@ -3256,11 +3256,11 @@
     "description": "Script: Q06.csb (#814/1797) | Prev: 韩菱纱：以前，我因为一些事情，偶尔会很消沉很难过，自从认识你们，想了很多，不少事反而豁然开朗了，最重要的不是周 | Next: 韩菱纱：如果哪天剑侠变成了剑仙，不要忘了来看看我啊～"
   },
   "D06586": {
-    "message": "Han Lingsha: If one day the swordsman becomes a truly sword immortal, don't forget to come visit me~",
+    "message": "Han Lingsha: If one day the swordsman becomes a true sword immortal, don't forget to come visit me~",
     "description": "Script: Q06.csb (#815/1797) | Prev: 韩菱纱：紫英，你要答应我，即使我们都下山了，你也要过得开开心心，做一个最厉害的剑侠～ | Next: 云天河：对！也不要忘记我，我请你吃好吃的烤猪，哈哈～"
   },
   "D06587": {
-    "message": "Yun Tianhe: Yes! Don't forget me either, I'll treat you a delicious roast pig, haha~",
+    "message": "Yun Tianhe: Yes! Don't forget me either, I'll treat you to a delicious roast pig, haha~",
     "description": "Script: Q06.csb (#816/1797) | Prev: 韩菱纱：如果哪天剑侠变成了剑仙，不要忘了来看看我啊～ | Next: 慕容紫英：我答应你们…………承君此诺，必守一生。"
   },
   "D06588": {
@@ -3272,7 +3272,7 @@
     "description": "Script: Q06.csb (#818/1797) | Prev: 慕容紫英：我答应你们…………承君此诺，必守一生。 | Next: 柳梦璃：人世生离，难免有些伤感……"
   },
   "D06590": {
-    "message": "Liu Mengli: Partings in the mortal world, are inevitably a bit sad...",
+    "message": "Liu Mengli: Partings in the mortal world are inevitably a bit sad...",
     "description": "Script: Q06.csb (#819/1797) | Prev: 韩菱纱：哎～今天讲了好多平时不会讲的话，一点都不像我了～ | Next: 云天河：别这样啦，我们又不是马上就走，还得帮大哥找到第三样寒器呢！"
   },
   "D06591": {
@@ -3424,7 +3424,7 @@
     "description": "Script: Q06.csb (#856/1797) | Prev: 云天河：……虽然我觉得自己没有错，可是对紫英说了那些话，又觉得后悔……我这人不大会说话，有时越搞越糟…… | Next: 玄霄：人既有七情六欲，彼此相处，发生争执乃是寻常，不过只要今生今世还能见面，就一定有挽回的余地……"
   },
   "D06628": {
-    "message": "Xuanxiao: Since humans have emotions and desires, conflicts in interactions are common. But as long as two can meet again in this life, there's always room for reconciliation...",
+    "message": "Xuanxiao: Since humans have emotions and desires, conflicts in interactions are common. But as long as the two can meet again in this life, there's always room for reconciliation...",
     "description": "Script: Q06.csb (#857/1797) | Prev: 云天河：大哥，你说我该怎么办？ | Next: 玄霄：……最怕黯然分别，从此天各一方，直至老死，就算想求得对方的原谅，也永远没有机会了……"
   },
   "D06629": {
@@ -3464,7 +3464,7 @@
     "description": "Script: Q06.csb (#866/1797) | Prev: 云天河：我明白了！谢谢大哥，我一定在下山之前去找紫英！ | Next: 云天河：大哥，我、我不打算继续待在琼华派了，今天是最后一次来禁地。"
   },
   "D06638": {
-    "message": "Yun Tianhe: Big Brother, I... I don't plan to stay at Qionghua Sect anymore. This is the last time I'll come to the forbidden areas.",
+    "message": "Yun Tianhe: Big Brother, I... I don't plan to stay at Qionghua Sect anymore. This is the last time I'll come to the forbidden area.",
     "description": "Script: Q06.csb (#867/1797) | Prev: 玄霄：下山？ | Next: 玄霄：……！"
   },
   "D06639": {
@@ -3472,7 +3472,7 @@
     "description": "Script: Q06.csb (#868/1797) | Prev: 云天河：大哥，我、我不打算继续待在琼华派了，今天是最后一次来禁地。 | Next: 玄霄：夙瑶逐你们下山？！"
   },
   "D06640": {
-    "message": "Xuanxiao: Did Suyao expell you from Kunlun mountain?!",
+    "message": "Xuanxiao: Did Suyao expel you from Kunlun mountain?!",
     "description": "Script: Q06.csb (#869/1797) | Prev: 玄霄：……！ | Next: 云天河：没有啊……是我自己不喜欢这里。"
   },
   "D06641": {
@@ -3484,7 +3484,7 @@
     "description": "Script: Q06.csb (#871/1797) | Prev: 云天河：没有啊……是我自己不喜欢这里。 | Next: 云天河：一路上也挺不错，但是进了琼华派，我有点讨厌这里的人……当然不是大哥你，也不是紫英，而是其他弟子，他们骂"
   },
   "D06643": {
-    "message": "Yun Tianhe: The journey has been pretty good, but after joint Qionghua Sect, I've come to dislike some people here... Of course not you, nor Ziying, but the other disciples. They called Lingsha a thief and wanted to drive her away. I was really angry...",
+    "message": "Yun Tianhe: The journey has been pretty good, but after joining Qionghua Sect, I've come to dislike some people here... Of course not you, nor Ziying, but the other disciples. They called Lingsha a thief and wanted to drive her away. I was really angry...",
     "description": "Script: Q06.csb (#872/1797) | Prev: 云天河：以前我住在青鸾峰上，还以为天底下所有的地方都一个样，后来菱纱告诉我，山下和山上完全不同，我觉得新鲜好玩 | Next: 玄霄：……这么说来，你要走，却是为了那个姑娘？"
   },
   "D06644": {
@@ -3508,7 +3508,7 @@
     "description": "Script: Q06.csb (#877/1797) | Prev: 云天河：是啊，我进来时脑子里一团乱，竟然忘了说…… | Next: 玄霄：……好、好！我等这一日，已等了太久太久！天河，你帮了大哥很多！帮了琼华派很多！"
   },
   "D06649": {
-    "message": "Very well, very well! I have waited for this day far too long! Tianhe, you have helped me greatly! Helped the Qionghua Sect greatly!",
+    "message": "Xuanxiao: ...Very well, very well! I have waited for this day far too long! Tianhe, you have helped me greatly! Helped the Qionghua Sect greatly!",
     "description": "Script: Q06.csb (#878/1797) | Prev: 云天河：大哥，你看！这就是长老说的另外两样东西，梭罗果和鲲鳞～ | Next: 玄霄：以时机来说，确是分毫不差……"
   },
   "D06650": {
@@ -3540,7 +3540,7 @@
     "description": "Script: Q06.csb (#885/1797) | Prev: 云天河：大哥，对不起…… | Next: 玄霄：妖界之事你不必过于担心，我有凝冰诀护体，再收融三寒器之力，往昔修为定能毫无顾忌地施展，其他小妖都不足为虑"
   },
   "D06657": {
-    "message": "Xuanxiao: You needn't worry too much about the yao realm. With Cryomancy protecting my body and absorbing the power of Three Cold Artifacts, I can unleash my past cultivation without restraint. The lesser yaos are of no concern; the only one to watch out for is the Mistress of the Yao Realm...",
+    "message": "Xuanxiao: You needn't worry too much about the yao realm. With Cryomancy protecting my body and absorbing the power of the Three Cold Artifacts, I can unleash my past cultivation without restraint. The lesser yaos are of no concern; the only one to watch out for is the Mistress of the Yao Realm...",
     "description": "Script: Q06.csb (#886/1797) | Prev: 玄霄：无妨。人各有志，岂能相强。 | Next: 云天河：那是谁？比大哥你还厉害吗？……比我爹呢？"
   },
   "D06658": {
@@ -3568,7 +3568,7 @@
     "description": "Script: Q06.csb (#892/1797) | Prev: 玄霄：不过……大哥尚有一事相求，不知你能否答应？ | Next: 玄霄：你身上望舒剑可否借我一用？因羲和、望舒原是配剑，我运功破冰，除去三寒器之外，还需双剑的阴阳之力配合。"
   },
   "D06664": {
-    "message": "Xuanxiao: May I borrow Wangshu Sword you carry? Because Xihe and Wangshu were originally paired swords. To break the ice through my cultivation, besides Three Cold Artifacts, I also need the combined yin-yang power of the dual swords.",
+    "message": "Xuanxiao: May I borrow the Wangshu Sword you carry? Because Xihe and Wangshu were originally paired swords. To break the ice through my cultivation, besides the Three Cold Artifacts, I also need the combined yin-yang power of the dual swords.",
     "description": "Script: Q06.csb (#893/1797) | Prev: 云天河：什么事？大哥你尽管说。 | Next: 云天河：这个啊～大哥尽管拿去，反正这本来就是琼华派的东西，与其留给那个小气掌门，不如留给你比较好。"
   },
   "D06665": {
@@ -3612,7 +3612,7 @@
     "description": "Script: Q06.csb (#903/1797) | Prev: 玄霄：…………我相信，你我缘分不会如此之浅…… | Next: 玄霄：你去吧……"
   },
   "D06675": {
-    "message": "Xuanxiao: Off may go...",
+    "message": "Xuanxiao: You may go...",
     "description": "Script: Q06.csb (#904/1797) | Prev: 云天河：（……呃，大哥这样讲，到底是答应了还是没答应呢？） | Next: 玄霄：十九年的遗憾……"
   },
   "D06676": {
@@ -3688,7 +3688,7 @@
     "description": "Script: Q06.csb (#922/1797) | Prev: 柳梦璃：云公子，你……真的喜欢梦璃吗？ | Next: 柳梦璃：……还记不记得在须臾幻境的酒仙翁那里……云公子听不懂仙翁说的话……"
   },
   "D06694": {
-    "message": "Liu Mengli: ... Do you remember at the Wine Immortal's Illusory Realm... Yun couldn't understand what the Immortal said...",
+    "message": "Liu Mengli: ... Do you remember at the Wine Immortal Elder's Illusory Realm... Yun couldn't understand what the Immortal said...",
     "description": "Script: Q06.csb (#923/1797) | Prev: 云天河：喜欢……还分真的假的？ | Next: 柳梦璃：那如今呢……云公子明白了吗？明白我说的又是什么？"
   },
   "D06695": {
@@ -3768,7 +3768,7 @@
     "description": "Script: Q06.csb (#942/1797) | Prev: 柳梦璃：云公子，你是一个很特别的人，从小到大我从没有跟任何一个人能相处得如此开心……很谢谢你说要保护我……可惜 | Next: 柳梦璃：呜……"
   },
   "D06714": {
-    "message": "Liu Mengli: Woo...",
+    "message": "Liu Mengli: Sob...",
     "description": "Script: Q06.csb (#943/1797) | Prev: 柳梦璃：我终于能体会琴姬姐姐的心情……人和人的缘分真是注定的，上天要收回的时候，一时一刻都不会多等…… | Next: 云天河：梦璃，你、你怎么哭了？！到底怎么了？是不是身体不舒服？"
   },
   "D06715": {
@@ -3920,11 +3920,11 @@
     "description": "Script: Q06.csb (#980/1797) | Prev: 韩菱纱：哎，别多说了，走吧…… | Next: 怀砚：师弟！你怎么跑出来了？还这副打扮？！"
   },
   "D06752": {
-    "message": "Huai Yan: Martial Brother! Why did you run out? And dressed like this?!",
+    "message": "Huaiyan: Martial Brother! Why did you run out? And dressed like this?!",
     "description": "Script: Q06.csb (#981/1797) | Prev: 云天河：喂！你有没有看见梦璃？！ | Next: 怀砚：唉！快快回屋！如今妖界的入口在卷云台现身不久，妖风正盛，修为低一些的弟子抵御不住，便会心神混乱，你千万莫"
   },
   "D06753": {
-    "message": "Huai Yan: Ah! Hurry back inside! Now that the entrance to the yao realm has recently appeared at Cloud Terrace, yao auras are raging. Disciples with lower cultivation can't resist and will become mentally confused. You must not come out!",
+    "message": "Huaiyan: Ah! Hurry back inside! Now that the entrance to the yao realm has recently appeared at Cloud Terrace, yao auras are raging. Disciples with lower cultivation can't resist and will become mentally confused. You must not come out!",
     "description": "Script: Q06.csb (#982/1797) | Prev: 怀砚：师弟！你怎么跑出来了？还这副打扮？！ | Next: 云天河：先告诉我！你到底有没有看见梦璃？！"
   },
   "D06754": {
@@ -3932,15 +3932,15 @@
     "description": "Script: Q06.csb (#983/1797) | Prev: 怀砚：唉！快快回屋！如今妖界的入口在卷云台现身不久，妖风正盛，修为低一些的弟子抵御不住，便会心神混乱，你千万莫 | Next: 怀砚：你、你是说柳师妹？没有啊，她——"
   },
   "D06755": {
-    "message": "Huai Yan: You mean Martial Sister Liu? No, she-",
+    "message": "Huaiyan: You mean Martial Sister Liu? No, she-",
     "description": "Script: Q06.csb (#984/1797) | Prev: 云天河：先告诉我！你到底有没有看见梦璃？！ | Next: 怀砚：师弟！师弟——！！"
   },
   "D06756": {
-    "message": "Huai Yan: Martial Brother! Martial Brother-!!",
+    "message": "Huaiyan: Martial Brother! Martial Brother-!!",
     "description": "Script: Q06.csb (#985/1797) | Prev: 怀砚：你、你是说柳师妹？没有啊，她—— | Next: 明应：天呐！那那那、那就是妖界！入口好像一张狰狞的妖怪脸，实在可怕！"
   },
   "D06757": {
-    "message": "Ming Ying: Heavens! That-that's the yao realm! The entrance looks like a ferocious monster's face. It's truly terrifying!",
+    "message": "Mingying: Heavens! That-that's the yao realm! The entrance looks like a ferocious monster's face. It's truly terrifying!",
     "description": "Script: Q06.csb (#986/1797) | Prev: 怀砚：师弟！师弟——！！ | Next: 明石：对啊！原本好好的，万里无云，后来只见卷云台上飞出一蓝一赤两道剑光，纠结于半空，紧接着一声巨响，像是从天上"
   },
   "D06758": {
@@ -3948,7 +3948,7 @@
     "description": "Script: Q06.csb (#987/1797) | Prev: 明应：天呐！那那那、那就是妖界！入口好像一张狰狞的妖怪脸，实在可怕！ | Next: 明应：我、我听师父说过，十九年前那场大战，妖界一出现，天上就落下许多像巨蛋一样的怪东西，从里面出来的妖怪凶恶无"
   },
   "D06759": {
-    "message": "Ming Ying: I... I heard from my master that during the great battle nineteen years ago, as soon as the yao realm appeared, many strange egg-like things fell from the sky. The monsters that emerged were extremely vicious, slaughtering countless disciples of our sect...",
+    "message": "Mingying: I... I heard from my master that during the great battle nineteen years ago, as soon as the yao realm appeared, many strange egg-like things fell from the sky. The monsters that emerged were extremely vicious, slaughtering countless disciples of our sect...",
     "description": "Script: Q06.csb (#988/1797) | Prev: 明石：对啊！原本好好的，万里无云，后来只见卷云台上飞出一蓝一赤两道剑光，纠结于半空，紧接着一声巨响，像是从天上 | Next: 明石：如今不见什么妖怪出来，却已经妖风四起！那些妖物肯定有阴谋！难怪掌门不许我们靠近卷云台！"
   },
   "D06760": {
@@ -3968,7 +3968,7 @@
     "description": "Script: Q06.csb (#992/1797) | Prev: 明石：怎么可能！你眼花了吧？我怎么没看到！ | Next: 明应：怀理师兄，我看这妖风果然不一般，竟能令人产生幻觉，我们还是早早离开为妙！"
   },
   "D06764": {
-    "message": "Ming Ying: Martial Brother Huaili, this yao aura is truly unusual; it can even cause hallucinations. We should leave as soon as possible!",
+    "message": "Mingying: Martial Brother Huaili, this yao aura is truly unusual; it can even cause hallucinations. We should leave as soon as possible!",
     "description": "Script: Q06.csb (#993/1797) | Prev: 怀理：不骗你！就是那个新来没多久的女弟子柳梦璃！说不定你正好走神，才会没看见…… | Next: 明石：是啊是啊！快点走吧！"
   },
   "D06765": {
@@ -3980,7 +3980,7 @@
     "description": "Script: Q06.csb (#995/1797) | Prev: 明石：是啊是啊！快点走吧！ | Next: 明应：走吧！师兄！难道你还要亲自上卷云台察看？！"
   },
   "D06767": {
-    "message": "Ming Ying: Let's go, Martial Brother! Do you still need to personally inspect Cloud Terrace?!",
+    "message": "Mingying: Let's go, Martial Brother! Do you still need to personally inspect Cloud Terrace?!",
     "description": "Script: Q06.csb (#996/1797) | Prev: 怀理：可是…… | Next: 怀理：我……唉…………"
   },
   "D06768": {
@@ -4120,7 +4120,7 @@
     "description": "Script: Q06.csb (#1030/1797) | Prev: 慕容紫英：……梦璃是妖？ | Next: 慕容紫英：梦璃不可能是妖！她身上没有任何妖气，掌门与长老也未察觉，连师叔都没有说什么，你不要乱想。"
   },
   "D06802": {
-    "message": "Murong Ziying: Mengli cannot be a yao! She has no yaoguai's aura; the sect leader and elders sensed nothing, and even Martial Uncle said nothing. Don't talk nonsense.",
+    "message": "Murong Ziying: Mengli cannot be a yao! She has no yao aura; the sect leader and elders sensed nothing, and even Martial Uncle said nothing. Don't let your imagination run wild.",
     "description": "Script: Q06.csb (#1031/1797) | Prev: 云天河：你回答我，你是不是也要杀了她？ | Next: 云天河：可是梦璃她自己说……"
   },
   "D06803": {
@@ -4160,7 +4160,7 @@
     "description": "Script: Q06.csb (#1040/1797) | Prev: 韩菱纱：如果不是我突然晕倒……也许……天河就能拦住她了…… | Next: 慕容紫英：好吧，要是你们执意去找玄霄师叔，我也一起。"
   },
   "D06812": {
-    "message": "Murong Ziying: Alright, if you insist on finding Xuanxiao, I will join you.",
+    "message": "Murong Ziying: Alright, if you insist on finding Martial Uncle Xuanxiao, I will join you.",
     "description": "Script: Q06.csb (#1041/1797) | Prev: 云天河：……和那没关系。 | Next: 云天河：……好，但是不管真相是怎样的，你都不可以伤害梦璃！"
   },
   "D06813": {
@@ -4220,7 +4220,7 @@
     "description": "Script: Q06.csb (#1055/1797) | Prev: 韩菱纱：别这么说，我知道，你已经很厉害了，而且以你的性情，如果是给朋友用的剑，你一定更会费尽心思去打造…… | Next: 慕容紫英：我隐隐觉得，掌门有朝一日必会索回望舒剑，所以在闲暇之时打造了这把剑，希望天河能够用上……却想不到是玄"
   },
   "D06827": {
-    "message": "Murong Ziying: I vaguely feel that Sect leader will one day demand Wangshu Sword back. So in my spare time, I forged this sword, hoping Tianhe could use it... but never thought Xuanxiao would need Wangshu to break the ice...",
+    "message": "Murong Ziying: I vaguely felt that the Sect Leader would one day demand Wangshu Sword back. So in my spare time, I forged this sword, hoping Tianhe could use it... but never thought Martial Uncle Xuanxiao would need Wangshu to break the ice...",
     "description": "Script: Q06.csb (#1056/1797) | Prev: 韩菱纱：我说对了吧？ | Next: 云天河：紫英，谢谢你……"
   },
   "D06828": {
@@ -4276,7 +4276,7 @@
     "description": "Script: Q06.csb (#1069/1797) | Prev: 慕容紫英：休要胡闹，当务之急，我们快些去找师叔。 | Next: 云天河：不管怎样，<colour red=255 green=187 blue=0 alpha=255>我们还"
   },
   "D06841": {
-    "message": "Yun Tianhe: No matter what,<colour red=255 green=187 blue=0 alpha=255> we should go check forbidden area first.</colour>",
+    "message": "Yun Tianhe: No matter what,<colour red=255 green=187 blue=0 alpha=255> we should go check the forbidden area first.</colour>",
     "description": "Script: Q06.csb (#1070/1797) | Prev: 韩菱纱：可是，天河已经把三寒器都交给了玄霄，玄霄又说他要破冰而出，现在他人到底在哪里呢？会不会已经不在禁地了？ | Next: 太清真人：玄霄、天青，你二人既是由我亲自教授，切不可懒惰倦怠，何况你们根骨清奇，一看便知是修仙之才，只要勤奋努 | Tags: preserve all <...> markup tags exactly"
   },
   "D06842": {
@@ -4304,7 +4304,7 @@
     "description": "Script: Q06.csb (#1076/1797) | Prev: 玄霄：是！ | Next: 云天青：我说师兄～你我入门两天，吃睡都在一起，好歹也有过同床共枕之谊，可你跟我说话的次数，连十根手指都数不满，"
   },
   "D06848": {
-    "message": "Yun Tianqing: I say, Martial Brother~ We've been apprentices for two days, eating and sleeping together, at least sharing a bed friendship. Yet you've spoken to me less than ten fingers can count. That's really not very nice, is it?",
+    "message": "Yun Tianqing: I say, Martial Brother~ We've been apprentices for two days, eating and sleeping together, at least having the bond of sharing a bed. Yet you've spoken to me less than ten fingers can count. That's really not very nice, is it?",
     "description": "Script: Q06.csb (#1077/1797) | Prev: 云天青：唉……第三重境，那要练到哪一天啊，累也累死了…… | Next: 云天青：师兄你倒是说句话啊……"
   },
   "D06849": {
@@ -4320,7 +4320,7 @@
     "description": "Script: Q06.csb (#1080/1797) | Prev: 玄霄：如你这般性情浮躁，说不定几天之后，便受不了练功之苦而放弃，与你说话也是多余。 | Next: 玄霄：……练功！找个清静之地。"
   },
   "D06852": {
-    "message": "Xuanxiao: ... Practice sword! Find a quiet place.",
+    "message": "Xuanxiao: ...To train! Find a quiet place.",
     "description": "Script: Q06.csb (#1081/1797) | Prev: 云天青：哎！师兄你去哪里？ | Next: 云天青：好诈……你想扔下师弟，自己一个人偷偷努力……"
   },
   "D06853": {
@@ -4356,7 +4356,7 @@
     "description": "Script: Q06.csb (#1089/1797) | Prev: 玄霄：我看你待在思返谷，却是很快活。 | Next: 夙汐：两位师兄。"
   },
   "D06861": {
-    "message": "Suxi: Good day! Two Martial Brothers.",
+    "message": "Suxi: Good day, Martial Brothers.",
     "description": "Script: Q06.csb (#1090/1797) | Prev: 云天青：思返谷好哇！少了一堆训斥唠叨～不过就是没饭吃，让人有点受不了…… | Next: 云天青：哟，是夙汐师妹啊，有何贵干？"
   },
   "D06862": {
@@ -4368,7 +4368,7 @@
     "description": "Script: Q06.csb (#1092/1797) | Prev: 云天青：哟，是夙汐师妹啊，有何贵干？ | Next: 夙汐：夙玉，这便是我说过的玄霄师兄与天青师兄。"
   },
   "D06864": {
-    "message": "Suxi: Suyu, these are the Martial Brother Xuanxiao and Martial Brother Tianqing I mentioned.",
+    "message": "Suxi: Suyu, these are Martial Brother Xuanxiao and Martial Brother Tianqing, whom I mentioned.",
     "description": "Script: Q06.csb (#1093/1797) | Prev: 夙汐：这位是刚入门的夙玉师妹，也已被掌门师伯收入门下。但这几日掌门师伯另有要事忙碌，玄震师兄和夙瑶师姐又都不在 | Next: 夙玉：玄霄师兄、天青师兄。"
   },
   "D06865": {
@@ -4432,7 +4432,7 @@
     "description": "Script: Q06.csb (#1108/1797) | Prev: 宗炼：你们都已知道，昆仑诸峰之巅，有天光投下的地方，便是传说中的通仙之途，若能通过，则可白日飞升成仙，只是那里 | Next: 宗炼：直至第二十代掌门道胤真人，这位绝世之才的先辈，悟出以人养剑，万物分阴阳，而阴阳生万物，若能修炼一对雌雄双"
   },
   "D06880": {
-    "message": "Zonglian: It wasn't until the 20th generation sect leader, Daoyin Perfected Person, a peerless genius of a predecessor, who comprehended the principle of nurturing swords with humans. All things divide into yin and yang, and from yin and yang all things are born. If we could cultivate a pair of Yin-Yang dualbytg swords, using immense spiritual power to form sword pillars that shoot straight into the clouds, reaching the point where the heavenly radiance descends upon Mount Kunlun, then everyone in the sect could cast off their mortal flesh and become immortals!",
+    "message": "Zonglian: At last, the 20th generation sect leader, Daoyin Perfected Person, a peerless genius of a predecessor, comprehended the principle of nurturing swords with humans. All things divide into yin and yang, and from yin and yang all things are born. If we could cultivate a pair of Yin-Yang dual swords, using immense spiritual power to form sword pillars that shoot straight into the clouds, reaching the point where the heavenly radiance descends upon Mount Kunlun, then everyone in the sect could cast off their mortal flesh and become immortals!",
     "description": "Script: Q06.csb (#1109/1797) | Prev: 宗炼：吾派修仙，虽日积月累，勤奋不懈，可惜成效甚微…… | Next: 宗炼：自那之后，吾派穷三代之力，于我手中，终成羲和、望舒两剑！"
   },
   "D06881": {
@@ -4488,7 +4488,7 @@
     "description": "Script: Q06.csb (#1122/1797) | Prev: 宗炼：你二人此三年中，务必刻苦修行，三年之后便是一个绝佳的机会…… | Next: 宗炼：若要做成剑柱，单凭你二人灵力、与附近山峰之灵气，尚且远远不够，其余的便要从妖界取来。"
   },
   "D06894": {
-    "message": "Zonglian: To create the Sword Pillars, the spiritual power of you two and of the nearby peaks are far from enough. The rest must be taken from a yao realm.",
+    "message": "Zonglian: To create the Sword Pillars, the spiritual power of you two and of the nearby peaks is far from enough. The rest must be taken from a yao realm.",
     "description": "Script: Q06.csb (#1123/1797) | Prev: 玄霄：机会？……弟子愚昧，请长老明示。 | Next: 玄霄：妖界？！"
   },
   "D06895": {
@@ -4496,7 +4496,7 @@
     "description": "Script: Q06.csb (#1124/1797) | Prev: 宗炼：若要做成剑柱，单凭你二人灵力、与附近山峰之灵气，尚且远远不够，其余的便要从妖界取来。 | Next: 太清真人：不错，道胤真人这位前辈确有惊天动地之才，他夜观星象，发现有一妖界如天轨运移一般，每隔十九年，便接近一"
   },
   "D06896": {
-    "message": "Taiqing Perfected Person: Correct. This senior, Master Dao Yin, truly possessed earth-shattering talent. Observing the stars at night, he discovered a yao realm that, like celestial orbits, approaches the Qionghua Sect once every nineteen years...",
+    "message": "Taiqing Perfected Person: Correct. This senior, Daoyin Perfected Person, truly possessed earth-shattering talent. Observing the stars at night, he discovered a yao realm that, like celestial orbits, approaches the Qionghua Sect once every nineteen years...",
     "description": "Script: Q06.csb (#1125/1797) | Prev: 玄霄：妖界？！ | Next: 太清真人：只是此界形迹隐去，本派须以双剑之力冲击而上，令其现形，将其网缚，再想方设法取得其中灵力，同时亦可将妖"
   },
   "D06897": {
@@ -4572,7 +4572,7 @@
     "description": "Script: Q06.csb (#1143/1797) | Prev: 夙瑶：玄霄，你如今走火入魔、丧失清明，我只有与三位长老合力，将你封入玄冰之中！ | Next: 夙瑶：动手！！"
   },
   "D06915": {
-    "message": "Suyao: ACTION!!",
+    "message": "Suyao: Do it!!",
     "description": "Script: Q06.csb (#1144/1797) | Prev: 玄霄：什么？！你们敢！！ | Next: 宗炼：…………"
   },
   "D06916": {
@@ -4728,7 +4728,7 @@
     "description": "Script: Q06.csb (#1182/1797) | Prev: 云天河：怎么会……？！ | Next: 柳梦璃：云公子，我先把菱纱送回幻瞑宫，我的族人会照顾她。"
   },
   "D06954": {
-    "message": "Liu Mengli: Yun, I'll take Lingzha back to twilight Palace first. My clansmen will care for her.",
+    "message": "Liu Mengli: Yun, I'll take Lingsha back to Twilight Palace first. My clansmen will care for her.",
     "description": "Script: Q06.csb (#1183/1797) | Prev: 玄霄：天河，你运功只能救她一时，却不能救她一世，你若再与夙瑶斗下去，那位姑娘只会更惨。 | Next: 云天河：……好。"
   },
   "D06955": {
@@ -4792,7 +4792,7 @@
     "description": "Script: Q06.csb (#1198/1797) | Prev: 云天河：所以重光长老才会传她心法、送出暖玉…… | Next: 云天河：这所有一切，都是有原因的！你们通通知道，却从来不说！！"
   },
   "D06970": {
-    "message": "Yun Tianhe: All of these has a reason! You all know, BUT YOU NEVER SAY ANYTHING!!",
+    "message": "Yun Tianhe: All of this has a reason! You all knew, YET YOU NEVER SAID ANYTHING!!",
     "description": "Script: Q06.csb (#1199/1797) | Prev: 云天河：所以菱纱的身体才会越来越差，越来越怕冷…… | Next: 玄霄：天河，你莫焦急，待我成仙，救回韩菱纱不过是举手之劳。"
   },
   "D06971": {
@@ -4932,7 +4932,7 @@
     "description": "Script: Q06.csb (#1233/1797) | Prev: 玄霄：强者为王，乃是天经地义，如今他们或臣服、或惧怕于我，又哪里还会听从你半句话！ | Next: 玄霄：望舒剑之事，我根本不屑与你合谋！你以为我不知吗？你在禁地门口对云天河他们说了不少多余的话！"
   },
   "D07005": {
-    "message": "Xuanxiao: Regarding Wangshu Sword matter, I disdain to conspire with you! Do you think I don't know? You said plenty of unnecessary things to Yun Tianhe and the others at the forbidden area gate!",
+    "message": "Xuanxiao: Regarding the Wangshu Sword matter, I disdain to conspire with you! Do you think I don't know? You said plenty of unnecessary things to Yun Tianhe and the others at the forbidden area gate!",
     "description": "Script: Q06.csb (#1234/1797) | Prev: 玄霄：我竟被你这无能之辈冰封十九年，实乃此生大耻……所以你最好闭嘴！不然休怪我对你不客气！ | Next: 夙瑶：你！……"
   },
   "D07006": {
@@ -4976,7 +4976,7 @@
     "description": "Script: Q06.csb (#1244/1797) | Prev: 玄霄：夙瑶，昔日你将我冰封，令我日夜痛苦煎熬，时常想将你千刀万剐！ | Next: 玄霄：听、到、没、有！"
   },
   "D07016": {
-    "message": "Xuanxiao: LISTEN-TO-ME!",
+    "message": "Xuanxiao: DO-YOU-HEAR-ME?!",
     "description": "Script: Q06.csb (#1245/1797) | Prev: 玄霄：如今我破冰而出，碍于情势，要与你共使双剑，但你最好识相，凡事只管点头去做，不然我连你都杀！ | Next: 夙瑶：……是……"
   },
   "D07017": {
@@ -5024,7 +5024,7 @@
     "description": "Script: Q06.csb (#1256/1797) | Prev: 玄霄：……罢了，过往之事，何必再提。 | Next: 玄霄：云天河！你烦是不烦！"
   },
   "D07028": {
-    "message": "Xuanxiao: Yun Tianhe! Are you annoying or not!",
+    "message": "Xuanxiao: Yun Tianhe! Will you stop being so annoying!",
     "description": "Script: Q06.csb (#1257/1797) | Prev: 云天河：不对！那天在禁地里，你明明说过的，你说很后悔伤了一个人的心，可是那个人已经死了，你再也没有机会说对不起 | Next: 玄霄：我邀你一同飞升成仙，你却尽是提些前尘旧事，令人不快！"
   },
   "D07029": {
@@ -5080,7 +5080,7 @@
     "description": "Script: Q06.csb (#1270/1797) | Prev: 玄霄：云天河，你三番两次顶撞，我本不该姑息！ | Next: 玄霄：紫晶石既已足够，我就再让你一次，也是最后一次！现在妖界束缚已除，妖界之主的命也送给你吧！"
   },
   "D07042": {
-    "message": "Xuanxiao: Since the amethyst stones are now sufficient, I'll yield to you once more-and for the last time! Now that the yao realm's binding are removed, I'll give you the life of the Mistress of the Yao Realm as well!",
+    "message": "Xuanxiao: Since the amethyst stones are now sufficient, I'll yield to you once more-and for the last time! Now that the yao realm's binding is removed, I'll give you the life of the Mistress of the Yao Realm as well!",
     "description": "Script: Q06.csb (#1271/1797) | Prev: 玄霄：只是我还记得在禁地说过的那些话，你助我良多，玄霄永志难忘。 | Next: 玄霄：你不愿修仙，爱去哪里便去哪里！只是要将望舒剑归还，却是万万不能！"
   },
   "D07043": {
@@ -5132,7 +5132,7 @@
     "description": "Script: Q06.csb (#1283/1797) | Prev: 慕容紫英：……我……不知道。 | Next: 慕容紫英：我十几年来在此修行，我的师弟、师妹、师侄，还有所有的长辈，都在这里……"
   },
   "D07055": {
-    "message": "Murong Ziying: I've cultivated here for over a decade. All my martial siblings, nephews, and all my martial elders are here...",
+    "message": "Murong Ziying: I've cultivated here for over a decade. All my martial siblings, martial nephews, and all my martial elders are here...",
     "description": "Script: Q06.csb (#1284/1797) | Prev: 慕容紫英：或许在真正见到梦璃之前，我都无法想像，也不知要如何面对她…… | Next: 慕容紫英：若是琼华派和妖界兵刃相向，我绝不会坐看本派弟子死伤……"
   },
   "D07056": {
@@ -5156,7 +5156,7 @@
     "description": "Script: Q06.csb (#1289/1797) | Prev: 云天河：我虽然不像紫英你，有很多师兄、师弟，但也不想看你和菱纱、还有怀朔、璇玑出什么事啊！ | Next: 慕容紫英：……羲和、望舒双剑此刻正在掌门和玄霄师叔手中，要让他们罢手，谈何容易？"
   },
   "D07061": {
-    "message": "Murong Ziying: ... Xihe and Wangshu swords are currently in the hands of the Sect Leader and Xuanxiao. Making them stop is easier said than done.",
+    "message": "Murong Ziying: ... Xihe and Wangshu swords are currently in the hands of the Sect Leader and Martial Uncle Xuanxiao. Making them stop is easier said than done.",
     "description": "Script: Q06.csb (#1290/1797) | Prev: 云天河：爹说过，只要不再用双剑网住妖界，妖界就会离开了！ | Next: 云天河：不试试怎么知道，也许会有办法的。"
   },
   "D07062": {
@@ -5204,7 +5204,7 @@
     "description": "Script: Q06.csb (#1301/1797) | Prev: 人物<colour red=255 green=187 blue=0 alpha=255>精</colour> | Next: 怀守：没有掌门的命令，入夜以后，任何弟子不得下山！ | Tags: preserve all <...> markup tags exactly"
   },
   "D07073": {
-    "message": "Huai Shou: Without the Sect Leader's order, no disciple may descend the mountain after nightfall!",
+    "message": "Huaishou: Without the Sect Leader's order, no disciple may descend the mountain after nightfall!",
     "description": "Script: Q06.csb (#1302/1797) | Prev: 准备好要<colour red=221 green=27 blue=0 alpha=255>接受入门试炼</c | Next: 玄霄：……天河，是你？不是交代过暂时不必来禁地吗？"
   },
   "D07074": {
@@ -5328,7 +5328,7 @@
     "description": "Script: Q06.csb (#1332/1797) | Prev: 玄霄：夙玉，如今你一缕魂魄又在何处？要是早知今日之境，你悔也不悔？…… | Next: 怀朔：啊，逃了……"
   },
   "D07104": {
-    "message": "Huaishuo: Ah, they escaped...",
+    "message": "Huaishuo: Ah, it escaped...",
     "description": "Script: Q06.csb (#1333/1797) | Prev: 云天河：哈哈～怀朔，你在做什么？有好玩的？ | Next: 云天河：怀朔。"
   },
   "D07105": {
@@ -5464,7 +5464,7 @@
     "description": "Script: Q06.csb (#1366/1797) | Prev: 怀朔：对了，天河，上次你帮我捉虫，还没有谢谢你，恰好昨日从虚合师叔处得来一些养神的灵药，就送给你吧。 | Next: 璇玑：师兄，原来你在这儿，我找你好久了！"
   },
   "D07138": {
-    "message": "Xuanji: Huaishuo, so you're here, I've been looking for you for so long!",
+    "message": "Xuanji: Martial Brother, so you're here, I've been looking for you for so long!",
     "description": "Script: Q06.csb (#1367/1797) | Prev: 云天河：给我？呵呵，谢谢！ | Next: 怀朔：什么找好久，刚才可是你让我离开，你不是说要静心练剑，不许别人打扰吗？"
   },
   "D07139": {
@@ -5480,11 +5480,11 @@
     "description": "Script: Q06.csb (#1370/1797) | Prev: 璇玑：那人家现在练完了，来找你不行吗？ | Next: 璇玑：嘻嘻，那师兄你陪我去承天剑台，听说虚冶师伯那儿新出炉了几柄宝剑，我要去挑一把！我的紫灵剑在上回除妖时，被"
   },
   "D07142": {
-    "message": "Xuanji: Hehe, then, Martial Brother, accompany me to the ChengTian Sword Platform. I heard Uncle Xuye has just forged several new swords there, and I want to pick one! My Purple Spirit Sword was destroyed by that powerful centipede monster last time we exterminated monsters, and the one I'm using now doesn't suit me at all...",
+    "message": "Xuanji: Hehe, then, Martial Brother, accompany me to the Chengtian Sword Platform. I heard Martial Uncle Xuye has just forged several new swords there, and I want to pick one! My Purple Spirit Sword was destroyed by that powerful centipede monster last time we exterminated monsters, and the one I'm using now doesn't suit me at all...",
     "description": "Script: Q06.csb (#1371/1797) | Prev: 怀朔：行行行，怎样都是你说了算。 | Next: 怀朔：虚冶师伯？可你之前不是说要请紫英师叔替你铸剑——"
   },
   "D07143": {
-    "message": "Huaishuo: Uncle Xuye? But didn't you say earlier you wanted Uncle Ziying to forge a sword for you-",
+    "message": "Huaishuo: Martial Uncle Xuye? But didn't you say earlier you wanted Martial Uncle Ziying to forge a sword for you-",
     "description": "Script: Q06.csb (#1372/1797) | Prev: 璇玑：嘻嘻，那师兄你陪我去承天剑台，听说虚冶师伯那儿新出炉了几柄宝剑，我要去挑一把！我的紫灵剑在上回除妖时，被 | Next: 璇玑：师兄你故意气我是不是？！你明知道我求师叔铸剑也不止一年半载了，可他一直都不理我，你还偏要提这个……"
   },
   "D07144": {
@@ -5616,7 +5616,7 @@
     "description": "Script: Q06.csb (#1404/1797) | Prev: 韩菱纱：嘻嘻，你快告诉我，这只小东西唧唧啾啾的还说了什么，我好想知道～ | Next: 云天河：（无毒兽？怎么会有这种东西？看起来确实没有毒，应该很好吃吧……）"
   },
   "D07176": {
-    "message": "Yun Tianhe: (Panda-poison beast? Since when are pandas poisonous? It doesn't look like a panda at all. Too bad it's poisonous-so not edible...)",
+    "message": "Yun Tianhe: (No-poison beast? How could there be such a thing? It really doesn't look poisonous, so it should be tasty...)",
     "description": "Script: Q06.csb (#1405/1797) | Prev: 柳梦璃：它说……它是一只五毒兽，因为想让自己变得强一点，才来太一仙径修炼的。 | Next: 韩菱纱：五毒兽？原来这就是五毒兽呀！我以前听族里的人说过，那是一种很了不得的仙兽呢，它们孕育的五毒珠能解世间百"
   },
   "D07177": {
@@ -5624,11 +5624,11 @@
     "description": "Script: Q06.csb (#1406/1797) | Prev: 云天河：（无毒兽？怎么会有这种东西？看起来确实没有毒，应该很好吃吧……） | Next: 云天河：（无毒兽能生出无毒猪？越听越不懂……）"
   },
   "D07178": {
-    "message": "Yun Tianhe: (What is a panda-poison beast making panda-poison pigs? The more I hear, the less I understand...)",
+    "message": "Yun Tianhe: (A no-poison beast can give birth to a no-poison pig? The more I hear, the less I understand...)",
     "description": "Script: Q06.csb (#1407/1797) | Prev: 韩菱纱：五毒兽？原来这就是五毒兽呀！我以前听族里的人说过，那是一种很了不得的仙兽呢，它们孕育的五毒珠能解世间百 | Next: 云天河：那它到底是不是猪呀，我都搞糊涂了……它干嘛要跟着我？"
   },
   "D07179": {
-    "message": "Yun Tianhe: So is it a pig or a panda? I'm all confused... Why is it following me?",
+    "message": "Yun Tianhe: So is it a pig or not? I'm all confused... Why is it following me?",
     "description": "Script: Q06.csb (#1408/1797) | Prev: 云天河：（无毒兽能生出无毒猪？越听越不懂……） | Next: 柳梦璃：它说，它在太一仙径里惹到打不过的怪物，幸好被你救了，它想——"
   },
   "D07180": {
@@ -5636,7 +5636,7 @@
     "description": "Script: Q06.csb (#1409/1797) | Prev: 云天河：那它到底是不是猪呀，我都搞糊涂了……它干嘛要跟着我？ | Next: 云天河：想什么？"
   },
   "D07181": {
-    "message": "Yun Tianhe: Thinking what?",
+    "message": "Yun Tianhe: Wants what?",
     "description": "Script: Q06.csb (#1410/1797) | Prev: 柳梦璃：它说，它在太一仙径里惹到打不过的怪物，幸好被你救了，它想—— | Next: 柳梦璃：它想认你作老大。"
   },
   "D07182": {
@@ -5684,7 +5684,7 @@
     "description": "Script: Q06.csb (#1421/1797) | Prev: 柳梦璃：菱纱大概是想跟那只五毒兽多玩一会儿吧，我也觉得它很可爱呢。 | Next: 柳梦璃：不用了，它也不一定会再去太一仙径吧，而且让它自由自在地飞，不是更好吗？"
   },
   "D07193": {
-    "message": "Liu Mengli: No need. It might not return to Taiyi Path, and isn't it better to let it fly freely?",
+    "message": "Liu Mengli: No need. It might not return to Taiyi Immortal Path, and isn't it better to let it fly freely?",
     "description": "Script: Q06.csb (#1422/1797) | Prev: 云天河：那好办，下回我再去太一仙径把它捉回来不就行了？ | Next: 云天河：好……我听你的……"
   },
   "D07194": {
@@ -5752,7 +5752,7 @@
     "description": "Script: Q06.csb (#1438/1797) | Prev: 韩菱纱：它可真是有心，太了不起了～不过……宝石送给天河这家伙，实在糟蹋，他又不懂欣赏…… | Next: 云天河：对啊，我要这些石头又没用，也不能当饭吃。"
   },
   "D07210": {
-    "message": "Yun Tianhe: Right, what use do I have for these stones? Can't even eat.",
+    "message": "Yun Tianhe: Right, what use do I have for these stones? Can't even eat them.",
     "description": "Script: Q06.csb (#1439/1797) | Prev: 韩菱纱：（还不如给我呢，嘻嘻……） | Next: 柳梦璃：你不要伤心，人和仙兽的修炼之法应该颇有不同，原本就是不能在一起的。我感觉的到，其实你的灵力很强，不需要"
   },
   "D07211": {
@@ -5804,7 +5804,7 @@
     "description": "Script: Q06.csb (#1451/1797) | Prev: 韩菱纱：好梦璃，我发现你现在越来越常笑了，说话也比较有趣了。 | Next: 柳梦璃：我……有吗……"
   },
   "D07223": {
-    "message": "Liu Mengli: I...am I...",
+    "message": "Liu Mengli: I... do I...?",
     "description": "Script: Q06.csb (#1452/1797) | Prev: 柳梦璃：啊？！ | Next: 韩菱纱：（这个野人，简直跟木头似的，不知现在脑子里又在想什么，笨死了……）"
   },
   "D07224": {
@@ -5812,7 +5812,7 @@
     "description": "Script: Q06.csb (#1453/1797) | Prev: 柳梦璃：我……有吗…… | Next: 云天河：（……无毒兽……无毒猪……不晓得吃起来是什么感觉？可惜已经答应梦璃了，唉……）"
   },
   "D07225": {
-    "message": "Yun Tianhe: (...panda-poison Beast... panda-poison pig... wonder what they taste like? Pity I already promised Mengli, sigh...)",
+    "message": "Yun Tianhe: (...No-poison beast... no-poison pig... I wonder what they taste like? Pity I already promised Mengli, sigh...)",
     "description": "Script: Q06.csb (#1454/1797) | Prev: 韩菱纱：（这个野人，简直跟木头似的，不知现在脑子里又在想什么，笨死了……） | Next: 夙瑶：紫英，何事禀报？"
   },
   "D07226": {
@@ -5924,7 +5924,7 @@
     "description": "Script: Q06.csb (#1481/1797) | Prev: 夙瑶：去吧，我意已决，不必多言。 | Next: 夙瑶：……满座衣冠犹胜雪，更无一人是知音……"
   },
   "D07253": {
-    "message": "Suyao: ... No man is an island, entire of itself; but I am...",
+    "message": "Suyao: ...The hall is full of robes whiter than snow, yet not a single soul understands me...",
     "description": "Script: Q06.csb (#1482/1797) | Prev: 夙瑶：……夙莘，竟连你都如此，世情变迁，令人齿冷……可叹妖界将临，身边无一人足以信任，上天何以如此待我琼华…… | Next: 明如：虚寂师叔让我来此等候昆仑山其他几派的道友，共同商议那件了不得的大事，可我等了许久，却也没见他们来……"
   },
   "D07254": {
@@ -5952,7 +5952,7 @@
     "description": "Script: Q06.csb (#1488/1797) | Prev: 明如：据说卷云台旁边那个庞然大物便是妖界的入口，其中妖物都是穷凶极恶的！掌门说万万不可莽撞行事，先静观其变！ | Next: 虚忘：山门的这四座神兽像乃是昆仑山的守护神，分别为陆吾、开明、离朱、英招。陆吾虎身九尾，而开明则虎身九头，每个"
   },
   "D07260": {
-    "message": "Xu Wang: These four divine beast statues at the Sect Gate are the guardian deities of Kunlun Mountain: Luwu, Kaiming, Lizhu, and Yingzhao. Luwu has a tiger's body with nine tails, while Kaiming has a tiger's body with nine heads, each head a human face.",
+    "message": "Xuwang: These four divine beast statues at the Sect Gate are the guardian deities of Kunlun Mountain: Luwu, Kaiming, Lizhu, and Yingzhao. Luwu has a tiger's body with nine tails, while Kaiming has a tiger's body with nine heads, each head a human face.",
     "description": "Script: Q06.csb (#1489/1797) | Prev: 明如：掌门似乎已在禁地闭关多日，据说是与我派的另一位前辈高人一同修炼歼灭妖界之法，届时我们一切听掌门吩咐即可！ | Next: 虚忘：琼华派修行讲求“人剑合一”，人的修为与剑的品级须相辅相成，我修行似乎过于躁进，三年内已换了五把剑，这样反"
   },
   "D07261": {
@@ -6040,7 +6040,7 @@
     "description": "Script: Q06.csb (#1510/1797) | Prev: 璇叶：那妖界……似乎是很厉害的，十九年前不知有多少前辈被妖怪害死了，我虽然害怕，但也绝不会给琼华派丢脸，一定会 | Next: 璇叶：掌门这个时候闭关，我猜她一定是得到了玄女娘娘的指点，在修炼一种对付妖界的仙法！"
   },
   "D07282": {
-    "message": "Xuanye: The sect leader entering seclusion at this time-I suspect she must have received guidance from theNinth Heaven Xuannv and is cultivating an immortal technique to deal with the yao realm!",
+    "message": "Xuanye: The sect leader entering seclusion at this time-I suspect she must have received guidance from the Ninth Heaven Xuannv and is cultivating an immortal technique to deal with the yao realm!",
     "description": "Script: Q06.csb (#1511/1797) | Prev: 璇叶：掌门有令，任何人都不要靠近卷云台上的妖界入口。 | Next: 璇叶：妖界……一点动静都没有，这样反而让人更害怕，它们一定是有什么诡计，偏偏我们又看不破……"
   },
   "D07283": {
@@ -6060,7 +6060,7 @@
     "description": "Script: Q06.csb (#1515/1797) | Prev: 灵修：祭地宫是平时祭拜地下鬼神的地方，究竟怎么祭拜，我也不知道…… | Next: 灵修：师兄他们跟我说……过段日子会有妖怪出现，让我加紧修行，这不是真的吧？要是真的，不如我现在就下山去算了……"
   },
   "D07287": {
-    "message": "Lingxiu: My Martial Brothers told me... that in a while, yaoguais and demons will appear, and I should intensify my cultivation. That can't be true, right? If it is, I might as well leave the mountain now...",
+    "message": "Lingxiu: My Martial Brothers told me... that in a while, yaoguais will appear, and I should intensify my cultivation. That can't be true, right? If it is, I might as well leave the mountain now...",
     "description": "Script: Q06.csb (#1516/1797) | Prev: 灵修：师父带我上山的时候，我还以为可以学炼仙丹，没想到天天都要打扫房间，琼华派那么大，打扫一遍下来，天都黑了… | Next: 灵修：卷云台上那个奇怪的东西就是妖界吗？！师父说里面的妖怪都很凶，会冲出来吃人！所以本派弟子要保护其他人，可我"
   },
   "D07288": {
@@ -6084,7 +6084,7 @@
     "description": "Script: Q06.csb (#1521/1797) | Prev: 静言：我自入门始，按道家十六境界修行，从“入道”“求道”修行至如今第七重的“养道”境界，用了十年时间，不算长， | Next: 静言：这几日我即将晋入第八重“得道”之境，却在关键之处停滞不前，我只盼在妖界来犯前能够有所成，或许还能为本派稍"
   },
   "D07293": {
-    "message": "Jingyan: These days, I'm about to reach the eighth stage 'Enlightenment', but stalled at the key point. I hope to achieve something before the yao realm attacks, maybe contribute a bit to our sect.",
+    "message": "Jingyan: These days, I'm about to reach the eighth realm, 'Enlightenment', but I've stalled at the key point. I hope to achieve something before the yao realm attacks, maybe contribute a bit to our sect.",
     "description": "Script: Q06.csb (#1522/1797) | Prev: 静言：掌门律己律人皆十分严格，我入门修行三年之后，便开始侍奉在她左右，却还是有很多事无法令她满意…… | Next: 静言：掌门正召集长老与众弟子在宫中议事，未奉掌门之令者，不得入内。"
   },
   "D07294": {
@@ -6108,7 +6108,7 @@
     "description": "Script: Q06.csb (#1527/1797) | Prev: 虚清：就算资质稍欠，只要用心修行，总会有所精进，修仙求道须得保持着这种“心”才行。 | Next: 虚清：我拜入师门已经十八年了，修行却仍只到第四重“学道”的境界，不像静言师妹，短短十年就修炼到第七重“养道”的"
   },
   "D07299": {
-    "message": "Xuqing: I've been a disciple for eighteen years, but my cultivation is still only at the fourth stage, 'Learning the Way'. Not like Martial Sister Jingyan, who reached the seventh stage, 'Nurturing the Way', in just ten years.",
+    "message": "Xuqing: I've been a disciple for eighteen years, but my cultivation is still only at the fourth realm, 'Learning the Way'. Not like Martial Sister Jingyan, who reached the seventh realm, 'Nurturing the Dao', in just ten years.",
     "description": "Script: Q06.csb (#1528/1797) | Prev: 虚清：师父收我入门，养我长大，这份恩德没齿难忘，若妖界真的来犯，我只有拼死相搏以报师门之恩。 | Next: 虚清：掌门召集众人在琼华宫中议事，其他人等不得入内。"
   },
   "D07300": {
@@ -6168,7 +6168,7 @@
     "description": "Script: Q06.csb (#1542/1797) | Prev: 怀见：最近整个门派都在议论妖界之事，依我看，既然十九年前没有赢过它们，反而损兵折将，如今只怕更是凶多吉少啊…… | Next: 怀见：我只知琼华派剑法了得，对妖界用的法术却是一无所知，若是双方交战，妖物又大都狡猾奸诈，我们恐怕很难占上风…"
   },
   "D07314": {
-    "message": "Huaijian: I only know Qionghua Sect's sword techniques are formidable, but I know nothing of the spells used against the yao realm. If we fight, and fiends are mostly cunning and deceitful, we'd likely struggle to gain the upper hand...",
+    "message": "Huaijian: I only know Qionghua Sect's sword techniques are formidable, but I know nothing of the spells used by the yao realm. If we fight, and fiends are mostly cunning and deceitful, we'd likely struggle to gain the upper hand...",
     "description": "Script: Q06.csb (#1543/1797) | Prev: 怀见：卷云台上突然出现了一个可怕的巨物！掌门已下令不准大家靠近，可我刚才远远看见柳师妹跑上了卷云台，不知她想干 | Next: 怀见：现在琼华派所有的弟子都准备和妖界死战，只有紫英师叔却不见踪影，不知发生了什么事……"
   },
   "D07315": {
@@ -6176,7 +6176,7 @@
     "description": "Script: Q06.csb (#1544/1797) | Prev: 怀见：我只知琼华派剑法了得，对妖界用的法术却是一无所知，若是双方交战，妖物又大都狡猾奸诈，我们恐怕很难占上风… | Next: 怀宁：本派擅铸剑炼铁之术，此间玄珠心镜的饰物，也多出于门下弟子之手。"
   },
   "D07316": {
-    "message": "Huaining: Our sect excels in sword forging and iron smelting. Many of the ornaments here, like the Mystic Pearl Heart Mirror, are made by our disciples.",
+    "message": "Huaining: Our sect excels in sword forging and iron smelting. Many of the ornaments here at the Mystic Pearl Heart Mirror are made by our disciples.",
     "description": "Script: Q06.csb (#1545/1797) | Prev: 怀见：现在琼华派所有的弟子都准备和妖界死战，只有紫英师叔却不见踪影，不知发生了什么事…… | Next: 怀宁：昆仑八派之中，碧玉、紫翠两派重炼凝神，因而两派弟子多佩宁神静心的饰物，其材质、造工都是上上之品。"
   },
   "D07317": {
@@ -6228,7 +6228,7 @@
     "description": "Script: Q06.csb (#1557/1797) | Prev: 明丹：怀见常常采药，用惯了药锄，师父就干脆让他使锄，还为他创了锄法，由剑入锄，虽然招式不同，但归其根本，同我琼 | Next: 明丹：此间已备足金创药、还神丹，和妖界的大战无论何时开始，我派受伤的弟子都绝不会无药可用。"
   },
   "D07329": {
-    "message": "Ming Dan: We've prepared enough Medicine here. Whenever the battle with the yao realm begins, our injured disciples will never lack medicine.",
+    "message": "Ming Dan: We've prepared enough wound medicine and spirit-restoring pills here. Whenever the battle with the yao realm begins, our injured disciples will never lack medicine.",
     "description": "Script: Q06.csb (#1558/1797) | Prev: 明丹：自妖界现形以来，怀见师弟常在剑舞坪一练一整日，他的那套锄法也越练越熟，师父已命我教授他下一套锄法了。 | Next: 璇云：修行讲究辟谷之术，其实吃东西已是不多，但斋菜总还是要备着。"
   },
   "D07330": {
@@ -6252,7 +6252,7 @@
     "description": "Script: Q06.csb (#1563/1797) | Prev: 璇云：掌门这几日茶饭不思，如今索性去了禁地，怕是要闭关吧……可惜我没用，根本帮不上她什么忙…… | Next: 怀心：听说本门收了三名新弟子，我入门一年多了，一直都是小师弟，现在终于能当师兄啦，哈哈～"
   },
   "D07335": {
-    "message": "Huaixin: I heard our sect has accepted three new disciples. I've been the Martial Brother for over a year since joining. Now I can finally be a Senior Brother, haha~",
+    "message": "Huaixin: I heard our sect has accepted three new disciples. I've been the junior Martial Brother for over a year since joining. Now I can finally be a senior Martial Brother, haha~",
     "description": "Script: Q06.csb (#1564/1797) | Prev: 璇云：我好怕妖界……可我不会逃走的，如果琼华派的弟子都逃了，那山下的人怎么办，不是只能等着被妖怪吃吗…… | Next: 怀心：因为我入门较晚，所以打扫卧室的事都归我做，师父说修行不只是练气练剑，在山上做的任何一件事情都是修行。"
   },
   "D07336": {
@@ -6316,7 +6316,7 @@
     "description": "Script: Q06.csb (#1579/1797) | Prev: 灵观：正法长老有事不在山上，但他的房间却还是天天都要打扫，要是他回来以后，发现房间不干净的话，我会挨骂的。 | Next: 灵观：师兄师姐们本来话就不多，最近听说有大妖怪要出现了，大家更是只顾修炼，和我说话的人越来越少了……"
   },
   "D07351": {
-    "message": "Lingguan: Martial Brothers and sisters never talked much to begin with. Recently, hearing that a great monster is about to appear, everyone just focuses on cultivation. Fewer and fewer people talk to me...",
+    "message": "Lingguan: Martial Brothers and Martial Sisters never talked much to begin with. Recently, hearing that a great monster is about to appear, everyone just focuses on cultivation. Fewer and fewer people talk to me...",
     "description": "Script: Q06.csb (#1580/1797) | Prev: 灵观：上回我在这儿不小心砸碎了一个茶杯！本以为长老一定会责骂我，没想到他只是让我收拾完了就离开，一定是妖界快要 | Next: 灵观：大家都说卷云台上那个怪物就是妖界，掌门还吩咐大家不要靠近，可我们琼华派有这么多厉害的弟子，还有法力无边的"
   },
   "D07352": {
@@ -6324,7 +6324,7 @@
     "description": "Script: Q06.csb (#1581/1797) | Prev: 灵观：师兄师姐们本来话就不多，最近听说有大妖怪要出现了，大家更是只顾修炼，和我说话的人越来越少了…… | Next: 灵观：那个妖界在天上已经好久了，掌门又去禁地闭关，我们到底什么时候才能把妖界打跑？"
   },
   "D07353": {
-    "message": "Lingguan: That yao realm has been in the sky for so long. The Sect Leader is in seclusion again. When can we finally drive the yao realm away?",
+    "message": "Lingguan: That yao realm has been in the sky for so long, and now the Sect Leader has gone into seclusion in the Forbidden Area. When can we finally drive the yao realm away?",
     "description": "Script: Q06.csb (#1582/1797) | Prev: 灵观：大家都说卷云台上那个怪物就是妖界，掌门还吩咐大家不要靠近，可我们琼华派有这么多厉害的弟子，还有法力无边的 | Next: 明常：师父教我的剑法叫作“八卦剑”，师父说其要诀在于“挑托抹挂扁，搜闭扫顺截”，可这十个字什么意思啊？我耍起剑"
   },
   "D07354": {
@@ -6340,7 +6340,7 @@
     "description": "Script: Q06.csb (#1585/1797) | Prev: 明常：我终于明白了！原来练这“八卦剑”的要领全在手腕和手臂的方位，只要方位正确，就能使好剑法！ | Next: 明常：哼！要是那个女贼胆敢把歪主意打到我头上，我就让她尝尝手中这柄八卦剑的厉害！"
   },
   "D07357": {
-    "message": "Mingchang: Hmph! If that female thief dares target me, I'll let her taste the power of this Eight Trigram Sword in my hand!",
+    "message": "Mingchang: Hmph! If that female thief dares target me, I'll let her taste the power of this Eight Trigrams Sword in my hand!",
     "description": "Script: Q06.csb (#1586/1797) | Prev: 明常：自从领悟了八卦剑修炼的十字要诀，我的剑术和修为都一日千里般精进，如此下去，即便是妖界，我也不怕它了！ | Next: 明常：刚才卷云台上突然黑云翻滚、阴风怒号，一定是出大事啦！莫非、莫非是妖界……"
   },
   "D07358": {
@@ -6404,7 +6404,7 @@
     "description": "Script: Q06.csb (#1601/1797) | Prev: 元开：习剑之法，贵在“因剑习义”，心剑合一，剑随意走，此乃我琼华派练剑修仙的要旨。 | Next: 元开：现今派中弟子加紧习剑原是好事，但习剑本当适度，切忌练之过劳，否则不仅对修行无益，更可能伤身伤神，最后得不"
   },
   "D07373": {
-    "message": "Yuan Kai: It's originally good that disciples in the sect are intensifying their sword practice now, but sword practice should be moderate, avoid overtraining. Otherwise, it not only hinders cultivation but may also harm the body and spirit, ultimately being more loss than gain.",
+    "message": "Yuan Kai: It's naturally a good thing that disciples in the sect are intensifying their sword practice now, but practice should be moderate to avoid overtraining. Otherwise, it not only hinders cultivation but may also harm the body and spirit, ultimately doing more harm than good.",
     "description": "Script: Q06.csb (#1602/1797) | Prev: 元开：剑术三不传中有云，“无礼无节者不传”，所以剑意也是礼节，剑是修身养性之道。 | Next: 元开：我琼华派弟子向来都是正直坦荡之人，怎可收一个贼人入门？此等偷鸡摸狗之徒，根本不配修习本派的剑术仙法！"
   },
   "D07374": {
@@ -6440,7 +6440,7 @@
     "description": "Script: Q06.csb (#1610/1797) | Prev: 明弈：真是不公平，掌门为什么不叫紫英师叔来指点我的剑法呢？如果是师叔教我的话，我绝对不会像你一样天天偷懒、惹师 | Next: 明弈：掌门刚才召集了很多师叔师伯去议事，元开师伯、静慈师叔、连紫英师叔都被召集去了，看来掌门一定是要宣布重要的"
   },
   "D07382": {
-    "message": "Mingyi: The sect leader just summoned many uncles and aunts for a meeting-Uncle Yuankai, Aunt Jingci, even Uncle Ziying were called. It seems the sect leader must be announcing something important.",
+    "message": "Mingyi: The sect leader just summoned many Martial Uncles and Martial Aunts for a meeting-Martial Uncle Yuan Kai, Martial Aunt Jingci, even Martial Uncle Ziying were called. It seems the sect leader must be announcing something important.",
     "description": "Script: Q06.csb (#1611/1797) | Prev: 明弈：我师父人是很好，待我也很不错，可是如今妖界快要来了，他却还是整日沉迷于古剑典籍，一点新的仙术剑法都不教我 | Next: 明弈：那个柳梦璃是怎么了？从房间里冲出来就往卷云台上跑！"
   },
   "D07383": {
@@ -6452,7 +6452,7 @@
     "description": "Script: Q06.csb (#1613/1797) | Prev: 明弈：那个柳梦璃是怎么了？从房间里冲出来就往卷云台上跑！ | Next: 明弈：如今妖界与我们开战在即，我相信紫英师叔绝不会在这种时候弃师门而不顾，他、他一定是下山寻找对抗妖界的方法去"
   },
   "D07385": {
-    "message": "Mingyi: With the yao realm about to go to war with us, I believe Uncle Ziying would never abandon the sect at such a time. He... he must have gone down the mountain to find a way to fight the yao realm!",
+    "message": "Mingyi: With the yao realm about to go to war with us, I believe Martial Uncle Ziying would never abandon the sect at such a time. He... he must have gone down the mountain to find a way to fight the yao realm!",
     "description": "Script: Q06.csb (#1614/1797) | Prev: 明弈：不久前卷云台上黑云翻滚，我抬头一看，就看见现在的这个庞然大物了！ | Next: 璇玉：从这儿往上走就是卷云台，听派中的前辈们说，以前经常有弟子上卷云台静思，但自从十九年前本派与妖界在卷云台一"
   },
   "D07386": {
@@ -6468,7 +6468,7 @@
     "description": "Script: Q06.csb (#1617/1797) | Prev: 璇玉：掌门一直是个很严厉的人，派中弟子都很敬畏她，从来没有人敢违抗她的命令。我入门资历尚浅，每次看见掌门都会觉 | Next: 璇玉：我娘就是被山里的妖怪咬死的，幸好当时师父路过，才救了我一条命。我练好仙术，也要像其他师兄师姐一样下山除妖"
   },
   "D07389": {
-    "message": "Xuanyu: My mother was bitten to death by a mountain yaoguai. Luckily, Master passed by and saved my life. Once I master immortal arts, I'll go down the mountain to slay yaoguais like my Martial Brothers and sisters!",
+    "message": "Xuanyu: My mother was bitten to death by a mountain yaoguai. Luckily, Master passed by and saved my life. Once I master immortal arts, I'll go down the mountain to slay yaoguais like my Martial Brothers and Martial Sisters!",
     "description": "Script: Q06.csb (#1618/1797) | Prev: 璇玉：这几天我加紧修炼，终于把师父教给我的第一套剑法练好了，师父说我现在手里的这把剑要拿去重铸，等剑铸好了，再 | Next: 璇玉：我刚才去找师父，没想到师父被掌门召了去，听说掌门还召集了很多其他弟子，看来是有重要的事情要宣布。"
   },
   "D07390": {
@@ -6476,7 +6476,7 @@
     "description": "Script: Q06.csb (#1619/1797) | Prev: 璇玉：我娘就是被山里的妖怪咬死的，幸好当时师父路过，才救了我一条命。我练好仙术，也要像其他师兄师姐一样下山除妖 | Next: 璇玉：刚才那个是梦璃师妹吧？急急忙忙跑去卷云台，还差点撞到我身上！"
   },
   "D07391": {
-    "message": "Xuanyu: Was that Mengli just now? She rushed off to the Cloud Terrace in such a hurry, almost bumping into me!",
+    "message": "Xuanyu: Was that Martial Sister Mengli just now? She rushed off to the Cloud Terrace in such a hurry, almost bumping into me!",
     "description": "Script: Q06.csb (#1620/1797) | Prev: 璇玉：我刚才去找师父，没想到师父被掌门召了去，听说掌门还召集了很多其他弟子，看来是有重要的事情要宣布。 | Next: 璇玉：掌门到后山禁地去干什么呢？难道是禁地里藏着对付妖界的宝物，掌门要亲自去取？"
   },
   "D07392": {
@@ -6512,7 +6512,7 @@
     "description": "Script: Q06.csb (#1628/1797) | Prev: 虚尘：也许禁地之中藏有我派失传已久的“九天玄女破甲神咒”的咒文符法，掌门此去禁地，正是要取那符法来大破妖界。 | Next: 灵意：万安殿里供奉的，都是琼华派历代先辈，进去祭拜一定要恭敬！"
   },
   "D07400": {
-    "message": "Lingyi: TWan'an Hall enshrines the past generations of Qionghua Sect seniors. Enter to pay respects with reverence!",
+    "message": "Lingyi: Wan'an Hall enshrines the past generations of Qionghua Sect seniors. Enter to pay respects with reverence!",
     "description": "Script: Q06.csb (#1629/1797) | Prev: 虚尘：我最近钻研典籍，找到一种剑符，将此符附于剑刃之上，那些妖怪只要被剑刺伤，便会顷刻毙命！这确是我们对抗妖界 | Next: 灵意：万安殿内供奉着历代掌门用过的法器，那可都是了不起的法宝呢！"
   },
   "D07401": {
@@ -6596,15 +6596,15 @@
     "description": "Script: Q06.csb (#1649/1797) | Prev: 明觉：妖界随时会来，我问师父到底什么时候教我剑术，师父竟然说跟他修习只要背书，不用学剑！我、我能不能去找掌门要 | Next: 明觉：自从妖界在卷云台边出现，师父就扔给我一本《琼华符咒录》，让我每天都背诵一段出来，这上面写的都是些我看不明"
   },
   "D07421": {
-    "message": "Mingjue: Ever since the yao realm appeared near Cloud Terrace, Master threw me a copy of 'Qionghua Talisman Records' and made me memorize a section every day. It's all written in things I don't understand-how am I supposed to memorize it!",
+    "message": "Mingjue: Ever since the yao realm appeared near Cloud Terrace, Master threw me a copy of 'Qionghua Talisman Records' and made me memorize a section every day. It's full of things I don't understand-how am I supposed to memorize it!",
     "description": "Script: Q06.csb (#1650/1797) | Prev: 明觉：我整日跟着师父只念书，不学剑，如果妖界真的杀来，我岂不是只有被杀的份？ | Next: 明觉：原来师父给我的这本《琼华符咒录》是他亲自编撰的，里面这些拗口难背的句子，都是很厉害的降妖之术！"
   },
   "D07422": {
-    "message": "Mingjue: So this 'Qionghua Talisman Record' Master gave me was compiled by him personally. These difficult-to-memorize phrases inside are actually powerful yao-subduing techniques!",
+    "message": "Mingjue: So this 'Qionghua Talisman Records' Master gave me was compiled by him personally. These difficult-to-memorize phrases inside are actually powerful yao-subduing techniques!",
     "description": "Script: Q06.csb (#1651/1797) | Prev: 明觉：自从妖界在卷云台边出现，师父就扔给我一本《琼华符咒录》，让我每天都背诵一段出来，这上面写的都是些我看不明 | Next: 怀真：师父叫我来云经阁取一本《太玄经》，可虚止师叔却说那本书太旧了，再多翻会坏，若我真的要借，就帮他抄一本出来"
   },
   "D07423": {
-    "message": "Huaizhen: Master told me to fetch a copy of 'Tai Xuanjing' from the Cloud Scripture Pavilion, but Uncle Xuzhi said the book is too old and will break if handled more. If I really want to borrow it, I should copy one for him! I don't want to copy books!",
+    "message": "Huaizhen: Master told me to fetch a copy of 'Tai Xuanjing' from the Cloud Scripture Pavilion, but Martial Uncle Xuzhi said the book is too old and will break if handled more. If I really want to borrow it, I should copy one for him! I don't want to copy books!",
     "description": "Script: Q06.csb (#1652/1797) | Prev: 明觉：原来师父给我的这本《琼华符咒录》是他亲自编撰的，里面这些拗口难背的句子，都是很厉害的降妖之术！ | Next: 怀真：掌门真是个严厉的人，上次我练剑偷懒被她看见了，当下就被罚在最西南的思返谷面壁三天，从那之后我再也不敢偷懒"
   },
   "D07424": {
@@ -6620,15 +6620,15 @@
     "description": "Script: Q06.csb (#1655/1797) | Prev: 怀真：明觉师弟一直很想练剑，可谁叫他命不好，拜了一个只会读书从不练剑的师父？没有掌门的命令，除了他师父之外，没 | Next: 怀真：师父和很多师叔师伯都被掌门召去了，看样子是有重大的事情要说，我猜这一定又是和妖界有关！"
   },
   "D07427": {
-    "message": "Huaizhen: Master and many senior uncles and aunts have been summoned by the sect leader. It looks like something major is about to be discussed. I bet this is related to the yao realm again!",
+    "message": "Huaizhen: Master and many Martial Uncles and Martial Aunts have been summoned by the sect leader. It looks like something major is about to be discussed. I bet this is related to the yao realm again!",
     "description": "Script: Q06.csb (#1656/1797) | Prev: 怀真：都说妖界随时会来，这几天师父盯着我练剑，练得我腰酸腿也疼，晚上做梦都在挥剑！ | Next: 怀真：妖界都已经出现了，虚止师叔还不打算教明觉师弟剑术！难道真的要等妖界攻来，让明觉师弟被那些妖怪吃了不成？"
   },
   "D07428": {
-    "message": "Huaizhen: The yao realm has already appeared, but Uncle Xuzhi still doesn't plan to teach Martial Brother Mingjue sword techniques! Does he really want to wait until the yao realm attacks and let Martial Brother Mingjue be eaten by those monsters?",
+    "message": "Huaizhen: The yao realm has already appeared, but Martial Uncle Xuzhi still doesn't plan to teach Martial Brother Mingjue sword techniques! Does he really want to wait until the yao realm attacks and let Martial Brother Mingjue be eaten by those monsters?",
     "description": "Script: Q06.csb (#1657/1797) | Prev: 怀真：师父和很多师叔师伯都被掌门召去了，看样子是有重大的事情要说，我猜这一定又是和妖界有关！ | Next: 怀真：听明觉师弟说，其实虚止师叔会一种很厉害的咒法，只要念几句咒，就能杀妖怪！我怎么从来不知道本派还有那么厉害"
   },
   "D07429": {
-    "message": "Huaizhen: I heard from Martial Brother Mingjue that Uncle Xuzhi actually knows a very powerful curse spell-just chanting a few incantations can kill monsters! How come I never knew our sect had such formidable immortal arts?",
+    "message": "Huaizhen: I heard from Martial Brother Mingjue that Martial Uncle Xuzhi actually knows a very powerful curse spell-just chanting a few incantations can kill monsters! How come I never knew our sect had such formidable immortal arts?",
     "description": "Script: Q06.csb (#1658/1797) | Prev: 怀真：妖界都已经出现了，虚止师叔还不打算教明觉师弟剑术！难道真的要等妖界攻来，让明觉师弟被那些妖怪吃了不成？ | Next: 虚宜：自从十九年前，本派遭逢巨变，长老之位有不少至今仍然空悬，派中以修为尚浅的年轻弟子居多。"
   },
   "D07430": {
@@ -6636,7 +6636,7 @@
     "description": "Script: Q06.csb (#1659/1797) | Prev: 怀真：听明觉师弟说，其实虚止师叔会一种很厉害的咒法，只要念几句咒，就能杀妖怪！我怎么从来不知道本派还有那么厉害 | Next: 虚宜：本派长老分为威仪、肃武、慎行、执剑，所司各有不同，而在这之上，另有正法长老，负责监督其他长老，各长老之下"
   },
   "D07431": {
-    "message": "Xuyi: Our sect's elders are divided into Weiyi, Suwu, Shenxing, and Zhijian, each with different duties (ceremony, martial discipline, vigilance, and swordkeeping). Above them, there is an Elder Discipline, responsible for supervising the other elders. Under each elder, there are executive disciples to assist them.",
+    "message": "Xuyi: Our sect's elders are divided into Weiyi, Suwu, Shenxing, and Zhijian, each with different duties (ceremony, martial discipline, vigilance, and swordkeeping). Above them, there is a Discipline Elder, responsible for supervising the other elders. Under each elder, there are executive disciples to assist them.",
     "description": "Script: Q06.csb (#1660/1797) | Prev: 虚宜：自从十九年前，本派遭逢巨变，长老之位有不少至今仍然空悬，派中以修为尚浅的年轻弟子居多。 | Next: 虚宜：太一宫乃是掌门修行之所，若无要事，请勿随意闯入。"
   },
   "D07432": {
@@ -6664,7 +6664,7 @@
     "description": "Script: Q06.csb (#1666/1797) | Prev: 璇谨：承天剑台乃是派中重要的铸剑之所，像你这样新入门的弟子一定还没去过吧？通过这里的法阵可直接过去。 | Next: 璇谨：璇铁师妹拜在虚冶师伯门下快一年了，师伯只教她铸剑之法，不久前才开始教她剑术，想来也是因为妖界即将来犯……"
   },
   "D07438": {
-    "message": "Xuanjin: Martial Sister Xuan Tie has been under Master Xuye for almost a year. He only taught her sword-forging methods and recently began teaching her swordsmanship, likely because the yao realm is about to invade...",
+    "message": "Xuanjin: Martial Sister Xuantie has been under Martial Uncle Xuye for almost a year. He only taught her sword-forging methods and recently began teaching her swordsmanship, likely because the yao realm is about to invade...",
     "description": "Script: Q06.csb (#1667/1797) | Prev: 璇谨：那日我奉命下山除妖，未料遇到一个道士，还说要卖给我一把好剑，我只看一眼，就知道那是骗人的，琼华派弟子又怎 | Next: 璇谨：这几天一抬头就能看见妖界，偏偏又杀不进去，害得我一直想着它们什么时候会杀出来，整天都定不下心。"
   },
   "D07439": {
@@ -6672,7 +6672,7 @@
     "description": "Script: Q06.csb (#1668/1797) | Prev: 璇谨：璇铁师妹拜在虚冶师伯门下快一年了，师伯只教她铸剑之法，不久前才开始教她剑术，想来也是因为妖界即将来犯…… | Next: 璇谨：掌门闭关那么多天了，到底什么时候才能出关啊？"
   },
   "D07440": {
-    "message": "Xuanjin: The Sect Leader has been in seclusion for so many days now, when exactly will they emerge?",
+    "message": "Xuanjin: The Sect Leader has been in seclusion for so many days now, when exactly will she emerge?",
     "description": "Script: Q06.csb (#1669/1797) | Prev: 璇谨：这几天一抬头就能看见妖界，偏偏又杀不进去，害得我一直想着它们什么时候会杀出来，整天都定不下心。 | Next: 璇谨：妖界太平得不寻常！里面那些妖怪一定是在打什么坏主意，我们可得多防着些！"
   },
   "D07441": {
@@ -6692,7 +6692,7 @@
     "description": "Script: Q06.csb (#1673/1797) | Prev: 元现：明穹，你最近练剑虽很用心，但修为精进的速度却不比从前，是不是遇到什么困难了？ | Next: 元现：呵呵，这是好事，因为你的修为已经加深，所以你手中的这柄剑已不合你用了，自己去承天剑台，找你虚冶师伯为你重"
   },
   "D07445": {
-    "message": "Yuanxian: Hehe, this is a good thing. Because your cultivation has deepened, the sword in your hand is no longer suitable for you. Go to the Chengtian Sword Platform yourself and find your Uncle Xuye to forge a new sword for you!",
+    "message": "Yuanxian: Hehe, this is a good thing. Because your cultivation has deepened, the sword in your hand is no longer suitable for you. Go to the Chengtian Sword Platform yourself and find your Martial Uncle Xuye to forge a new sword for you!",
     "description": "Script: Q06.csb (#1674/1797) | Prev: 明穹：我只是觉得，越是加紧练剑，从剑中渡来的灵力仙气却越少……师父，这到底是怎么回事？ | Next: 元现：阁中所存的断水、鱼肠、惊鲵、莫邪、照胆五柄神剑，都是青铜铸成，而如今的剑，却都是百炼青钢。"
   },
   "D07446": {
@@ -6712,7 +6712,7 @@
     "description": "Script: Q06.csb (#1678/1797) | Prev: 元现：剑之五灵，一般是由铸剑的原石所定，但也不全是如此，本阁之中所藏之莫邪剑，同火阁中的干将剑，原出一石，却有 | Next: 明穹：师父，为何这把鱼肠剑只有半截？只有半截的剑也算宝剑？"
   },
   "D07450": {
-    "message": "Ming Qiong: Master, why is this Fish Gut Sword only half? Can a half sword still be considered a treasure?",
+    "message": "Ming Qiong: Master, why is this Yuchang Sword only half a blade? Can half a blade still be considered a treasure?",
     "description": "Script: Q06.csb (#1679/1797) | Prev: 元现：妖界按兵不动，我派弟子不如趁此机会再加紧修炼，无论如何，此战只许胜不许败，不然山下生灵涂炭，我们又如何向 | Next: 元现：鱼肠剑乃勇绝之剑，当年专诸以之刺王僚，鱼肠剑刺穿两层狻猊铠甲，刺穿第三层时剑断，然而却还是直直地刺入了王"
   },
   "D07451": {
@@ -6756,7 +6756,7 @@
     "description": "Script: Q06.csb (#1689/1797) | Prev: 静修：琼华派以剑为至尊至祥之物，门下弟子即使不会铸剑，却也懂得识剑、相剑之法。 | Next: 静修：妖界……小时候好像听师父提过，师父说妖界里面有众多残忍的妖孽，十九年前就残杀了许多本派的前辈！连前代掌门"
   },
   "D07461": {
-    "message": "Jingxiu: The yao realm... I seem to have heard Master mention it when I was young. Master said there were many cruel yaos inside, and nineteen years ago they slaughtered many of our sect's seniors! Even the former sect leader and elders were...",
+    "message": "Jingxiu: The yao realm... I seem to have heard Master mention it when I was young. Master said there were many cruel yaoguais inside, and nineteen years ago they slaughtered many of our sect's seniors! Even the former sect leader and elders were...",
     "description": "Script: Q06.csb (#1690/1797) | Prev: 静修：我从小就被师父带上山，记事起就在修习剑法仙术，偶尔也会被掌门派下山去除妖，除此之外就再无其他杂念了。 | Next: 静修：我相信掌门！她一定有万全之策，能带领我们对抗妖界！"
   },
   "D07462": {
@@ -6764,7 +6764,7 @@
     "description": "Script: Q06.csb (#1691/1797) | Prev: 静修：妖界……小时候好像听师父提过，师父说妖界里面有众多残忍的妖孽，十九年前就残杀了许多本派的前辈！连前代掌门 | Next: 静修：掌门已在禁地闭关，看来不日就可练成新的仙法，到时候我们攻入妖界，定然能为十九年前死去的前辈们报仇！"
   },
   "D07463": {
-    "message": "Jingxiu: The Sect Leader is already in seclusion at the forbidden area. It seems he'll soon master a new immortal technique. Once that happens, we'll invade the yao realm and surely avenge the seniors who died nineteen years ago!",
+    "message": "Jingxiu: The Sect Leader is already in seclusion at the forbidden area. It seems she'll soon master a new immortal technique. Once that happens, we'll invade the yao realm and surely avenge the seniors who died nineteen years ago!",
     "description": "Script: Q06.csb (#1692/1797) | Prev: 静修：我相信掌门！她一定有万全之策，能带领我们对抗妖界！ | Next: 静修：我不怕那些妖怪，我只相信邪不胜正，上天不会让我们落败的！"
   },
   "D07464": {
@@ -6776,7 +6776,7 @@
     "description": "Script: Q06.csb (#1694/1797) | Prev: 静修：我不怕那些妖怪，我只相信邪不胜正，上天不会让我们落败的！ | Next: 元观：人有五灵，剑亦有五灵，我派弟子修习仙剑之术，所用之剑除了需同自身修为相匹配之外，自然还需同自身的五灵相同"
   },
   "D07466": {
-    "message": "Yuan Guan: Humans have Five Spirits, and so do swords. Our sect disciples practice immortal sword arts; the swords they use must not only match their own cultivation but also align with their personal Five Spirits.",
+    "message": "Yuan Guan: Humans have Five Elements, and so do swords. Our sect disciples practice immortal sword arts; the swords they use must not only match their own cultivation but also align with their personal Five Elements.",
     "description": "Script: Q06.csb (#1695/1797) | Prev: 元观：唉……真为这里藏着的宝剑感到可惜！就算是再好再厉害，却从来没人去用，没人用的话，那跟一般士大夫屋子里挂墙 | Next: 元观：修道之人多半要使用法器，用的久了，便有可能成为法宝，派中大部分弟子虽然都是用剑，但用其他兵器的也不是没有"
   },
   "D07467": {
@@ -6800,7 +6800,7 @@
     "description": "Script: Q06.csb (#1700/1797) | Prev: 静悟：听，阁中是不是有龙吟虎啸之声？这是阁中所藏“腾空剑”发出的声音哦～ | Next: 静悟：我所用的剑，是仿此阁中大夏龙雀的外形而铸，其实世间大多宝剑，都已不是真身了，后人仿制的东西，即使再不错，"
   },
   "D07472": {
-    "message": "Jingwu: The sword I use is forged to imitate the shape of the Daxia Longque in this pavilion. In fact, most famous swords in the world are no longer the originals. Things imitated by later generations, even if quite good, where is the spiritual essence of the original?",
+    "message": "Jingwu: The sword I use is forged to imitate the shape of the Daxia Longque in this pavilion. In fact, most famous swords in the world are no longer the originals. Even if imitations by later generations are quite good, where is the spiritual essence of the original?",
     "description": "Script: Q06.csb (#1701/1797) | Prev: 静悟：我喜欢剑，但不喜欢铸剑。会练剑也是因为喜欢剑，如果不好好练，修为不提升，就不能用更好的剑嘛～ | Next: 静悟：那妖界入口黑气腾腾，一看就知道是不祥之地，其中的妖怪就算再凶残邪恶也不稀奇了！"
   },
   "D07473": {
@@ -6824,7 +6824,7 @@
     "description": "Script: Q06.csb (#1706/1797) | Prev: 元安：相传湛卢剑乃“君有道，剑在侧，国兴旺。君无道，剑飞弃，国破败。”如此说来，既然此剑存于我派，我派必然能够 | Next: 元安：掌门吩咐大家不要靠近妖界，看来暂时还不打算进攻？……为什么一定要打呢？难道没有办法以仁义说退妖界？"
   },
   "D07478": {
-    "message": "Yuan'an: The sect leader ordered everyone not to approach the yao realm; it seems there's no plan to attack for now?... Why must we fight? Isn't there a way to persuade the yao realm with benevolence?",
+    "message": "Yuan'an: The sect leader ordered everyone not to approach the yao realm; it seems there's no plan to attack for now?... Why must we fight? Isn't there a way to persuade the yao realm to withdraw through benevolence and righteousness?",
     "description": "Script: Q06.csb (#1707/1797) | Prev: 元安：大家本来安安定定的，该什么时候练功就什么时候练功，该什么时候诵经就什么时候诵经，可一听说妖界要来，大家从 | Next: 元安：妖界至今只是与我派对峙，到底要到何时才能打破僵局？难道打破僵局之时，就是血流成河之日？"
   },
   "D07479": {
@@ -6856,7 +6856,7 @@
     "description": "Script: Q06.csb (#1714/1797) | Prev: 怀望：妖界一直留在卷云台不走，一定有诡计！我们真应该先下手为强，等他们攻过来，岂不是被动了？ | Next: 怀忍：听说蜀山仙剑派也有剑阁，但其中收藏，不能与我派相提并论。"
   },
   "D07486": {
-    "message": "Huai Ren: I heard the Shu Mountain Sword Immortal Sect also has a Sword Pavilion, but its collection cannot compare to ours.",
+    "message": "Huai Ren: I heard the Shu Mountain Immortal Sword Sect also has a Sword Pavilion, but its collection cannot compare to ours.",
     "description": "Script: Q06.csb (#1715/1797) | Prev: 怀忍：修仙讲求炼气化神，我派以剑修仙，其实也是通过习剑来吸收天地元灵。 | Next: 怀忍：只要一想到妖界即将来犯，我就心烦意乱，师父让我到处走走，平平心气再练剑，不然一定会走火入魔。"
   },
   "D07487": {
@@ -6872,7 +6872,7 @@
     "description": "Script: Q06.csb (#1718/1797) | Prev: 怀忍：我已做好与妖界殊死相搏的准备，就算为此丢了性命，只要其他同门能击退妖界，我也算死得其所了！ | Next: 元志：虚冶师兄的铸剑之术是我派中数一数二的，但我所用的佩剑仍是由自己亲手打造，我常来此处，也是为了向虚冶师兄多"
   },
   "D07490": {
-    "message": "Yuan Zhi: Martial Brother Xu Ye's sword-forging skills are among the best in our sect. But the sword I use was forged by my own hands. I often come here to seek more advice from Martial Brother Xu Ye on sword-forging techniques.",
+    "message": "Yuan Zhi: Martial Brother Xuye's sword-forging skills are among the best in our sect. But the sword I use was forged by my own hands. I often come here to seek more advice from Martial Brother Xuye on sword-forging techniques.",
     "description": "Script: Q06.csb (#1719/1797) | Prev: 怀忍：我这几日完全不能平心静气，只想着能快点与妖界对上，痛痛快快地打一场，即使战死，也比现在这样干着急的好！ | Next: 元志：我入门多年，或许是资质不佳，最近几年来修为一直在道家第五重境界徘徊，无论如何修习，也难有寸进。"
   },
   "D07491": {
@@ -6892,31 +6892,31 @@
     "description": "Script: Q06.csb (#1723/1797) | Prev: 元志：掌门派了许多弟子把守禁地，但我记得，以前禁地似乎是无人把守的，其中的秘密怕是只有掌门与长老知道。 | Next: 虚冶：你是紫英师弟的师侄，铸剑之事自然可以由他出马，就不须我班门弄斧了。"
   },
   "D07495": {
-    "message": "Xu Ye: You are Martial Brother Ziying's disciple-nephew. Sword-forging matters naturally fall to him; no need for me to show off before an expert.",
+    "message": "Xuye: You are Martial Brother Ziying's martial nephew. Sword-forging matters naturally fall to him; no need for me to show off before an expert.",
     "description": "Script: Q06.csb (#1724/1797) | Prev: 元志：紫英师弟以前常来剑台，最近却不出现了，难道真的像有些弟子传言的那样，他被逐出师门了？ | Next: 虚冶：五灵剑阁之中所藏的很多青铜宝剑，其铸造之法都十分高明。只是古人造剑之术大都失传，如今只能看着这些剑，却很"
   },
   "D07496": {
-    "message": "Xu Ye: Many of the bronze swords stored in the Five Elements Sword Pavilion are crafted with highly advanced techniques. It's just that most ancient sword-making methods have been lost; now we can only look at these swords but find it hard to glean any insights from them.",
+    "message": "Xuye: Many of the bronze swords stored in the Five Elements Sword Pavilion are crafted with highly advanced techniques. It's just that most ancient sword-making methods have been lost; now we can only look at these swords but find it hard to glean any insights from them.",
     "description": "Script: Q06.csb (#1725/1797) | Prev: 虚冶：你是紫英师弟的师侄，铸剑之事自然可以由他出马，就不须我班门弄斧了。 | Next: 虚冶：近日派中弟子都在加紧修习，前来我处要我帮忙重铸他们手中长剑的，也不在少数。"
   },
   "D07497": {
-    "message": "Xu Ye: Recently, disciples in the sect have been intensifying their training. Quite a few have come to me asking to reforge their longswords.",
+    "message": "Xuye: Recently, disciples in the sect have been intensifying their training. Quite a few have come to me asking to reforge their longswords.",
     "description": "Script: Q06.csb (#1726/1797) | Prev: 虚冶：五灵剑阁之中所藏的很多青铜宝剑，其铸造之法都十分高明。只是古人造剑之术大都失传，如今只能看着这些剑，却很 | Next: 虚冶：铸剑之术需配合地利，我派有灵力守护，四季如春，外邪不侵，灵气充盈，是铸剑的最佳场所。"
   },
   "D07498": {
-    "message": "Xu Ye: Sword forging requires matching the geographical advantages. Our sect has spiritual protection, spring-like seasons all year round, free from external evils, and filled with spiritual energy, making it the best place for sword forging.",
+    "message": "Xuye: Sword forging requires matching the geographical advantages. Our sect has spiritual protection, spring-like seasons all year round, free from external evils, and filled with spiritual energy, making it the best place for sword forging.",
     "description": "Script: Q06.csb (#1727/1797) | Prev: 虚冶：近日派中弟子都在加紧修习，前来我处要我帮忙重铸他们手中长剑的，也不在少数。 | Next: 虚冶：一日之中，辰时乃铸剑的最佳时辰，通常我都是在辰时将金石或旧剑入炉，开始冶炼的。"
   },
   "D07499": {
-    "message": "Xu Ye: Within a day, the Chen hour is the best time for sword forging. Usually, I place the metal or old swords into the furnace at Chen hour to begin smelting.",
+    "message": "Xuye: Within a day, the Chen hour is the best time for sword forging. Usually, I place the metal or old swords into the furnace at Chen hour to begin smelting.",
     "description": "Script: Q06.csb (#1728/1797) | Prev: 虚冶：铸剑之术需配合地利，我派有灵力守护，四季如春，外邪不侵，灵气充盈，是铸剑的最佳场所。 | Next: 虚冶：与妖界开战在即，届时长剑的损毁定然不计其数，我一定要再多铸一些，以备不时之需！"
   },
   "D07500": {
-    "message": "Xu Ye: With the war against the yao realm imminent, countless swords will surely be damaged. I must forge many more to prepare for any need!",
+    "message": "Xuye: With the war against the yao realm imminent, countless swords will surely be damaged. I must forge many more to prepare for any need!",
     "description": "Script: Q06.csb (#1729/1797) | Prev: 虚冶：一日之中，辰时乃铸剑的最佳时辰，通常我都是在辰时将金石或旧剑入炉，开始冶炼的。 | Next: 明炼：嘻嘻，我乃执剑执事弟子——座下的大弟子明炼是也～师傅铸剑的功夫，我已经学了七、八分了～"
   },
   "D07501": {
-    "message": "Minglian: Hehe, I am Minglian, the grand disciple under the Sword-Wielding Steward Disciple~ I've already mastered seven or eight parts of Master's sword-forging skills~",
+    "message": "Minglian: Hehe, I am Minglian, the senior disciple under the Sword-Wielding Steward Disciple~ I've already mastered seventy or eighty percent of Master's sword-forging skills~",
     "description": "Script: Q06.csb (#1730/1797) | Prev: 虚冶：与妖界开战在即，届时长剑的损毁定然不计其数，我一定要再多铸一些，以备不时之需！ | Next: 璇铁：明炼你少骗人了！谁都知道你才刚入门两年～整日跟在师父身边就知道偷懒～上次还把师父好不容易找来的一块铜石给"
   },
   "D07502": {
@@ -6924,7 +6924,7 @@
     "description": "Script: Q06.csb (#1731/1797) | Prev: 明炼：嘻嘻，我乃执剑执事弟子——座下的大弟子明炼是也～师傅铸剑的功夫，我已经学了七、八分了～ | Next: 明炼：嘿嘿，璇铁师妹，你别总是揭我老底呀～而且上次那块铜石，后来还不是让师父给炼成了一把好剑？"
   },
   "D07503": {
-    "message": "Minglian: Hehe, Sister Xuantie, don't always expose my old secrets~ And that copper ore last time, didn't Master later forge it into a fine sword?",
+    "message": "Minglian: Hehe, Martial Sister Xuantie, don't always expose my old secrets~ And that copper ore last time, didn't Master later forge it into a fine sword?",
     "description": "Script: Q06.csb (#1732/1797) | Prev: 璇铁：明炼你少骗人了！谁都知道你才刚入门两年～整日跟在师父身边就知道偷懒～上次还把师父好不容易找来的一块铜石给 | Next: 璇铁：我只是说实话而已！师父炼得好是师父的本事，你毁了好石头，是你闯的祸，少把这两件事儿扯到一块儿～"
   },
   "D07504": {
@@ -6936,7 +6936,7 @@
     "description": "Script: Q06.csb (#1734/1797) | Prev: 璇铁：我只是说实话而已！师父炼得好是师父的本事，你毁了好石头，是你闯的祸，少把这两件事儿扯到一块儿～ | Next: 明炼：师父好像很中意璇铁师妹带回来的并州剑，不过师父也说那剑只是材质好，铸剑的人功夫不怎么样。"
   },
   "D07506": {
-    "message": "Minglian: Master seems quite fond of the Bingzhou Sword that Sister Xuantie brought back, but Master also said the sword is only good in material; the craftsmanship of the swordsmith isn't much.",
+    "message": "Minglian: Master seems quite fond of the Bingzhou Sword that Martial Sister Xuantie brought back, but Master also said the sword is only good in material; the craftsmanship of the swordsmith isn't much.",
     "description": "Script: Q06.csb (#1735/1797) | Prev: 明炼：最近一直帮师父铸剑，现在我的铸剑术也有很大的精进～看，我身上的这把剑，就是自己铸的，连师父都夸我呢！ | Next: 明炼：为了和妖界对抗，很多同门都到承天剑台来重铸宝剑，师父、师妹和我三个人加起来，好不容易才忙完那些事。"
   },
   "D07507": {
@@ -6948,7 +6948,7 @@
     "description": "Script: Q06.csb (#1737/1797) | Prev: 明炼：为了和妖界对抗，很多同门都到承天剑台来重铸宝剑，师父、师妹和我三个人加起来，好不容易才忙完那些事。 | Next: 璇铁：我拜在虚冶师父门下，师父给我取了个名字叫“璇铁”，说什么音同“玄铁”，是上好的造剑之材，可、可哪有女孩子"
   },
   "D07509": {
-    "message": "Xuantie: I apprenticed under Master Xuye, who gave me the name 'Xuan Tie', saying it sounds like 'Xuan Iron'-a top-grade sword-making material. But, but what kind of name is that for a girl!",
+    "message": "Xuantie: I apprenticed under Master Xuye, who gave me the name 'Xuantie', saying it sounds like 'Xuan Iron'-a top-grade sword-making material. But, but what kind of name is that for a girl!",
     "description": "Script: Q06.csb (#1738/1797) | Prev: 明炼：妖界和琼华派对峙已久，所有弟子都在备战，我和师妹虽然只是以铸剑术见长，但要斩妖除魔，我们也是义不容辞的！ | Next: 璇铁：虚冶师父人很和气，待我们也好，就是整日沉迷铸剑炼铁，教了我御剑术之后，就只教辨石采石、熔炼铸造，再也没教"
   },
   "D07510": {
@@ -6992,7 +6992,7 @@
     "description": "Script: Q06.csb (#1748/1797) | Prev: 静空：虽说紫英师弟的铸剑之法得了前代执剑长老的真传，可能比虚冶师兄更胜一筹，但他平时不太亲自铸剑，其他同门好像 | Next: 静空：如今本派弟子的佩剑，大多出自虚冶师兄之手。新入门的弟子会遵师命来此选剑。若已铸好的剑中没有合用的，虚冶师"
   },
   "D07520": {
-    "message": "Jingkong: Nowadays, most of our sect's disciples' swords are crafted by Brother Xuye. New disciples follow their master's orders to come here and choose a sword. If none of the already forged swords suit them, Brother Xuye will tailor-make a sword based on the new disciple's aptitude and personality.",
+    "message": "Jingkong: Nowadays, most of our sect's disciples' swords are crafted by Martial Brother Xuye. New disciples follow their master's orders to come here and choose a sword. If none of the already forged swords suit them, Martial Brother Xuye will tailor-make a sword based on the new disciple's aptitude and personality.",
     "description": "Script: Q06.csb (#1749/1797) | Prev: 静空：承天剑台以太极为形，分为极寒和极热两边，一边用来熔铁，另一边用来淬剑，若是修为不深的弟子来了这里，单是冷 | Next: 静空：妖界既然来了，我们更是要平心静气，不可乱了方寸，给那些妖物可趁之机！"
   },
   "D07521": {
@@ -7044,7 +7044,7 @@
     "description": "Script: Q06.csb (#1761/1797) | Prev: 灵思：师父说修仙要没有“欲求”……可是灵思很想变成仙人，踩着云在天上飞，这个……算不算师父说的“欲求”呢？ | Next: 灵思：上回，我问师父，既然不能杀生，为什么却要杀妖怪？结果师父大发雷霆，罚我在思返谷面壁了整整三天……我、我到"
   },
   "D07533": {
-    "message": "Lingsi: Last time, I asked Master: since we can't kill living beings, why do we kill yaoguais? Master flew into a rage and punished me to meditate in Reflection Valley for three whole days... Wh-what did I do wrong...",
+    "message": "Lingsi: Last time, I asked Master: since we can't kill living beings, why do we kill yaoguais? Master flew into a rage and punished me by making me face the wall in Reflection Valley for three whole days... Wh-what did I do wrong...",
     "description": "Script: Q06.csb (#1762/1797) | Prev: 灵思：杀妖怪是行善积德……可是师父教导我的戒律，不是说不能杀生吗？好奇怪哦……灵思不明白，你能明白吗？ | Next: 灵思：为什么师兄师姐都说妖界很可怕呢？虽然现在风大了一点，但是那个妖界……好像也没什么呀？"
   },
   "D07534": {
@@ -7056,11 +7056,11 @@
     "description": "Script: Q06.csb (#1764/1797) | Prev: 灵思：为什么师兄师姐都说妖界很可怕呢？虽然现在风大了一点，但是那个妖界……好像也没什么呀？ | Next: 静澈：斩妖除魔是修行之人应尽之责，我昆仑琼华派虽然不像蜀山仙剑派那样经常入世除妖，但弟子偶有下山，遇到妖孽也会"
   },
   "D07536": {
-    "message": "Jingche: Vanquishing demons and yaoguais is the duty of cultivators. Although our Kunlun Qionghua Sect doesn't frequently enter the mortal world to eliminate fiends like the Shu Mountain Immortal Sword Sect, when disciples occasionally descend the mountain and encounter yaoguai, we still do our utmost to eradicate them.",
+    "message": "Jingche: Vanquishing demons and yaoguai is the duty of cultivators. Although our Kunlun Qionghua Sect doesn't frequently enter the mortal world to eliminate fiends like the Shu Mountain Immortal Sword Sect, when disciples occasionally descend the mountain and encounter yaoguai, we still do our utmost to eradicate them.",
     "description": "Script: Q06.csb (#1765/1797) | Prev: 静澈：听闻蜀山仙剑派有锁妖塔，门下弟子入世除妖，却仅是将妖投入塔中而已。依我看，妖孽留在世上终是祸害，该全都杀 | Next: 静澈：哼！这妖界简直胆大包天，竟敢欺到我琼华派的头上来！若是让它们大摇大摆地走出来为祸人间，我昆仑琼华派的颜面"
   },
   "D07537": {
-    "message": "Jingche: Hmph! This yao realm are utterly audacious, daring to provoke our Qionghua Sect! If we let them swagger out to wreak havoc in the mortal realm, what face would our Kunlun Qionghua Sect have left?!",
+    "message": "Jingche: Hmph! This yao realm is utterly audacious, daring to provoke our Qionghua Sect! If we let them swagger out to wreak havoc in the mortal realm, what face would our Kunlun Qionghua Sect have left?!",
     "description": "Script: Q06.csb (#1766/1797) | Prev: 静澈：斩妖除魔是修行之人应尽之责，我昆仑琼华派虽然不像蜀山仙剑派那样经常入世除妖，但弟子偶有下山，遇到妖孽也会 | Next: 静澈：不管那妖界到底想做什么，妖孽留在世上总是祸患！就算它们现在没有敌意，也不能保证它们日后不会为祸人间！"
   },
   "D07538": {
@@ -7072,7 +7072,7 @@
     "description": "Script: Q06.csb (#1768/1797) | Prev: 静澈：不管那妖界到底想做什么，妖孽留在世上总是祸患！就算它们现在没有敌意，也不能保证它们日后不会为祸人间！ | Next: 元贤：派中的师叔师伯大都已经过世，即使仍然健在，也常年云游在外，很少露面。"
   },
   "D07540": {
-    "message": "Yuanxian: Most of the sect's uncles and elders have already passed away. Even those still alive often travel abroad and rarely show themselves.",
+    "message": "Yuanxian: Most of the sect's Martial Uncles and elders have already passed away. Even those still alive often travel abroad and rarely show themselves.",
     "description": "Script: Q06.csb (#1769/1797) | Prev: 元贤：我派“人剑合一”的修仙之术，对人和剑的五灵相配极其倚重，对新入门的弟子来说，头等大事就是选择自己的佩剑。 | Next: 元贤：即使是神兵利刃，如果没有与之匹配的人来使用，也和凡铁无异。虽说宝剑难求，然而真正懂得养剑用剑的人，却也未"
   },
   "D07541": {
@@ -7124,7 +7124,7 @@
     "description": "Script: Q06.csb (#1781/1797) | Prev: 明尘：你们是从播仙镇来的吗？镇上的人现在过得好不好？自从上山之后，我还从来没有回去看过呢…… | Next: 明尘：韩师妹他们年纪小，又是刚刚入门，稍微闯一下祸也是情有可原的，希望紫英师叔不要总是罚他们才好……"
   },
   "D07553": {
-    "message": "Mingchen: Martial Sister Han and the others are young and newly enrolled, so it's understandable if they cause a little trouble. I hope Uncle Ziying won't always punish them...",
+    "message": "Mingchen: Martial Sister Han and the others are young and newly enrolled, so it's understandable if they cause a little trouble. I hope Martial Uncle Ziying won't always punish them...",
     "description": "Script: Q06.csb (#1782/1797) | Prev: 明尘：小的时候仰慕山上的天神，我一个人上了仙山，没想到真的被师父收入了门下，只不过山上住的却不是天神，和山下人 | Next: 明尘：好像很多师兄弟都很在意韩师妹在上山前的行止，但那都是过去的事情了，韩师妹在派中虽然经常闯祸，但也没惹到他"
   },
   "D07554": {
@@ -7140,7 +7140,7 @@
     "description": "Script: Q06.csb (#1785/1797) | Prev: 明尘：我上仙山修行，为的就是能像天神一样保护山下的人，就算我死了，也绝不让妖怪伤及播仙镇分毫！ | Next: 璇枢：师父整天盯着我练剑，练得我烦也烦死了！这卷云台平常没什么人来，我偷偷溜上来喘口气，师父一定找不着我～"
   },
   "D07557": {
-    "message": "Xuanshu: Master watches me practice sword all day, it's driving me crazy! Cloud Terrace usually has few visitors. I sneaked up here to catch my breath-Master definitely won't find me~",
+    "message": "Xuanshu: Master watches me practice swordplay all day, it's driving me crazy! Cloud Terrace usually has few visitors. I sneaked up here to catch my breath-Master definitely won't find me~",
     "description": "Script: Q06.csb (#1786/1797) | Prev: 明尘：等掌门出关，我们就要和妖界正面交锋了吧？如果这次能顺利打退妖界，而且我也能活下来，我一定要下山，回播仙镇 | Next: 元隐：璇枢！我让你在剑舞坪习剑，你怎么跑这里来偷懒？！"
   },
   "D07558": {
@@ -7168,7 +7168,7 @@
     "description": "Script: Q06.csb (#1792/1797) | Prev: 元隐：跟你说了不要待在卷云台上，如果一定要静思，就去思返谷！ | Next: 虚合：哈哈，《钉耙秘笈》！真是太好啦！师侄你为寻此物，想必是费了一番功夫吧？日后若需什么灵丹妙药，便到龙芽道丹"
   },
   "D07564": {
-    "message": "Xuhe: Haha, 'Rake Secret Manual'! Excellent! Nephew, you must have gone through quite some trouble to find this, right? In the future, if you need any elixirs or medicines, come to Longya Medicines. Your uncle here definitely won't shortchange you!",
+    "message": "Xuhe: Haha, 'Rake Secret Manual'! Excellent! Martial nephew, you must have gone through quite some trouble to find this, right? In the future, if you need any elixirs or medicines, come to Longya Medicines. Your Martial Uncle here definitely won't shortchange you!",
     "description": "Script: Q06.csb (#1793/1797) | Prev: 璇枢：啊？思返谷？！那我、我还是跟师父你下去，向师父讨教就行了…… | Next: 开启新交易品"
   },
   "D07565": {
@@ -7176,11 +7176,11 @@
     "description": "Script: Q06.csb (#1794/1797) | Prev: 虚合：哈哈，《钉耙秘笈》！真是太好啦！师侄你为寻此物，想必是费了一番功夫吧？日后若需什么灵丹妙药，便到龙芽道丹 | Next: 明锻：玉柄龙吟剑！真的是玉柄龙吟剑！这把剑果然是以奇石所铸，其造剑技艺，不在我师父之下！太感谢了！这几张图谱是"
   },
   "D07566": {
-    "message": "Mingduan: The Jade-Hilt DragonSword! It really is the Jade-Hilt DragonSword! This sword is indeed forged from rare ore, and its crafting skill is not inferior to my master's! Thank you so much! These few diagrams are what my Martial Siblings, and I have studied together. I'll give them to you as thanks!",
+    "message": "Mingduan: The Jade-Hilt DragonSword! It really is the Jade-Hilt DragonSword! This sword is indeed forged from rare ore, and its crafting skill is not inferior to my master's! Thank you so much! These few diagrams are what my Martial Siblings and I have studied together. I'll give them to you as thanks!",
     "description": "Script: Q06.csb (#1795/1797) | Prev: 开启新交易品 | Next: 我那怀见徒儿用惯了药锄，我特地为他创了一套锄法。以剑法入锄法虽然可行，但两者到底有所区别，若能找到一本<col"
   },
   "D07567": {
-    "message": "My disciple Huaijian is used to his medicine hoe, so I created a hoe technique for him. Swordplay can work, but there are differences. A <colour red=255 green=187 blue=0 alpha=255>Rake Manual</colour><dc0> would greatly help my new technique! Martial nephew, could you find one for me? Will you help?</dc0>",
+    "message": "My disciple Huaijian is used to his medicine hoe, so I created a hoe technique for him. Swordplay can work, but there are differences. A <colour red=255 green=187 blue=0 alpha=255>Rake Secret Manual</colour><dc0> would greatly help my new technique! Martial nephew, could you find one for me?</dc0><br/><dc0>Will you help?</dc0>",
     "description": "Script: Q06.csb (#1796/1797) | Prev: 明锻：玉柄龙吟剑！真的是玉柄龙吟剑！这把剑果然是以奇石所铸，其造剑技艺，不在我师父之下！太感谢了！这几张图谱是 | Next: 我听说有<colour red=255 green=187 blue=0 alpha=255>一把剑名“玉柄龙 | Tags: preserve all <...> markup tags exactly"
   },
   "D07568": {

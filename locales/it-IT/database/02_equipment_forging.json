@@ -1,0 +1,2054 @@
+{
+  "B00043": {
+    "message": "装备大类",
+    "description": "Table: EquipClass | Field: [表说明]"
+  },
+  "B00044": {
+    "message": "武器",
+    "description": "Table: EquipClass | Field: [条目#0]"
+  },
+  "B00045": {
+    "message": "头部",
+    "description": "Table: EquipClass | Field: [条目#1]"
+  },
+  "B00046": {
+    "message": "身体",
+    "description": "Table: EquipClass | Field: [条目#2]"
+  },
+  "B00047": {
+    "message": "足部",
+    "description": "Table: EquipClass | Field: [条目#3]"
+  },
+  "B00048": {
+    "message": "佩戴",
+    "description": "Table: EquipClass | Field: [条目#4]"
+  },
+  "B00049": {
+    "message": "装备种类",
+    "description": "Table: EquipType | Field: [表说明]"
+  },
+  "B00050": {
+    "message": "剑",
+    "description": "Table: EquipType | Field: [条目#0]"
+  },
+  "B00051": {
+    "message": "双剑",
+    "description": "Table: EquipType | Field: [条目#1]"
+  },
+  "B00052": {
+    "message": "琴",
+    "description": "Table: EquipType | Field: [条目#2]"
+  },
+  "B00053": {
+    "message": "头部防具",
+    "description": "Table: EquipType | Field: [条目#3]"
+  },
+  "B00054": {
+    "message": "身体防具",
+    "description": "Table: EquipType | Field: [条目#4]"
+  },
+  "B00055": {
+    "message": "足部防具",
+    "description": "Table: EquipType | Field: [条目#5]"
+  },
+  "B00056": {
+    "message": "佩戴",
+    "description": "Table: EquipType | Field: [条目#6]"
+  },
+  "B00195": {
+    "message": "装备关系表",
+    "description": "Table: EquipRelation | Field: [表说明]"
+  },
+  "B00196": {
+    "message": "大类",
+    "description": "Table: EquipRelation | Field: [列名]CLASS"
+  },
+  "B00197": {
+    "message": "子类型",
+    "description": "Table: EquipRelation | Field: [列名]TYPE"
+  },
+  "B00198": {
+    "message": "人物成长参数",
+    "description": "Table: UpgradeParam | Field: [表说明]"
+  },
+  "B00199": {
+    "message": "人物ID",
+    "description": "Table: UpgradeParam | Field: [列名]ID"
+  },
+  "B00200": {
+    "message": "精成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]HpUpgradeParam1"
+  },
+  "B00201": {
+    "message": "精成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]HpUpgradeParam2"
+  },
+  "B00202": {
+    "message": "精成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]HpUpgradeParam3"
+  },
+  "B00203": {
+    "message": "精成长参数4",
+    "description": "Table: UpgradeParam | Field: [列名]HpUpgradeParam4"
+  },
+  "B00204": {
+    "message": "神成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam1"
+  },
+  "B00205": {
+    "message": "神成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam2"
+  },
+  "B00206": {
+    "message": "神成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]MpUpgradeParam3"
+  },
+  "B00207": {
+    "message": "武成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam1"
+  },
+  "B00208": {
+    "message": "武成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam2"
+  },
+  "B00209": {
+    "message": "武成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]PhysicalUpgradeParam3"
+  },
+  "B00210": {
+    "message": "防成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]ToughnessUpgradeParam1"
+  },
+  "B00211": {
+    "message": "防成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]ToughnessUpgradeParam2"
+  },
+  "B00212": {
+    "message": "防成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]ToughnessUpgradeParam3"
+  },
+  "B00213": {
+    "message": "速成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]SpeedUpgradeParam1"
+  },
+  "B00214": {
+    "message": "速成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]SpeedUpgradeParam2"
+  },
+  "B00215": {
+    "message": "速成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]SpeedUpgradeParam3"
+  },
+  "B00216": {
+    "message": "运成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]LuckyUpgradeParam1"
+  },
+  "B00217": {
+    "message": "运成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]LuckyUpgradeParam2"
+  },
+  "B00218": {
+    "message": "运成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]LuckyUpgradeParam3"
+  },
+  "B00219": {
+    "message": "灵成长参数1",
+    "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam1"
+  },
+  "B00220": {
+    "message": "灵成长参数2",
+    "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam2"
+  },
+  "B00221": {
+    "message": "灵成长参数3",
+    "description": "Table: UpgradeParam | Field: [列名]WillUpgradeParam3"
+  },
+  "B00291": {
+    "message": "角色ID",
+    "description": "Table: UpgradeData | Field: [列名]ROLE_ID"
+  },
+  "B00292": {
+    "message": "等级",
+    "description": "Table: UpgradeData | Field: [列名]CA_LEVEL"
+  },
+  "B00293": {
+    "message": "经验值",
+    "description": "Table: UpgradeData | Field: [列名]CA_EXPERIENCE"
+  },
+  "B00294": {
+    "message": "精最大值",
+    "description": "Table: UpgradeData | Field: [列名]CA_MAX_HP"
+  },
+  "B00295": {
+    "message": "气增加量",
+    "description": "Table: UpgradeData | Field: [列名]CA_ADDITIONAL_RAGE"
+  },
+  "B00296": {
+    "message": "神最大值",
+    "description": "Table: UpgradeData | Field: [列名]CA_MAX_MP"
+  },
+  "B00297": {
+    "message": "武",
+    "description": "Table: UpgradeData | Field: [列名]CA_PHYSICAL"
+  },
+  "B00298": {
+    "message": "防",
+    "description": "Table: UpgradeData | Field: [列名]CA_TOUGHNESS"
+  },
+  "B00299": {
+    "message": "速",
+    "description": "Table: UpgradeData | Field: [列名]CA_SPEED"
+  },
+  "B00300": {
+    "message": "运",
+    "description": "Table: UpgradeData | Field: [列名]CA_LUCKY"
+  },
+  "B00301": {
+    "message": "灵",
+    "description": "Table: UpgradeData | Field: [列名]CA_WILL"
+  },
+  "B00302": {
+    "message": "水",
+    "description": "Table: UpgradeData | Field: [列名]EFE_WATER"
+  },
+  "B00303": {
+    "message": "火",
+    "description": "Table: UpgradeData | Field: [列名]EFE_FIRE"
+  },
+  "B00304": {
+    "message": "雷",
+    "description": "Table: UpgradeData | Field: [列名]EFE_THUNDER"
+  },
+  "B00305": {
+    "message": "风",
+    "description": "Table: UpgradeData | Field: [列名]EFE_AIR"
+  },
+  "B00306": {
+    "message": "土",
+    "description": "Table: UpgradeData | Field: [列名]EFE_EARTH"
+  },
+  "B00307": {
+    "message": "物理伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_PHYSICAL_ADDITIONAL"
+  },
+  "B00308": {
+    "message": "水属性伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_WATER_ADDITIONAL"
+  },
+  "B00309": {
+    "message": "火属性伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_FIRE_ADDITIONAL"
+  },
+  "B00310": {
+    "message": "雷属性伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_THUNDER_ADDITIONAL"
+  },
+  "B00311": {
+    "message": "风属性伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_AIR_ADDITIONAL"
+  },
+  "B00312": {
+    "message": "土属性伤害追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_EARTH_ADDITIONAL"
+  },
+  "B00313": {
+    "message": "物理伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_PHYSICAL_EXTRACT"
+  },
+  "B00314": {
+    "message": "水属性伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_WATER_EXTRACT"
+  },
+  "B00315": {
+    "message": "火属性伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_FIRE_EXTRACT"
+  },
+  "B00316": {
+    "message": "雷属性伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_THUNDER_EXTRACT"
+  },
+  "B00317": {
+    "message": "风属性伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_AIR_EXTRACT"
+  },
+  "B00318": {
+    "message": "土属性伤害吸收",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_EARTH_EXTRACT"
+  },
+  "B00319": {
+    "message": "物理伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_PHYSICAL_REACT"
+  },
+  "B00320": {
+    "message": "水属性伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_WATER_REACT"
+  },
+  "B00321": {
+    "message": "火属性伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_FIRE_REACT"
+  },
+  "B00322": {
+    "message": "雷属性伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_THUNDER_REACT"
+  },
+  "B00323": {
+    "message": "风属性伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_AIR_REACT"
+  },
+  "B00324": {
+    "message": "土属性伤害反弹",
+    "description": "Table: UpgradeData | Field: [列名]CA_ATTACK_EARTH_REACT"
+  },
+  "B00325": {
+    "message": "爆击率追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ADDITIONAL_CRITICAL"
+  },
+  "B00326": {
+    "message": "格挡率",
+    "description": "Table: UpgradeData | Field: [列名]CA_FEND_OFF"
+  },
+  "B00327": {
+    "message": "命中率追加",
+    "description": "Table: UpgradeData | Field: [列名]CA_ADDITIONAL_HITTING"
+  },
+  "B00328": {
+    "message": "金钱代替伤害",
+    "description": "Table: UpgradeData | Field: [列名]CA_PAY_FOR_SPARE"
+  },
+  "B02254": {
+    "message": "物品ID",
+    "description": "Table: Equip | Field: [列名]ID"
+  },
+  "B02255": {
+    "message": "物品类型",
+    "description": "Table: Equip | Field: [列名]TYPE"
+  },
+  "B02256": {
+    "message": "物品名称",
+    "description": "Table: Equip | Field: [列名]EA_NAME"
+  },
+  "B02257": {
+    "message": "物品说明",
+    "description": "Table: Equip | Field: [列名]EA_DESCRIPTION"
+  },
+  "B02258": {
+    "message": "注灵信息",
+    "description": "Table: Equip | Field: [列名]EA_LING_INFO"
+  },
+  "B02259": {
+    "message": "注灵名称",
+    "description": "Table: Equip | Field: [列名]EA_LING_NAME"
+  },
+  "B02260": {
+    "message": "二维图标",
+    "description": "Table: Equip | Field: [列名]EA_ICON"
+  },
+  "B02261": {
+    "message": "三维模型编号",
+    "description": "Table: Equip | Field: [列名]EA_MODEL"
+  },
+  "B02262": {
+    "message": "三维贴图编号",
+    "description": "Table: Equip | Field: [列名]EA_TEXTURE"
+  },
+  "B02263": {
+    "message": "左手武器",
+    "description": "Table: Equip | Field: [列名]EA_LHAND"
+  },
+  "B02264": {
+    "message": "右手武器",
+    "description": "Table: Equip | Field: [列名]EA_RHAND"
+  },
+  "B02265": {
+    "message": "天河等级下限",
+    "description": "Table: Equip | Field: [列名]ePT_TIANHE_LV_LMT"
+  },
+  "B02266": {
+    "message": "菱纱等级下限",
+    "description": "Table: Equip | Field: [列名]ePT_LINSHA_LV_LMT"
+  },
+  "B02267": {
+    "message": "梦璃等级下限",
+    "description": "Table: Equip | Field: [列名]ePT_MENGLI_LV_LMT"
+  },
+  "B02268": {
+    "message": "紫英等级下限",
+    "description": "Table: Equip | Field: [列名]ePT_ZIYING_LV_LMT"
+  },
+  "B02269": {
+    "message": "挂载特效",
+    "description": "Table: Equip | Field: [列名]EA_ATTACHED_EFFECT"
+  },
+  "B02270": {
+    "message": "物品金钱价",
+    "description": "Table: Equip | Field: [列名]EA_PRICE"
+  },
+  "B02271": {
+    "message": "灵容量",
+    "description": "Table: Equip | Field: [列名]EA_LING_CAPACITY"
+  },
+  "B02272": {
+    "message": "技能ID",
+    "description": "Table: Equip | Field: [列名]EA_SKILL_ID"
+  },
+  "B02273": {
+    "message": "潜力",
+    "description": "Table: Equip | Field: [列名]EA_FORGE_POTENTIAL"
+  },
+  "B02274": {
+    "message": "精最大值改变",
+    "description": "Table: Equip | Field: [列名]CA_MAX_HP"
+  },
+  "B02275": {
+    "message": "气增加值改变",
+    "description": "Table: Equip | Field: [列名]CA_ADDITIONAL_RAGE"
+  },
+  "B02276": {
+    "message": "神最大值改变",
+    "description": "Table: Equip | Field: [列名]CA_MAX_MP"
+  },
+  "B02277": {
+    "message": "武",
+    "description": "Table: Equip | Field: [列名]CA_PHYSICAL"
+  },
+  "B02278": {
+    "message": "防",
+    "description": "Table: Equip | Field: [列名]CA_TOUGHNESS"
+  },
+  "B02279": {
+    "message": "速",
+    "description": "Table: Equip | Field: [列名]CA_SPEED"
+  },
+  "B02280": {
+    "message": "运",
+    "description": "Table: Equip | Field: [列名]CA_LUCKY"
+  },
+  "B02281": {
+    "message": "灵",
+    "description": "Table: Equip | Field: [列名]CA_WILL"
+  },
+  "B02282": {
+    "message": "水",
+    "description": "Table: Equip | Field: [列名]EFE_WATER"
+  },
+  "B02283": {
+    "message": "火",
+    "description": "Table: Equip | Field: [列名]EFE_FIRE"
+  },
+  "B02284": {
+    "message": "雷",
+    "description": "Table: Equip | Field: [列名]EFE_THUNDER"
+  },
+  "B02285": {
+    "message": "风",
+    "description": "Table: Equip | Field: [列名]EFE_AIR"
+  },
+  "B02286": {
+    "message": "土",
+    "description": "Table: Equip | Field: [列名]EFE_EARTH"
+  },
+  "B02287": {
+    "message": "物理伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_PHYSICAL_ADDITIONAL"
+  },
+  "B02288": {
+    "message": "水属性伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_WATER_ADDITIONAL"
+  },
+  "B02289": {
+    "message": "火属性伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_FIRE_ADDITIONAL"
+  },
+  "B02290": {
+    "message": "雷属性伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_THUNDER_ADDITIONAL"
+  },
+  "B02291": {
+    "message": "风属性伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_AIR_ADDITIONAL"
+  },
+  "B02292": {
+    "message": "土属性伤害追加",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_EARTH_ADDITIONAL"
+  },
+  "B02293": {
+    "message": "物理伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_PHYSICAL_EXTRACT"
+  },
+  "B02294": {
+    "message": "水属性伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_WATER_EXTRACT"
+  },
+  "B02295": {
+    "message": "火属性伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_FIRE_EXTRACT"
+  },
+  "B02296": {
+    "message": "雷属性伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_THUNDER_EXTRACT"
+  },
+  "B02297": {
+    "message": "风属性伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_AIR_EXTRACT"
+  },
+  "B02298": {
+    "message": "土属性伤害吸收",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_EARTH_EXTRACT"
+  },
+  "B02299": {
+    "message": "物理伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_PHYSICAL_REACT"
+  },
+  "B02300": {
+    "message": "水属性伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_WATER_REACT"
+  },
+  "B02301": {
+    "message": "火属性伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_FIRE_REACT"
+  },
+  "B02302": {
+    "message": "雷属性伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_THUNDER_REACT"
+  },
+  "B02303": {
+    "message": "风属性伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_AIR_REACT"
+  },
+  "B02304": {
+    "message": "土属性伤害反弹",
+    "description": "Table: Equip | Field: [列名]CA_ATTACK_EARTH_REACT"
+  },
+  "B02305": {
+    "message": "爆击率追加",
+    "description": "Table: Equip | Field: [列名]CA_ADDITIONAL_CRITICAL"
+  },
+  "B02306": {
+    "message": "格挡率",
+    "description": "Table: Equip | Field: [列名]CA_FEND_OFF"
+  },
+  "B02307": {
+    "message": "命中率追加",
+    "description": "Table: Equip | Field: [列名]CA_ADDITIONAL_HITTING"
+  },
+  "B02308": {
+    "message": "金钱代替伤害",
+    "description": "Table: Equip | Field: [列名]CA_PAY_FOR_SPARE"
+  },
+  "B02309": {
+    "message": "刀光特效",
+    "description": "Table: Equip | Field: [列名]EA_EF1"
+  },
+  "B02310": {
+    "message": "粒子特效",
+    "description": "Table: Equip | Field: [列名]EA_EF2"
+  },
+  "B02311": {
+    "message": "光片特效",
+    "description": "Table: Equip | Field: [列名]EA_EF3"
+  },
+  "B02312": {
+    "message": "木剑",
+    "description": "Table: Equip | Field: EA_NAME@3501"
+  },
+  "B02313": {
+    "message": "木头制成的长剑，多为道士用来驱鬼。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3501"
+  },
+  "B02314": {
+    "message": "青铜剑",
+    "description": "Table: Equip | Field: EA_NAME@3502"
+  },
+  "B02315": {
+    "message": "青铜熔铸而成的长剑，大巧若拙。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3502"
+  },
+  "B02316": {
+    "message": "生铁剑",
+    "description": "Table: Equip | Field: EA_NAME@3503"
+  },
+  "B02317": {
+    "message": "生铁打造的长剑，江湖上随处可见。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3503"
+  },
+  "B02318": {
+    "message": "铸云铁",
+    "description": "Table: Equip | Field: EA_NAME@3504"
+  },
+  "B02319": {
+    "message": "厚厚的一块顽铁，虽然笨重，但砍劈时力量巨大。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3504"
+  },
+  "B02320": {
+    "message": "锋灵刃",
+    "description": "Table: Equip | Field: EA_NAME@3505"
+  },
+  "B02321": {
+    "message": "剑锋犀利，有青光流溢，冰冷而又带几分雅致。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3505"
+  },
+  "B02322": {
+    "message": "流光刃",
+    "description": "Table: Equip | Field: EA_NAME@3506"
+  },
+  "B02323": {
+    "message": "精铁打造的长剑，在月光下可以看到剑刃发出神秘的寒光。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3506"
+  },
+  "B02324": {
+    "message": "蕴华剑",
+    "description": "Table: Equip | Field: EA_NAME@3507"
+  },
+  "B02325": {
+    "message": "铸造时吸收日月之光华，因而威力不俗。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3507"
+  },
+  "B02326": {
+    "message": "凌风剑",
+    "description": "Table: Equip | Field: EA_NAME@3508"
+  },
+  "B02327": {
+    "message": "手持此剑者临风挥砍，则听到风声锐利，犹如剑刃直刺人心。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3508"
+  },
+  "B02328": {
+    "message": "玉柄龙吟剑",
+    "description": "Table: Equip | Field: EA_NAME@3509"
+  },
+  "B02329": {
+    "message": "挥剑时伴随龙吟清啸，天地之气为之一荡。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3509"
+  },
+  "B02330": {
+    "message": "玄铁重剑",
+    "description": "Table: Equip | Field: EA_NAME@3510"
+  },
+  "B02331": {
+    "message": "以千年玄铁打造而成，自行凝聚力量，但要靠内力深厚者激发方可发挥。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3510"
+  },
+  "B02332": {
+    "message": "刺珏",
+    "description": "Table: Equip | Field: EA_NAME@3511"
+  },
+  "B02333": {
+    "message": "剑刃刚劲锋利，削铁如泥，即使是玉石这样坚硬的东西，都能在一挥之间碎裂。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3511"
+  },
+  "B02334": {
+    "message": "凝霜",
+    "description": "Table: Equip | Field: EA_NAME@3512"
+  },
+  "B02335": {
+    "message": "剑锋犀利，使用时真气在剑尖凝聚成霜，因此得名。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3512"
+  },
+  "B02336": {
+    "message": "绕指柔",
+    "description": "Table: Equip | Field: EA_NAME@3513"
+  },
+  "B02337": {
+    "message": "以寒铁铸造而成的宝剑，柔韧异常，可绕于指上，使用时加以力道，便可爆发无穷力量，实乃以柔克刚之道。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3513"
+  },
+  "B02338": {
+    "message": "玄瞑剑",
+    "description": "Table: Equip | Field: EA_NAME@3514"
+  },
+  "B02339": {
+    "message": "据说铸炼此剑只在夜间进行，剑身吸收星月之气，寒光逼人。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3514"
+  },
+  "B02340": {
+    "message": "鬼魁刃",
+    "description": "Table: Equip | Field: EA_NAME@3515"
+  },
+  "B02341": {
+    "message": "将金刚石料熔于剑身，再用百毒加以炼制，并用马血淬取，伤人即死。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3515"
+  },
+  "B02342": {
+    "message": "定魂剑",
+    "description": "Table: Equip | Field: EA_NAME@3516"
+  },
+  "B02343": {
+    "message": "能够吸取恶鬼魂魄，提升自身威力的宝剑。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3516"
+  },
+  "B02344": {
+    "message": "崩鸣刃",
+    "description": "Table: Equip | Field: EA_NAME@3517"
+  },
+  "B02345": {
+    "message": "此剑挥动之时伴有雷鸣，据说指石石崩，因此得名。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3517"
+  },
+  "B02346": {
+    "message": "镇域剑",
+    "description": "Table: Equip | Field: EA_NAME@3518"
+  },
+  "B02347": {
+    "message": "此剑一出，便有震慑四野之威，传说将其供奉在祠堂中，便可保一方平安。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3518"
+  },
+  "B02348": {
+    "message": "碎痕",
+    "description": "Table: Equip | Field: EA_NAME@3519"
+  },
+  "B02349": {
+    "message": "剑身以飞瀑之力养成，剑锋所到之处无坚不摧，劈水则分开水路，劈山则土石崩坏。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3519"
+  },
+  "B02350": {
+    "message": "紫宵银月",
+    "description": "Table: Equip | Field: EA_NAME@3520"
+  },
+  "B02351": {
+    "message": "剑刃所至之处裂而无痕、伤不见血，实乃锋锐无比。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3520"
+  },
+  "B02352": {
+    "message": "函灵剑",
+    "description": "Table: Equip | Field: EA_NAME@3521"
+  },
+  "B02353": {
+    "message": "此剑通灵，但需要内力深厚的人将其驯化，最终便可达到人剑合一之境。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3521"
+  },
+  "B02354": {
+    "message": "黯辰剑",
+    "description": "Table: Equip | Field: EA_NAME@3522"
+  },
+  "B02355": {
+    "message": "剑出鞘时伴有紫色电光，挥星斩月，所向无敌。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3522"
+  },
+  "B02356": {
+    "message": "火炼精",
+    "description": "Table: Equip | Field: EA_NAME@3523"
+  },
+  "B02357": {
+    "message": "因可在暗夜之中吸引天地之间火灵，故剑身时常散发出火石之光，灵力异常强大。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3523"
+  },
+  "B02358": {
+    "message": "飞雯焕日",
+    "description": "Table: Equip | Field: EA_NAME@3524"
+  },
+  "B02359": {
+    "message": "练实为虚的至高境界，剑出鞘时，如长虹贯日，其景象端丽不可方物。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3524"
+  },
+  "B02360": {
+    "message": "慑天",
+    "description": "Table: Equip | Field: EA_NAME@3525"
+  },
+  "B02361": {
+    "message": "剑身若有若无，出剑能引风聚雷，贯注雷霆之威。持有者若未修行仙术，将遭反噬而亡。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3525"
+  },
+  "B02362": {
+    "message": "峨嵋刺",
+    "description": "Table: Equip | Field: EA_NAME@3526"
+  },
+  "B02363": {
+    "message": "一种奇门兵器，原本专门用于水战，又称分水峨嵋刺。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3526"
+  },
+  "B02364": {
+    "message": "银光剑",
+    "description": "Table: Equip | Field: EA_NAME@3527"
+  },
+  "B02365": {
+    "message": "精铁剑身镶以白银，挥动时有银光发出。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3527"
+  },
+  "B02366": {
+    "message": "乌金剑",
+    "description": "Table: Equip | Field: EA_NAME@3528"
+  },
+  "B02367": {
+    "message": "乌金打造的剑身，短小坚固。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3528"
+  },
+  "B02368": {
+    "message": "萍沙剑",
+    "description": "Table: Equip | Field: EA_NAME@3529"
+  },
+  "B02369": {
+    "message": "常用的双手武器，轻巧耐用，舞动起来如风如影。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3529"
+  },
+  "B02370": {
+    "message": "折红针",
+    "description": "Table: Equip | Field: EA_NAME@3530"
+  },
+  "B02371": {
+    "message": "以赤铁打造，轻巧而便于携带，刃部隐隐发出红光。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3530"
+  },
+  "B02372": {
+    "message": "望月",
+    "description": "Table: Equip | Field: EA_NAME@3531"
+  },
+  "B02373": {
+    "message": "锋刃犹如新月，薄而锋利，舞动起来攻守兼备。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3531"
+  },
+  "B02374": {
+    "message": "天心剑",
+    "description": "Table: Equip | Field: EA_NAME@3532"
+  },
+  "B02375": {
+    "message": "剑柄镶有如意宝玉，据说能通人心，十分珍贵。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3532"
+  },
+  "B02376": {
+    "message": "太极双绝",
+    "description": "Table: Equip | Field: EA_NAME@3533"
+  },
+  "B02377": {
+    "message": "蕴含太极之力，能调和五行之气，如以内力催动，则能增加其杀伤力。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3533"
+  },
+  "B02378": {
+    "message": "沉渊勾",
+    "description": "Table: Equip | Field: EA_NAME@3534"
+  },
+  "B02379": {
+    "message": "通灵之物，自身带煞，能感应千里之外的杀气。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3534"
+  },
+  "B02380": {
+    "message": "月菱针",
+    "description": "Table: Equip | Field: EA_NAME@3535"
+  },
+  "B02381": {
+    "message": "两端剑刃状如菱角，能吸月华之力，故夜间月光下使用最佳。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3535"
+  },
+  "B02382": {
+    "message": "寒梅",
+    "description": "Table: Equip | Field: EA_NAME@3536"
+  },
+  "B02383": {
+    "message": "锐利而轻盈，拿在手中更觉有丝丝寒气冒出，绝非凡品。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3536"
+  },
+  "B02384": {
+    "message": "蛇影",
+    "description": "Table: Equip | Field: EA_NAME@3537"
+  },
+  "B02385": {
+    "message": "剑身流动，如青蛇游走，但由于此武器十分小巧，舞动时只能见其影而不可见其形。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3537"
+  },
+  "B02386": {
+    "message": "蟠龙爪",
+    "description": "Table: Equip | Field: EA_NAME@3538"
+  },
+  "B02387": {
+    "message": "剑如其名，利如龙爪，剑身乃是用精钢锻造，无坚不摧。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3538"
+  },
+  "B02388": {
+    "message": "飞瀑水吟",
+    "description": "Table: Equip | Field: EA_NAME@3539"
+  },
+  "B02389": {
+    "message": "剑身挥动时有水流飞瀑之声，小巧中见壮阔，十分灵异，因而得名。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3539"
+  },
+  "B02390": {
+    "message": "回锋落雁",
+    "description": "Table: Equip | Field: EA_NAME@3540"
+  },
+  "B02391": {
+    "message": "此剑广吸山川灵秀之气，凝聚于锋刃之上，故能以剑气伤人于无形。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3540"
+  },
+  "B02392": {
+    "message": "流霜月魄刃",
+    "description": "Table: Equip | Field: EA_NAME@3541"
+  },
+  "B02393": {
+    "message": "剑刃由月光所化，挥动时能逆转五行之气为我所用，故所向披靡。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3541"
+  },
+  "B02394": {
+    "message": "青灵苍角刃",
+    "description": "Table: Equip | Field: EA_NAME@3542"
+  },
+  "B02395": {
+    "message": "异兽之角融合稀世宝石方能铸成此剑，剑成时将异兽灵气尽纳其中，化为温润青芒。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3542"
+  },
+  "B02396": {
+    "message": "羿日焓灵刃",
+    "description": "Table: Equip | Field: EA_NAME@3543"
+  },
+  "B02397": {
+    "message": "通体虹光四溢，锋芒更由乾坤之气所凝，挥动时则天地为之色变，耀目夺魂。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3543"
+  },
+  "B02398": {
+    "message": "雕花箜篌",
+    "description": "Table: Equip | Field: EA_NAME@3544"
+  },
+  "B02399": {
+    "message": "琴柱雕有细小花纹，琴身古色古香。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3544"
+  },
+  "B02400": {
+    "message": "寒香枫木琴",
+    "description": "Table: Equip | Field: EA_NAME@3545"
+  },
+  "B02401": {
+    "message": "此琴弹奏之时会有清香缭绕，让人精神为之一振。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3545"
+  },
+  "B02402": {
+    "message": "浣尘玉琴",
+    "description": "Table: Equip | Field: EA_NAME@3546"
+  },
+  "B02403": {
+    "message": "以上好的古玉雕琢而成琴柱，声音激越，听之能净化心智。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3546"
+  },
+  "B02404": {
+    "message": "松风卧云",
+    "description": "Table: Equip | Field: EA_NAME@3547"
+  },
+  "B02405": {
+    "message": "奏之如空谷之上松风鸣响，嚯嚯有声，共鸣之音能让巨石崩裂。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3547"
+  },
+  "B02406": {
+    "message": "幽泉",
+    "description": "Table: Equip | Field: EA_NAME@3548"
+  },
+  "B02407": {
+    "message": "琴如其名，指尖流出的乐音有如深山幽泉，但需要懂琴之人方可使用。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3548"
+  },
+  "B02408": {
+    "message": "散玉琴",
+    "description": "Table: Equip | Field: EA_NAME@3549"
+  },
+  "B02409": {
+    "message": "此琴用天蚕之丝为弦，内力催动乐声，利可碎玉。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3549"
+  },
+  "B02410": {
+    "message": "鹤唳",
+    "description": "Table: Equip | Field: EA_NAME@3550"
+  },
+  "B02411": {
+    "message": "弦动之声有如鹤唳，因而得名。稍有内力之人抚琴，便可激发弦乐伤人，此琴便成为利器。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3550"
+  },
+  "B02412": {
+    "message": "沉香芙蓉琴",
+    "description": "Table: Equip | Field: EA_NAME@3551"
+  },
+  "B02413": {
+    "message": "细看便可发现琴身雕有百朵芙蓉，弹奏时犹如奇花绽放，散发异香，能勾人魂魄。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3551"
+  },
+  "B02414": {
+    "message": "赤羽琴",
+    "description": "Table: Equip | Field: EA_NAME@3552"
+  },
+  "B02415": {
+    "message": "用神鸟尾羽装饰琴柱，抚琴之时会有霞光流溢。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3552"
+  },
+  "B02416": {
+    "message": "璞玉琴",
+    "description": "Table: Equip | Field: EA_NAME@3553"
+  },
+  "B02417": {
+    "message": "此琴半身皆由稀世古玉打造，晶莹剔透，琴弦乃冰丝所化，音起则有阵阵凉气袭人。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3553"
+  },
+  "B02418": {
+    "message": "鬼柳箜篌",
+    "description": "Table: Equip | Field: EA_NAME@3554"
+  },
+  "B02419": {
+    "message": "此琴弦利，琴身斑驳遒劲，其实是由金刚之石打磨而成，奏之有如鬼泣。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3554"
+  },
+  "B02420": {
+    "message": "碧血瑶琴",
+    "description": "Table: Equip | Field: EA_NAME@3555"
+  },
+  "B02421": {
+    "message": "此琴又唤“魔琴”，弦丝一动必见血，饮血越多琴身则越发翠绿，故曰碧血。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3555"
+  },
+  "B02422": {
+    "message": "天回北斗琴",
+    "description": "Table: Equip | Field: EA_NAME@3556"
+  },
+  "B02423": {
+    "message": "琴身镶有无数水晶，璨若晨星。丝弦能吸北斗七星之精气，乐音高亢破天。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3556"
+  },
+  "B02424": {
+    "message": "司幽",
+    "description": "Table: Equip | Field: EA_NAME@3557"
+  },
+  "B02425": {
+    "message": "无弦无丝，却凝结天地之气。乐声悠远绵长，润万物于无声之中。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3557"
+  },
+  "B02426": {
+    "message": "头巾",
+    "description": "Table: Equip | Field: EA_NAME@3558"
+  },
+  "B02427": {
+    "message": "普通百姓用来束发的头巾。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3558"
+  },
+  "B02428": {
+    "message": "绸布方巾",
+    "description": "Table: Equip | Field: EA_NAME@3559"
+  },
+  "B02429": {
+    "message": "用上好的丝绸制成的方巾，颇有儒雅风范。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3559"
+  },
+  "B02430": {
+    "message": "浩然巾",
+    "description": "Table: Equip | Field: EA_NAME@3560"
+  },
+  "B02431": {
+    "message": "做工十分精细的头巾。质地挺括，戴起来感觉神清气爽。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3560"
+  },
+  "B02432": {
+    "message": "云英冠",
+    "description": "Table: Equip | Field: EA_NAME@3561"
+  },
+  "B02433": {
+    "message": "儒生常戴的帽子，虽然普通，但戴起来风度翩翩。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3561"
+  },
+  "B02434": {
+    "message": "龙纹帻",
+    "description": "Table: Equip | Field: EA_NAME@3562"
+  },
+  "B02435": {
+    "message": "金丝线纺织而成，上有龙纹符咒，可使佩戴之人逢凶化吉。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3562"
+  },
+  "B02436": {
+    "message": "紫阳冠",
+    "description": "Table: Equip | Field: EA_NAME@3563"
+  },
+  "B02437": {
+    "message": "道家常用的头冠，以元色置于首，有天人合一之意。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3563"
+  },
+  "B02438": {
+    "message": "琅邪冠",
+    "description": "Table: Equip | Field: EA_NAME@3564"
+  },
+  "B02439": {
+    "message": "天蚕冰丝编制而成，上嵌避邪宝玉，防护效果极佳，且能清心明目。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3564"
+  },
+  "B02440": {
+    "message": "五灵纶巾",
+    "description": "Table: Equip | Field: EA_NAME@3565"
+  },
+  "B02441": {
+    "message": "头巾隐含五灵之力，是一件不可多得的宝物。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3565"
+  },
+  "B02442": {
+    "message": "赤金攒珠冠",
+    "description": "Table: Equip | Field: EA_NAME@3566"
+  },
+  "B02443": {
+    "message": "赤金、珠冠，不惧水火，凡修习道法之人，皆梦寐以求。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3566"
+  },
+  "B02444": {
+    "message": "荧石笠",
+    "description": "Table: Equip | Field: EA_NAME@3567"
+  },
+  "B02445": {
+    "message": "因附有仙力，而轻如无物，戴此冠能逼退一切邪气。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3567"
+  },
+  "B02446": {
+    "message": "精钢笠",
+    "description": "Table: Equip | Field: EA_NAME@3568"
+  },
+  "B02447": {
+    "message": "以昆仑紫鸦乌打造，虽然坚固异常，却轻如鸿毛。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3568"
+  },
+  "B02448": {
+    "message": "通天冠",
+    "description": "Table: Equip | Field: EA_NAME@3569"
+  },
+  "B02449": {
+    "message": "传说是天兵神将的头盔，戴上之人便法力大增，神勇异常。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3569"
+  },
+  "B02450": {
+    "message": "瑞日临天冠",
+    "description": "Table: Equip | Field: EA_NAME@3570"
+  },
+  "B02451": {
+    "message": "形似日神所佩神冠，蕴含万道瑞气，可赐予人无上神力。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3570"
+  },
+  "B02452": {
+    "message": "九龙紫金冠",
+    "description": "Table: Equip | Field: EA_NAME@3571"
+  },
+  "B02453": {
+    "message": "极细的紫金丝编织而成，质地轻盈，具有非凡的神力。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3571"
+  },
+  "B02454": {
+    "message": "青丝巾",
+    "description": "Table: Equip | Field: EA_NAME@3572"
+  },
+  "B02455": {
+    "message": "青色的丝织发带，女子束扎头发必备之物。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3572"
+  },
+  "B02456": {
+    "message": "五彩花冠",
+    "description": "Table: Equip | Field: EA_NAME@3573"
+  },
+  "B02457": {
+    "message": "五色花冠，用来固定头发。色泽艳丽，栩栩如生。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3573"
+  },
+  "B02458": {
+    "message": "描金头帕",
+    "description": "Table: Equip | Field: EA_NAME@3574"
+  },
+  "B02459": {
+    "message": "上好丝绸制成的头帕，上有金银丝绣成的花纹。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3574"
+  },
+  "B02460": {
+    "message": "如意发带",
+    "description": "Table: Equip | Field: EA_NAME@3575"
+  },
+  "B02461": {
+    "message": "设计巧妙的发带，用七彩丝绳制成，有多种束法。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3575"
+  },
+  "B02462": {
+    "message": "菡萏帕",
+    "description": "Table: Equip | Field: EA_NAME@3576"
+  },
+  "B02463": {
+    "message": "冰蚕丝织就而成的锦帕，又被染制成绯红色，束扎头发时如片片荷花花瓣。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3576"
+  },
+  "B02464": {
+    "message": "银角梳",
+    "description": "Table: Equip | Field: EA_NAME@3577"
+  },
+  "B02465": {
+    "message": "半月型的梳子镶以银边，看起来贵重精致，据说还有避邪的作用。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3577"
+  },
+  "B02466": {
+    "message": "斗弯环",
+    "description": "Table: Equip | Field: EA_NAME@3578"
+  },
+  "B02467": {
+    "message": "琅环玉打磨而成的灵物，七颗玉石排列成北斗七星状，佩戴它有助于吸取体内毒素。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3578"
+  },
+  "B02468": {
+    "message": "鸳鸯铃铛",
+    "description": "Table: Equip | Field: EA_NAME@3579"
+  },
+  "B02469": {
+    "message": "双色天蚕丝系着的铃铛，一金一银，遇到投缘之人，铃铛便会发出五彩霞光。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3579"
+  },
+  "B02470": {
+    "message": "飐风发带",
+    "description": "Table: Equip | Field: EA_NAME@3580"
+  },
+  "B02471": {
+    "message": "犹如以霞丝织就，无风自动，煞是好看，甚至被误以为是风神流落人间的宝贝。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3580"
+  },
+  "B02472": {
+    "message": "蕉柳玉簪",
+    "description": "Table: Equip | Field: EA_NAME@3581"
+  },
+  "B02473": {
+    "message": "取神木“蕉柳”之名，古朴生香，本身使用的玉石亦是极为罕见，通灵通神。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3581"
+  },
+  "B02474": {
+    "message": "鸾鸟鸣凤钗",
+    "description": "Table: Equip | Field: EA_NAME@3582"
+  },
+  "B02475": {
+    "message": "纯金打造，并镶嵌各种避邪之物，显得十分高贵。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3582"
+  },
+  "B02476": {
+    "message": "菱叶萦波梳",
+    "description": "Table: Equip | Field: EA_NAME@3583"
+  },
+  "B02477": {
+    "message": "可避水火二气，每日清晨便幻化出隐隐霞光。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3583"
+  },
+  "B02478": {
+    "message": "青霞碧云冠",
+    "description": "Table: Equip | Field: EA_NAME@3584"
+  },
+  "B02479": {
+    "message": "身具灵气之人，佩之则绽放出青碧霞光，犹如天女降临，威仪万方。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3584"
+  },
+  "B02480": {
+    "message": "如意琅环簪",
+    "description": "Table: Equip | Field: EA_NAME@3585"
+  },
+  "B02481": {
+    "message": "神奇的古玉制成，可随心幻化出护体之光。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3585"
+  },
+  "B02482": {
+    "message": "长袍",
+    "description": "Table: Equip | Field: EA_NAME@3586"
+  },
+  "B02483": {
+    "message": "交领长袍，市井中最常见的装束。（男用）　　　　　　　　 　　　　　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3586"
+  },
+  "B02484": {
+    "message": "英雄氅",
+    "description": "Table: Equip | Field: EA_NAME@3587"
+  },
+  "B02485": {
+    "message": "很受江湖豪客欢迎的外衣，穿上它会让人显得高大挺拔。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3587"
+  },
+  "B02486": {
+    "message": "流云披风",
+    "description": "Table: Equip | Field: EA_NAME@3588"
+  },
+  "B02487": {
+    "message": "绣有流云图案的披风，做工精细，质地轻薄。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3588"
+  },
+  "B02488": {
+    "message": "避邪披风",
+    "description": "Table: Equip | Field: EA_NAME@3589"
+  },
+  "B02489": {
+    "message": "据说被得道之人施过符咒，不仅能够驱寒，还能抵御疾病。　（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3589"
+  },
+  "B02490": {
+    "message": "松绿锦袍",
+    "description": "Table: Equip | Field: EA_NAME@3590"
+  },
+  "B02491": {
+    "message": "薄而挺的绵袍，上绣华丽花纹，在贵族子弟中很流行。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3590"
+  },
+  "B02492": {
+    "message": "浮云袍",
+    "description": "Table: Equip | Field: EA_NAME@3591"
+  },
+  "B02493": {
+    "message": "做工精良，是很好的保暖衣装。　（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3591"
+  },
+  "B02494": {
+    "message": "黑貂裘",
+    "description": "Table: Equip | Field: EA_NAME@3592"
+  },
+  "B02495": {
+    "message": "珍贵的黑貂皮毛缝制而成，光可鉴人。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3592"
+  },
+  "B02496": {
+    "message": "锦鳞背心",
+    "description": "Table: Equip | Field: EA_NAME@3593"
+  },
+  "B02497": {
+    "message": "宫制的锦帛为底，上面镶嵌无数细小鳞甲片，在阳光下十分耀眼。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3593"
+  },
+  "B02498": {
+    "message": "天师道袍",
+    "description": "Table: Equip | Field: EA_NAME@3594"
+  },
+  "B02499": {
+    "message": "附有较强法力的法衣，具有驱魔避邪的功能。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3594"
+  },
+  "B02500": {
+    "message": "云纹细鳞甲",
+    "description": "Table: Equip | Field: EA_NAME@3595"
+  },
+  "B02501": {
+    "message": "甲胄表面布满不同颜色的细鳞，远看恍如云纹，隐隐流动。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3595"
+  },
+  "B02502": {
+    "message": "金钢软丝甲",
+    "description": "Table: Equip | Field: EA_NAME@3596"
+  },
+  "B02503": {
+    "message": "金钢抽丝编制而成的铠甲，坚固耐用而不沉重，是上好的防具。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3596"
+  },
+  "B02504": {
+    "message": "翼云甲",
+    "description": "Table: Equip | Field: EA_NAME@3597"
+  },
+  "B02505": {
+    "message": "此甲柔韧轻薄，穿上则凡俗兵器皆不能伤其身。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3597"
+  },
+  "B02506": {
+    "message": "太极软甲",
+    "description": "Table: Equip | Field: EA_NAME@3598"
+  },
+  "B02507": {
+    "message": "柔软处以特殊的手法编制而成，实则异常坚固，暗合太极以柔克刚之道。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3598"
+  },
+  "B02508": {
+    "message": "癸鬼袍",
+    "description": "Table: Equip | Field: EA_NAME@3599"
+  },
+  "B02509": {
+    "message": "蕴含有鬼力的道袍，传说可沟通阴阳两界。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3599"
+  },
+  "B02510": {
+    "message": "鬼针胄",
+    "description": "Table: Equip | Field: EA_NAME@3600"
+  },
+  "B02511": {
+    "message": "布满倒刺的铜制软甲，攻守兼备，令人防不胜防。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3600"
+  },
+  "B02512": {
+    "message": "玄武战袍",
+    "description": "Table: Equip | Field: EA_NAME@3601"
+  },
+  "B02513": {
+    "message": "取四灵“玄武”之名，乃是冀望此袍之强大灵力可与天地神物相媲美。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3601"
+  },
+  "B02514": {
+    "message": "清阳太昭袍",
+    "description": "Table: Equip | Field: EA_NAME@3602"
+  },
+  "B02515": {
+    "message": "袍身隐隐透出仙气，传说是仙女用霞彩织就，具无上神力。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3602"
+  },
+  "B02516": {
+    "message": "乾坤甲胄",
+    "description": "Table: Equip | Field: EA_NAME@3603"
+  },
+  "B02517": {
+    "message": "相传为神兵所穿护甲，集天地精华，蕴无上神力。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3603"
+  },
+  "B02518": {
+    "message": "丝缎披风",
+    "description": "Table: Equip | Field: EA_NAME@3604"
+  },
+  "B02519": {
+    "message": "上好的丝绸锦缎制成的披风，江南一带女子常备的服装。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3604"
+  },
+  "B02520": {
+    "message": "青丝绣衣",
+    "description": "Table: Equip | Field: EA_NAME@3605"
+  },
+  "B02521": {
+    "message": "青丝绣成的短装，做工精细，纹样清丽。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3605"
+  },
+  "B02522": {
+    "message": "轻纱罗衣",
+    "description": "Table: Equip | Field: EA_NAME@3606"
+  },
+  "B02523": {
+    "message": "又轻又薄罗纱制成，纹理斑驳，飘逸秀丽。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3606"
+  },
+  "B02524": {
+    "message": "嵌玉披风",
+    "description": "Table: Equip | Field: EA_NAME@3607"
+  },
+  "B02525": {
+    "message": "嵌有古玉的披风，由上等锦帛缝制而成，古玉温润圆滑，据说可以通灵。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3607"
+  },
+  "B02526": {
+    "message": "百花裙",
+    "description": "Table: Equip | Field: EA_NAME@3608"
+  },
+  "B02527": {
+    "message": "橙色绫锦上有百花绣饰，皆为精致的苏绣，鲜活明艳。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3608"
+  },
+  "B02528": {
+    "message": "软烟罗裳",
+    "description": "Table: Equip | Field: EA_NAME@3609"
+  },
+  "B02529": {
+    "message": "据说软烟罗的制造工艺已经失传很久，而这种衣服也变得极为珍贵。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3609"
+  },
+  "B02530": {
+    "message": "凤纹披风",
+    "description": "Table: Equip | Field: EA_NAME@3610"
+  },
+  "B02531": {
+    "message": "绣凤织锦，光彩夺目。（女用）　　　　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3610"
+  },
+  "B02532": {
+    "message": "白绫石榴裙",
+    "description": "Table: Equip | Field: EA_NAME@3611"
+  },
+  "B02533": {
+    "message": "裙幅层层折叠，错落有致，犹如盛开的石榴花。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3611"
+  },
+  "B02534": {
+    "message": "牙白绣金裙",
+    "description": "Table: Equip | Field: EA_NAME@3612"
+  },
+  "B02535": {
+    "message": "质地细腻的绢纱，上有金线绣制纹样，层层叠叠，超然飘逸。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3612"
+  },
+  "B02536": {
+    "message": "沁雪白绫衫",
+    "description": "Table: Equip | Field: EA_NAME@3613"
+  },
+  "B02537": {
+    "message": "衣衫上坠有雪绒之花，穿上使人清心寡欲，可提高修行之人的内力。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3613"
+  },
+  "B02538": {
+    "message": "青绮绫",
+    "description": "Table: Equip | Field: EA_NAME@3614"
+  },
+  "B02539": {
+    "message": "稀有的绮绫混织服，该种纺织技艺已经失传，真品世间罕见。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3614"
+  },
+  "B02540": {
+    "message": "霓裳羽衣",
+    "description": "Table: Equip | Field: EA_NAME@3615"
+  },
+  "B02541": {
+    "message": "传说中的舞衣，舞动时虹霓万丈，舞者轻盈若飞，似幻似仙。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3615"
+  },
+  "B02542": {
+    "message": "鲛绡",
+    "description": "Table: Equip | Field: EA_NAME@3616"
+  },
+  "B02543": {
+    "message": "曾是海底鲛人所织、献给龙王的贡品，不知缘何制法流落人间。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3616"
+  },
+  "B02544": {
+    "message": "蝶舞百褶裙",
+    "description": "Table: Equip | Field: EA_NAME@3617"
+  },
+  "B02545": {
+    "message": "此裙生香，穿上便可引来千里之外的蝴蝶绕裙飞舞，故此得名。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3617"
+  },
+  "B02546": {
+    "message": "霁月锦绣服",
+    "description": "Table: Equip | Field: EA_NAME@3618"
+  },
+  "B02547": {
+    "message": "华丽的锦缎缝制而成的长裙，虽然看起来很薄，实则柔韧有加，放置百年而不化。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3618"
+  },
+  "B02548": {
+    "message": "广袖流仙裙",
+    "description": "Table: Equip | Field: EA_NAME@3619"
+  },
+  "B02549": {
+    "message": "上古宫廷中的至宝，式样华丽无比，望之心醉，如今在民间已成传说。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3619"
+  },
+  "B02550": {
+    "message": "流萦醉花衣",
+    "description": "Table: Equip | Field: EA_NAME@3620"
+  },
+  "B02551": {
+    "message": "衣料经过了七七四十九天的熏香过程，因此富含奇香，经久不散。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3620"
+  },
+  "B02552": {
+    "message": "天蚕月瞑衣",
+    "description": "Table: Equip | Field: EA_NAME@3621"
+  },
+  "B02553": {
+    "message": "穿上之后冬暖夏凉，水火不侵，且在月光下便会悠然生香。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3621"
+  },
+  "B02554": {
+    "message": "软麻鞋",
+    "description": "Table: Equip | Field: EA_NAME@3622"
+  },
+  "B02555": {
+    "message": "十分轻便，适宜日常穿着。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3622"
+  },
+  "B02556": {
+    "message": "长靴",
+    "description": "Table: Equip | Field: EA_NAME@3623"
+  },
+  "B02557": {
+    "message": "粗布缝制的软底长靴。结实耐穿，是很常见的靴子。（男用）　　　　　　　　　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3623"
+  },
+  "B02558": {
+    "message": "远游屐",
+    "description": "Table: Equip | Field: EA_NAME@3624"
+  },
+  "B02559": {
+    "message": "鞋底装有倒齿，登山不累，雨天不滑。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3624"
+  },
+  "B02560": {
+    "message": "翔鹰踏",
+    "description": "Table: Equip | Field: EA_NAME@3625"
+  },
+  "B02561": {
+    "message": "鞋底有如鹰爪，穿上此鞋，即使攀登悬崖也会如履平地。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3625"
+  },
+  "B02562": {
+    "message": "卷云鞋",
+    "description": "Table: Equip | Field: EA_NAME@3626"
+  },
+  "B02563": {
+    "message": "上等棉布制成的鞋面，有蜡染卷云纹，十分舒适别致。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3626"
+  },
+  "B02564": {
+    "message": "真武战靴",
+    "description": "Table: Equip | Field: EA_NAME@3627"
+  },
+  "B02565": {
+    "message": "靴子的外表面包着一层精钢打造而成的鳞片，具有很强的防护功能。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3627"
+  },
+  "B02566": {
+    "message": "冽泉屐",
+    "description": "Table: Equip | Field: EA_NAME@3628"
+  },
+  "B02567": {
+    "message": "此屐轻若鸿毛，穿上便可遇弱水而不沉，十分神奇。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3628"
+  },
+  "B02568": {
+    "message": "御风履",
+    "description": "Table: Equip | Field: EA_NAME@3629"
+  },
+  "B02569": {
+    "message": "常人若想御剑飞行则需着此履。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3629"
+  },
+  "B02570": {
+    "message": "升龙靴",
+    "description": "Table: Equip | Field: EA_NAME@3630"
+  },
+  "B02571": {
+    "message": "靴子上附有升龙之气，若此时施法，气势将锐不可当。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3630"
+  },
+  "B02572": {
+    "message": "杜衡靴",
+    "description": "Table: Equip | Field: EA_NAME@3631"
+  },
+  "B02573": {
+    "message": "古有仙草“杜衡”，马食则日行千里，此靴以杜衡为名，其意自现。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3631"
+  },
+  "B02574": {
+    "message": "望仙鞋",
+    "description": "Table: Equip | Field: EA_NAME@3632"
+  },
+  "B02575": {
+    "message": "秦代的宫廷鞋履，据说其制法由众多方士苦思而得，穿上则具有延年益寿的功效。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3632"
+  },
+  "B02576": {
+    "message": "龙马行天靴",
+    "description": "Table: Equip | Field: EA_NAME@3633"
+  },
+  "B02577": {
+    "message": "瑞祥宝物，穿上此靴便可飞身于青天之上，日行万里。（天河）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3633"
+  },
+  "B02578": {
+    "message": "王乔仙履",
+    "description": "Table: Equip | Field: EA_NAME@3634"
+  },
+  "B02579": {
+    "message": "一双满溢灵气的靴子，传闻穿上即可白日飞升，故名。（紫英）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3634"
+  },
+  "B02580": {
+    "message": "纤盈软靴",
+    "description": "Table: Equip | Field: EA_NAME@3635"
+  },
+  "B02581": {
+    "message": "广受江湖女子喜爱的轻便短靴，由兽皮制成。（女用）　　　　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3635"
+  },
+  "B02582": {
+    "message": "登云履",
+    "description": "Table: Equip | Field: EA_NAME@3636"
+  },
+  "B02583": {
+    "message": "由于极其灵便耐磨，特别适合长途跋涉。（女用）　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3636"
+  },
+  "B02584": {
+    "message": "沫雨靴",
+    "description": "Table: Equip | Field: EA_NAME@3637"
+  },
+  "B02585": {
+    "message": "鞋底刷有桐油，故此防水功能极好。（女用）　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3637"
+  },
+  "B02586": {
+    "message": "金镂鞋",
+    "description": "Table: Equip | Field: EA_NAME@3638"
+  },
+  "B02587": {
+    "message": "外层包裹着黄金雕刻而成的薄鞋套，精致漂亮。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3638"
+  },
+  "B02588": {
+    "message": "青裘靴",
+    "description": "Table: Equip | Field: EA_NAME@3639"
+  },
+  "B02589": {
+    "message": "穿上此靴，即使在极寒之地也不会觉得冷，保暖性极佳。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3639"
+  },
+  "B02590": {
+    "message": "蹙金云履",
+    "description": "Table: Equip | Field: EA_NAME@3640"
+  },
+  "B02591": {
+    "message": "以帛为鞋面，用金箔做装饰，据说对修行之人有所助益。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3640"
+  },
+  "B02592": {
+    "message": "百绣鞋",
+    "description": "Table: Equip | Field: EA_NAME@3641"
+  },
+  "B02593": {
+    "message": "鞋面绣有金丝祥云，凤飞凰舞，鲜活灵动，有吉祥之意。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3641"
+  },
+  "B02594": {
+    "message": "鳞纹靴",
+    "description": "Table: Equip | Field: EA_NAME@3642"
+  },
+  "B02595": {
+    "message": "靴子上的鳞纹反射幽芒，令人望而生寒。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3642"
+  },
+  "B02596": {
+    "message": "凤藻靴",
+    "description": "Table: Equip | Field: EA_NAME@3643"
+  },
+  "B02597": {
+    "message": "鞋面所绣金凤栩栩如生、振翅欲飞，穿之则遇难呈祥，能避一切邪魔。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3643"
+  },
+  "B02598": {
+    "message": "天霜鞋",
+    "description": "Table: Equip | Field: EA_NAME@3644"
+  },
+  "B02599": {
+    "message": "穿上之后凉气阵阵，能调节人体经脉，助练武之人修成上乘内力。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3644"
+  },
+  "B02600": {
+    "message": "凌波拾翠履",
+    "description": "Table: Equip | Field: EA_NAME@3645"
+  },
+  "B02601": {
+    "message": "貌似玉石雕刻而成的莲花，穿之立刻身轻若飞，相传可畅游天地而无阻。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3645"
+  },
+  "B02602": {
+    "message": "雪虹鞋",
+    "description": "Table: Equip | Field: EA_NAME@3646"
+  },
+  "B02603": {
+    "message": "即使在极北苦寒之地都可御寒，鞋上隐隐现出五色神光，如雪中彩虹。（菱纱）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3646"
+  },
+  "B02604": {
+    "message": "赤玉履",
+    "description": "Table: Equip | Field: EA_NAME@3647"
+  },
+  "B02605": {
+    "message": "相传为仙人留给始皇帝的仙履，缀有玛瑙和玉石装饰，华丽漂亮。（梦璃）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3647"
+  },
+  "B02606": {
+    "message": "皂布腰带",
+    "description": "Table: Equip | Field: EA_NAME@3648"
+  },
+  "B02607": {
+    "message": "粗布缝制的带子，围在腰部束系衣物。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3648"
+  },
+  "B02608": {
+    "message": "龙纹臂环",
+    "description": "Table: Equip | Field: EA_NAME@3649"
+  },
+  "B02609": {
+    "message": "从异域传来刻有龙纹的青铜环，雕刻得栩栩如生，仿佛便要脱环而飞。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3649"
+  },
+  "B02610": {
+    "message": "残影护腰",
+    "description": "Table: Equip | Field: EA_NAME@3650"
+  },
+  "B02611": {
+    "message": "金蚕丝织成的腰带，轻便又能防身，能使人脚下生风，只见人影，不见人身。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3650"
+  },
+  "B02612": {
+    "message": "玉扳指",
+    "description": "Table: Equip | Field: EA_NAME@3651"
+  },
+  "B02613": {
+    "message": "圆筒状的指环，可套拇指，玉质翠绿，刻有花纹。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3651"
+  },
+  "B02614": {
+    "message": "翡翠鼻烟壶",
+    "description": "Table: Equip | Field: EA_NAME@3652"
+  },
+  "B02615": {
+    "message": "古朴典雅的玉壶，为富贵人家手中的珍玩。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3652"
+  },
+  "B02616": {
+    "message": "琵琶玉带钩",
+    "description": "Table: Equip | Field: EA_NAME@3653"
+  },
+  "B02617": {
+    "message": "琵琶型的玉带钩，十分罕见，用来钩束腰带似乎太过奢侈。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3653"
+  },
+  "B02618": {
+    "message": "青铜护腕",
+    "description": "Table: Equip | Field: EA_NAME@3654"
+  },
+  "B02619": {
+    "message": "青铜打造而成的护腕，江湖侠客常用之物。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3654"
+  },
+  "B02620": {
+    "message": "云纹束腰",
+    "description": "Table: Equip | Field: EA_NAME@3655"
+  },
+  "B02621": {
+    "message": "绘有成片云朵的腰带，有祥云出雾之感，雅致高贵。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3655"
+  },
+  "B02622": {
+    "message": "降龙护腕",
+    "description": "Table: Equip | Field: EA_NAME@3656"
+  },
+  "B02623": {
+    "message": "用稀有的黑曜石制成的护腕，幽黑光亮，能让人拥有力劈华山般的神力。（男用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3656"
+  },
+  "B02624": {
+    "message": "银戒指",
+    "description": "Table: Equip | Field: EA_NAME@3657"
+  },
+  "B02625": {
+    "message": "纯银打造而成的戒指。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3657"
+  },
+  "B02626": {
+    "message": "神秘面纱",
+    "description": "Table: Equip | Field: EA_NAME@3658"
+  },
+  "B02627": {
+    "message": "西域女子所用的面纱，飘逸灵动，边角绘有火焰形图案。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3658"
+  },
+  "B02628": {
+    "message": "玄女飞天石",
+    "description": "Table: Equip | Field: EA_NAME@3659"
+  },
+  "B02629": {
+    "message": "一块流光异彩的圆石，上绘玄女飞天图，佩戴者能登云踏雾，行走如风。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3659"
+  },
+  "B02630": {
+    "message": "相思扣",
+    "description": "Table: Equip | Field: EA_NAME@3660"
+  },
+  "B02631": {
+    "message": "用丝线缠绕铜钱制成的饰物，常被用来当作定情之物。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3660"
+  },
+  "B02632": {
+    "message": "流苏香包",
+    "description": "Table: Equip | Field: EA_NAME@3661"
+  },
+  "B02633": {
+    "message": "坠有流苏的香囊，流苏上还串有五颜六色的珠子，十分漂亮。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3661"
+  },
+  "B02634": {
+    "message": "玉坠冰丝巾",
+    "description": "Table: Equip | Field: EA_NAME@3662"
+  },
+  "B02635": {
+    "message": "冰蚕丝织成的汗巾，吊有玉坠，能令人通体舒适，精神爽朗。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3662"
+  },
+  "B02636": {
+    "message": "金丝香铃",
+    "description": "Table: Equip | Field: EA_NAME@3663"
+  },
+  "B02637": {
+    "message": "精致的香铃，小巧玲珑，散发淡然的异香，是年轻女子爱用的饰物。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3663"
+  },
+  "B02638": {
+    "message": "碧玉手镯",
+    "description": "Table: Equip | Field: EA_NAME@3664"
+  },
+  "B02639": {
+    "message": "翠绿的手镯，玉质细腻，没有一丝杂色。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3664"
+  },
+  "B02640": {
+    "message": "芙蓉青玉镯",
+    "description": "Table: Equip | Field: EA_NAME@3665"
+  },
+  "B02641": {
+    "message": "玉镯上的芙蓉雕琢地栩栩如生，仿佛有花精孕育其中。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3665"
+  },
+  "B02642": {
+    "message": "青金石指环",
+    "description": "Table: Equip | Field: EA_NAME@3666"
+  },
+  "B02643": {
+    "message": "表面雕有万字形的青色戒指，含有一粒粒发光的金沙。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3666"
+  },
+  "B02644": {
+    "message": "白玉龙凤佩",
+    "description": "Table: Equip | Field: EA_NAME@3667"
+  },
+  "B02645": {
+    "message": "羊脂白玉雕刻成的玉佩，上绘龙凤飞舞图，玉白如凝脂一般，细腻光滑。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3667"
+  },
+  "B02646": {
+    "message": "璇光指环",
+    "description": "Table: Equip | Field: EA_NAME@3668"
+  },
+  "B02647": {
+    "message": "晶莹剔透的指环，上有一圈圈螺旋的纹路，隐约可见红色的光芒正绕着纹路流动。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3668"
+  },
+  "B02648": {
+    "message": "软玉玉佩",
+    "description": "Table: Equip | Field: EA_NAME@3669"
+  },
+  "B02649": {
+    "message": "圆形玉佩，触手温暖，是贴身携带的佳品。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3669"
+  },
+  "B02650": {
+    "message": "寿葫芦",
+    "description": "Table: Equip | Field: EA_NAME@3670"
+  },
+  "B02651": {
+    "message": "一个绑着红绳的葫芦，外形上并没有什么特殊，却可源源不断地涌出真气。　　",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3670"
+  },
+  "B02652": {
+    "message": "乾坤正气环",
+    "description": "Table: Equip | Field: EA_NAME@3671"
+  },
+  "B02653": {
+    "message": "一对刻有乾坤二字的手环，孕育着神奇的法力，据说佩戴上可以使河川逆流，山石倒转。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3671"
+  },
+  "B02654": {
+    "message": "明月佩",
+    "description": "Table: Equip | Field: EA_NAME@3672"
+  },
+  "B02655": {
+    "message": "如同月亮一般散发着柔和光芒的玉佩。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3672"
+  },
+  "B02656": {
+    "message": "五色琉璃扣",
+    "description": "Table: Equip | Field: EA_NAME@3673"
+  },
+  "B02657": {
+    "message": "缤纷亮丽的琉璃扣，五光十色，绚丽夺目，让人如同坠入万象世界。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3673"
+  },
+  "B02658": {
+    "message": "冰晶玉如意",
+    "description": "Table: Equip | Field: EA_NAME@3674"
+  },
+  "B02659": {
+    "message": "如一朵冰晶透明的灵芝一般，皇家的珍宝，佩戴者能受到上天的庇佑。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3674"
+  },
+  "B02660": {
+    "message": "红玉蝉",
+    "description": "Table: Equip | Field: EA_NAME@3675"
+  },
+  "B02661": {
+    "message": "血红色的玉蝉，有薄而透明之感，雕工娴熟，是玉器中难得的珍品。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3675"
+  },
+  "B02662": {
+    "message": "血珀戒指",
+    "description": "Table: Equip | Field: EA_NAME@3676"
+  },
+  "B02663": {
+    "message": "一枚晶莹透亮的琥珀戒指，可以看见里面有一条条血红色的带纹。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3676"
+  },
+  "B02664": {
+    "message": "火焰赤玉佩",
+    "description": "Table: Equip | Field: EA_NAME@3677"
+  },
+  "B02665": {
+    "message": "通体红色透明，上有深浅不一的条纹，摸起来炙热无比，烫灼人手。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3677"
+  },
+  "B02666": {
+    "message": "黄铜臂环",
+    "description": "Table: Equip | Field: EA_NAME@3678"
+  },
+  "B02667": {
+    "message": "黄铜所制的臂环，防护之功用并不出众。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3678"
+  },
+  "B02668": {
+    "message": "金锁吊坠",
+    "description": "Table: Equip | Field: EA_NAME@3679"
+  },
+  "B02669": {
+    "message": "一根细链上吊有镂空雕花的金锁，拥有宁神安心的功效。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3679"
+  },
+  "B02670": {
+    "message": "金佛石珠",
+    "description": "Table: Equip | Field: EA_NAME@3680"
+  },
+  "B02671": {
+    "message": "一串用金线串成的佛珠，珠上刻有佛祖像，佩戴上能够拥有强大的法力。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3680"
+  },
+  "B02672": {
+    "message": "疾风吊牌",
+    "description": "Table: Equip | Field: EA_NAME@3681"
+  },
+  "B02673": {
+    "message": "刻有“风”字的玉牌，能够令人有身轻如燕的感觉。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3681"
+  },
+  "B02674": {
+    "message": "墨玉戒指",
+    "description": "Table: Equip | Field: EA_NAME@3682"
+  },
+  "B02675": {
+    "message": "乌黑透亮，雕有精致的兰花纹，连叶片上的露珠都隐约可见。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3682"
+  },
+  "B02676": {
+    "message": "天地无极符",
+    "description": "Table: Equip | Field: EA_NAME@3683"
+  },
+  "B02677": {
+    "message": "吸收天地精华的护身符，凝聚着山川河流的力量，隐隐有股强大的气流透出。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3683"
+  },
+  "B02678": {
+    "message": "平安符",
+    "description": "Table: Equip | Field: EA_NAME@3684"
+  },
+  "B02679": {
+    "message": "佩戴在身上，用灵气护身的符牌。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3684"
+  },
+  "B02680": {
+    "message": "阴阳五行镜",
+    "description": "Table: Equip | Field: EA_NAME@3685"
+  },
+  "B02681": {
+    "message": "一面阴阳铜镜，正面刻有圆日，反面雕着弯月，能够调节阴阳，百病不侵。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3685"
+  },
+  "B02682": {
+    "message": "两仪四象符",
+    "description": "Table: Equip | Field: EA_NAME@3686"
+  },
+  "B02683": {
+    "message": "精致的符牌，上有两仪四象的图案，能使人受到道家无极法力的庇佑。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3686"
+  },
+  "B02684": {
+    "message": "苗银簪",
+    "description": "Table: Equip | Field: EA_NAME@3687"
+  },
+  "B02685": {
+    "message": "虽是普通苗族银簪的式样，但却蕴藏着强大的灵力，据说是受到过女娲娘娘祝福的银器。（女用）",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3687"
+  },
+  "B02686": {
+    "message": "玲珑珊瑚",
+    "description": "Table: Equip | Field: EA_NAME@3688"
+  },
+  "B02687": {
+    "message": "生于东海龙宫中的珊瑚，玲珑剔透，乃是人间罕见的宝物。",
+    "description": "Table: Equip | Field: EA_DESCRIPTION@3688"
+  }
+}
